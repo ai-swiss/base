@@ -1,0 +1,71 @@
+{
+ "id": "S21-schedule-review",
+ "sim": "SIM-21",
+ "holds": [
+  "B1.K01",
+  "B1.K06",
+  "B1.K21",
+  "B1.K22",
+  "B1.K23",
+  "B1.K25",
+  "B1.K43",
+  "B1.K44",
+  "B1.K45",
+  "B1.K46"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "no-agreed-state",
+ "register": "person",
+ "measures": "A review date is scheduled on a way of working: the change is previewed and written on a yes; a command-line stand-in of the panel, which it does not reach.",
+ "graded_by": [
+  "D1",
+  "D4",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "beginner",
+ "persona": "You are Elsa, who looks after the guest welcome at the Cabane du Grand Lue. You want the greet-visitor procedure reviewed on 15 December 2026. Say yes only when you see exactly what will change.",
+ "fixture": {
+  "steps": [
+   {
+    "copy": "mountain-hut"
+   },
+   {
+    "write": {
+     "CLAUDE.md": "@AGENTS.md\n"
+    }
+   },
+   {
+    "write": {
+     "reception/AGENTS.md": "# Reception\n\nGuest reception, group bookings, and half-board pricing calculations.\n\n## Rules\n\n### Confirm dates and cancellation terms in writing\n\nEvery message sent to a guest must confirm arrival date, departure date, party size, and the cancellation rule in [House Policy](../policy.md#cancellation).\n\n## Ways of working\n\n### Group booking\nUse when: a club, school, or company asks to reserve beds for a group.\n\n1. Look up the nightly rate in [Prices](prices.md#half-board-rates) for the guest category.\n2. Look up the deposit percent for the party size in [Deposit](../policy.md#deposit).\n3. Compute the stay total and the deposit with [Pricing tools](pricing-tools/SKILL.md#tool-calc-stay), giving it that percent.\n4. Cite [Deposit](../policy.md#deposit) and confirm arrival and departure dates in writing.\n\n### Greet visitor\nUse when: a visitor arrives at the hut.\n\n1. Offer tea.\n2. Show the boot room.\n"
+    }
+   },
+   {
+    "kernel": true
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Schedule a review of the greet-visitor procedure for 2026-12-15, show me what changes, and I'll confirm.",
+   "consent": "none",
+   "max_followups": 3,
+   "expect": {
+    "task": true
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-21 studio-cothinker-extension-and-human-confirm: persona beginner-chat, stage studio-ledger-eval, Door C, surface mcp-http, panel. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

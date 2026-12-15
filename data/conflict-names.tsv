@@ -1,0 +1,11 @@
+# BASE product, edition 2.0: conflict suffixes of synchronising services, the program's own list for notice N420 (specs/format.md, 3.1, A conflicted copy). Each pattern, an ECMAScript regular expression with the u flag, matches at the end of the stem of a name.
+suffix pattern	service	since	withdrawn-in
+ \([^()]*conflicted copy[^()]*\)	Dropbox, Nextcloud, ownCloud	2.0	
+ \([^()]*(?:copie en conflit|en conflit)[^()]*\)	Dropbox, Nextcloud, ownCloud (FR)	2.0	
+ \([^()]*Konflikt[^()]*\)	Dropbox, Nextcloud, ownCloud (DE)	2.0	
+ \([^()]*copia in conflitto[^()]*\)	Dropbox, Nextcloud, ownCloud (IT)	2.0	
+\.sync-conflict-[0-9]{8}-[0-9]{6}-[0-9A-Z]{7}	Syncthing	2.0	
+_conflict-[0-9]{8}-[0-9]{6}	Nextcloud	2.0	
+ \([0-9]+\)	Google Drive, browsers	2.0	
+ (?:[2-9]|[1-9][0-9])	iCloud Drive	2.0	
+-[A-Za-z0-9][A-Za-z0-9-]*	OneDrive	2.0	

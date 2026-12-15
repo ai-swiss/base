@@ -1,0 +1,435 @@
+{
+  "agent": {
+    "id": "facturation-energie",
+    "title": "Facturation de l'énergie",
+    "description": "Établit et corrige les factures d'électricité, de gaz et de chaleur des client·es au tarif régulé d'Arvelin Énergies: acomptes, estimations, corrections, déménagements, changements de titulaire, contestations.",
+    "use_when": "Quand la demande concerne une facture d'énergie, un acompte, une estimation, un déménagement de client·e, un changement de titulaire ou la contestation d'un montant facturé.",
+    "keywords": ["facture", "acompte", "estimation", "déménagement", "titulaire", "contestation"]
+  },
+  "fiches": [
+    {
+      "id": "corriger-facture-releve-errone",
+      "title": "Corriger une facture après un relevé erroné",
+      "description": "Annuler et réémettre une facture calculée sur un index mal saisi ou mal lu, une fois le bon index confirmé.",
+      "use_when": "Quand un·e gestionnaire constate, ou qu'un·e client·e signale, qu'une facture repose sur un index relevé faux (chiffres inversés, mauvais compteur lu) et que le bon index est connu.",
+      "keywords": ["correction", "index", "relevé erroné", "note de crédit"],
+      "examples": [
+        "Le client m'envoie une photo de son compteur: l'index facturé est supérieur de 3 000 kWh à ce qu'il affiche aujourd'hui.",
+        "La releveuse a interverti les compteurs de deux appartements, je dois refaire les deux factures."
+      ],
+      "avoid_when": [
+        "La facture a été établie sur une estimation, sans relevé: voir le remplacement d'une estimation.",
+        "Le compteur lui-même est défectueux: voir la rectification rétroactive après compteur défectueux."
+      ],
+      "etapes": [
+        "Comparer l'index facturé à la photo ou au relevé de contrôle et à l'historique des trois dernières années.",
+        "Annuler la facture fautive par une note de crédit.",
+        "Réémettre la facture avec l'index correct et le même tarif.",
+        "Envoyer la nouvelle facture avec un courrier qui explique l'écart."
+      ]
+    },
+    {
+      "id": "remplacer-estimation-par-index-client",
+      "title": "Remplacer une estimation par l'index communiqué",
+      "description": "Refaire une facture estimée lorsque le ou la client·e transmet son propre relevé après coup.",
+      "use_when": "Quand une facture a été émise sur une consommation estimée faute de relevé, et que le ou la client·e communique son index dans les 30 jours suivant la facture.",
+      "keywords": ["estimation", "index client", "facture estimée"],
+      "examples": [
+        "La cliente était absente lors du relevé, sa facture est estimée et elle me donne maintenant son index par téléphone.",
+        "Peut-on refaire une facture estimée si le client envoie une photo du compteur?"
+      ],
+      "avoid_when": [
+        "Un relevé a bien eu lieu mais il est faux: voir la correction après un relevé erroné.",
+        "Plus de 30 jours se sont écoulés: l'écart est régularisé sur la facture suivante."
+      ],
+      "etapes": [
+        "Vérifier que la facture porte la mention de consommation estimée et sa date d'émission.",
+        "Contrôler la vraisemblance de l'index communiqué par rapport à l'historique.",
+        "Saisir l'index comme relevé client et recalculer la facture.",
+        "Envoyer la facture rectifiée et ajuster l'échéance de paiement."
+      ]
+    },
+    {
+      "id": "adapter-acomptes-sur-demande",
+      "title": "Adapter les acomptes à la demande du ou de la client·e",
+      "description": "Modifier le montant ou le rythme des acomptes en cours d'année lorsque la situation du ménage ou de l'entreprise change.",
+      "use_when": "Quand un·e client·e demande en cours de période de relever ou d'abaisser ses acomptes parce que sa consommation change (pompe à chaleur, véhicule électrique, départ d'un·e occupant·e, activité réduite).",
+      "keywords": ["acomptes", "adaptation", "mensualités"],
+      "examples": [
+        "Un client vient d'installer une pompe à chaleur et veut augmenter ses acomptes pour éviter un gros décompte.",
+        "Elle vit seule depuis janvier et trouve ses acomptes trop élevés, que puis-je lui proposer?"
+      ],
+      "avoid_when": [
+        "Les acomptes sont recalculés d'office après le décompte annuel: voir le recalcul annuel des acomptes.",
+        "La personne demande un étalement parce qu'elle ne peut pas payer: c'est un arrangement de paiement, traité par le recouvrement."
+      ],
+      "etapes": [
+        "Recueillir le motif et estimer la nouvelle consommation annuelle.",
+        "Vérifier que la baisse demandée ne dépasse pas 30 % sans justificatif.",
+        "Enregistrer le nouveau plan d'acomptes à partir de la prochaine échéance.",
+        "Confirmer les montants et les dates par écrit."
+      ]
+    },
+    {
+      "id": "recalcul-annuel-acomptes",
+      "title": "Recalculer les acomptes après le décompte annuel",
+      "description": "Fixer le nouveau plan d'acomptes d'un·e client·e sur la base de la consommation réelle de la période écoulée et des tarifs de l'année suivante.",
+      "use_when": "Quand le décompte annuel d'un·e client·e vient d'être émis et que le plan d'acomptes de la période suivante doit être fixé ou vérifié par le ou la gestionnaire.",
+      "keywords": ["acomptes", "décompte annuel", "recalcul"],
+      "examples": [
+        "Le décompte montre 1 200 francs à payer en plus, à combien je fixe les acomptes de l'an prochain?",
+        "Le plan d'acomptes proposé automatiquement me paraît trop bas, comment je le contrôle?"
+      ],
+      "avoid_when": [
+        "Le ou la client·e demande un changement en cours d'année sans nouveau décompte: voir l'adaptation des acomptes sur demande."
+      ],
+      "etapes": [
+        "Reprendre la consommation réelle de la période et la corriger des jours de chauffage si le site est chauffé à l'électricité ou au gaz.",
+        "Appliquer les tarifs publiés pour la période suivante.",
+        "Répartir le montant sur le nombre d'acomptes du plan.",
+        "Joindre le nouveau plan au décompte."
+      ]
+    },
+    {
+      "id": "demenagement-depart-facture-finale",
+      "title": "Déménagement: départ et facture finale",
+      "description": "Clôturer le contrat d'un·e client·e qui quitte un logement ou un local et établir sa facture finale.",
+      "use_when": "Quand un·e client·e annonce qu'il ou elle quitte une adresse desservie et qu'il faut arrêter sa facturation à la date de remise des clés.",
+      "keywords": ["déménagement", "départ", "facture finale", "clôture"],
+      "examples": [
+        "Une cliente quitte son appartement de Renens le 30 juin, elle me donne son index et sa nouvelle adresse.",
+        "Le locataire est parti hier sans relevé, comment j'établis sa facture finale?"
+      ],
+      "avoid_when": [
+        "La personne arrive à une nouvelle adresse desservie: voir l'emménagement et l'ouverture du contrat.",
+        "Personne n'a rien annoncé et le logement consomme: voir la consommation sans titulaire."
+      ],
+      "etapes": [
+        "Enregistrer la date de sortie, l'index de sortie et l'adresse d'envoi de la facture finale.",
+        "Sans index, demander un relevé hors tournée à l'équipe de comptage.",
+        "Clôturer le contrat et émettre la facture finale en déduisant les acomptes versés.",
+        "Rembourser le solde éventuel ou envoyer la facture à la nouvelle adresse."
+      ]
+    },
+    {
+      "id": "demenagement-arrivee-ouverture-contrat",
+      "title": "Emménagement: arrivée et ouverture du contrat",
+      "description": "Ouvrir le contrat de fourniture d'un·e client·e qui emménage à une adresse desservie et fixer ses premiers acomptes.",
+      "use_when": "Quand une personne ou une entreprise annonce son arrivée dans un logement ou un local desservi par Arvelin Énergies et qu'il faut la facturer dès la date d'entrée.",
+      "keywords": ["emménagement", "arrivée", "ouverture de contrat"],
+      "examples": [
+        "Un couple emménage à Cossonay le 1er octobre, ils me donnent l'index relevé à l'état des lieux.",
+        "Nouvelle locataire annoncée par la gérance, je n'ai que son nom et la date d'entrée."
+      ],
+      "avoid_when": [
+        "La personne quitte l'adresse: voir le départ et la facture finale.",
+        "Le logement change d'occupant·e sans déménagement, par décès ou séparation: voir les changements de titulaire."
+      ],
+      "etapes": [
+        "Enregistrer l'identité, la date d'entrée et l'index d'entrée.",
+        "Vérifier que le contrat précédent est clôturé à la même date et au même index.",
+        "Fixer les premiers acomptes d'après la consommation habituelle du logement.",
+        "Envoyer la confirmation d'ouverture avec le plan d'acomptes."
+      ]
+    },
+    {
+      "id": "consommation-sans-titulaire",
+      "title": "Régulariser une consommation sans titulaire",
+      "description": "Identifier qui doit payer l'énergie consommée dans un logement ou un local où aucun contrat n'est ouvert.",
+      "use_when": "Quand un compteur enregistre une consommation alors que le contrat précédent est clôturé et qu'aucune arrivée n'a été annoncée.",
+      "keywords": ["sans titulaire", "logement vacant", "régularisation"],
+      "examples": [
+        "Le compteur de l'appartement 12 tourne depuis trois mois et je n'ai aucun contrat ouvert.",
+        "Un local commercial consomme depuis le départ du dernier exploitant, à qui je facture?"
+      ],
+      "avoid_when": [
+        "L'arrivée ou le départ est annoncé normalement: voir les modes d'emploi de déménagement."
+      ],
+      "etapes": [
+        "Demander à la gérance ou à la personne propriétaire le nom de l'occupant·e et la date d'entrée.",
+        "Ouvrir le contrat avec effet rétroactif à la date d'entrée si l'occupant·e est identifié·e.",
+        "À défaut, facturer la consommation à la personne propriétaire comme logement vacant.",
+        "Sans réponse après 30 jours, transmettre le dossier au recouvrement en vue d'une coupure."
+      ]
+    },
+    {
+      "id": "changement-titulaire-apres-deces",
+      "title": "Changement de titulaire après un décès",
+      "description": "Transférer ou clôturer le contrat d'un·e client·e décédé·e, avec facture intermédiaire à la date du décès.",
+      "use_when": "Quand un·e proche, un·e notaire ou une gérance annonce le décès du ou de la titulaire d'un contrat et qu'il faut décider de la reprise ou de la clôture.",
+      "keywords": ["décès", "changement de titulaire", "succession"],
+      "examples": [
+        "La fille d'un client décédé veut reprendre le contrat à son nom pour le temps de vider la maison.",
+        "Le notaire demande la facture arrêtée au jour du décès pour la succession."
+      ],
+      "avoid_when": [
+        "Le ou la titulaire est en vie et quitte le ménage: voir le changement de titulaire après une séparation ou un départ du ménage."
+      ],
+      "etapes": [
+        "Demander l'acte de décès ou l'avis officiel et le nom de la personne de contact.",
+        "Établir une facture intermédiaire à la date du décès, adressée à la succession.",
+        "Ouvrir un nouveau contrat au nom du ou de la conjoint·e survivant·e ou de la personne qui reprend le logement.",
+        "Suspendre les rappels sur la facture de la succession pendant 90 jours."
+      ]
+    },
+    {
+      "id": "changement-titulaire-separation-depart",
+      "title": "Changement de titulaire après une séparation ou un départ du ménage",
+      "description": "Passer le contrat au nom de la personne qui reste dans le logement lorsque le ou la titulaire quitte le ménage.",
+      "use_when": "Quand le ou la titulaire d'un contrat quitte un logement qui reste occupé par une autre personne du ménage ou de la colocation, et que celle-ci demande à reprendre le contrat.",
+      "keywords": ["changement de titulaire", "séparation", "colocation"],
+      "examples": [
+        "Le couple se sépare, madame reste dans l'appartement et veut les factures à son nom dès le 1er mai.",
+        "Dans une colocation, la personne titulaire part et une autre reprend le contrat."
+      ],
+      "avoid_when": [
+        "Le ou la titulaire est décédé·e: voir le changement de titulaire après un décès.",
+        "Le logement est vidé puis repris par quelqu'un d'autre: ce sont un départ et une arrivée."
+      ],
+      "etapes": [
+        "Obtenir l'accord écrit des deux personnes sur la date de reprise.",
+        "Demander un index à cette date, ou le répartir au prorata si les deux l'acceptent.",
+        "Clôturer le contrat de la personne sortante et ouvrir celui de la personne qui reste.",
+        "Répartir le solde d'acomptes selon l'accord reçu."
+      ]
+    },
+    {
+      "id": "reclamation-facture-particulier",
+      "title": "Traiter une réclamation",
+      "description": "Examiner la contestation d'un ménage qui juge sa facture d'énergie trop élevée et y répondre par écrit.",
+      "use_when": "Quand un·e client·e privé·e conteste le montant d'une facture d'électricité ou de gaz sans pouvoir désigner d'erreur précise.",
+      "keywords": ["réclamation", "contestation", "facture trop élevée", "ménage"],
+      "examples": [
+        "Un client dit que sa facture a doublé alors qu'il n'a rien changé chez lui.",
+        "Comment répondre à une cliente qui refuse de payer son décompte parce qu'elle le trouve incompréhensible?"
+      ],
+      "avoid_when": [
+        "La contestation vient d'une entreprise ou d'un·e indépendant·e: voir la contestation d'une facture professionnelle.",
+        "L'erreur est déjà identifiée (index, estimation, tarif): utiliser le mode d'emploi de correction correspondant."
+      ],
+      "etapes": [
+        "Comparer la consommation de la période aux trois périodes précédentes et aux tarifs appliqués.",
+        "Vérifier si la facture repose sur un relevé ou une estimation, et la durée exacte de la période.",
+        "Si un doute subsiste sur le compteur, demander un contrôle à l'équipe de comptage.",
+        "Répondre par écrit sous dix jours ouvrables et suspendre les rappels pendant l'examen."
+      ]
+    },
+    {
+      "id": "contestation-facture-professionnelle",
+      "title": "Traiter la contestation d'une facture professionnelle",
+      "description": "Examiner la contestation d'un commerce, d'un atelier ou d'une exploitation agricole facturés au tarif régulé, y compris la puissance facturée.",
+      "use_when": "Quand un·e client·e professionnel·le au tarif régulé conteste sa facture, en particulier la puissance de pointe ou l'énergie réactive. Sauf pour les entreprises sous contrat de fourniture négocié, dont les contestations sont traitées par la clientèle entreprises.",
+      "keywords": ["contestation", "professionnel", "puissance de pointe", "énergie réactive"],
+      "examples": [
+        "Une boulangerie conteste la pointe de puissance facturée en décembre.",
+        "Un garagiste ne comprend pas la ligne d'énergie réactive sur sa facture."
+      ],
+      "avoid_when": [
+        "La personne qui conteste est un ménage: voir Traiter une réclamation.",
+        "L'entreprise a un contrat négocié ou achète sur le marché libre."
+      ],
+      "etapes": [
+        "Vérifier que le site est bien au tarif régulé professionnel.",
+        "Extraire la courbe de charge du mois contesté et repérer la pointe facturée.",
+        "Contrôler le calcul de la puissance et de l'énergie réactive selon la fiche tarifaire.",
+        "Répondre par écrit avec le graphique de la pointe, ou corriger la facture."
+      ]
+    },
+    {
+      "id": "rembourser-solde-crediteur",
+      "title": "Rembourser un solde en faveur du ou de la client·e",
+      "description": "Verser au ou à la client·e le trop-perçu qui ressort d'un décompte ou d'une facture finale.",
+      "use_when": "Quand un décompte ou une facture finale présente un solde créditeur et que le ou la client·e demande son versement plutôt que son report.",
+      "keywords": ["remboursement", "solde créditeur", "trop-perçu"],
+      "examples": [
+        "Le décompte donne 240 francs en faveur de la cliente, elle veut être remboursée sur son compte.",
+        "Un ancien client attend le remboursement de sa facture finale depuis deux mois."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier qu'aucune autre facture ouverte n'existe au nom de la personne, sur tous ses contrats.",
+        "Faire confirmer les coordonnées bancaires par écrit.",
+        "Saisir l'ordre de remboursement, avec double validation au-dessus de 2 000 francs.",
+        "Informer la personne du délai de versement."
+      ]
+    },
+    {
+      "id": "envoyer-duplicata-facture",
+      "title": "Envoyer un duplicata de facture",
+      "description": "Fournir la copie d'une facture ou d'un décompte déjà émis.",
+      "use_when": "Quand un·e client·e, une fiduciaire ou une gérance demande la copie d'une facture existante, sans en contester le contenu.",
+      "keywords": ["duplicata", "copie", "facture"],
+      "examples": [
+        "La fiduciaire d'un client demande les factures des deux dernières années.",
+        "Une cliente a perdu son décompte annuel et en veut une copie."
+      ],
+      "avoid_when": [
+        "La personne veut un récapitulatif de sa consommation et non une facture: voir l'attestation de consommation."
+      ],
+      "etapes": [
+        "Vérifier que la personne qui demande est titulaire ou dispose d'une procuration.",
+        "Retrouver les factures dans l'archive du contrat.",
+        "Envoyer les copies marquées duplicata par le canal demandé."
+      ]
+    },
+    {
+      "id": "changement-adresse-envoi-factures",
+      "title": "Changement d'adresse",
+      "description": "Modifier l'adresse à laquelle les factures sont envoyées, sans toucher au lieu de consommation.",
+      "use_when": "Quand un·e client·e veut recevoir ses factures à une autre adresse postale ou chez un tiers payeur (fiduciaire, curateur·trice, parent), alors que le lieu de consommation reste le même.",
+      "keywords": ["adresse d'envoi", "tiers payeur", "correspondance"],
+      "examples": [
+        "Le propriétaire d'un chalet veut que les factures arrivent à son domicile principal.",
+        "Les factures d'une cliente doivent désormais partir chez sa curatrice."
+      ],
+      "avoid_when": [
+        "La personne déménage et le lieu de consommation change: voir le départ et la facture finale, puis l'emménagement."
+      ],
+      "etapes": [
+        "Vérifier l'identité de la personne et, pour un tiers payeur, la pièce qui l'autorise.",
+        "Saisir la nouvelle adresse d'envoi avec sa date d'effet.",
+        "Contrôler qu'aucune facture n'est en cours d'envoi à l'ancienne adresse.",
+        "Confirmer la modification par écrit aux deux adresses."
+      ]
+    },
+    {
+      "id": "passage-facture-electronique",
+      "title": "Passer un·e client·e à la facture électronique",
+      "description": "Activer l'envoi des factures par l'espace client ou par courriel et arrêter l'envoi papier.",
+      "use_when": "Quand un·e client·e demande à ne plus recevoir de factures papier, ou qu'une inscription à la facture électronique a échoué.",
+      "keywords": ["facture électronique", "espace client", "sans papier"],
+      "examples": [
+        "Un client s'est inscrit à la facture électronique mais reçoit toujours le papier.",
+        "Comment activer l'envoi par courriel pour une cliente qui n'a pas d'espace client?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier l'adresse électronique enregistrée et la faire confirmer.",
+        "Activer le mode d'envoi électronique sur chaque contrat de la personne.",
+        "Contrôler que la prochaine facture est en file d'envoi électronique.",
+        "Envoyer la confirmation d'activation."
+      ]
+    },
+    {
+      "id": "facture-groupee-plusieurs-sites",
+      "title": "Mettre en place une facture groupée",
+      "description": "Réunir sur une seule facture périodique plusieurs points de consommation d'un·e même client·e.",
+      "use_when": "Quand une gérance, une commune ou un·e propriétaire de plusieurs bâtiments au tarif régulé demande une seule facture pour l'ensemble de ses points de consommation. Sauf pour les offres multi-sites négociées, qui relèvent de la clientèle entreprises.",
+      "keywords": ["facture groupée", "multi-sites", "gérance", "commune"],
+      "examples": [
+        "La commune de Bavois veut une seule facture trimestrielle pour ses onze bâtiments.",
+        "Une gérance demande de regrouper les compteurs des communs de quatre immeubles."
+      ],
+      "avoid_when": [
+        "Un seul immeuble est concerné et la question porte sur le compteur des communs: voir la facturation des communs d'immeuble."
+      ],
+      "etapes": [
+        "Lister les points de consommation et vérifier qu'ils ont le même titulaire.",
+        "Aligner les périodes de facturation sur un même rythme.",
+        "Créer le compte de regroupement et y rattacher les contrats.",
+        "Envoyer un modèle de la facture groupée pour validation avant la première émission."
+      ]
+    },
+    {
+      "id": "corriger-tarif-applique",
+      "title": "Corriger le tarif appliqué à un contrat",
+      "description": "Rectifier un contrat facturé avec une mauvaise catégorie tarifaire et refacturer la période concernée.",
+      "use_when": "Quand un contrat est facturé dans une catégorie qui ne correspond pas à l'installation (tarif simple au lieu du double tarif, tarif ménage pour un local professionnel). Uniquement si l'erreur porte sur la catégorie attribuée; si la personne conteste le niveau du tarif publié, la réclamation va à l'équipe tarifs et régulation.",
+      "keywords": ["tarif", "catégorie tarifaire", "double tarif", "refacturation"],
+      "examples": [
+        "Le client a un compteur double tarif depuis mars mais ses factures sont toujours au tarif simple.",
+        "Un cabinet de physiothérapie est facturé au tarif ménage, comment je corrige?"
+      ],
+      "avoid_when": [
+        "La personne trouve le tarif publié trop cher ou injuste."
+      ],
+      "etapes": [
+        "Vérifier le type de compteur posé et l'usage réel du local.",
+        "Déterminer la date à partir de laquelle la catégorie était fausse.",
+        "Corriger la catégorie sur le contrat et refacturer la période, cinq ans au plus en arrière.",
+        "Expliquer la différence par écrit et rembourser ou facturer l'écart."
+      ]
+    },
+    {
+      "id": "facturation-communs-immeuble",
+      "title": "Facturer les communs d'un immeuble",
+      "description": "Ouvrir ou corriger le contrat du compteur des parties communes d'un immeuble et l'attribuer au bon payeur.",
+      "use_when": "Quand une gérance ou une administration de copropriété signale que le compteur des communs (cage d'escalier, ascenseur, buanderie, chaufferie) est facturé à la mauvaise personne ou n'est pas facturé.",
+      "keywords": ["communs", "immeuble", "gérance", "copropriété"],
+      "examples": [
+        "Le compteur de l'ascenseur est facturé à une locataire du rez depuis deux ans.",
+        "Nouvel immeuble: à qui j'ouvre le contrat du compteur de la buanderie?"
+      ],
+      "avoid_when": [
+        "La demande vise à réunir plusieurs immeubles sur une facture: voir la facture groupée."
+      ],
+      "etapes": [
+        "Faire confirmer par la gérance ce que le compteur alimente.",
+        "Ouvrir le contrat au nom de la personne propriétaire ou de la copropriété, à l'adresse de la gérance.",
+        "Si un·e locataire a payé à tort, annuler ses factures et les réémettre au bon titulaire.",
+        "Rembourser la personne lésée."
+      ]
+    },
+    {
+      "id": "rectification-apres-compteur-defectueux",
+      "title": "Rectifier les factures après un compteur défectueux",
+      "description": "Recalculer la consommation d'une période pendant laquelle le compteur a mal mesuré, sur la base du constat de l'équipe de comptage.",
+      "use_when": "Quand l'équipe de comptage a constaté qu'un compteur était bloqué ou mesurait faux et transmet la période concernée pour correction des factures.",
+      "keywords": ["compteur défectueux", "rectification rétroactive", "consommation reconstituée"],
+      "examples": [
+        "Le compteur était bloqué depuis huit mois selon le constat, comment je reconstitue la consommation?",
+        "Le contrôle d'étalonnage montre une erreur de 6 % en faveur du client, sur quelle période je corrige?"
+      ],
+      "avoid_when": [
+        "Le compteur fonctionne et seul l'index a été mal relevé: voir la correction après un relevé erroné.",
+        "Le défaut n'est que soupçonné: demander d'abord le contrôle à l'équipe de comptage."
+      ],
+      "etapes": [
+        "Reprendre le constat de comptage: nature du défaut, période et taux d'erreur.",
+        "Reconstituer la consommation d'après la même période de l'année précédente ou d'après le taux d'erreur mesuré.",
+        "Refacturer la période, cinq ans au plus, et douze mois au plus si la correction est en défaveur du ou de la client·e.",
+        "Envoyer le calcul détaillé et proposer un paiement échelonné si un supplément est dû."
+      ]
+    },
+    {
+      "id": "annuler-frais-rappel-erreur-facturation",
+      "title": "Annuler des frais de rappel dus à une erreur de facturation",
+      "description": "Retirer les frais de rappel facturés à tort lorsque le retard de paiement vient d'une erreur d'Arvelin Énergies.",
+      "use_when": "Quand un·e client·e a reçu des frais de rappel alors que la facture était fausse, envoyée à une mauvaise adresse ou en cours de contestation. Uniquement si l'erreur est de notre côté; une demande de délai ou d'arrangement de paiement est traitée par l'équipe recouvrement et coupures.",
+      "keywords": ["frais de rappel", "annulation", "erreur de facturation"],
+      "examples": [
+        "La facture est partie à l'ancienne adresse malgré le changement annoncé et le client a reçu 30 francs de frais.",
+        "Un rappel est parti alors que la réclamation de la cliente était en examen."
+      ],
+      "avoid_when": [
+        "La personne n'a simplement pas payé à temps et demande un geste ou un délai."
+      ],
+      "etapes": [
+        "Vérifier dans l'historique du contrat l'erreur qui explique le retard.",
+        "Annuler les frais de rappel par une note de crédit.",
+        "Remettre l'échéance de la facture à 30 jours.",
+        "Signaler le blocage de rappel au recouvrement si une procédure était engagée."
+      ]
+    },
+    {
+      "id": "attestation-consommation-annuelle",
+      "title": "Établir une attestation de consommation",
+      "description": "Produire un récapitulatif officiel de la consommation et des montants facturés sur une ou plusieurs années.",
+      "use_when": "Quand un·e client·e a besoin d'un document récapitulatif de sa consommation pour une demande de subvention, un audit énergétique, une vente immobilière ou sa comptabilité.",
+      "keywords": ["attestation", "historique de consommation", "récapitulatif"],
+      "examples": [
+        "Le client vend sa maison et l'acheteuse demande la consommation des trois dernières années.",
+        "Une PME a besoin d'une attestation de consommation annuelle pour son audit énergétique."
+      ],
+      "avoid_when": [
+        "La personne veut simplement la copie d'une facture: voir l'envoi d'un duplicata."
+      ],
+      "etapes": [
+        "Vérifier que la personne qui demande est titulaire du contrat sur la période.",
+        "Extraire les consommations et les montants facturés par année.",
+        "Générer l'attestation au modèle officiel et la faire signer.",
+        "L'envoyer au ou à la titulaire uniquement."
+      ]
+    }
+  ]
+}

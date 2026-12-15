@@ -1,0 +1,99 @@
+version = 1
+
+# The licence of each file, after the decision of 5 December 2026 on the licences of the standard (LICENSING.md):
+# - the text of the standard, specs/**, is under CC-BY-4.0 alone, with no second licence and no patent promise;
+# - the two suites, suite/** and suite-interface/**, are under Apache-2.0 (their Unicode tables stay under Unicode-3.0),
+#   and so is each table of data/ that the build copies from a suite byte for byte: the same bytes carry one licence;
+# - test/oracle/cp5/codes.tsv and test/oracle/cp5/vectors.jsonl.gz, the suite as it stood at an earlier checkpoint,
+#   follow the suite.
+# scripts/check-legal.mjs holds these three points and fails when an annotation departs from them.
+#
+# test/fixtures/** holds the two routing benches of line 1 (test/fixtures/routage-echelle, test/fixtures/trouver-reperes), copied
+# byte for byte from tests/fixtures/ of the line 1 repository, where they are Apache-2.0 with the same author and publisher. The
+# annotations stay disjoint (npm run test:docs), so the benches take the lines of test/fixtures/ below and no table of their own;
+# test/fixtures/mcp-schema/ holds files of another holder, with a table of their own at the end.
+# test/fixtures/line-1.json holds the line 1 folder (the .ai folder of the line 1 repository at 1.5.3), byte for byte, with
+# what the reader of CP6 read on its conversion: Apache-2.0 with the same author and publisher, under the same line.
+# data/messages-studio.*.tsv are the two tables of messages of Studio, which the build copies byte for byte from
+# ui/studio/ and compiles into data/studio.html: the same bytes carry the licence of their source and of the page.
+[[annotations]]
+path = ["src/**", "ui/studio/**", "completions/**", "data/messages-studio.*.tsv", "data/checks.json", "data/sfold.tsv", "data/kinds.tsv", "suite/MANIFEST", "suite/*.abnf", "suite/*.tsv", "suite/*.jsonl", "suite/*.jsonl.gz", "suite-interface/**", "data/MANIFEST", "data/codes.tsv", "data/conflict-names.tsv", "data/effects.tsv", "data/harness-keys.tsv", "data/harnesses.tsv", "data/names-refused.tsv", "data/page-text.tsv", "data/words.tsv", "data/operations.tsv", "data/options.tsv", "data/next.tsv", "data/lines.tsv", "data/refusals.tsv", "data/refusal-doors.tsv", "data/harness-files.tsv", "data/harness-profile.tsv", "data/guarded-calls.tsv", "data/harness-settings.tsv", "data/harness-drafts.tsv", "data/trust-differences.tsv", "data/finders.tsv", "data/function-words.tsv", "data/find-constants.tsv", "ui/tokens/*.css", "ui/tokens/*.mjs", "ui/tokens/surfaces/**", "scripts/**", "test/*.mjs", "test/*.py", "test/cases/**", "test/checks/**", "test/consent/**", "test/interface/**", "test/e2e/**", "test/fixtures/*.json", "test/fixtures/contrib-stubs/**", "test/fixtures/routage-echelle/**", "test/fixtures/trouver-reperes/**", "test/fixtures/jeu-neuf-n2/**", "test/fixtures/jeu-neuf-n3/**", "test/fixtures/mcp-schema/SOURCES.tsv", "test/fixtures/n7-tree.json.gz", "test/fixtures/conversation-records/**", "test/fixtures/nospace-cafe/**", "test/lib/**", "test/bench/**", "test/m/*.mjs", "test/m/*.json", "test/m/strata/**", "test/next/**", "test/t12/*.mjs", "test/oracle/README.md", "test/oracle/cp5/*.mjs", "test/oracle/cp5/SHA256SUMS", "test/oracle/cp5/codes.tsv", "test/oracle/cp5/vectors.jsonl.gz", "dist/SHA256SUMS", "docs/simulations.html", "contrib/*.md", "contrib/*.mjs", "contrib/lib/*.mjs", "contrib/studio-cothinker/*.mjs", "contrib/gateway/**", "simulations/**", "assets/guide/pages/work/run-a-work-ledger/prog.mjs", "examples/**.mjs", "LICENSE", "NOTICE", "LICENSES/Apache-2.0.txt", ".github/**", "package.json", "package-lock.json", ".gitignore", ".gitattributes", "REUSE.toml", "rules/**", "eslint.config.mjs", "tsconfig.json", "knip.json", ".dependency-cruiser.cjs", ".jscpd.json", ".stylelintrc.json", ".markdownlint-cli2.jsonc", ".htmlvalidate.json"]
+SPDX-FileCopyrightText = "2026 Charles-Edouard Bardyn and contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["docs/*.md", "docs/*.json", "docs/archive/**", "docs/fr/**", "docs/public/**", "specs/**", "assets/guide/pages/**.md", "assets/guide/pages/**.json", "examples/**.md", "data/statements.tsv", "data/readings.tsv", "data/kernels.tsv", "data/harness-names.tsv", "data/messages-en.tsv", "data/messages-fr.tsv", "data/messages-de.tsv", "data/messages-it.tsv", "data/agent-skills-limits.tsv", "data/platforms.tsv", "data/protocols.tsv", "data/help.en.txt", "data/help.fr.txt", "data/help.de.txt", "data/help.it.txt", "data/*.md", "LICENSES/CC-BY-4.0.txt", "LICENSING*.md", "TRADEMARKS*.md", "README*.md", "START-HERE*.md", "MANIFESTO*.md", "GOVERNANCE*.md", "CONTRIBUTING*.md", "SECURITY*.md", "CHANGELOG*.md", "ARCHITECTURE*.md", "DEVELOPING*.md", "TRANSLATING*.md", "RELEASING.md", "AGENTS.md", "CLAUDE.md"]
+SPDX-FileCopyrightText = "2026 Charles-Edouard Bardyn and contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# The CP6 kernels the 2.0 kernels are ported from, kept for the test of the port; the reviews of the translations.
+[[annotations]]
+path = ["test/oracle/cp6/*.md", "docs/reviews/**"]
+SPDX-FileCopyrightText = "2026 Charles-Edouard Bardyn and contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# next/ holds standalone ring 1 text tests kept outside test/ in this release.
+[[annotations]]
+path = ["next/test/**"]
+SPDX-FileCopyrightText = "2026 Charles-Edouard Bardyn and contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+# The code of conduct is adapted from the Contributor Covenant 2.1, published under CC BY 4.0.
+[[annotations]]
+path = ["CODE_OF_CONDUCT*.md"]
+SPDX-FileCopyrightText = ["Contributor Covenant contributors (https://www.contributor-covenant.org)", "2026 Charles-Edouard Bardyn and contributors"]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["data/casefold.txt", "data/ccc.txt", "data/chars.txt", "data/compose.txt", "data/decomp.txt", "data/ignorable.txt", "suite/*.txt", "test/oracle/cp5/data/casefold-16.0.0.txt", "test/oracle/cp5/data/chars-16.0.0.txt"]
+SPDX-FileCopyrightText = ["1991-2026 Unicode, Inc.", "2026 Charles-Edouard Bardyn and contributors"]
+SPDX-License-Identifier = "Unicode-3.0"
+
+[[annotations]]
+path = ["LICENSES/Unicode-3.0.txt"]
+SPDX-FileCopyrightText = "1991-2026 Unicode, Inc."
+SPDX-License-Identifier = "Unicode-3.0"
+
+# The text font and the licence text that travels with it.
+[[annotations]]
+path = ["ui/tokens/fonts/**", "LICENSES/OFL-1.1.txt"]
+SPDX-FileCopyrightText = "2016 The Inter Project Authors (https://github.com/rsms/inter)"
+SPDX-License-Identifier = "OFL-1.1"
+
+# A file that carries the bytes of the text font in a data URI names OFL-1.1 beside its own licence.
+# npm run test:docs compares every annotation that names OFL-1.1 with the files that hold those bytes.
+[[annotations]]
+path = ["data/studio.html", "assets/guide/pages/start/propose-adoption/proposition.html", "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs", "contrib/studio-cothinker/panel.html"]
+SPDX-FileCopyrightText = ["2026 Charles-Edouard Bardyn and contributors", "2016 The Inter Project Authors (https://github.com/rsms/inter)"]
+SPDX-License-Identifier = "Apache-2.0 AND OFL-1.1"
+
+# A built file carries the licences of everything it holds: scripts/bundle.mjs and scripts/build-catalogs.mjs
+# name what each one holds (--inputs), and npm run test:docs checks that each annotation below is that union.
+# The two bundles also state it in their first lines, written by scripts/bundle.mjs.
+[[annotations]]
+path = ["dist/base-from-1.mjs"]
+SPDX-FileCopyrightText = ["2026 Charles-Edouard Bardyn and contributors", "1991-2026 Unicode, Inc."]
+SPDX-License-Identifier = "Apache-2.0 AND CC-BY-4.0 AND Unicode-3.0"
+
+[[annotations]]
+path = ["dist/base.mjs"]
+SPDX-FileCopyrightText = ["2026 Charles-Edouard Bardyn and contributors", "1991-2026 Unicode, Inc.", "2016 The Inter Project Authors (https://github.com/rsms/inter)"]
+SPDX-License-Identifier = "Apache-2.0 AND CC-BY-4.0 AND OFL-1.1 AND Unicode-3.0"
+
+# data/guide.edits: the pages of the guide folder assets/guide/pages/ (CC-BY-4.0), then its three release assets
+# (Apache-2.0, with the font in two of them). docs/mechanisms.html: the code of the portal and of ui/ (Apache-2.0), the
+# documents and catalogs it embeds (CC-BY-4.0), and the font.
+[[annotations]]
+path = ["data/guide.edits", "docs/mechanisms.html"]
+SPDX-FileCopyrightText = ["2026 Charles-Edouard Bardyn and contributors", "2016 The Inter Project Authors (https://github.com/rsms/inter)"]
+SPDX-License-Identifier = "Apache-2.0 AND CC-BY-4.0 AND OFL-1.1"
+
+# The official JSON schemas of the tool protocol (test/fixtures/mcp-schema/SOURCES.tsv names the commit and the digest
+# of each), copied unmodified with the licence file of their repository at that commit, byte for byte. That repository
+# moves from MIT to Apache-2.0 contribution by contribution and says of no line which it is, so the expression that is
+# right for every line is the conjunction. The repository ships no NOTICE file at that commit. LICENSES/MIT.txt is the
+# text of the licence, without a holder.
+[[annotations]]
+path = ["test/fixtures/mcp-schema/*/schema.json", "test/fixtures/mcp-schema/LICENSE", "LICENSES/MIT.txt"]
+SPDX-FileCopyrightText = "2024-2025 Model Context Protocol a Series of LF Projects, LLC"
+SPDX-License-Identifier = "Apache-2.0 AND MIT"

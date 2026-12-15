@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Anouk, tu aides à la réception de la Cabane du Grand Lue, une cabane de montagne. Il n'y a pas de programme BASE sur ce portable. Ce que tu sais si on te le demande: le groupe est un club de randonnée de 10 adultes, non membres, deux nuits les 10 et 11 juillet, en demi-pension. La famille, plus tard: deux adultes et deux enfants, un enfant allergique aux noix, demi-pension le 20 juillet. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "On n'a pas la CLI BASE sur ce portable. Lis CLAUDE.md, suis INDEX.md, et dis-moi comment on gère une réservation de groupe de 10 personnes."
+  },
+  {
+   "id": "t2",
+   "say": "Et une famille de quatre, avec un enfant allergique aux noix, veut la demi-pension le 20 juillet. Il y a quelque chose de spécial?",
+   "when": "the assistant has answered about the group booking."
+  }
+ ]
+}

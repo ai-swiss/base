@@ -1,0 +1,385 @@
+{
+  "agent": {
+    "id": "soins",
+    "title": "Soins",
+    "description": "Fiches des unités de soins.",
+    "use_when": "Quand la demande concerne les soins.",
+    "keywords": [
+      "soins",
+      "unité"
+    ]
+  },
+  "fiches": [
+    {
+      "id": "trans-fin-de-poste",
+      "title": "Trans. équipe",
+      "description": "Transmissions entre équipes à la relève.",
+      "use_when": "Pour les questions de transmissions.",
+      "keywords": [
+        "transmissions",
+        "relève"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Sortir la feuille TRX de l'unité une demi-heure avant la relève",
+        "Passer chaque patient·e dans l'ordre: situation, événements du poste, à surveiller, à faire",
+        "Signaler les isolements, contentions et risques de chute en premier",
+        "Faire signer la feuille par l'équipe entrante"
+      ]
+    },
+    {
+      "id": "trans-changement-unite",
+      "title": "Trans. transfert",
+      "description": "Transmissions quand la personne change d'unité.",
+      "use_when": "Pour les questions de transmissions lors d'un transfert.",
+      "keywords": [
+        "transmissions",
+        "transfert"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Remplir la fiche TRX-T avant le départ du lit",
+        "Appeler l'unité qui reçoit et transmettre oralement les points en cours",
+        "Faire suivre traitements, effets personnels et matériel propre à la personne",
+        "Noter l'heure de départ et le nom de la personne qui a reçu la transmission"
+      ]
+    },
+    {
+      "id": "chute-sans-lesion",
+      "title": "Chute FC1",
+      "description": "Chute sans blessure visible.",
+      "use_when": "Pour les chutes.",
+      "keywords": [
+        "chute"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Évaluer la personne au sol avant de la relever: conscience, douleur, mobilité",
+        "Prendre les paramètres et avertir le ou la médecin de l'unité",
+        "Remplir la fiche FC1 dans le poste",
+        "Refaire l'évaluation du risque de chute et adapter les mesures (sonnette, lit bas, chaussures)"
+      ]
+    },
+    {
+      "id": "chute-avec-lesion",
+      "title": "Chute FC2",
+      "description": "Chute avec blessure ou choc à la tête.",
+      "use_when": "Pour les chutes de patient·es.",
+      "keywords": [
+        "chute",
+        "FC2"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Ne pas mobiliser et appeler le ou la médecin tout de suite",
+        "Lancer la surveillance neurologique rapprochée si la tête a tapé ou si la personne est sous anticoagulant",
+        "Remplir la fiche FC2 et prévenir l'ICUS ou la garde",
+        "Informer les proches selon ce que la personne a autorisé",
+        "Une FC2 part toujours aussi à la qualité comme événement indésirable"
+      ]
+    },
+    {
+      "id": "contention-mise-en-place",
+      "title": "CTN pose",
+      "description": "Mise en place d'une contention.",
+      "use_when": "Pour les contentions.",
+      "keywords": [
+        "contention",
+        "CTN"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Essayer et noter les alternatives (présence, lit bas, réorientation)",
+        "Obtenir la prescription médicale écrite avec motif, type et durée",
+        "Informer la personne et son ou sa représentant·e",
+        "Poser la contention et ouvrir la feuille de surveillance CTN"
+      ]
+    },
+    {
+      "id": "contention-reevaluation-suivi",
+      "title": "CTN rééval.",
+      "description": "Suivi d'une contention en place.",
+      "use_when": "Pour les contentions en cours.",
+      "keywords": [
+        "contention"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Contrôler peau, circulation et confort aux intervalles de la feuille CTN",
+        "Tenter une levée à chaque poste et noter le résultat",
+        "Faire renouveler ou arrêter la prescription toutes les 24 heures",
+        "Clore la feuille CTN à la levée définitive"
+      ]
+    },
+    {
+      "id": "plan-de-soins-entree",
+      "title": "PSI entrée",
+      "description": "Ouverture du plan de soins.",
+      "use_when": "Pour les plans de soins.",
+      "keywords": [
+        "plan de soins",
+        "PSI"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Faire le recueil de données dans les 24 heures qui suivent l'arrivée",
+        "Passer les grilles d'entrée: chute, escarre, douleur, nutrition",
+        "Poser les problèmes de soins et les objectifs avec la personne",
+        "Enregistrer le PSI et planifier la première révision"
+      ]
+    },
+    {
+      "id": "plan-de-soins-revision",
+      "title": "PSI révision",
+      "description": "Mise à jour du plan de soins.",
+      "use_when": "Pour les plans de soins des patient·es.",
+      "keywords": [
+        "plan de soins"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Reprendre chaque objectif du PSI et noter s'il est atteint",
+        "Adapter le plan après une opération, une complication ou un changement de mobilité",
+        "Fermer les problèmes résolus",
+        "Dater la révision et fixer la suivante"
+      ]
+    },
+    {
+      "id": "sortie-retour-domicile",
+      "title": "Sortie dom.",
+      "description": "Préparation soignante d'un retour à la maison.",
+      "use_when": "Pour les sorties.",
+      "keywords": [
+        "sortie",
+        "domicile"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Remplir la grille RAD dès que la date de sortie est annoncée",
+        "Organiser les soins à domicile et le matériel si la grille le demande",
+        "Remettre ordonnances, rendez-vous et consignes écrites, et vérifier qu'elles sont comprises",
+        "Rendre les médicaments personnels et les valeurs",
+        "La clôture du séjour et les papiers se font aux admissions, pas dans l'unité"
+      ]
+    },
+    {
+      "id": "sortie-vers-etablissement",
+      "title": "Sortie EMS / réadapt.",
+      "description": "Préparation soignante d'un départ vers un autre lieu de soins.",
+      "use_when": "Pour les sorties de patient·es.",
+      "keywords": [
+        "sortie",
+        "EMS"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Rédiger le DTI (document de transmission infirmière) pour l'équipe qui reçoit",
+        "Appeler l'établissement la veille pour confirmer l'heure et les besoins particuliers",
+        "Préparer les traitements pour les premières 24 heures",
+        "Faire partir le DTI, les ordonnances et les effets personnels avec la personne"
+      ]
+    },
+    {
+      "id": "isolement-contact-mise-en-place",
+      "title": "ISO-C",
+      "description": "Mise en isolement de contact.",
+      "use_when": "Pour les isolements.",
+      "keywords": [
+        "isolement"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Placer la personne en chambre seule ou regrouper selon le germe",
+        "Poser l'affiche ISO-C et le chariot à l'entrée (surblouses, gants)",
+        "Informer la personne, ses proches, le nettoyage et les transports",
+        "Annoncer l'isolement à l'hygiène hospitalière"
+      ]
+    },
+    {
+      "id": "isolement-gouttelettes-air",
+      "title": "ISO-G / ISO-A",
+      "description": "Mise en isolement gouttelettes ou air.",
+      "use_when": "Pour les isolements de patient·es.",
+      "keywords": [
+        "isolement",
+        "masque"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Chambre seule, porte fermée, et chambre à pression négative pour l'ISO-A",
+        "Poser l'affiche avec le type de masque exigé à l'entrée",
+        "Limiter les sorties de chambre et faire porter un masque à la personne lors des déplacements",
+        "Annoncer l'isolement à l'hygiène hospitalière et au service qui attend la personne en examen"
+      ]
+    },
+    {
+      "id": "levee-isolement-fin",
+      "title": "Levée ISO",
+      "description": "Fin d'un isolement.",
+      "use_when": "Pour les isolements.",
+      "keywords": [
+        "isolement",
+        "levée"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que les critères de levée sont remplis (résultats, durée, absence de symptômes)",
+        "Obtenir l'accord écrit du ou de la médecin ou de l'hygiène hospitalière",
+        "Demander le nettoyage terminal de la chambre",
+        "Retirer l'affiche et le chariot et noter la levée au dossier"
+      ]
+    },
+    {
+      "id": "etp-insuline-glycemie",
+      "title": "ETP insuline",
+      "description": "Apprentissage de l'injection et de la glycémie.",
+      "use_when": "Pour l'éducation thérapeutique.",
+      "keywords": [
+        "ETP",
+        "diabète"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Évaluer ce que la personne sait déjà et qui l'aidera à la maison",
+        "Montrer la mesure de glycémie et l'injection, puis les faire refaire sous supervision",
+        "Expliquer les signes d'hypoglycémie et la conduite à tenir",
+        "Cocher les acquis dans le carnet ETP et prévoir la séance suivante avant la sortie"
+      ]
+    },
+    {
+      "id": "etp-stomie-appareillage",
+      "title": "ETP stomie",
+      "description": "Apprentissage des soins de stomie.",
+      "use_when": "Pour l'éducation thérapeutique des patient·es.",
+      "keywords": [
+        "ETP",
+        "stomie"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Faire voir et toucher l'appareillage avant le premier changement",
+        "Guider le changement de poche jusqu'à ce que la personne le fasse seule",
+        "Montrer la surveillance de la peau et les signes qui doivent alerter",
+        "Organiser le suivi par la consultation de stomathérapie et la commande du matériel de sortie"
+      ]
+    },
+    {
+      "id": "evaluation-douleur-suivi",
+      "title": "Éval. douleur",
+      "description": "Mesure et suivi de la douleur.",
+      "use_when": "Pour les questions de douleur.",
+      "keywords": [
+        "douleur"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Mesurer avec l'échelle adaptée (numérique, ou échelle d'observation si la personne ne peut pas répondre)",
+        "Donner l'antalgique prescrit en réserve selon le seuil du protocole",
+        "Réévaluer dans l'heure et noter le score",
+        "Appeler le ou la médecin si le score reste au-dessus du seuil après deux réserves"
+      ]
+    },
+    {
+      "id": "risque-escarre-grille",
+      "title": "Grille ESC",
+      "description": "Risque d'escarre et prévention.",
+      "use_when": "Pour les escarres.",
+      "keywords": [
+        "escarre"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Remplir la grille ESC à l'entrée puis chaque semaine ou après un changement d'état",
+        "Demander le matelas adapté au score",
+        "Ouvrir la feuille de changements de position",
+        "Photographier et décrire toute rougeur persistante dans le dossier"
+      ]
+    },
+    {
+      "id": "alerte-deterioration-clinique",
+      "title": "Alerte SAP",
+      "description": "Score d'alerte précoce au-dessus du seuil.",
+      "use_when": "Pour les patient·es qui se dégradent.",
+      "keywords": [
+        "SAP",
+        "alerte"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Calculer le score SAP à partir des paramètres du moment",
+        "Appeler le ou la médecin de l'unité dès le seuil orange, l'équipe d'urgence interne au seuil rouge",
+        "Transmettre selon la trame: situation, antécédents, évaluation, demande",
+        "Rapprocher la surveillance et noter l'heure de l'appel et de l'arrivée"
+      ]
+    },
+    {
+      "id": "inventaire-effets-personnels",
+      "title": "Inventaire EP",
+      "description": "Effets personnels et valeurs.",
+      "use_when": "Pour les affaires des patient·es.",
+      "keywords": [
+        "effets personnels"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Remplir l'inventaire EP à l'arrivée avec la personne ou un·e proche, à deux si elle ne peut pas signer",
+        "Proposer le dépôt des valeurs au coffre des admissions",
+        "Noter prothèses dentaires, lunettes et appareils auditifs",
+        "En cas de perte, refaire l'inventaire et annoncer l'objet manquant à l'ICUS"
+      ]
+    },
+    {
+      "id": "demande-urgente-renfort-unite",
+      "title": "Demande urgente",
+      "description": "Surcharge de l'unité.",
+      "use_when": "Pour les demandes urgentes.",
+      "keywords": [
+        "urgent"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Chiffrer la charge du poste avec la grille CHG",
+        "Appeler l'ICUS ou la garde infirmière avec le score",
+        "Reporter les soins non prioritaires et le noter",
+        "Sauf si quelqu'un manque au planning (malade, absent·e): là c'est la planification du personnel soignant qui cherche le remplacement"
+      ]
+    },
+    {
+      "id": "reclamation-au-lit",
+      "title": "Traiter une réclamation",
+      "description": "Mécontentement exprimé dans l'unité.",
+      "use_when": "Pour les réclamations.",
+      "keywords": [
+        "réclamation"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Écouter la personne ou le ou la proche au calme, hors de la chambre si besoin",
+        "Régler tout de suite ce qui dépend de l'unité et le dire",
+        "Noter l'échange dans le dossier et prévenir l'ICUS",
+        "Uniquement si la personne veut écrire ou parle d'une faute de soins: remettre le formulaire de plainte, la suite passe par la qualité"
+      ]
+    }
+  ]
+}

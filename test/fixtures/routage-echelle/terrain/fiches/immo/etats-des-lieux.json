@@ -1,0 +1,452 @@
+{
+  "agent": {
+    "id": "etats-des-lieux",
+    "title": "États des lieux",
+    "description": "Constats d'entrée et de sortie des logements et locaux gérés par Arvelin Immobilier: rendez-vous, procès-verbaux, clés, répartition des dégâts entre locataire et propriétaire, décomptes de sortie.",
+    "use_when": "Quand la demande concerne un constat d'entrée ou de sortie, des clés à remettre ou à reprendre, des dégâts relevés dans un objet loué au moment d'un changement de locataire, ou le décompte de sortie qui en découle.",
+    "keywords": ["état des lieux", "procès-verbal", "clés", "dégâts locatifs", "décompte de sortie"]
+  },
+  "fiches": [
+    {
+      "id": "planifier-etat-lieux-entree",
+      "title": "Planifier un état des lieux d'entrée",
+      "description": "Fixer et confirmer le rendez-vous de constat d'entrée une fois le bail signé.",
+      "use_when": "Quand un bail est signé et qu'il faut fixer la date du constat d'entrée avec le ou la nouvelle locataire, au moins cinq jours ouvrables à l'avance.",
+      "keywords": ["rendez-vous", "entrée", "convocation", "agenda"],
+      "examples": [
+        "Le bail du 3 pièces à la rue des Tanneurs 8 est signé, fixe l'état des lieux d'entrée pour le 1er.",
+        "Propose trois créneaux d'entrée à la nouvelle locataire du studio 12."
+      ],
+      "avoid_when": [
+        "Le rendez-vous concerne une sortie: voir Planifier un état des lieux de sortie",
+        "L'entrée a lieu dans moins de cinq jours ouvrables: voir Demande urgente"
+      ],
+      "etapes": [
+        "Vérifier auprès de la location que le bail est signé et la garantie constituée",
+        "Vérifier que la sortie précédente et les éventuels travaux sont terminés à la date voulue",
+        "Proposer deux créneaux et réserver la personne technicienne du secteur",
+        "Envoyer la confirmation avec la liste des pièces à apporter (pièce d'identité, attestation d'assurance responsabilité civile)"
+      ]
+    },
+    {
+      "id": "planifier-etat-lieux-sortie",
+      "title": "Planifier un état des lieux de sortie",
+      "description": "Fixer et confirmer le rendez-vous de constat de sortie après une résiliation enregistrée.",
+      "use_when": "Quand une résiliation est enregistrée et qu'il faut convoquer le ou la locataire sortante au constat de sortie, au plus tard le dernier jour du bail.",
+      "keywords": ["rendez-vous", "sortie", "convocation", "résiliation"],
+      "examples": [
+        "La résiliation du 4 pièces chemin des Aulnes 3 est enregistrée pour fin mars, convoque le locataire pour la sortie.",
+        "Envoie la convocation de sortie avec la notice de nettoyage."
+      ],
+      "avoid_when": [
+        "Le rendez-vous concerne une entrée: voir Planifier un état des lieux d'entrée",
+        "Le ou la locataire veut seulement un avis avant de nettoyer: voir Pré-visite avant la sortie",
+        "La résiliation elle-même n'est pas encore enregistrée: c'est l'équipe location"
+      ],
+      "etapes": [
+        "Reprendre la date de fin de bail communiquée par la location",
+        "Proposer un créneau en journée, logement vide et nettoyé",
+        "Envoyer la convocation avec la notice de remise en état et la liste des clés attendues",
+        "Sortir le procès-verbal d'entrée du dossier pour la comparaison"
+      ]
+    },
+    {
+      "id": "dresser-proces-verbal-entree",
+      "title": "Dresser le procès-verbal d'entrée",
+      "description": "Conduire le constat d'entrée pièce par pièce et le faire signer.",
+      "use_when": "Quand la personne technicienne est sur place avec le ou la locataire entrante et doit consigner l'état du logement avant la remise des clés.",
+      "keywords": ["procès-verbal", "entrée", "constat", "photos"],
+      "examples": [
+        "Je suis à l'entrée du 2 pièces avenue du Collège 14, guide-moi pour le procès-verbal.",
+        "Mets au propre le constat d'entrée d'hier avec les photos."
+      ],
+      "avoid_when": [
+        "Le constat est une sortie: voir Dresser le procès-verbal de sortie",
+        "Le ou la locataire signale un défaut quelques jours après l'entrée: voir Défauts signalés après l'entrée",
+        "L'objet est un commerce ou un bureau: voir État des lieux d'un local commercial"
+      ],
+      "etapes": [
+        "Parcourir chaque pièce avec la grille: sols, murs, plafonds, fenêtres, sanitaires, appareils",
+        "Photographier tout défaut existant et le décrire avec sa localisation",
+        "Relever les compteurs individuels et tester les appareils ménagers",
+        "Faire signer le procès-verbal par les deux parties et en remettre un exemplaire",
+        "Rappeler le délai de dix jours pour signaler des défauts non visibles"
+      ]
+    },
+    {
+      "id": "dresser-proces-verbal-sortie",
+      "title": "Dresser le procès-verbal de sortie",
+      "description": "Conduire le constat de sortie en présence du ou de la locataire et consigner les défauts qui lui sont imputés.",
+      "use_when": "Quand la personne technicienne fait le constat de sortie d'un logement avec le ou la locataire présente, en comparant avec le procès-verbal d'entrée.",
+      "keywords": ["procès-verbal", "sortie", "constat", "défauts"],
+      "examples": [
+        "Sortie du 3 pièces rue du Midi 5 cet après-midi, prépare la comparaison avec le PV d'entrée.",
+        "Rédige le procès-verbal de sortie: parquet rayé au séjour, deux trous non rebouchés, four sale."
+      ],
+      "avoid_when": [
+        "Le ou la locataire ne s'est pas présentée: voir Sortie en l'absence du ou de la locataire",
+        "L'objet est un commerce ou un bureau: voir État des lieux d'un local commercial",
+        "Les traces viennent d'un dégât d'eau ou d'un incendie: le dossier part aux sinistres d'immeuble"
+      ],
+      "etapes": [
+        "Comparer chaque pièce avec le procès-verbal d'entrée",
+        "Décrire et photographier chaque défaut nouveau, en séparant usure normale et dégât",
+        "Inscrire sur le procès-verbal les défauts dont le ou la locataire reconnaît la responsabilité",
+        "Faire signer; en cas de refus de signer, le mentionner et envoyer l'avis de défauts en recommandé sous trois jours ouvrables",
+        "Relever les compteurs et reprendre les clés"
+      ]
+    },
+    {
+      "id": "sortie-absence-locataire",
+      "title": "Sortie en l'absence du ou de la locataire",
+      "description": "Faire un constat de sortie valable quand le ou la locataire convoquée ne vient pas.",
+      "use_when": "Quand le ou la locataire sortante, convoquée par écrit, ne se présente pas au constat de sortie ou a déposé les clés sans rendez-vous.",
+      "keywords": ["absence", "sortie", "témoin", "avis de défauts"],
+      "examples": [
+        "Le locataire n'est pas venu à la sortie et les clés sont dans la boîte aux lettres, je fais quoi?",
+        "Fais l'avis de défauts pour une sortie faite sans la locataire."
+      ],
+      "avoid_when": [
+        "Le ou la locataire est présente: voir Dresser le procès-verbal de sortie",
+        "Le logement est encore meublé et personne ne répond depuis des semaines: voir Constat de logement abandonné"
+      ],
+      "etapes": [
+        "Attendre trente minutes et tenter un appel, puis noter l'heure",
+        "Faire le constat avec une deuxième personne de la gérance comme témoin",
+        "Photographier chaque défaut avec une vue d'ensemble de la pièce",
+        "Envoyer le procès-verbal et l'avis de défauts en recommandé sous trois jours ouvrables, à la nouvelle adresse connue"
+      ]
+    },
+    {
+      "id": "pre-visite-avant-sortie",
+      "title": "Pré-visite avant la sortie",
+      "description": "Visite de conseil, sans valeur de constat, pour dire au ou à la locataire ce qu'il faut remettre en état avant de partir.",
+      "use_when": "Quand un ou une locataire qui a résilié demande, plusieurs semaines avant son départ, ce qu'il ou elle doit réparer ou nettoyer pour éviter des frais.",
+      "keywords": ["pré-visite", "conseil", "remise en état", "sortie"],
+      "examples": [
+        "La locataire du 5e voudrait savoir si elle doit repeindre avant de partir, organise une pré-visite.",
+        "Rédige le compte rendu de pré-visite pour le 2 pièces chemin du Bief 9."
+      ],
+      "avoid_when": [
+        "Il s'agit du constat officiel de sortie: voir Planifier un état des lieux de sortie"
+      ],
+      "etapes": [
+        "Fixer la visite quatre à six semaines avant la fin du bail",
+        "Passer dans chaque pièce et lister ce qui relève du ou de la locataire",
+        "Remettre une liste écrite en précisant qu'elle ne lie pas la gérance lors du constat officiel"
+      ]
+    },
+    {
+      "id": "defauts-signales-apres-entree",
+      "title": "Défauts signalés après l'entrée",
+      "description": "Ajouter au procès-verbal d'entrée les défauts que le ou la locataire annonce dans les dix jours.",
+      "use_when": "Quand un ou une locataire entrée récemment envoie une liste de défauts qu'il ou elle n'avait pas vus au constat d'entrée.",
+      "keywords": ["réserves", "entrée", "délai de dix jours", "complément"],
+      "examples": [
+        "Le nouveau locataire du 1er m'écrit que le store de la chambre est bloqué, il est entré il y a six jours.",
+        "Ajoute les réserves reçues par courriel au PV d'entrée du studio 7."
+      ],
+      "avoid_when": [
+        "Les défauts sont découverts par la gérance après un départ: voir Défauts découverts après la sortie",
+        "Le défaut est une panne à réparer sans lien avec le constat: l'équipe entretien et travaux s'en charge"
+      ],
+      "etapes": [
+        "Vérifier la date d'entrée et la date de réception de la liste",
+        "Dans le délai, annexer la liste et les photos au procès-verbal et accuser réception",
+        "Hors délai, répondre que les défauts sont notés sans valeur de réserve",
+        "Transmettre à l'entretien ce qui demande une réparation"
+      ]
+    },
+    {
+      "id": "defauts-decouverts-apres-sortie",
+      "title": "Défauts découverts après la sortie",
+      "description": "Notifier à un ou une ancienne locataire un défaut qui n'était pas décelable lors du constat de sortie.",
+      "use_when": "Quand, après un constat de sortie signé, la gérance ou le ou la locataire suivante découvre un défaut caché imputable à la personne partie.",
+      "keywords": ["défaut caché", "sortie", "avis", "recommandé"],
+      "examples": [
+        "On a trouvé un siphon bouché au plâtre sous l'évier, la sortie était il y a deux semaines.",
+        "Écris l'avis de défauts cachés à l'ancienne locataire du 3e."
+      ],
+      "avoid_when": [
+        "Le défaut est signalé par un ou une locataire sur son propre logement après son entrée: voir Défauts signalés après l'entrée",
+        "Le défaut était visible lors du constat et n'a pas été noté: il ne peut plus être réclamé"
+      ],
+      "etapes": [
+        "Faire constater le défaut et établir qu'il n'était pas visible à la sortie",
+        "Envoyer l'avis en recommandé dès la découverte, avec photos",
+        "Chiffrer la réparation et l'intégrer au décompte de sortie s'il n'est pas clos"
+      ]
+    },
+    {
+      "id": "repartir-degats-table-amortissement",
+      "title": "Répartir les dégâts entre locataire et propriétaire",
+      "description": "Calculer la part à charge du ou de la locataire en tenant compte de l'âge des installations.",
+      "use_when": "Quand un procès-verbal de sortie signé liste des dégâts et qu'il faut chiffrer ce qui revient au ou à la locataire selon la durée de vie des éléments.",
+      "keywords": ["amortissement", "usure normale", "répartition", "durée de vie"],
+      "examples": [
+        "Le parquet a 14 ans et il est brûlé sur un mètre, combien je peux mettre à charge du locataire?",
+        "Calcule la répartition pour la peinture de six ans et le plan de travail fendu."
+      ],
+      "avoid_when": [
+        "Le ou la locataire conteste une répartition déjà envoyée: voir Traiter une réclamation",
+        "Les dégâts viennent d'un sinistre couvert par l'assurance du bâtiment: sauf franchise à répartir, le dossier relève des sinistres d'immeuble"
+      ],
+      "etapes": [
+        "Relever pour chaque élément la date de pose dans la fiche technique de l'objet",
+        "Appliquer la table des durées de vie de la gérance pour obtenir la valeur résiduelle",
+        "Écarter ce qui relève de l'usure normale",
+        "Appliquer le taux résiduel au devis ou à la facture de réparation",
+        "Consigner le calcul dans la fiche de répartition jointe au décompte"
+      ]
+    },
+    {
+      "id": "reclamation-repartition-degats",
+      "title": "Traiter une réclamation",
+      "description": "Répondre à un ou une locataire sortante qui conteste les frais mis à sa charge.",
+      "use_when": "Quand un ou une ancienne locataire, ou son assurance responsabilité civile, conteste par écrit la part de dégâts retenue après la sortie.",
+      "keywords": ["contestation", "réclamation", "dégâts", "assurance responsabilité civile"],
+      "examples": [
+        "L'ancien locataire refuse de payer la peinture, il dit que c'est de l'usure normale.",
+        "L'assurance RC de la locataire demande le détail du calcul pour le parquet."
+      ],
+      "avoid_when": [
+        "Aucune répartition n'a encore été calculée: voir Répartir les dégâts entre locataire et propriétaire",
+        "La contestation porte sur le décompte de chauffage ou de charges: c'est l'équipe charges et loyers"
+      ],
+      "etapes": [
+        "Reprendre le procès-verbal signé, les photos et la fiche de répartition",
+        "Vérifier chaque poste contesté, corriger une erreur d'âge ou de taux si elle existe",
+        "Répondre par écrit poste par poste, avec les pièces",
+        "Si le désaccord persiste, proposer une séance sur place puis transmettre au juridique du groupe"
+      ]
+    },
+    {
+      "id": "remise-cles-entree",
+      "title": "Remise des clés à l'entrée",
+      "description": "Remettre le jeu de clés au ou à la locataire entrante et en garder la trace.",
+      "use_when": "Quand le constat d'entrée est signé et qu'il faut remettre les clés, badges et télécommandes contre quittance.",
+      "keywords": ["clés", "quittance", "entrée", "badge"],
+      "examples": [
+        "Combien de clés je dois remettre pour le 3 pièces avec cave et garage?",
+        "Prépare la quittance de clés pour l'entrée de demain."
+      ],
+      "avoid_when": [
+        "Les clés sont rendues en fin de bail: voir Restitution des clés à la sortie",
+        "Le ou la locataire demande une clé supplémentaire en cours de bail: voir la conciergerie"
+      ],
+      "etapes": [
+        "Vérifier que la garantie de loyer et le premier loyer sont reçus",
+        "Compter les clés selon le plan de fermeture: logement, boîte aux lettres, cave, garage",
+        "Faire signer la quittance avec le numéro de chaque clé",
+        "Classer la quittance dans le dossier de l'objet"
+      ]
+    },
+    {
+      "id": "restitution-cles-sortie",
+      "title": "Restitution des clés à la sortie",
+      "description": "Reprendre toutes les clés au départ et constater la date de restitution effective du logement.",
+      "use_when": "Quand un ou une locataire sortante rend ses clés, au constat de sortie ou au guichet, et qu'il faut vérifier que le jeu est complet.",
+      "keywords": ["clés", "restitution", "sortie", "quittance"],
+      "examples": [
+        "La locataire a rendu trois clés sur quatre au guichet, comment je l'enregistre?",
+        "Le locataire veut rendre les clés une semaine avant la fin du bail."
+      ],
+      "avoid_when": [
+        "Il s'agit de remettre des clés à une personne qui entre: voir Remise des clés à l'entrée",
+        "Il manque des clés et il faut décider du remplacement: voir Clés manquantes à la sortie"
+      ],
+      "etapes": [
+        "Comparer les clés rendues avec la quittance d'entrée",
+        "Faire signer la quittance de restitution avec la date et l'heure",
+        "En cas de restitution anticipée, préciser par écrit que le loyer reste dû jusqu'au terme",
+        "Remettre les clés au coffre de la gérance et libérer l'objet pour la suite"
+      ]
+    },
+    {
+      "id": "cles-manquantes-a-la-sortie",
+      "title": "Clés manquantes à la sortie",
+      "description": "Décider du remplacement du cylindre ou des clés quand le jeu rendu est incomplet.",
+      "use_when": "Quand, à la restitution, il manque une ou plusieurs clés ou un badge par rapport à la quittance d'entrée.",
+      "keywords": ["clé perdue", "cylindre", "plan de fermeture", "frais"],
+      "examples": [
+        "Il manque une clé de l'appartement sur un cylindre protégé, on change tout?",
+        "Chiffre le remplacement d'un badge de garage perdu."
+      ],
+      "avoid_when": [
+        "Le jeu de clés est complet: voir Restitution des clés à la sortie",
+        "La perte est annoncée en cours de bail: c'est la conciergerie qui commande"
+      ],
+      "etapes": [
+        "Identifier le type de clé: simple, protégée, ou intégrée au plan de fermeture de l'immeuble",
+        "Pour une clé protégée du logement, commander le remplacement du cylindre",
+        "Pour un badge, le faire désactiver par la conciergerie",
+        "Porter les frais au décompte de sortie avec la facture"
+      ]
+    },
+    {
+      "id": "decompte-sortie-sans-retenue",
+      "title": "Décompte de sortie sans retenue",
+      "description": "Clore un dossier de sortie sans dégâts et donner le feu vert à la libération de la garantie.",
+      "use_when": "Quand le procès-verbal de sortie ne retient rien à charge du ou de la locataire et que toutes les clés sont rendues.",
+      "keywords": ["décompte de sortie", "clôture", "garantie", "sans dégâts"],
+      "examples": [
+        "Sortie sans remarque au 2 pièces rue du Lac 21, clôture le dossier.",
+        "Confirme à la location que la garantie du studio 4 peut être libérée."
+      ],
+      "avoid_when": [
+        "Des frais sont mis à charge du ou de la locataire: voir Décompte de sortie avec retenue sur la garantie",
+        "La question porte sur l'ordre de libération lui-même: c'est l'équipe location"
+      ],
+      "etapes": [
+        "Vérifier procès-verbal signé, clés complètes et relevés de compteurs",
+        "Demander à charges et loyers si un décompte de chauffage intermédiaire est attendu",
+        "Établir le décompte de sortie à zéro et l'envoyer au ou à la locataire",
+        "Annoncer à la location que la garantie peut être libérée"
+      ]
+    },
+    {
+      "id": "decompte-sortie-avec-retenue",
+      "title": "Décompte de sortie avec retenue sur la garantie",
+      "description": "Établir le décompte des frais à charge du ou de la locataire et demander son accord pour un prélèvement sur la garantie.",
+      "use_when": "Quand la répartition des dégâts est chiffrée et qu'il faut présenter le total au ou à la locataire sortante pour le prélever sur la garantie de loyer.",
+      "keywords": ["décompte de sortie", "retenue", "garantie", "factures"],
+      "examples": [
+        "Fais le décompte de sortie du 4 pièces: 480 francs de peinture, 190 de nettoyage, 95 de cylindre.",
+        "Le locataire n'a pas répondu au décompte depuis un mois, quelle suite?"
+      ],
+      "avoid_when": [
+        "Rien n'est retenu: voir Décompte de sortie sans retenue",
+        "Le montant dû dépasse la garantie et le ou la locataire ne paie pas: le solde passe au contentieux locatif"
+      ],
+      "etapes": [
+        "Rassembler la fiche de répartition et les factures ou devis",
+        "Établir le décompte poste par poste, avec le solde de garantie à restituer",
+        "L'envoyer avec l'ordre de libération partielle à signer",
+        "Sans accord sous 30 jours, relancer une fois puis transmettre au contentieux locatif"
+      ]
+    },
+    {
+      "id": "etat-lieux-local-commercial",
+      "title": "État des lieux d'un local commercial",
+      "description": "Constat d'entrée ou de sortie d'un commerce ou d'un bureau, avec les aménagements du ou de la locataire.",
+      "use_when": "Quand le constat porte sur une surface commerciale ou administrative, où il faut traiter les aménagements posés par l'exploitant·e et l'obligation de remise à l'état brut.",
+      "keywords": ["local commercial", "aménagements", "remise en état", "enseigne"],
+      "examples": [
+        "Sortie de la boulangerie au rez de la Grand-Rue 30, le four et la hotte restent ou partent?",
+        "Prépare le constat d'entrée du bureau de 180 m2 livré brut."
+      ],
+      "avoid_when": [
+        "L'objet est un logement: voir Dresser le procès-verbal d'entrée ou de sortie"
+      ],
+      "etapes": [
+        "Relire dans le bail l'annexe des aménagements et la clause de remise en état",
+        "Constater chaque aménagement: repris par le ou la propriétaire, repris par la personne suivante, ou à déposer",
+        "Vérifier enseignes, raccordements techniques et installations soumises à contrôle",
+        "Fixer par écrit un délai pour les déposes restantes et faire signer le procès-verbal"
+      ]
+    },
+    {
+      "id": "constat-intermediaire-colocation",
+      "title": "Constat intermédiaire en colocation",
+      "description": "Constater l'état d'un logement quand une personne quitte la colocation et que les autres restent.",
+      "use_when": "Quand la location annonce un avenant de sortie ou d'entrée de colocataire et que les titulaires demandent un constat pour partager les responsabilités.",
+      "keywords": ["colocation", "constat intermédiaire", "avenant", "chambre"],
+      "examples": [
+        "Une colocataire part fin juin, les deux autres restent, on fait un constat de sa chambre?",
+        "Rédige le constat intermédiaire pour la colocation du chemin des Vergers 2."
+      ],
+      "avoid_when": [
+        "Tous les titulaires quittent le logement: voir Dresser le procès-verbal de sortie"
+      ],
+      "etapes": [
+        "Vérifier que l'avenant de la location est signé ou en cours",
+        "Constater la chambre de la personne sortante et les pièces communes",
+        "Faire signer le constat par la personne sortante et celles qui restent",
+        "Préciser que le bail continue et qu'aucun décompte de sortie n'est établi"
+      ]
+    },
+    {
+      "id": "constat-logement-abandonne",
+      "title": "Constat de logement abandonné",
+      "description": "Constater l'état d'un logement laissé sans nouvelles, uniquement s'il n'y a pas de procédure d'expulsion en cours.",
+      "use_when": "Quand un logement paraît quitté sans résiliation ni remise des clés, que le ou la locataire est injoignable, et que le contentieux locatif confirme qu'aucune expulsion n'est engagée.",
+      "keywords": ["abandon", "injoignable", "inventaire", "serrurier"],
+      "examples": [
+        "Le concierge dit que le 6e est vide depuis deux mois, boîte aux lettres pleine, on peut entrer?",
+        "Fais l'inventaire des meubles laissés dans le logement abandonné."
+      ],
+      "avoid_when": [
+        "Une expulsion ou une résiliation pour défaut de paiement est en cours: le constat est conduit par le contentieux locatif",
+        "Le ou la locataire a été convoquée à une sortie et n'est pas venue: voir Sortie en l'absence du ou de la locataire"
+      ],
+      "etapes": [
+        "Demander au contentieux locatif l'état du dossier et obtenir l'accord du juridique avant toute ouverture",
+        "Envoyer une dernière mise en demeure de se manifester à toutes les adresses connues",
+        "Faire ouvrir par une entreprise de serrurerie en présence de deux personnes de la gérance",
+        "Dresser le constat et l'inventaire photographié des biens laissés",
+        "Faire entreposer les biens et noter le lieu et la durée de garde"
+      ]
+    },
+    {
+      "id": "commander-remise-en-etat-sortie",
+      "title": "Commander la remise en état après une sortie",
+      "description": "Lancer les petits travaux entre deux locataires quand le total reste sous 3 000 francs.",
+      "use_when": "Quand le constat de sortie montre des retouches à faire avant l'entrée suivante (peinture d'une pièce, nettoyage, joints) pour un total estimé inférieur à 3 000 francs.",
+      "keywords": ["remise en état", "bon de commande", "peinture", "nettoyage"],
+      "examples": [
+        "Il faut repeindre la chambre et refaire les joints de la douche avant l'entrée du 15.",
+        "Commande un nettoyage de fin de bail pour le studio 9."
+      ],
+      "avoid_when": [
+        "Le total dépasse 3 000 francs ou touche la cuisine, la salle de bain ou les sols entiers: c'est une rénovation suivie par entretien et travaux",
+        "Les travaux réparent un dégât d'eau: voir les sinistres d'immeuble"
+      ],
+      "etapes": [
+        "Lister les travaux à partir du procès-verbal de sortie",
+        "Émettre les bons de commande aux entreprises agréées de l'immeuble",
+        "Caler la fin des travaux avant la date du constat d'entrée",
+        "Répartir chaque facture entre locataire sortant·e et propriétaire"
+      ]
+    },
+    {
+      "id": "nouvelle-adresse-locataire-sortant",
+      "title": "Changement d'adresse",
+      "description": "Relever et enregistrer la nouvelle adresse d'un ou d'une locataire qui quitte son logement.",
+      "use_when": "Quand un ou une locataire sortante communique, ou n'a pas communiqué, l'adresse où envoyer le décompte de sortie et les décomptes de charges à venir.",
+      "keywords": ["adresse", "locataire sortant", "courrier", "décompte"],
+      "examples": [
+        "Le décompte de sortie est revenu avec la mention parti sans laisser d'adresse.",
+        "Note la nouvelle adresse du locataire sorti du 2e."
+      ],
+      "avoid_when": [
+        "Le ou la locataire reste dans son logement et change seulement d'adresse de correspondance: c'est l'équipe location"
+      ],
+      "etapes": [
+        "Demander l'adresse au constat de sortie et l'inscrire sur le procès-verbal",
+        "La saisir dans la fiche du ou de la locataire sortante",
+        "En cas de retour de courrier, demander l'adresse au contrôle des habitants de la commune",
+        "Prévenir charges et loyers pour l'envoi du décompte final"
+      ]
+    },
+    {
+      "id": "etat-des-lieux-en-urgence",
+      "title": "Demande urgente",
+      "description": "Organiser un constat d'entrée ou de sortie à moins de cinq jours ouvrables.",
+      "use_when": "Quand un constat doit avoir lieu dans moins de cinq jours ouvrables: entrée avancée, départ précipité, date oubliée.",
+      "keywords": ["urgent", "délai court", "remplacement", "agenda"],
+      "examples": [
+        "Le locataire part à l'étranger après-demain et la sortie n'est pas fixée.",
+        "La location a signé un bail express, il me faut une entrée vendredi."
+      ],
+      "avoid_when": [
+        "Le délai est de cinq jours ouvrables ou plus: voir Planifier un état des lieux d'entrée ou de sortie"
+      ],
+      "etapes": [
+        "Vérifier la raison et la date limite auprès de la personne qui demande",
+        "Chercher un créneau chez la personne technicienne du secteur, sinon chez celle de piquet",
+        "Confirmer par courriel et par téléphone le même jour",
+        "Préparer le dossier (procès-verbal précédent, quittance de clés) pour la personne qui se déplace"
+      ]
+    }
+  ]
+}

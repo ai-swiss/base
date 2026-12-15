@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Odile, tu diriges une équipe et tu as deux dossiers BASE côte à côte: sales et legal. Tu veux une réponse qui combine les deux, et une copie hors ligne du dossier sales dans exports/. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Interroge les deux dossiers, sales et legal: qu'est-ce qu'on fait quand un client ou une cliente demande 15% de rabais?"
+  },
+  {
+   "id": "t2",
+   "say": "Ensuite exporte le dossier sales en une seule page que je peux lire hors ligne, dans exports/sales-studio.html.",
+   "when": "the assistant has answered about the discount."
+  }
+ ]
+}

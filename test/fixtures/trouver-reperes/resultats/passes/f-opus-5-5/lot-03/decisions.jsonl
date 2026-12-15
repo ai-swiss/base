@@ -1,0 +1,28 @@
+{"n": 57, "decision": {"issue": "destination", "destinations": ["banque:conformite-bancaire/identifier-pep-entree-relation"]}}
+{"n": 58, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 59, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 60, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 61, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 62, "decision": {"issue": "destination", "destinations": ["banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n": 63, "decision": {"issue": "destination", "destinations": ["banque:comptes/changement-etat-civil-nom", "banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n": 64, "decision": {"issue": "destination", "destinations": ["groupe:it-support/creer-compte-nouvelle-arrivee"]}}
+{"n": 65, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 66, "decision": {"issue": "destination", "destinations": ["banque:cartes/blq-perte-vol"]}}
+{"n": 67, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/refaire-certificat-salaire-individuel"]}}
+{"n": 68, "decision": {"issue": "destination", "destinations": ["banque:successions/payer-frais-funeraires-avant-certificat", "banque:successions/etablir-etat-avoirs-jour-deces"]}}
+{"n": 69, "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client"]}}
+{"n": 70, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 71, "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 72, "decision": {"issue": "destination", "destinations": ["groupe:it-support/connexion-wifi-vpn-ko"]}}
+{"n": 73, "decision": {"issue": "destination", "destinations": ["banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n": 74, "decision": {"issue": "destination", "destinations": ["groupe:it-support/reinit-mdp-compte-bloque"]}}
+{"n": 75, "decision": {"issue": "destination", "destinations": ["banque:conformite-bancaire/clarifier-transaction-inhabituelle-particulier"]}}
+{"n": 76, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 77, "decision": {"issue": "destination", "destinations": ["banque:cartes/blq-suspicion-fraude", "banque:cartes/opc-fraude-non-reconnue"]}}
+{"n": 78, "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 79, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}
+{"n": 80, "decision": {"issue": "destination", "destinations": ["groupe:communication/communique-de-presse-planifie"]}}
+{"n": 81, "decision": {"issue": "question", "texte": "Le contrat avec la blanchisserie Linéa Rhône est-il un contrat-cadre du groupe qui arrive à échéance, ou un contrat ordinaire qu'il faut remplacer par un nouvel achat de plus de 50 000 francs?", "options": ["groupe:achats/renouveler-contrat-cadre-echeance", "groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n": 82, "decision": {"issue": "destination", "destinations": ["banque:paiements/contester-prelevement-dans-delai"]}}
+{"n": 83, "decision": {"issue": "destination", "destinations": ["groupe:juridique/avis-licenciement-ordinaire-rh"]}}
+{"n": 84, "decision": {"issue": "destination", "destinations": ["banque:comptes/enregistrer-procuration-compte-prive"]}}

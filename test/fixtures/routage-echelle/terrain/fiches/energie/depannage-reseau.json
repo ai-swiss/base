@@ -1,0 +1,367 @@
+{
+  "agent": {
+    "id": "depannage-reseau",
+    "title": "Dépannage du réseau",
+    "description": "Reçoit les signalements de pannes et de dangers sur les réseaux d'électricité et de gaz, engage le piquet, prépare les interruptions planifiées et informe les client·es touchés.",
+    "use_when": "Quand la demande concerne une coupure, une odeur de gaz, une ligne endommagée, le piquet ou une interruption planifiée.",
+    "keywords": ["coupure", "panne", "odeur de gaz", "piquet", "interruption planifiée"]
+  },
+  "fiches": [
+    {
+      "id": "coupure-client-isole",
+      "title": "Coupure chez un·e seul·e client·e",
+      "description": "Qualifier l'appel d'une personne sans courant alors que le voisinage est alimenté, et décider de l'envoi d'une équipe.",
+      "use_when": "Quand une seule adresse signale une absence de courant. Sauf si le contrat est suspendu pour impayé: le rétablissement relève alors de l'équipe recouvrement et coupures.",
+      "keywords": ["coupure", "client isolé", "fusible d'introduction"],
+      "examples": [
+        "Une dame de Bussigny n'a plus de courant depuis ce matin mais ses voisins en ont.",
+        "Comment savoir si la panne vient de chez le client ou de notre côté?"
+      ],
+      "avoid_when": [
+        "Plusieurs adresses de la même rue appellent: c'est une panne de secteur.",
+        "La fourniture a été suspendue pour impayé."
+      ],
+      "etapes": [
+        "Vérifier dans le système que le contrat n'est pas suspendu.",
+        "Faire contrôler le disjoncteur général et les fusibles de l'installation intérieure.",
+        "Si le défaut semble en amont du compteur, ouvrir un ordre d'intervention sur le coffret d'introduction.",
+        "Annoncer le délai d'arrivée de l'équipe."
+      ]
+    },
+    {
+      "id": "panne-de-secteur",
+      "title": "Panne de secteur",
+      "description": "Traiter une coupure qui touche une rue, un quartier ou une localité: localisation du défaut, manoeuvres et suivi jusqu'au rétablissement.",
+      "use_when": "Quand plusieurs client·es d'une même zone signalent une coupure ou qu'une alarme de poste se déclenche.",
+      "keywords": ["panne de secteur", "poste", "départ"],
+      "examples": [
+        "J'ai huit appels en dix minutes depuis le haut de Penthalaz, que dois-je faire en premier?"
+      ],
+      "avoid_when": [
+        "Une seule adresse est touchée."
+      ],
+      "etapes": [
+        "Regrouper les appels sur un incident et identifier le poste ou le départ commun.",
+        "Engager l'équipe d'intervention, ou le piquet hors heures.",
+        "Suivre les manoeuvres de réalimentation par bouclage avec la conduite du réseau.",
+        "Clore l'incident avec l'heure de rétablissement et le nombre de client·es touchés."
+      ]
+    },
+    {
+      "id": "odeur-gaz-interieur-batiment",
+      "title": "Odeur de gaz dans un bâtiment",
+      "description": "Prendre l'appel d'une personne qui sent le gaz à l'intérieur d'un logement ou d'un local, donner les consignes et envoyer l'équipe gaz.",
+      "use_when": "Quand quelqu'un signale une odeur de gaz à l'intérieur d'un bâtiment.",
+      "keywords": ["odeur de gaz", "fuite", "urgence gaz"],
+      "examples": [
+        "Un locataire sent le gaz dans sa cuisine, qu'est-ce que je lui dis de faire tout de suite?"
+      ],
+      "avoid_when": [
+        "L'odeur est perçue dans la rue ou près d'une fouille."
+      ],
+      "etapes": [
+        "Donner les consignes: ouvrir les fenêtres, ne toucher aucun interrupteur, fermer le robinet d'arrêt, sortir du bâtiment.",
+        "Relever l'adresse exacte, l'étage et un numéro de rappel.",
+        "Engager immédiatement l'équipe gaz, en priorité absolue.",
+        "Prévenir les secours si la personne décrit un malaise ou une forte concentration."
+      ]
+    },
+    {
+      "id": "odeur-gaz-voie-publique",
+      "title": "Odeur de gaz sur la voie publique",
+      "description": "Traiter le signalement d'une odeur de gaz en extérieur: recherche de fuite sur conduite et périmètre de sécurité.",
+      "use_when": "Quand une odeur de gaz est signalée dans une rue, sur un trottoir ou près d'un chantier.",
+      "keywords": ["odeur de gaz", "conduite", "voie publique"],
+      "examples": [],
+      "avoid_when": [
+        "L'odeur est à l'intérieur d'un logement."
+      ],
+      "etapes": [
+        "Localiser le signalement sur le plan du réseau de gaz.",
+        "Engager l'équipe gaz avec l'appareil de détection.",
+        "Demander à la police un périmètre si une fuite est confirmée.",
+        "Planifier la réparation avec l'équipe chantiers une fois la fuite sécurisée."
+      ]
+    },
+    {
+      "id": "ligne-aerienne-a-terre",
+      "title": "Ligne à terre",
+      "description": "Sécuriser une ligne aérienne tombée, pendante ou touchée par un arbre.",
+      "use_when": "Quand quelqu'un signale un fil électrique tombé, pendant ou pris dans des branches.",
+      "keywords": ["ligne aérienne", "ligne à terre", "arbre"],
+      "examples": [
+        "Un agriculteur voit un câble par terre dans son champ après l'orage.",
+        "Les pompiers signalent un arbre couché sur une ligne à Montricher."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Demander à la personne de rester à plus de dix mètres et d'éloigner tout le monde.",
+        "Identifier la ligne et son niveau de tension sur le plan.",
+        "Faire mettre le tronçon hors tension par la conduite du réseau.",
+        "Engager l'équipe lignes pour la réparation et la remise en service."
+      ]
+    },
+    {
+      "id": "cable-souterrain-arrache-engin",
+      "title": "Câble souterrain arraché par un engin",
+      "description": "Sécuriser et réparer en urgence un câble ou une conduite touchés par une pelle mécanique sur un chantier de tiers.",
+      "use_when": "Quand une entreprise annonce avoir touché un câble ou une conduite en creusant. Le dépannage s'occupe de la mise en sécurité et de la réparation; le constat de dégât et le recours contre l'entreprise sont traités par l'équipe chantiers et génie civil.",
+      "keywords": ["câble arraché", "fouille", "pelle mécanique"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Faire arrêter les travaux et éloigner le personnel du chantier.",
+        "Mettre le câble hors tension ou fermer la vanne de la conduite.",
+        "Engager l'équipe de réparation et photographier le dégât avant intervention.",
+        "Transmettre photos, heure et nom de l'entreprise à l'équipe chantiers."
+      ]
+    },
+    {
+      "id": "engagement-piquet-hors-heures",
+      "title": "Engager le piquet",
+      "description": "Appeler la personne de piquet en dehors des heures de travail pour un incident qui ne peut pas attendre.",
+      "use_when": "Quand un incident survient la nuit, le week-end ou un jour férié.",
+      "keywords": ["piquet", "nuit", "week-end"],
+      "examples": [
+        "Il est 2 heures du matin, un poste est en alarme à Aclens, qui dois-je appeler?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que l'incident répond aux critères d'engagement immédiat.",
+        "Appeler la personne de piquet de la semaine, puis sa suppléance après dix minutes sans réponse.",
+        "Transmettre l'adresse, la nature de l'incident et les contacts sur place.",
+        "Inscrire l'heure d'appel et l'heure de départ dans le journal de piquet."
+      ]
+    },
+    {
+      "id": "renfort-evenement-majeur",
+      "title": "Renfort lors d'un événement majeur",
+      "description": "Mobiliser des équipes supplémentaires et ouvrir la cellule de conduite lors d'une tempête, d'une crue ou d'incidents multiples simultanés.",
+      "use_when": "Quand le piquet ne suffit plus face à plusieurs incidents en même temps.",
+      "keywords": ["renfort", "tempête", "cellule de conduite"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Constater que le seuil de trois incidents moyenne tension simultanés est atteint.",
+        "Alerter la personne responsable de l'exploitation, qui ouvre la cellule de conduite.",
+        "Rappeler les équipes selon la liste de renfort.",
+        "Classer les incidents par nombre de client·es touchés et par sites sensibles."
+      ]
+    },
+    {
+      "id": "avis-interruption-planifiee",
+      "title": "Avis d'IP",
+      "description": "Préparer et envoyer l'annonce d'une interruption planifiée aux client·es d'un tronçon avant des travaux sur le réseau.",
+      "use_when": "Quand des travaux exigent de couper un tronçon à une date connue d'avance.",
+      "keywords": ["IP", "interruption planifiée", "avis de coupure"],
+      "examples": [
+        "On remplace le transformateur du poste des Uttins le 14, qui dois-je prévenir et dans quel délai?"
+      ],
+      "avoid_when": [
+        "L'avis est déjà parti et la date change.",
+        "La coupure est en cours et non prévue: c'est une panne."
+      ],
+      "etapes": [
+        "Extraire la liste des points de fourniture alimentés par le tronçon.",
+        "Repérer les client·es sensibles et les entreprises à prévenir personnellement.",
+        "Envoyer l'avis au moins cinq jours ouvrables avant, avec date, heures et motif.",
+        "Publier l'interruption sur la carte des coupures."
+      ]
+    },
+    {
+      "id": "report-annulation-interruption-planifiee",
+      "title": "Reporter ou annuler une IP",
+      "description": "Informer les client·es déjà avisés qu'une interruption planifiée est déplacée ou supprimée.",
+      "use_when": "Quand une interruption déjà annoncée ne peut pas avoir lieu à la date prévue.",
+      "keywords": ["IP", "report", "annulation"],
+      "examples": [],
+      "avoid_when": [
+        "Aucun avis n'a encore été envoyé."
+      ],
+      "etapes": [
+        "Reprendre la liste des destinataires de l'avis initial.",
+        "Envoyer le contre-avis par le même canal, et par SMS si l'échéance est à moins de 48 heures.",
+        "Mettre à jour la carte des coupures.",
+        "Pour un report, respecter à nouveau le délai de cinq jours ouvrables."
+      ]
+    },
+    {
+      "id": "clients-sensibles-avant-interruption",
+      "title": "Prévenir les client·es sensibles avant une interruption",
+      "description": "Contacter personnellement les personnes dépendant d'un appareil médical à domicile et les sites critiques avant une interruption planifiée.",
+      "use_when": "Quand un tronçon à couper alimente des client·es inscrits comme sensibles.",
+      "keywords": ["client sensible", "appareil médical", "site critique"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Sortir du registre les client·es sensibles du tronçon.",
+        "Appeler chaque personne et vérifier l'autonomie de son appareil.",
+        "Proposer un groupe de secours si l'autonomie est inférieure à la durée de coupure.",
+        "Noter chaque contact dans le dossier de l'interruption."
+      ]
+    },
+    {
+      "id": "information-clients-panne-en-cours",
+      "title": "Informer les client·es pendant une panne",
+      "description": "Diffuser l'état d'une panne en cours: message vocal d'accueil, carte des coupures, SMS aux personnes inscrites.",
+      "use_when": "Quand une panne de secteur dure plus de trente minutes.",
+      "keywords": ["information", "panne en cours", "SMS"],
+      "examples": [
+        "La panne de Daillens va durer encore deux heures, quel message je mets sur le répondeur?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Obtenir de l'équipe sur place la cause probable et l'heure estimée de rétablissement.",
+        "Enregistrer le message d'accueil téléphonique de la zone.",
+        "Mettre à jour la carte des coupures et envoyer le SMS.",
+        "Actualiser toutes les heures; au-delà de 1 000 client·es touchés, prévenir la communication du groupe."
+      ]
+    },
+    {
+      "id": "lettre-explication-apres-panne",
+      "title": "Lettre d'explication après une panne",
+      "description": "Rédiger, une fois le courant rétabli, le courrier qui explique la cause et la durée d'une panne importante aux client·es et aux communes.",
+      "use_when": "Quand une panne terminée a duré plus de trois heures ou touché une commune entière.",
+      "keywords": ["bilan de panne", "lettre", "commune"],
+      "examples": [],
+      "avoid_when": [
+        "La panne est encore en cours."
+      ],
+      "etapes": [
+        "Reprendre le journal de l'incident: cause, heures de début et de fin, zone.",
+        "Rédiger le courrier avec les mesures prises pour éviter la répétition.",
+        "Le faire valider par la personne responsable de l'exploitation.",
+        "L'envoyer aux communes concernées et le publier dans l'espace client."
+      ]
+    },
+    {
+      "id": "tension-basse-papillotement",
+      "title": "Tension basse ou papillotement",
+      "description": "Instruire le signalement d'une lumière qui vacille, d'appareils qui décrochent ou d'une tension anormale sans coupure.",
+      "use_when": "Quand un·e client·e a du courant mais de mauvaise qualité.",
+      "keywords": ["tension", "papillotement", "qualité de tension"],
+      "examples": [
+        "Chez un client à Gollion les lampes baissent chaque fois que le voisin démarre sa scie."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Faire décrire les moments et les appareils concernés.",
+        "Vérifier si d'autres signalements existent sur le même départ.",
+        "Poser un enregistreur de tension pendant sept jours.",
+        "Selon la mesure, demander un renforcement au bureau d'études ou répondre que la tension est dans la norme."
+      ]
+    },
+    {
+      "id": "armoire-quartier-endommagee",
+      "title": "Armoire de quartier endommagée",
+      "description": "Sécuriser une armoire de distribution ou un coffret ouvert, heurté par un véhicule ou vandalisé.",
+      "use_when": "Quand une armoire ou un coffret du réseau est signalé ouvert ou abîmé.",
+      "keywords": ["armoire", "coffret", "vandalisme", "accident"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander de ne pas toucher l'armoire et d'éloigner les enfants.",
+        "Envoyer une équipe pour la mise en sécurité provisoire.",
+        "Relever l'identité de l'auteur·e ou le numéro du rapport de police.",
+        "Commander le remplacement et transmettre le dossier pour le recours."
+      ]
+    },
+    {
+      "id": "panne-eclairage-public",
+      "title": "Panne d'éclairage public",
+      "description": "Enregistrer et planifier la réparation d'un candélabre éteint ou d'une rue entière sans éclairage.",
+      "use_when": "Quand une commune ou un·e habitant·e signale un éclairage public en panne.",
+      "keywords": ["éclairage public", "candélabre"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Relever le numéro du candélabre ou l'adresse précise.",
+        "Vérifier que la commune a confié l'entretien de son éclairage à Arvelin Énergies.",
+        "Ouvrir un ordre de réparation, sous 48 heures si toute une rue est éteinte.",
+        "Informer la commune une fois la réparation faite."
+      ]
+    },
+    {
+      "id": "reclamation-degats-apres-coupure",
+      "title": "Traiter une réclamation",
+      "description": "Instruire la demande d'une personne qui réclame le remboursement d'appareils endommagés ou de marchandises perdues après une coupure ou une surtension.",
+      "use_when": "Quand un·e client·e demande une indemnisation après un incident sur le réseau.",
+      "keywords": ["réclamation", "indemnisation", "surtension", "dégâts"],
+      "examples": [
+        "Un restaurateur réclame le contenu de ses congélateurs après la panne de samedi.",
+        "Une cliente dit que sa box et son téléviseur ont grillé au retour du courant."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Retrouver l'incident correspondant dans le journal et sa cause.",
+        "Demander les justificatifs: factures, rapport de réparation, photos.",
+        "Établir si une surtension imputable au réseau a eu lieu à cette adresse.",
+        "Transmettre le dossier complet au juridique du groupe pour la décision de prise en charge."
+      ]
+    },
+    {
+      "id": "mise-hors-tension-pour-tiers",
+      "title": "Consignation pour des travaux de tiers",
+      "description": "Mettre hors tension ou protéger une ligne à la demande d'une entreprise qui travaille à proximité: élagage, échafaudage, grue.",
+      "use_when": "Quand une entreprise ou un·e particulier·ère doit travailler près d'une ligne et demande sa mise en sécurité.",
+      "keywords": ["consignation", "élagage", "échafaudage", "travaux à proximité"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Faire préciser le lieu, la date et la distance entre les travaux et la ligne.",
+        "Décider entre pose de gaines isolantes et coupure du tronçon.",
+        "Si une coupure est nécessaire, lancer un Avis d'IP.",
+        "Remettre l'attestation de consignation à l'entreprise le jour des travaux."
+      ]
+    },
+    {
+      "id": "demande-urgente-services-secours",
+      "title": "Demande urgente",
+      "description": "Répondre à la demande des pompiers ou de la police de couper l'électricité ou le gaz d'un bâtiment lors d'un sinistre.",
+      "use_when": "Quand les services de secours demandent une coupure immédiate sur un lieu d'intervention.",
+      "keywords": ["urgent", "pompiers", "coupure de sécurité"],
+      "examples": [
+        "Le centre d'engagement des pompiers demande de couper le courant d'un immeuble en feu à Échallens."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Noter l'adresse, le nom de la personne qui commande l'intervention et son numéro direct.",
+        "Engager l'équipe la plus proche, ou le piquet, en priorité absolue.",
+        "Faire couper à distance le départ si l'équipe est à plus de quinze minutes.",
+        "Confirmer la mise hors tension aux secours et attendre leur accord pour toute remise en service."
+      ]
+    },
+    {
+      "id": "rapport-incident-moyenne-tension",
+      "title": "Rapport d'incident MT",
+      "description": "Rédiger le rapport d'un incident moyenne tension et saisir les données d'interruption pour la statistique de disponibilité.",
+      "use_when": "Quand un incident sur le réseau moyenne tension est clos.",
+      "keywords": ["MT", "rapport d'incident", "statistique d'interruption"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Reprendre la chronologie des manoeuvres dans le journal de conduite.",
+        "Indiquer la cause, l'équipement en défaut et le nombre de client·es coupés par tranche de durée.",
+        "Saisir les minutes d'interruption dans la statistique.",
+        "Envoyer le rapport à l'équipe tarifs et régulation pour le rapport annuel."
+      ]
+    },
+    {
+      "id": "pose-groupe-secours-mobile",
+      "title": "Pose d'un GE mobile",
+      "description": "Installer un groupe électrogène mobile pour réalimenter un site pendant une réparation longue ou une interruption planifiée.",
+      "use_when": "Quand un site ne peut pas rester sans courant pendant la durée de la réparation ou des travaux.",
+      "keywords": ["GE", "groupe électrogène", "réalimentation"],
+      "examples": [
+        "La réparation du câble prendra douze heures et il y a un home sur le tronçon, on peut poser un groupe?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Estimer la puissance à réalimenter et la durée.",
+        "Réserver un groupe du parc et son transport.",
+        "Faire raccorder le groupe par l'équipe d'intervention après consignation du tronçon.",
+        "Organiser le ravitaillement en carburant et la reprise à la fin."
+      ]
+    }
+  ]
+}

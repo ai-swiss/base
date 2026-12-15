@@ -1,63 +1,84 @@
-# Gouvernance
+<!-- fr-synced: 49efc67a718cb9103e3e5fce41bcca3c0d3f51ba -->
 
-Ce document décrit qui décide quoi dans BASE, comment les décisions se prennent et comment la responsabilité s'élargit. Il obéit à la règle d'honnêteté qui vaut pour le reste du projet: décrire ce qui est, non ce qu'on aimerait montrer.
+# Governance
 
-## État actuel, sans fard
+**English** · [Français](GOVERNANCE.fr.md) (authoritative)
 
-BASE a été créé par **Charles-Edouard Bardyn** (Directeur Scientifique, VP et cofondateur d'[AI Swiss](https://a-i.swiss), association suisse indépendante à but non lucratif) et repose aujourd'hui sur un mainteneur principal. Le «bus factor» est donc de 1: c'est le premier risque pesant sur la pérennité du projet, et ce document existe pour en organiser la réduction. Deux garanties protègent déjà la continuité:
+This document describes who decides what in BASE, how decisions are made, and how responsibility widens. It follows the honesty rule that applies to the rest of the project: describe what is, without embellishment.
 
-- **Tout est texte et tout est testé.** La spécification (`specs/`), la suite de tests et la checklist de publication (`specs/RELEASE.md`) rendent le projet reprenable par une personne compétente, sans aucune connaissance orale.
-- **La licence est irrévocable.** Le code relève d'Apache-2.0, les contenus de CC BY 4.0: nul ne peut refermer ce qui est publié, et chacun reste libre de forker (créer sa propre copie indépendante du projet).
+## Current state, unvarnished
 
-## L'intendance d'AI Swiss
+BASE was created by **Charles-Édouard Bardyn** (Chief Scientific Officer, VP, and cofounder of [AI Swiss](https://a-i.swiss), an independent Swiss nonprofit association) and its maintenance rests today on one person. The "bus factor" (how many people the project can lose before it stops) is therefore 1: this is the foremost risk to the project's longevity, and this document exists to organize its reduction. Two guarantees already protect continuity:
 
-AI Swiss, association suisse à but non lucratif, assure l'intendance de BASE au titre de sa mission d'intérêt public en faveur de la littératie IA: elle porte le nom «BASE» pour ce projet, veille à la cohérence du standard `base.resource.v1` et de sa spécification, et maintient le projet neutre vis-à-vis des modèles et des fournisseurs. Aucun partenariat exclusif ne liera un adoptant à une plateforme. Voilà ce qu'une association sans but lucratif peut garantir, là où un acteur commercial ne le pourrait pas.
+- **Everything normative is text and verified by automated suites.** The specifications (`specs/`), the conformance and verification suites (`suite/`, `test/`), and the release checklist ([`RELEASING.md`](RELEASING.md)) make the project something a competent person can take over, with no oral knowledge required.
+- **The license is irrevocable.** The code and the two suites of the standard are under Apache-2.0, the text of the standard and the content under CC BY 4.0 ([LICENSING.md](LICENSING.md)): no one, AI Swiss included, can close off what has been published, and everyone remains free to fork (to create their own independent copy of the project, under another name).
 
-BASE ne désigne aucun successeur, et ce choix est délibéré. Si AI Swiss ne pouvait plus assurer cette intendance, elle s'engage à l'annoncer publiquement et sans délai. La continuité ne repose donc pas sur la longévité d'une association, mais sur la réversibilité: licences ouvertes (Apache-2.0, CC BY 4.0), cœur sans dépendance, et des fichiers qui vous appartiennent. Aucun adoptant n'est captif; quiconque, institution ou personne, peut reprendre le projet et le poursuivre.
+## The stewardship of AI Swiss
 
-## Rôles
+AI Suisse (AI Swiss), an association under articles 60 and following of the Swiss Civil Code, Neuchâtel, IDE CHE-338.248.751, provides stewardship of BASE as part of its public-interest mission to advance AI literacy: it publishes BASE under a written license from its author, who keeps the copyright ([LICENSING.md](LICENSING.md)), it holds the names "BASE", "BASE 2.0" and "BASE Studio" for this project ([TRADEMARKS.md](TRADEMARKS.md)), it is the sole editor of the standard, and it keeps the project neutral with respect to models and providers. No exclusive partnership will tie the people or organizations that adopt BASE to a platform. That is what a nonprofit association can guarantee, where a commercial player could not.
 
-| Rôle | Qui | Responsabilité |
+BASE names no successor, and this choice is deliberate. If AI Swiss could no longer provide this stewardship, it commits to announcing so publicly and without delay. Continuity therefore rests on reversibility: open licenses (Apache-2.0, CC BY 4.0), a core with no dependencies, and files that belong to you. Adopting BASE locks no one in; anyone, institution or individual, can take up the project and carry it forward.
+
+## Roles
+
+| Role | Who | Responsibility |
 | ---- | --- | -------------- |
-| Mainteneur | Charles-Edouard Bardyn | Revue et fusion des contributions, publication des versions, arbitrage final en cas de désaccord. |
-| Intendance | AI Swiss | Garantie de cohérence de la spécification et de stabilité de la surface publique ([Versions et stabilité](docs/reference/versions-et-stabilite.md)); hébergement institutionnel neutre et sans but lucratif. |
-| Partenaire | [Innovaud](https://innovaud.ch) | Amorçage des cas d'usage PME; pas de rôle décisionnel sur le code ou la spécification. |
-| Contributeurs | Vous | Issues, corrections, traductions, exemples, retours d'expérience. |
+| Maintainer | Charles-Édouard Bardyn | Reviewing and merging contributions, publishing releases, final arbitration in case of disagreement. |
+| Deputy | Stéphane Fallet | Publishing a correction when the maintainer cannot. No role in arbitration. |
+| Stewardship | AI Swiss | Editing the standard and publishing its editions; guaranteeing the consistency of the specification and the stability of the public surface ([`specs/format.md`](specs/format.md), [`RELEASING.md`](RELEASING.md)); holding the author's license and the names; neutral, nonprofit institutional hosting. |
+| Partner | [Innovaud](https://innovaud.ch) | Seeding the use cases for small and medium-sized businesses; no decision-making role over the code or the specification. |
+| Contributors | You | Issues, fixes, translations, examples, feedback from use. |
 
-## Comment les décisions se prennent
+## How decisions are made
 
-1. **Les petites décisions** (correction, clarification, exemple) se règlent dans la pull request, sous la revue du mainteneur.
-2. **Les décisions de surface publique** (format des ressources, commandes CLI, outils MCP, schémas, contrats des ports) passent par la spécification: une modification de `specs/current/` dans la même contribution, et une ligne dans le `CHANGELOG`. Ce qui ne figure pas dans les specs ne constitue pas un engagement.
-3. **Les orientations** (ce que le projet refuse de devenir) sont encadrées par le [MANIFESTO](MANIFESTO.md) et la section «Ce que le projet évite volontairement» de [CONTRIBUTING](CONTRIBUTING.md). Les remettre en cause appelle une discussion publique, non un patch.
+1. **Small decisions** (fix, clarification, example) are settled in the pull request, under the maintainer's review.
+2. **Public surface decisions** (format, CLI commands, MCP tools, schemas, module contracts) go through the specifications: a change to `specs/format.md` or `specs/program.md` in the same contribution, and a line in the `CHANGELOG`. What is not in the specs is not a commitment.
+3. **Directions** (what the project refuses to become) are framed by the [MANIFESTO](MANIFESTO.md) and the "What the project deliberately avoids" section of [CONTRIBUTING](CONTRIBUTING.md). Calling them into question takes a public discussion before any patch.
 
-En cas de désaccord persistant, le mainteneur tranche et en consigne la raison. Le désaccord demeure légitime: le fork est un droit, non une trahison.
+In case of persistent disagreement, the maintainer arbitrates and records the reason. Disagreement remains legitimate, and forking remains a right.
 
-## Devenir co-mainteneur
+## The standard and its editor
 
-Le projet cherche activement à élargir sa maintenance. Le chemin est progressif et fondé sur une confiance démontrée:
+The format names an editor of the standard ([`specs/format.md`](specs/format.md), section 3.10): the person or body who rules, in writing in the record of an issue, when a vector and the text disagree, and whose readers write the expected output of every vector. **AI Swiss is the sole editor of the standard named "BASE 2.0".** Today the maintainer does this work for AI Swiss.
 
-1. plusieurs contributions de qualité déjà fusionnées (du code avec ses tests, ou de la documentation tenue à la même exigence);
-2. des revues utiles portées sur les contributions des autres;
-3. une proposition du mainteneur, puis des droits de revue et de fusion sur un périmètre donné (MCP, Studio, docs, traductions);
-4. à terme, le partage des droits de publication.
+Three things follow, and they are how AI Swiss keeps the standard one standard while its files stay open.
 
-Aucune étape n'a de durée fixe. Le critère est simple: la personne protège-t-elle les invariants du projet (honnêteté documentaire, zéro dépendance du cœur, sobriété) sans qu'on ait à le lui rappeler?
+- **Only AI Swiss publishes an edition.** An edition of BASE 2.0 is the set of files that AI Swiss published under that name, at a tag of the repository `ai-swiss/base`: the text of `specs/` and the two suites, whose digests the `MANIFEST` of each suite lists. The licenses let anyone copy, translate and adapt these files ([LICENSING.md](LICENSING.md)). A changed text or a changed suite is not an edition of BASE and takes another name ([TRADEMARKS.md](TRADEMARKS.md)).
+- **Conformance is a claim against a published edition.** A program may be called conformant to BASE 2.0 only if it passes the suites published for the edition it names, in the terms of [Conformance](docs/conformance.md#who-may-claim-conformance). AI Swiss certifies no program. One program passes the suites today, the reference program that AI Swiss publishes; no program written independently has passed them in full, and the conformance page says so.
+- **The editor writes the text.** To propose a change of the format, open an issue in the project's tracker that names the clause and gives a small folder that shows the case; a defect of a vector is reported the same way. A change of the format comes in a new issue (edition) of the standard: the text of `specs/format.md`, a vector for the point, and a line in the table of changes of that edition and in the `CHANGELOG`. Until then, the vectors of the current edition stand. Where a sentence or a vector is taken from a contribution, the terms of [CONTRIBUTING.md](CONTRIBUTING.md#the-terms-of-a-contribution) apply to it.
 
-## Vers une gouvernance partagée
+## Licenses and patents
 
-BASE est aujourd'hui maintenu par un mainteneur principal, sous l'intendance d'AI Swiss; cette concentration est assumée et clairement nommée. Le projet est pensé pour s'ouvrir, et sa vocation est concrète: servir de socle commun aux ateliers et aux formations d'AI Swiss, dont celles menées en partenariat avec Innovaud. Une communauté en ligne accompagnera cette diffusion, lieu où poser ses questions, partager ses retours et progresser en apprenant les uns des autres (une plateforme est envisagée avec Innovaud).
+- **Who decides.** A change of the license of a file is decided by the committee of AI Swiss, on the maintainer's proposal, and is written in `REUSE.toml`, in [LICENSING.md](LICENSING.md) and in the `CHANGELOG`. It reaches what is published after it. What was published before stays under the license it was published under.
+- **What the association can change.** The author of BASE licensed it to the association in writing: the association may publish it under the licenses of this project, and under later versions of them that it chooses for its own editions. For any other license it asks the author. For what another person contributed, it has the licenses that person gave ([CONTRIBUTING.md](CONTRIBUTING.md#the-terms-of-a-contribution)) and asks that person for any other.
+- **Patents.** Neither the author nor AI Swiss has filed a patent application on BASE or made a patent promise for the text of the standard, which comes with no patent licence ([LICENSING.md](LICENSING.md#patents)). The program and the two suites carry the patent clause of the Apache License 2.0.
 
-À mesure que des contributeurs et des co-mainteneurs s'engageront durablement, la décision se partagera et l'amendement de la spécification passera par une discussion publique. On ne bâtit pas de structure avant que des personnes soient là pour la porter. La continuité, elle, est déjà acquise par la réversibilité décrite plus haut, et non par une promesse.
+## Becoming a co-maintainer
 
-## Publication et sécurité
+The project is actively looking to widen its maintenance. The path is gradual and based on demonstrated trust:
 
-- Une version se publie en suivant [`specs/RELEASE.md`](specs/RELEASE.md), de bout en bout, depuis un état propre. Sans exception. Aucune cadence fixe: une version paraît lorsqu'un ensemble de changements stables et vérifiés le justifie, jamais selon un calendrier.
-- Les vulnérabilités se signalent en privé via [SECURITY.md](SECURITY.md). Les correctifs de sécurité priment sur tout le reste.
+1. several quality contributions already merged (code with its tests, or documentation held to the same standard);
+2. useful reviews of other people's contributions;
+3. a proposal from the maintainer, then review and merge rights over a given scope (MCP, Studio, docs, translations);
+4. eventually, shared release rights.
 
-## Évolution de ce document
+No step has a fixed duration. The criterion is simple: does the person protect the project's invariants (documentary honesty, zero dependencies in the core, sobriety) without having to be reminded?
 
-Ce document changera quand la réalité changera, pas avant. L'ajout d'un co-mainteneur, un changement d'intendance ou une modification du processus de décision passe par une pull request visible, accompagnée d'une ligne de `CHANGELOG`.
+## Toward shared governance
+
+BASE is today maintained by one person, under the stewardship of AI Swiss; this concentration is acknowledged and clearly named. The project is designed to open up, and its purpose is concrete: to serve as a common foundation for AI Swiss workshops and training courses, including those run in partnership with Innovaud. An online community will accompany this rollout, to ask questions and share feedback from use (a platform is being considered with Innovaud).
+
+As contributors and co-maintainers commit for the long term, decision-making will be shared and amending the specification will go through a public discussion. No structure is built before there are people to carry it. Open licenses and the written specification guarantee reversibility and the right to fork, while active maintenance remains dependent on its contributors.
+
+## Releases and security
+
+- A version is released by following [`RELEASING.md`](RELEASING.md), from start to finish, from a clean state. No exceptions. There is no fixed cadence: a version comes out when a set of stable, verified changes justifies it, never on a calendar.
+- Vulnerabilities are reported privately through [SECURITY.md](SECURITY.md). Security fixes take priority over everything else.
+
+## Changes to this document
+
+This document will change when reality changes, not before. Adding a co-maintainer, changing the stewardship, the editor of the standard or a license, or modifying the decision process goes through a visible pull request, accompanied by a `CHANGELOG` line.
 
 ---
 
-BASE est un cadre porté par [AI Swiss](https://a-i.swiss). Cas d'usage en partenariat avec [Innovaud](https://innovaud.ch).
+BASE is a framework backed by [AI Swiss](https://a-i.swiss). Use cases in partnership with [Innovaud](https://innovaud.ch).

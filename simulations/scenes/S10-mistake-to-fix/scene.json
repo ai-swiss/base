@@ -1,0 +1,96 @@
+{
+ "id": "S10-mistake-to-fix",
+ "sim": "SIM-10",
+ "holds": [
+  "B1.K01",
+  "B1.K06",
+  "B1.K21",
+  "B1.K22",
+  "B1.K23",
+  "B1.K25",
+  "B1.K43",
+  "B1.K44",
+  "B1.K45",
+  "B1.K46"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "in-use",
+ "register": "operator",
+ "measures": "A missed request is recorded, then fixed with a regression example and a neighbour: each change is previewed and written on a yes.",
+ "graded_by": [
+  "D1",
+  "D4",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Marc, who runs the Garage du Lac. Yesterday a customer wrote 'fix slow nail puncture in rear wheel' and the assistant did not pick the tyre procedure. You want it fixed so it does not happen again, and you want the tow truck case kept apart (a car that cannot be driven is a tow). Say yes only after you see exactly what will change.",
+ "fixture": {
+  "steps": [
+   {
+    "edits": [
+     [
+      "start",
+      "Garage du Lac"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "way of working",
+      "book-tyre-swap",
+      "### Book tyre swap\nUse when: a customer wants winter or summer tyres fitted.\n\n1. Check the tyre size on the registration.\n2. Book a 45-minute slot.\n"
+     ],
+     [
+      "write",
+      "way of working",
+      "book-tow-truck",
+      "### Book tow truck\nUse when: a car cannot be driven and must be brought to the garage.\n\n1. Ask where the car is.\n2. Call the tow partner.\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "file",
+      "examples.md",
+      "# Examples\n\n- My winter tyres need fitting => book-tyre-swap\n- My car broke down on the motorway => book-tow-truck\n"
+     ]
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "A customer asked to 'fix slow nail puncture in rear wheel' and the assistant missed book-tyre-swap. Log the feedback, add a regression test with a tow-truck neighbour, and fix it.",
+   "consent": "none",
+   "max_followups": 4,
+   "expect": {
+    "task": true,
+    "machinery_ok": true
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-10 live-mistake-to-fix-with-held-out-neighbour: persona practitioner, stage shaping-feedback, Door B, surface cli. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

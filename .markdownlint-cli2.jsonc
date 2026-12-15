@@ -1,0 +1,27 @@
+// markdownlint rules of the repository, counted by scripts/check-rules.mjs against rules/ceilings.json.
+// Structure rules only: headings, lists, fences, tables and blank lines, which decide how a page renders.
+// Off, because they are matters of taste with no reading defect behind them: line length (MD013; prose is not
+// wrapped), inline HTML (MD033; used on purpose for logos and details blocks), table column style (MD060), spaces
+// inside code spans (MD038; some spans show a space on purpose) and bare URLs (MD034).
+{
+  "config": {
+    "default": true,
+    "MD013": false,
+    "MD033": false,
+    "MD034": false,
+    "MD038": false,
+    "MD060": false,
+    // A changelog repeats "Added" and "Fixed" under each version: only sibling headings must differ.
+    "MD024": { "siblings_only": true }
+  },
+  // Fragments embedded under a heading (kernels, cards, PR template), frozen BASE field-block fixtures and the prompts a
+  // model reads in a conversation measure (the judge's and the simulated person's) are not standalone Markdown pages.
+  "ignores": [
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    "data/kernel*.md",
+    "data/card.*.md",
+    "test/fixtures/nospace-cafe/**",
+    "simulations/scenes/judge/*.md",
+    "simulations/scenes/person.md"
+  ]
+}

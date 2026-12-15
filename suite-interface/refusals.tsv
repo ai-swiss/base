@@ -1,0 +1,78 @@
+code	cause	ring	exit	argument	next	since	withdrawn-in
+R01	unknown word	2	2	the word, or an unknown tool of the server		1.6	
+R01	retired word	2	2	the retired word		2.0	
+R01	missing	2	2	none; under run, the names of the inputs that have no value		1.6	
+R01	too many	2	2			1.6	
+R01	twice	2	2			1.6	
+R01	form	2	2	the value as given, as a bind of `--http` off loopback; a token of another sort; `words` where `find` has no word		1.6	
+R01	together	2	2	the two		1.6	
+R01	source	2	2	the reference		1.6	
+R01	budget exceeded	2	2	<n> tokens needed (budget <b>)		1.6	
+R02	names nothing	2	2	the address		1.6	
+R02	kind	2	2	the address		1.6	
+R02	no row	2	2			1.6	
+R03	incomplete	2	1	<code> <place>		2.0	
+R03	not yet agreed code	2	1	the first path, in the order of bytes, that is not agreed		2.0	
+R03	served state differs from the pinned one	2	1	both digests		2.0	
+R03	no BASE folder	2	3	the code of the state line	no-base-folder	2.0	
+R03	withheld	2	3	the package or entry, and the cause	set-aside	2.0	
+R03	set aside	2	3	<code> <place>	set-aside	2.0	
+R03	agreed state unreadable	2	3	the cause	not-agreed	2.0	
+R04	not read	2	3	the path; a revision or a reference; a program inside the root; an ancestor of the private copy that others can write; git <version> is older than 2.36; .base/kept after a rename that fails; the path of missing agreed bytes under undo; a path whose name in aside/ would pass 255 bytes; the audit lock and its content		1.6	
+R04	unicode	3	3	the Unicode version of the runtime		1.6	
+R05	changed since shown	2	2	agreed state, or proposal; none for a drop witness		2.0	
+R05	new fault	2	2	none; the findings hold each		2.0	
+R05	also changed on the disk	2	2	the path; under git, <path> (staged) for an index entry		2.0	
+R05	busy	2	2	the lock file (git's index.lock or a ref's .lock, or kept.lock) and its content		2.0	
+R05	unsafe kept state	2	2	the component		2.0	
+R05	link on the path	2+	2	the component; after a placing, the real path written		2.0	
+R05	no hard links	2	2	the folder		2.0	
+R05	read-only	2	2	one string that names whom to send the proposal to: an owner the product knows for the folder, else the address of the part of the first named path		2.0	
+R05	mounted by an outer root	2	2	that root		2.0	
+R05	not met here	2	2	the first path, in the order of bytes, of the agreed set whose bytes on the disk are not those of K (I.3.4, case 4)		2.0	
+R05	not found	2+	2	the path		1.6	
+R05	ambiguous	2+	2	the path		1.6	
+R05	not text	2+	2	the path		1.6	
+R05	dot name	2+	2	the path		1.6	
+R05	inside a package	2+	2	the path		1.6	
+R05	view	2+	2	the path		1.6	
+R05	same target	2+	2	the path		1.6	
+R05	other kind	2+	2	the path		1.6	
+R05	no such target	2+	2	the path; a witness; the code and place of an out unit		1.6	
+R05	detached HEAD	3	2	none		2.0	
+R05	no git identity	3	2	none		2.0	
+R05	ignored by git	2	2	the path		2.0	
+R05	not through the server	3	2	the path		2.0	
+R05	not a change	3	2	the line number, then the reason		1.6	
+R05	target exists	3	2	the line number		1.6	
+R05	slug	3	2	the line number		1.6	
+R05	inside what is dropped	3	2	the line number		1.6	
+R05	record in its own need	3	2	the line number		1.6	
+R05	no container	3	2	the line number		1.6	
+R05	not fetched	3	2	the line number; the key		1.6	
+R05	tools remain	3	2	the line number		1.6	
+R05	invalid state	3	2	the line number		1.6	
+R06	no module	3	2			1.6	
+R06	no permission	2	2	write, run or runs		1.6	
+R06	no interpreter	2	2	the extension or the path		1.6	
+R06	invalid grant	2	2	the grant		1.6	
+R06	witness mismatch	2	2	tool at the terminal exchange, where a byte of the tool moved since the print; else call		1.6	
+R06	no allowance	2	2	the tool; a grant, its date and new under grant or changed under grant		2.0	
+R06	call not shown	2	2	the values and the run witness		2.0	
+R06	attest needs a person	2	2	the tool		2.0	
+R06	not attested	2	2	the tool		2.0	
+R06	package tool	2	2	the tool		2.0	
+R07	file not read	3	2			1.6	
+R07	not JSON	2	2	the file and the line		1.6	
+R07	unknown key	3	2			1.6	
+R07	type	2	2	the file and the key or line		1.6	
+R07	inside the root	2	2	the file		1.6	
+R07	no messages	3	2			1.6	
+R08	not started	3	3			1.6	
+R08	code	3	3			1.6	
+R08	time limit	3	3			1.6	
+R08	answer not JSON	3	3			1.6	
+R08	shape	3	3			1.6	
+R08	unknown address	3	3			1.6	
+R08	address of another kind	3	3			1.6	
+R09	defect	2	3			1.6	

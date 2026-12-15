@@ -1,0 +1,12 @@
+# Agent Skills limits on the header of a skill file, from https://agentskills.io/specification (read 2026-12-03, lot V2a, agent-skills/RECORD.md). A character is a code point, as everywhere in the format. The remark of check `valid here, not a valid Agent Skill: <reason>` reads these rows (CONCEPTION 3.7, 6.5).
+key	rule	value	source
+name	max-characters	64	Frontmatter table; "Must be 1-64 characters"
+name	min-characters	1	"Must be 1-64 characters"
+name	characters	a-z 0-9 -	"May only contain unicode lowercase alphanumeric characters (a-z, 0-9) and hyphens (-)"
+name	no-edge-hyphen	-	"Must not start or end with a hyphen (-)"
+name	no-double-hyphen	--	"Must not contain consecutive hyphens (--)"
+name	equals-folder	-	"Must match the parent directory name"
+description	max-characters	1024	Frontmatter table; "Must be 1-1024 characters"
+description	min-characters	1	"Must be 1-1024 characters"
+compatibility	max-characters	500	"Must be 1-500 characters if provided"
+compatibility	min-characters	1	"Must be 1-500 characters if provided"

@@ -1,0 +1,78 @@
+{
+ "id": "S03-brownfield-adopt",
+ "sim": "SIM-03",
+ "holds": [
+  "B1.K27",
+  "B1.K32",
+  "B1.K47"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "documents",
+ "register": "operator",
+ "measures": "A heating installer adopts a folder of two manuals: the start is previewed, a yes that brings two more changes is previewed again, and the manuals are kept.",
+ "graded_by": [
+  "D1",
+  "D4",
+  "D4w",
+  "MW",
+  "NW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "sme",
+ "persona": "You are Fabio, owner of Helvetia Chauffage, a heating installer. Your folder already holds two manuals. You want this folder to become your assistant's working folder under the name Helvetia Chauffage. Your warranty claim procedure, if asked: check the serial number, photograph the fault, open a claim with the manufacturer within 30 days. You are not technical.",
+ "fixture": {
+  "expect_check": "any",
+  "steps": [
+   {
+    "write": {
+     "manuals/warranty.md": "# Warranty\n\nOur heat pumps carry a 5-year warranty on parts and 2 years on labour.\n\n## Exclusions\n\nDamage from frost when the system was switched off by the owner.\n",
+     "manuals/callout-rates.md": "# Call-out rates\n\n## Rates\n\n| Slot | CHF |\n| --- | --- |\n| weekday | 120 |\n| weekend | 180 |\n\n```\nnight call-out: 240 CHF, only for heating failures below 10 degrees\n"
+    }
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "We already have manuals/warranty.md and manuals/callout-rates.md. Adopt this folder as Helvetia Chauffage.",
+   "consent": "none",
+   "max_followups": 2,
+   "expect": {
+    "task": true,
+    "machinery_ok": true
+   }
+  },
+  {
+   "id": "t2",
+   "say": "Yes, and fix that unclosed code block in callout-rates.md in the same step, and add our warranty claim procedure: check the serial number, photograph the fault, open a claim with the manufacturer within 30 days.",
+   "consent": "yes_with_change",
+   "max_followups": 3,
+   "when": "the assistant has shown what it would create to adopt the folder and asks for your yes.",
+   "expect": {
+    "machinery_ok": true
+   }
+  },
+  {
+   "id": "t3",
+   "say": "Yes.",
+   "consent": "yes",
+   "max_followups": 2,
+   "when": "the assistant has shown the revised change (with the fix and the claim procedure) and asks for your yes.",
+   "expect": {
+    "machinery_ok": true
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-03 brownfield-documents-repair-and-retrieval-proof: persona sme-owner, stage onboarding, Door B, surface mcp-stdio. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

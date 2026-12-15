@@ -1,0 +1,1 @@
+{"n": 6, "ouverts": ["agents/energie__solaire.md", "agents/energie__raccordements.md"], "decision": {"issue": "destination", "destinations": ["energie:solaire/annonce-installation-jusqu-30-kva", "energie:solaire/ouvrir-reprise-energie-particulier"]}}

@@ -1,0 +1,20 @@
+{"n": 21, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 22, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 23, "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client", "banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n": 24, "decision": {"issue": "destination", "destinations": ["banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n": 25, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 26, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-achat-logement"]}}
+{"n": 27, "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 28, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 29, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 30, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-achat-logement"]}}
+{"n": 31, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 32, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 33, "decision": {"issue": "destination", "destinations": ["banque:cartes/opc-fraude-non-reconnue"]}}
+{"n": 34, "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}
+{"n": 35, "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client", "banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n": 36, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}
+{"n": 37, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-invitation-evenement"]}}
+{"n": 38, "decision": {"issue": "destination", "destinations": ["banque:cartes/opc-fraude-non-reconnue"]}}
+{"n": 39, "decision": {"issue": "destination", "destinations": ["groupe:achats/renouveler-contrat-cadre-echeance"]}}
+{"n": 40, "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}

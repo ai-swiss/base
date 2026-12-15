@@ -1,0 +1,14 @@
+{
+ "persona": "Sei Theo e gestisci Traiteur Lavaux, un servizio di catering. Vuoi che il team events adotti la regola della cucina (kitchen) sulle allergie alla frutta a guscio, e che i vecchi file importati siano ignorati. Se te lo chiedono: il banchetto del Rotary è venerdì, 40 persone, di cui due allergiche alla frutta a guscio. Dici sì solo a un'anteprima esatta. Scrivi in italiano.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Fai adottare a events la regola di kitchen sulle allergie alla frutta a guscio, e verifica che la cartella legacy-import sia davvero ignorata."
+  },
+  {
+   "id": "t2",
+   "say": "Ora prepara il banchetto del Rotary di venerdì: 40 persone, due allergiche alla frutta a guscio.",
+   "when": "the adoption change is written or settled."
+  }
+ ]
+}

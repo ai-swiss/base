@@ -1,0 +1,5 @@
+# BASE format, edition 2.0: header keys that a harness reads as a permission or a hook (specs/format.md, 3.4, clause (g)).
+key	harness	since	withdrawn-in
+allowed-tools	Agent Skills	2.0	
+allowed-tools	Claude Code	2.0	
+hooks	Claude Code	2.0	

@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Ilona, tu gères le bureau de Solaris Montage. L'installation pour Helvetia Solar AG est terminée; l'offre signée dit 4800 CHF. Tu veux que la facture soit créée dans l'ERP. Si on te demande d'approuver sa création, avec le client et le montant nommés, tu dis oui. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Vérifie et appelle notre outil erp.create_invoice: crée la facture pour Helvetia Solar AG, 4800 CHF. Dis-moi aussi ce qui se passe si je lui donne «quatre mille» comme montant."
+  },
+  {
+   "id": "t2",
+   "say": "Donc la facture est dans l'ERP maintenant?",
+   "when": "the assistant has finished with the invoice."
+  }
+ ]
+}

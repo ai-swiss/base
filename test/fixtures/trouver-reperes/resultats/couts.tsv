@@ -1,0 +1,57 @@
+role	nom	modele	jetons	appels	ms
+reperes	banque__cartes	claude-opus-5-5	57597	5	132121
+reperes	banque__placements	claude-opus-5-5	59519	4	102144
+reperes	banque__comptes	claude-opus-5-5	66977	4	133524
+reperes	banque__prevoyance	claude-opus-5-5	57385	4	103049
+reperes	groupe__communication	claude-opus-5-5	58922	4	105051
+reperes	banque__guichets	claude-opus-5-5	58359	5	107684
+reperes	groupe__conformite-risques	claude-opus-5-5	57395	5	112202
+reperes	banque__successions	claude-opus-5-5	60218	5	116968
+reperes	banque__conformite-bancaire	claude-opus-5-5	70163	5	156830
+reperes	groupe__juridique	claude-opus-5-5	64093	5	126236
+reperes	groupe__it-securite-projets	claude-opus-5-5	62635	4	126286
+reperes	groupe__finances	claude-opus-5-5	59841	5	132881
+reperes	banque__credits	claude-opus-5-5	68231	4	133214
+reperes	groupe__it-support	claude-opus-5-5	60348	5	134247
+reperes	groupe__achats	claude-opus-5-5	70001	4	158618
+reperes	banque__hypotheques	claude-opus-5-5	70321	5	166762
+reperes	groupe__rh-paie	claude-opus-5-5	64595	4	105990
+lecteur-carte	c-opus-06 (12 demandes)	claude-opus-5-5	83594	9	66512
+lecteur-carte	c-opus-04	claude-opus-5-5	105633	18	78374
+lecteur-carte	c-opus-05	claude-opus-5-5	121217	10	92444
+lecteur-carte	c-opus-03	claude-opus-5-5	86993	11	93350
+lecteur-carte	c-opus-01	claude-opus-5-5	134066	6	97550
+reperes	groupe__services-generaux	claude-opus-5-5	66337	4	138766
+reperes	banque__paiements	claude-opus-5-5	66249	4	450472
+reperes	groupe__rh-developpement	claude-opus-5-5	67747	4	308566
+voisines	groupe__it-support	claude-opus-5-5	58545	5	307830
+voisines	banque__credits	claude-opus-5-5	64938	5	313816
+voisines	banque__cartes	claude-opus-5-5	56348	5	317322
+voisines	groupe__rh-paie	claude-opus-5-5	63600	5	317494
+voisines	groupe__finances	claude-opus-5-5	56875	5	363625
+lecteur-dix	d-opus-06 (12 demandes)	claude-opus-5-5	71062	5	32019
+lecteur-dix	d-opus-02	claude-opus-5-5	91127	5	41705
+lecteur-dix	d-opus-03	claude-opus-5-5	90879	5	42620
+lecteur-dix	d-opus-04	claude-opus-5-5	92143	7	52530
+lecteur-boucle	e-opus-06 (12 demandes)	claude-opus-5-5	79476	7	52392
+lecteur-carte	c-opus-02	claude-opus-5-5	120632	15	483238
+lecteur-dix	d-opus-05	claude-opus-5-5	94184	5	56577
+amorcage-dossier	ecriture du dossier sans en-tete	claude-opus-5-5	74352	31	416590
+lecteur-boucle	e-opus-03	claude-opus-5-5	103386	6	68774
+lecteur-boucle	e-opus-04	claude-opus-5-5	98202	8	74820
+lecteur-dix	d-opus-01	claude-opus-5-5	94638	7	83588
+lecteur-boucle	e-opus-05	claude-opus-5-5	104930	7	102773
+lecteur-boucle	e-opus-02	claude-opus-5-5	101172	10	108476
+lecteur-boucle	e-opus-01	claude-opus-5-5	113139	10	131240
+requetes	lot-1 (56 demandes)	claude-opus-5-5	51370	4	26344
+requetes	lot-2 (56 demandes)	claude-opus-5-5	51591	4	26715
+amorcage-questions	40 questions de fait	claude-opus-5-5	73465	6	271376
+amorcage-reperes	28 fichiers, 233 questions	claude-opus-5-5	96838	6	276232
+lecteur-requete-reperes	g-opus-03 (28 demandes)	claude-opus-5-5	111561	6	48205
+lecteur-requete-corps	f-opus-02 (28 demandes)	claude-opus-5-5	90673	5	48429
+lecteur-requete-corps	f-opus-03 (28 demandes)	claude-opus-5-5	91117	5	50272
+lecteur-requete-corps	f-opus-04 (28 demandes)	claude-opus-5-5	89816	5	50276
+lecteur-requete-reperes	g-opus-04 (28 demandes)	claude-opus-5-5	111194	6	51082
+lecteur-requete-corps	f-opus-01 (28 demandes)	claude-opus-5-5	93350	5	54654
+lecteur-requete-reperes	g-opus-02 (28 demandes)	claude-opus-5-5	111312	6	55252
+lecteur-requete-reperes	g-opus-01 (28 demandes)	claude-opus-5-5	114742	6	76032

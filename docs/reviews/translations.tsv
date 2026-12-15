@@ -1,0 +1,7 @@
+file	sha256	status	review	date	note
+data/messages-fr.tsv	986a27170ea4976a89919c7c03dc6ef320c928cc9e2e662cd3d81792b43b086f	reviewed	docs/reviews/messages-fr.md	2026-12-12	Code spans aligned with English and reviewed against French house rules; R05 link on the path updated and reviewed against English.
+data/messages-de.tsv	5b38379c52db64266a81421f1dd125665ba580a691a71819b0597dac2d223c36	awaiting-native-review	pending-native-review	2026-12-12	Code spans aligned mechanically against English; R05 link on the path updated; sense and grammar await native review.
+data/messages-it.tsv	b9ac957a4c6cb473214147b6da6835fe1331c7c75ebdf8e619e78dc122e10ceb	awaiting-native-review	pending-native-review	2026-12-12	Code spans aligned mechanically against English; R05 link on the path updated; sense and grammar await native review.
+ui/studio/messages-studio.fr.tsv	dd6bb09554d6c8866611f4c403cbab92029468620ebc9d499b93484d9deb7fee	reviewed	docs/reviews/messages-fr.md	2026-12-11	Code spans aligned with English and reviewed against French house rules and terms.tsv.
+ui/studio/messages-studio.de.tsv	94ba8b8ab5155352addf37cfa66a21863894095b78b935b039b8f641cc228124	awaiting-native-review	pending-native-review	2026-12-11	Code spans aligned mechanically against English; sense and grammar await native review.
+ui/studio/messages-studio.it.tsv	2e159a8b5e2d5435bd57e9e8aef2b00f932ff6c98bca23f32c3afbd583fdaf33	awaiting-native-review	pending-native-review	2026-12-11	Code spans aligned mechanically against English; sense and grammar await native review.

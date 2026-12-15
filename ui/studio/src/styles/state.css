@@ -1,0 +1,21 @@
+/* The last layer of the page: what the state of an element says wins over every look the other layers give it.
+   An element with the attribute hidden is not drawn, even when a class of an earlier layer sets its display: the
+   rule of the browser for [hidden] is weaker than any rule of the page. */
+
+[hidden] {
+  display: none;
+}
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  [aria-pressed="true"],
+  [aria-selected="true"],
+  [aria-current="page"] {
+    forced-color-adjust: auto;
+    border: 2px solid Highlight;
+  }
+}

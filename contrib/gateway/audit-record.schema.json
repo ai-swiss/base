@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One line of the audit record of base serve --audit",
+  "description": "Program 4.7, The audit record: one JSON object per line, the line of a start, the line of a call, the line of a call of the backend of an extension, the line written before a writing or running call acts, or the line of a request of the drafts of the Studio, its members in the order of properties. previous is the SHA-256 of the line before it without its line feed, null for the first line. volume, on the line of a start, names the file system of the volume that holds the record, and is stderr under --audit -. The schema keeps to type, const, enum, pattern, properties, required, additionalProperties, items, oneOf, anyOf and minimum.",
+  "oneOf": [
+    {
+      "title": "The line of a start",
+      "type": "object",
+      "properties": {
+        "time": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{3}Z$" },
+        "event": { "const": "start" },
+        "folders": { "type": "object", "additionalProperties": { "type": "string" } },
+        "pin": { "type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$" },
+        "write": { "type": "boolean" },
+        "run": { "type": "boolean" },
+        "allowances": { "type": "array", "items": { "type": "array" } },
+        "volume": { "type": "string" },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+" },
+        "previous": { "type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$" }
+      },
+      "required": ["time", "event", "folders", "pin", "write", "run", "allowances", "volume", "version", "previous"],
+      "additionalProperties": false
+    },
+    {
+      "title": "The line of a call",
+      "type": "object",
+      "properties": {
+        "time": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{3}Z$" },
+        "event": { "const": "call" },
+        "call_id": { "type": ["string", "null"] },
+        "folder": { "type": ["string", "null"] },
+        "subject": { "type": ["string", "null"] },
+        "tool": { "type": "string" },
+        "operation": { "type": "string" },
+        "state": { "type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$" },
+        "address": { "type": ["string", "null"] },
+        "words": { "type": ["string", "null"] },
+        "need": { "type": ["string", "null"] },
+        "gaps": { "type": ["integer", "null"], "minimum": 0 },
+        "allowance": { "type": ["string", "null"], "pattern": "^\\S+ sha256:[0-9a-f]{64}$" },
+        "witness": { "type": ["string", "null"] },
+        "run_witness": { "type": ["string", "null"] },
+        "env": { "type": "array", "items": { "type": "string" } },
+        "elicitation": { "type": ["string", "null"] },
+        "exit": { "type": "integer", "minimum": 0 },
+        "refusal": { "type": ["string", "null"], "pattern": "^R[0-9]{2} .+$" },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+" },
+        "previous": { "type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$" }
+      },
+      "required": ["time", "event", "call_id", "folder", "subject", "tool", "operation", "state", "address", "words", "need", "gaps", "allowance", "witness", "run_witness", "env", "elicitation", "exit", "refusal", "version", "previous"],
+      "additionalProperties": false
+    },
+    {
+      "title": "The line of a call of the backend of an extension",
+      "type": "object",
+      "properties": {
+        "time": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{3}Z$" },
+        "event": { "const": "ext-call" },
+        "call_id": { "type": "string" },
+        "subject": { "type": ["string", "null"] },
+        "extension": { "type": "string" },
+        "status": { "type": "integer", "minimum": 100 },
+        "reason": { "type": ["string", "null"] },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+" },
+        "previous": { "type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$" }
+      },
+      "required": ["time", "event", "call_id", "subject", "extension", "status", "reason", "version", "previous"],
+      "additionalProperties": false
+    },
+    {
+      "title": "The line written before a writing or running call acts",
+      "type": "object",
+      "properties": {
+        "time": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{3}Z$" },
+        "event": { "const": "started" },
+        "call_id": { "type": "string" },
+        "folder": { "type": ["string", "null"] },
+        "subject": { "type": ["string", "null"] },
+        "tool": { "type": "string" },
+        "operation": { "type": "string" },
+        "address": { "type": ["string", "null"] },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+" },
+        "previous": { "type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$" }
+      },
+      "required": ["time", "event", "call_id", "folder", "subject", "tool", "operation", "address", "version", "previous"],
+      "additionalProperties": false
+    },
+    {
+      "title": "The line of a request of the drafts of the Studio",
+      "type": "object",
+      "properties": {
+        "time": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{3}Z$" },
+        "event": { "const": "draft" },
+        "call_id": { "type": ["string", "null"] },
+        "folder": { "type": ["string", "null"] },
+        "subject": { "type": ["string", "null"] },
+        "action": { "enum": ["list", "save", "discard", null] },
+        "file": { "type": ["string", "null"] },
+        "status": { "type": "integer", "minimum": 100 },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+" },
+        "previous": { "type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$" }
+      },
+      "required": ["time", "event", "call_id", "folder", "subject", "action", "file", "status", "version", "previous"],
+      "additionalProperties": false
+    }
+  ]
+}

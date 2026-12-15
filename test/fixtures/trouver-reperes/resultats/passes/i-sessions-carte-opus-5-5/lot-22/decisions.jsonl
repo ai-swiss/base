@@ -1,0 +1,12 @@
+{"n":88,"decision":{"issue":"destination","destinations":["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n":89,"decision":{"issue":"destination","destinations":["banque:cartes/opc-fraude-non-reconnue"]}}
+{"n":90,"decision":{"issue":"destination","destinations":["banque:guichets/versement-especes-important-origine"]}}
+{"n":91,"decision":{"issue":"destination","destinations":["groupe:rh-developpement/ouvrir-poste-nouvelle-creation"]}}
+{"n":92,"decision":{"issue":"destination","destinations":["banque:conformite-bancaire/identifier-pep-entree-relation"]}}
+{"n":93,"decision":{"issue":"destination","destinations":["groupe:rh-paie/traiter-conge-maternite"]}}
+{"n":94,"decision":{"issue":"destination","destinations":["groupe:finances/rie-contestation-entite","groupe:finances/rie-refacturation-trimestrielle"]}}
+{"n":95,"decision":{"issue":"destination","destinations":["groupe:rh-developpement/onboarding-j1-nouvelle-personne","groupe:rh-developpement/inscrire-formation-catalogue-interne"]}}
+{"n":96,"decision":{"issue":"destination","destinations":["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n":97,"decision":{"issue":"destination","destinations":["groupe:rh-developpement/ouvrir-poste-nouvelle-creation"]}}
+{"n":98,"decision":{"issue":"abstention"}}
+{"n":99,"decision":{"issue":"question","options":["groupe:finances/litige-facture-fournisseur","groupe:finances/ff-avec-bon-commande","groupe:finances/ff-sans-bon-commande"],"texte":"Le paiement du 28 octobre portait-il sur la même facture de Maison Corbaz que celui du 14, ou le traiteur avait-il envoyé une deuxième facture ou un rappel?"}}

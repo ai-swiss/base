@@ -1,0 +1,7 @@
+# BASE reserved default-ignorable code points, from the Unicode Character Database 16.0.0 with annexes 17.0.0. Lines <first>..<last> <age>: unassigned code points that are Default_Ignorable_Code_Point; the age is the version that first lists them.
+2065..2065 16.0.0
+FFF0..FFF8 16.0.0
+E0000..E0000 16.0.0
+E0002..E001F 16.0.0
+E0080..E00FF 16.0.0
+E01F0..E0FFF 16.0.0

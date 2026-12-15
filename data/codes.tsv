@@ -1,0 +1,116 @@
+# BASE format, edition 2.0: the register of findings (specs/format.md, 3.8). One row per code, withdrawn codes included.
+code	stage	unit	place	argument	causes	since	withdrawn-in
+E101	1	entry	path	none		1.6	
+E102	1	entry	path	none		1.6	
+E103	1	entry	path	none		1.6	
+E104	1	entry	path	none		1.6	
+E105	1	entry	path	none		1.6	
+E106	1	entry	path	none		1.6	
+E107	1	file	path	none		1.6	
+E109	1, 2	by-place	path, path:line	none		1.6	
+E111	1, 2	by-place	path:line	code point		1.6	
+E112	1	none	path	none		1.6	2.0
+E114	1	none	path	none		1.6	2.0
+E115	1, 2	by-place	path, path:line	code point		2.0	
+E116	1	entry	path	reason		2.0	
+E201	2	file	path:line	none		1.6	
+E202	2	file	path:line	none		1.6	
+E203	2	item	path:line	none		1.6	
+E204	2	item	path:line	none		1.6	
+E205	2	item	path:line	none		1.6	
+E206	2	item	path:line	none		1.6	
+E207	2	item	path:line	none		1.6	
+E208	2	item	path:line	none		1.6	
+E209	3	by-place	path:line	none		1.6	
+E210	3	none	path:line	none		1.6	2.0
+E211	3	none	path:line	none		1.6	2.0
+E212	2	item	path:line	none		2.0	
+E213	2	item	path:line	none		2.0	
+E220	2	item	path:line	languages		1.6	
+E221	2	item	path:line	none		1.6	
+E222	2	by-place	path:line	none		1.6	
+E223	2	none	path:line	none		1.6	2.0
+E224	2	item	path:line	none		1.6	
+E230	2	file	path	line		1.6	
+E231	2	none	path:line	none		1.6	2.0
+E232	2	root	path	none		1.6	
+E234	2	root	path:line	none		1.6	
+E236	2	none	path:line	none		1.6	2.0
+E237	2	none	path:line	none		1.6	2.0
+E238	2	none	path:line	none		1.6	2.0
+E239	2	item	path:line	none		1.6	
+E240	2	item	path:line	none		1.6	
+E241	2	none	path:line	none		1.6	2.0
+E250	2	file	path	none		1.6	
+E251	2	file	path	none		1.6	
+E252	2	file	path	none		1.6	
+E253	2	file	path	none		1.6	
+E254	2	none	path	none		1.6	2.0
+E255	2	file	path	none		1.6	
+E256	2	item	path:line	none		1.6	
+E260	2, 3	item	path:line	none		1.6	
+E261	2	file	path	none		1.6	
+E262	2	file	path	none		1.6	
+E263	2	file	path	none		1.6	
+E270	2	item	path:line	none		1.6	
+E271	2	item	path:line	none		1.6	
+E272	2	item	path:line	none		1.6	
+E273	2	item	path:line	none		1.6	
+E274	2	item	path:line	none		1.6	
+E275	2	item	path:line	witness		1.6	
+E276	2	item	path:line	witness		1.6	
+E277	2	item	path:line	number		1.6	
+E278	2	item	path:line	none		1.6	
+E279	2	item	path:line	none		1.6	
+E280	2	file	path	none		1.6	
+E281	2	item	path:line	none		1.6	
+E282	2	item	path:line	none		1.6	
+E300	3	by-place	path:line	none		1.6	
+E301	3	by-place	address	none		1.6	
+E302	3	by-place	path:line	reference		1.6	
+E303	3	none	path:line	none		1.6	2.0
+E305	3	by-place	path:line	none		1.6	
+E306	3	by-place	path:line	none		1.6	
+E310	3	by-place	path:line	none		1.6	
+E311	3	item	path:line	none		1.6	
+E312	3	item	path:line	none		1.6	
+E313	4	item	address	none		1.6	
+E314	4	item	address	none		1.6	
+E316	3	item	path:line	none		1.6	
+E317	3	item	path:line	none		1.6	
+E318	3	item	path:line	none		1.6	
+E320	3	by-place	path:line	none		1.6	
+E321	4	package	address	none		1.6	
+E322	3	package	path	none		1.6	
+E324	3	package	path:line	none		1.6	
+E325	3	package	path	none		1.6	
+E341	3	item	path:line	none		1.6	
+E410	3	none	path	none		1.6	2.0
+E411	3	none	path	none		1.6	2.0
+N401	4	none	address	address		1.6	
+N402	4	none	address	address		1.6	
+N403	4	none	address	none		1.6	2.0
+N404	4	none	address	address		1.6	
+N405	4	none	address	none		1.6	
+N406	4	none	.	none		1.6	2.0
+N407	2	none	address	none		2.0	
+N408	3	none	path:line	reference		2.0	
+N409	1	none	path:line	code point		2.0	
+N410	2	none	path:line	none		2.0	
+N411	2	none	path:line	none		2.0	
+N412	2	none	path:line	cause	carried field, item field, near mark	2.0	
+N413	2	none	path	key		2.0	
+N414	1, 2	none	path:line	cause	not form C, refused markdown, no slug, doubled heading, html block	2.0	
+N415	2, 3	none	path, path:line	cause	no declared view, unknown view	2.0	
+N416	3	none	path	none		2.0	
+N418	4	none	address	cause		2.0	
+N419	4	none	path:line	address		2.0	
+N420	1	none	path	reserved name		2.0	
+N421	4	none	address	address		2.0	
+N422	2	none	path:line	key		2.0	
+N423	3	none	path	none		2.0	
+N425	3	none	path:line	code span		2.0	
+N426	3	none	path:line	reference		2.0	
+N427	3	none	path:line	reference		2.0	
+N428	2	none	path:line	none		2.0	
+N429	2	none	path:line	field		2.0	

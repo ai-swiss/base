@@ -1,0 +1,12 @@
+{"n":40,"decision":{"issue":"destination","destinations":["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n":41,"decision":{"issue":"destination","destinations":["groupe:finances/litige-facture-fournisseur"]}}
+{"n":42,"decision":{"issue":"destination","destinations":["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n":43,"decision":{"issue":"destination","destinations":["banque:guichets/difference-caisse-importante"]}}
+{"n":44,"decision":{"issue":"destination","destinations":["groupe:rh-paie/refaire-certificat-salaire-individuel"]}}
+{"n":45,"decision":{"issue":"destination","destinations":["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n":46,"decision":{"issue":"abstention"}}
+{"n":47,"decision":{"issue":"destination","destinations":["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n":48,"decision":{"issue":"destination","destinations":["groupe:communication/communique-de-presse-planifie","groupe:communication/intranet-publier-une-actualite"]}}
+{"n":49,"decision":{"issue":"abstention"}}
+{"n":50,"decision":{"issue":"destination","destinations":["groupe:rh-paie/corriger-salaire-apres-versement"]}}
+{"n":51,"decision":{"issue":"destination","destinations":["groupe:it-securite-projets/incident-securite-mineur-p3"]}}

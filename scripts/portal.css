@@ -1,0 +1,1647 @@
+/*
+ * Stylesheet of the offline reference portal, docs/mechanisms.html. scripts/build-catalogs.mjs writes it after
+ * the tokens and the element defaults of ui/tokens/, so every colour, text size, weight and duration here is a
+ * token, and a control takes its height from --control-sm, --control-md or --control-lg.
+ *
+ * Action is ink: links, the selected tab, the pressed chip, which is the one filled control of a view; a chosen
+ * language or theme is tinted, as a chosen sub-view is. Green and amber appear once each, on the guarantee and on
+ * the limit of a mechanism. Every transition lasts --dur-fast, which the tokens set to zero under
+ * prefers-reduced-motion.
+ *
+ * Order: page frame, header, text, controls, cards, article, side navigation, the views that have their own
+ * shapes, palette, footer, then one block per breakpoint (640px, 1024px, 1280px).
+ */
+
+/* ---------- page frame ---------- */
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+.page {
+  padding-block: var(--space-8) var(--space-16);
+}
+
+/* The focus is sent here after a navigation, so that the keyboard goes on from the new view; nothing shows. */
+.page:focus {
+  outline: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  z-index: var(--z-toast);
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-md);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--action);
+  color: var(--on-action);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.icon {
+  flex: none;
+  width: var(--space-4);
+  height: var(--space-4);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- header ---------- */
+
+.site-header {
+  border-bottom: var(--border-w) solid var(--line);
+  background: var(--surface);
+}
+
+/* Narrow window: the mark and the language, then the search and the theme, then the sections. */
+.site-header__bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "brand language"
+    "search theme"
+    "tabs tabs";
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  padding-top: var(--space-2);
+}
+
+.brand {
+  grid-area: brand;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--control-sm);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-header__logo {
+  display: block;
+  width: auto;
+  height: var(--space-6);
+}
+
+/* One logo per theme: the dark one for a reader who chose dark, or whose system asks for it and who has not
+   chosen light. */
+.site-header__logo--dark {
+  display: none;
+}
+
+:root[data-theme="dark"] .site-header__logo--light {
+  display: none;
+}
+
+:root[data-theme="dark"] .site-header__logo--dark {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .site-header__logo--light {
+    display: none;
+  }
+
+  :root:not([data-theme="light"]) .site-header__logo--dark {
+    display: block;
+  }
+}
+
+.brand__divider {
+  width: var(--border-w);
+  height: var(--space-5);
+  background: var(--line-strong);
+}
+
+.brand__product {
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+  white-space: nowrap;
+}
+
+/* A row of destinations or choices wraps onto as many lines as it needs: nothing is cut at the edge of a narrow
+   window, and every entry is in view without a sideways swipe. */
+.tabs,
+.subtabs,
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tabs {
+  grid-area: tabs;
+  gap: 0 var(--space-5);
+  min-width: 0;
+}
+
+.tab {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--space-12);
+  border-bottom: var(--focus-w) solid transparent;
+  color: var(--muted);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.tab:hover {
+  color: var(--ink);
+}
+
+.tab[aria-current="page"] {
+  border-bottom-color: var(--action);
+  color: var(--ink);
+}
+
+.tab:focus-visible {
+  outline-offset: calc(-1 * var(--focus-w));
+}
+
+/* The three tools are placed one by one on the grid of the bar. */
+.tools {
+  display: contents;
+}
+
+.search-trigger {
+  grid-area: search;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-sm);
+  padding: 0 var(--space-1-5) 0 var(--space-2);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  transition: border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+
+.search-trigger:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.search-trigger__icon {
+  display: inline-flex;
+}
+
+.search-trigger__label {
+  flex: 1 1 auto;
+  text-align: start;
+}
+
+/* A shortcut is of no use to a finger. */
+.search-trigger kbd {
+  display: none;
+}
+
+.tools__language {
+  grid-area: language;
+}
+
+.tools__theme {
+  grid-area: theme;
+}
+
+.seg {
+  display: inline-flex;
+  align-items: stretch;
+  gap: var(--space-0-5);
+  min-height: var(--control-sm);
+  padding: var(--space-0-5);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--sunken);
+}
+
+.seg__item {
+  flex: 1 1 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--space-2);
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+
+.seg__item:hover {
+  color: var(--ink);
+}
+
+.seg__item[aria-pressed="true"] {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 var(--border-w) var(--line-strong);
+}
+
+/* ---------- text ---------- */
+
+.eyebrow {
+  margin-bottom: var(--space-2);
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.page-title {
+  max-width: 26ch;
+}
+
+.lead {
+  max-width: var(--measure);
+  margin-top: var(--space-3);
+  color: var(--ink-soft);
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+}
+
+.note {
+  max-width: var(--measure);
+  margin-top: var(--space-3);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* Code inside a sentence keeps its tint and its height, and takes at its sides no more room than above and under:
+   wider, the tint reads as a space before the comma or the parenthesis that follows. Code in a block has no tint
+   and is left alone. */
+:not(pre) > code {
+  padding-inline: 1px;
+}
+
+/* A code word breaks only when it is longer than a whole line. With the `anywhere` of the element defaults, a box
+   that sizes to its content (a table cell, an item of a flex row) shrinks until each code is cut letter by letter. */
+.page :not(pre) > code {
+  overflow-wrap: break-word;
+}
+
+/* An option of a command (`--expect`): its two hyphens stay with its name. */
+.nobr {
+  white-space: nowrap;
+}
+
+/* A block of code wider than its box scrolls sideways, and a shade at the cut edge says that more is there: the
+   two covers move with the text and hide the shades when an edge is reached. */
+.page pre {
+  background:
+    linear-gradient(to right, var(--sunken) 30%, transparent) left / var(--space-8) 100% no-repeat local,
+    linear-gradient(to left, var(--sunken) 30%, transparent) right / var(--space-8) 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, var(--scrim), transparent) left / var(--space-3) 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, var(--scrim), transparent) right / var(--space-3) 100% no-repeat scroll,
+    var(--sunken);
+}
+
+/* The status line of the address: empty, it takes no room. */
+.status--route {
+  min-height: 0;
+  margin-block: 0 var(--space-4);
+}
+
+.status--route:empty {
+  display: none;
+}
+
+/* What the labels of the cards mean, folded under one line. */
+.legend {
+  max-width: var(--measure);
+  margin-top: var(--space-4);
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.legend > summary {
+  width: fit-content;
+  color: var(--ink);
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+}
+
+.legend > .label {
+  margin-top: var(--space-3);
+}
+
+.legend__list {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: var(--space-1) var(--space-3);
+  margin: var(--space-1) 0 0;
+}
+
+.legend__list dt {
+  font-weight: var(--weight-semibold);
+}
+
+.legend__list dd {
+  margin: 0;
+}
+
+/* The commands of the simulations, with their copy button. */
+.commands {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+  margin-top: var(--space-5);
+}
+
+.commands > pre {
+  justify-self: stretch;
+}
+
+/* The small heading of a part of an article, of a list of references, of a group of the side navigation. */
+.label,
+.card__label,
+.rail__group,
+.rail-select__label,
+.layer__name {
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.count,
+.stage__count {
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-regular);
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.count {
+  margin-inline-start: var(--space-1);
+}
+
+.block,
+.group {
+  margin-top: var(--space-10);
+}
+
+.group__head {
+  margin-bottom: var(--space-4);
+}
+
+.group__text {
+  max-width: var(--measure);
+  margin-top: var(--space-1);
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+}
+
+.link--quiet {
+  color: var(--ink-soft);
+  font-weight: var(--weight-regular);
+}
+
+.empty {
+  padding: var(--space-10) var(--space-4);
+  border: var(--border-w) dashed var(--line-strong);
+  border-radius: var(--radius-lg);
+  color: var(--muted);
+  text-align: center;
+}
+
+/* ---------- controls ---------- */
+
+.btn {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5);
+  min-height: var(--control-md);
+  padding: 0 var(--space-3);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.btn:hover {
+  background: var(--hover);
+}
+
+.btn:active {
+  background: var(--selected);
+}
+
+.btn--sm {
+  min-height: var(--control-sm);
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.filters {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.filter {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 30rem;
+  color: var(--muted);
+}
+
+.filter .icon {
+  position: absolute;
+  inset-inline-start: var(--space-3);
+  pointer-events: none;
+}
+
+.filter__input,
+.select {
+  width: 100%;
+  min-height: var(--control-md);
+  padding: 0 var(--space-3);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  transition: border-color var(--dur-fast) var(--ease);
+}
+
+.filter__input {
+  padding-inline-start: var(--space-8);
+  appearance: none;
+}
+
+/* The clear button of the browser, without its blue. */
+.filter__input::-webkit-search-cancel-button {
+  filter: grayscale(1);
+  cursor: pointer;
+}
+
+.filter__input:hover,
+.filter__input:focus,
+.select:hover,
+.select:focus {
+  border-color: var(--ink);
+}
+
+/* The padding leaves room for the focus ring of a chip. */
+.chips {
+  gap: var(--space-2);
+  margin-block: calc(-1 * var(--space-1));
+  padding-block: var(--space-1);
+}
+
+.chip {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-sm);
+  padding: 0 var(--space-2);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.chip:hover {
+  background: var(--hover);
+}
+
+.chip[aria-pressed="true"] {
+  border-color: var(--action);
+  background: var(--action);
+  color: var(--on-action);
+}
+
+/* The count of what a filter shows; it keeps its line when it is empty so that the results do not jump. */
+.status {
+  min-height: var(--leading-sm);
+  margin-block: var(--space-4);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* The views of the mechanisms: quiet tabs above the title. */
+.subtabs {
+  gap: var(--space-1);
+  margin-top: calc(-1 * var(--space-1));
+  margin-bottom: var(--space-6);
+  padding-block: var(--space-1);
+}
+
+.subtab {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-sm);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-sm);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+
+.subtab:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+
+.subtab[aria-current="page"] {
+  background: var(--selected);
+  color: var(--ink);
+  font-weight: var(--weight-semibold);
+}
+
+/* A pill names a kind and does nothing. */
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--space-5);
+  padding: 0 var(--space-1-5);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-semibold);
+}
+
+.pill--dashed {
+  border-style: dashed;
+}
+
+.pill--quiet {
+  border-color: transparent;
+  background: var(--sunken);
+  color: var(--muted);
+}
+
+/* A level leads to the view that explains the levels. */
+.pill--link {
+  text-decoration: none;
+}
+
+.pill--link:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+/* References to other entries of the portal, as a wrapping list of links. */
+.refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1-5);
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A reference is one run of text, its code included, so that a narrow window wraps it between words; it is
+   underlined, since it leads somewhere. */
+.ref {
+  display: inline-block;
+  min-height: var(--control-sm);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--sunken);
+  color: var(--ink);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  text-decoration-line: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 0.2em;
+  transition: background var(--dur-fast) var(--ease);
+}
+
+
+.ref:hover {
+  background: var(--selected);
+}
+
+.ref__id {
+  margin-inline-end: var(--space-1);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---------- cards ---------- */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards--2 {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr));
+}
+
+.block > .cards,
+.block > .layers,
+.lead + .cards {
+  margin-top: var(--space-4);
+}
+
+.lead + .cards {
+  margin-top: var(--space-8);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: var(--space-5);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+/* The simulation that the address names. */
+.card--current {
+  border-color: var(--ink);
+}
+
+.card__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.card__aside {
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+}
+
+.card__title {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0;
+}
+
+.card__title a {
+  text-decoration-line: none;
+}
+
+.card__title a:hover {
+  text-decoration-line: underline;
+}
+
+.card__text {
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+/* What a person would say to get the mechanism. Pushed to the foot so that the cards of a row line up. */
+.card__quote {
+  margin-top: auto;
+  padding-inline-start: var(--space-3);
+  border-inline-start: var(--focus-w) solid var(--line);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.card__foot {
+  padding-top: var(--space-2);
+}
+
+.card__label {
+  margin-top: var(--space-2);
+}
+
+.card__label + .refs {
+  margin-top: 0;
+}
+
+.lead + pre {
+  margin-top: var(--space-5);
+}
+
+.checks {
+  margin: 0;
+  list-style: disc;
+  padding-inline-start: var(--space-5);
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+.checks li + li {
+  margin-top: var(--space-1);
+}
+
+/* The checks of a simulation, folded under their count on a narrow window. */
+.card__checks > summary {
+  width: fit-content;
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+}
+
+.card__checks > .checks {
+  margin-top: var(--space-2);
+}
+
+/* A prompt or a command with its copy button. */
+.snippet {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-3);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--sunken);
+}
+
+.snippet__text {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0;
+  background: none;
+  font-size: var(--text-sm);
+  line-height: var(--leading-md);
+}
+
+/* ---------- article ---------- */
+
+.article {
+  min-width: 0;
+  padding: var(--space-5);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.block + .article {
+  margin-top: var(--space-10);
+}
+
+/* The article of a mechanism keeps the reading measure, centred; its example scrolls inside it, and the guarantee
+   and the limit stand one above the other at that width. */
+.article--entry {
+  max-width: calc(var(--measure) + 2 * var(--space-10));
+  margin-inline: auto;
+}
+
+.article-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+  margin-bottom: var(--space-4);
+}
+
+.article-nav__steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+}
+
+.article__title {
+  font-size: var(--text-2xl);
+  line-height: var(--leading-2xl);
+}
+
+.article__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: var(--border-w) solid var(--line);
+}
+
+.article__facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  min-width: 0;
+}
+
+.article__section {
+  max-width: var(--measure);
+  margin-top: var(--space-6);
+}
+
+.article__section--wide {
+  max-width: none;
+}
+
+.article__section > p,
+.callout p,
+.bound p {
+  margin-top: var(--space-1-5);
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+}
+
+.article__section > pre {
+  margin-top: var(--space-2);
+}
+
+/* The request in the words of the person who makes it. */
+.callout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  max-width: var(--measure);
+  margin-top: var(--space-6);
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: var(--focus-w) solid var(--ink);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  background: var(--sunken);
+}
+
+/* What the mechanism guarantees, and where the guarantee stops: the two places where a colour speaks. */
+.bounds {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.bound {
+  padding: var(--space-4);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.bound--holds {
+  border-color: var(--ok);
+  background: var(--ok-bg);
+}
+
+.bound--holds .label {
+  color: var(--ok);
+}
+
+.bound--limit {
+  border-color: var(--warn);
+  background: var(--warn-bg);
+}
+
+.bound--limit .label {
+  color: var(--warn);
+}
+
+.article__next {
+  margin-top: var(--space-10);
+  padding-top: var(--space-4);
+  border-top: var(--border-w) solid var(--line);
+}
+
+.next-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A document of the repository, drawn from its Markdown. Text keeps the reading measure; a table or a block
+   of code may take the width of the article. */
+.prose {
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+}
+
+.prose > * {
+  max-width: var(--measure);
+}
+
+.prose > pre,
+.prose > .table-frame {
+  max-width: none;
+}
+
+.prose > * + * {
+  margin-top: var(--space-4);
+}
+
+.prose > h2 {
+  margin-top: var(--space-10);
+}
+
+.prose > h3,
+.prose > h4 {
+  margin-top: var(--space-8);
+}
+
+.prose > h2 + *,
+.prose > h3 + *,
+.prose > h4 + * {
+  margin-top: var(--space-2);
+}
+
+.prose ul,
+.prose ol {
+  margin-bottom: 0;
+  padding-inline-start: var(--space-6);
+}
+
+.prose li + li {
+  margin-top: var(--space-1-5);
+}
+
+.prose blockquote {
+  margin-inline: 0;
+  margin-bottom: 0;
+  padding-inline-start: var(--space-4);
+  border-inline-start: var(--focus-w) solid var(--line-strong);
+  color: var(--ink-soft);
+}
+
+/* A link of a document to a file that the portal does not carry: shown as the path it is. */
+.repo-path {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+}
+
+.table-frame {
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+}
+
+.table-frame table {
+  width: 100%;
+}
+
+.table-frame th {
+  background: var(--sunken);
+}
+
+.table-frame tr:last-child td {
+  border-bottom: 0;
+}
+
+/* ---------- side navigation ---------- */
+
+.with-rail {
+  display: grid;
+  gap: var(--space-5);
+  margin-top: var(--space-8);
+}
+
+.page > div > .with-rail:first-child {
+  margin-top: 0;
+}
+
+/* Narrow window: one select. The column of links replaces it from 1024 px. */
+.rail {
+  display: none;
+}
+
+.rail-select {
+  display: grid;
+  gap: var(--space-1-5);
+}
+
+.rail__group {
+  margin: var(--space-5) 0 var(--space-1);
+  padding-inline: var(--space-2);
+}
+
+.rail__group:first-child {
+  margin-top: 0;
+}
+
+.rail__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rail__link {
+  display: flex;
+  align-items: center;
+  min-height: var(--control-sm);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  text-decoration: none;
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+
+.rail__link:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+
+.rail__link[aria-current="page"] {
+  background: var(--selected);
+  box-shadow: inset var(--focus-w) 0 0 var(--action);
+  color: var(--ink);
+  font-weight: var(--weight-semibold);
+}
+
+/* ---------- overview: the four layers ---------- */
+
+.layers {
+  display: grid;
+  gap: var(--space-2);
+  margin-bottom: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.layer {
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.layer__text {
+  margin-top: var(--space-1);
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+/* ---------- who guarantees what: one column per level ---------- */
+
+.lanes {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-8);
+}
+
+.lane {
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.lane__title {
+  padding: var(--space-4) var(--space-4) 0;
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0;
+}
+
+.lane__text {
+  padding: var(--space-1) var(--space-4) var(--space-4);
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+.lane__list {
+  margin: 0;
+  padding: 0;
+  border-top: var(--border-w) solid var(--line);
+  list-style: none;
+}
+
+.row-link {
+  display: grid;
+  gap: var(--space-0-5);
+  padding: var(--space-3) var(--space-4);
+  color: var(--ink);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  text-decoration: none;
+  transition: background var(--dur-fast) var(--ease);
+}
+
+.row-link span {
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+li + li > .row-link {
+  border-top: var(--border-w) solid var(--line);
+}
+
+.row-link:hover {
+  background: var(--hover);
+}
+
+.row-link:focus-visible {
+  outline-offset: calc(-1 * var(--focus-w));
+}
+
+/* ---------- end-to-end flows: the chain of mechanisms ---------- */
+
+.steps {
+  display: grid;
+  gap: var(--space-4);
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.step {
+  position: relative;
+  padding-inline-start: var(--space-10);
+  counter-increment: step;
+}
+
+.step::before {
+  content: counter(step);
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: var(--space-6);
+  height: var(--space-6);
+  border-radius: var(--radius-full);
+  background: var(--action);
+  color: var(--on-action);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-semibold);
+  font-variant-numeric: tabular-nums;
+}
+
+.step__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.step__name {
+  font-weight: var(--weight-semibold);
+}
+
+.step__text {
+  margin-top: var(--space-0-5);
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+/* ---------- map: the mechanisms of each pillar, lit by the filter ---------- */
+
+.stage {
+  padding: var(--space-4) var(--space-5);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.stage + .stage {
+  margin-top: var(--space-3);
+}
+
+.stage__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-4);
+}
+
+.stage__title {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0;
+}
+
+.stations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.station {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-sm);
+  padding: var(--space-1) var(--space-2);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.station:hover {
+  background: var(--hover);
+}
+
+.station--lit,
+.station--lit:hover {
+  border-color: var(--action);
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.station--dim {
+  border-color: var(--line);
+  color: var(--muted);
+  font-weight: var(--weight-regular);
+}
+
+/* ---------- palette ---------- */
+
+.palette {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-dialog);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: var(--space-4);
+  background: var(--scrim);
+}
+
+/* `display` above would otherwise show a palette that is closed. */
+.palette[hidden] {
+  display: none;
+}
+
+/* The page behind an open palette does not scroll. */
+:root[data-palette] body {
+  overflow: hidden;
+}
+
+.palette__dialog {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 40rem;
+  max-height: 100%;
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  box-shadow: var(--shadow-2);
+  overflow: hidden;
+}
+
+.palette__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3) var(--space-2) var(--space-4);
+  border-bottom: var(--focus-w) solid var(--line);
+}
+
+/* The field fills the head of the dialog: its focus is shown by the line under the head, not by a ring. */
+.palette__head:has(.palette__input:focus-visible) {
+  border-bottom-color: var(--focus);
+}
+
+.palette__icon {
+  display: inline-flex;
+  color: var(--muted);
+}
+
+.palette__input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: var(--control-lg);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+}
+
+.palette__input:focus-visible {
+  outline: none;
+}
+
+.palette__list {
+  flex: 1 1 auto;
+  margin: 0;
+  padding: var(--space-2);
+  overflow-y: auto;
+  list-style: none;
+}
+
+.palette__list:empty {
+  display: none;
+}
+
+.palette__hit {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: var(--control-md);
+  padding: var(--space-1-5) var(--space-3);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  cursor: pointer;
+}
+
+.palette__hit[aria-selected="true"] {
+  background: var(--selected);
+  box-shadow: inset var(--focus-w) 0 0 var(--action);
+}
+
+.palette__hit[aria-selected="true"] .palette__label {
+  font-weight: var(--weight-semibold);
+}
+
+.palette__label {
+  display: grid;
+  min-width: 0;
+}
+
+/* Where a guide holds the words asked, when its title does not. */
+.palette__excerpt {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-regular);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.palette__kind {
+  flex: none;
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+}
+
+.palette__foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 var(--space-4);
+  padding: var(--space-2) var(--space-4);
+  border-top: var(--border-w) solid var(--line);
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+}
+
+/* The keys are of no use to a finger. */
+.palette__keys {
+  display: none;
+}
+
+/* ---------- footer ---------- */
+
+.site-footer {
+  padding-block: var(--space-8);
+  border-top: var(--border-w) solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.site-footer__in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-8);
+}
+
+.site-footer__brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+}
+
+.site-footer .site-header__logo {
+  height: var(--space-5);
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--hit-min);
+  color: var(--ink-soft);
+}
+
+/* ---------- from 640 px: a pointer, and room for the tools on one line ---------- */
+
+@media (min-width: 640px) {
+  .site-header__bar {
+    grid-template-columns: minmax(0, 1fr) auto auto auto;
+    grid-template-areas:
+      "brand search language theme"
+      "tabs tabs tabs tabs";
+    gap: 0 var(--space-2);
+  }
+
+  .search-trigger kbd,
+  .palette__keys {
+    display: inline-block;
+  }
+
+  .page {
+    padding-block: var(--space-10) var(--space-16);
+  }
+
+  .page-title,
+  .prose > h1 {
+    font-size: var(--text-3xl);
+    line-height: var(--leading-3xl);
+  }
+
+  .article {
+    padding: var(--space-8) var(--space-10);
+  }
+
+  .bounds {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .article--entry .bounds {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .palette {
+    padding-top: 12vh;
+  }
+
+  .palette__dialog {
+    max-height: 70vh;
+  }
+}
+
+/* ---------- from 1024 px: columns ---------- */
+
+@media (min-width: 1024px) {
+  .with-rail {
+    grid-template-columns: 16.5rem minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-8);
+  }
+
+  .rail {
+    display: block;
+    position: sticky;
+    top: var(--space-6);
+    max-height: calc(100vh - 2 * var(--space-6));
+    overflow-y: auto;
+  }
+
+  .rail-select {
+    display: none;
+  }
+
+  .lanes {
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    align-items: start;
+  }
+}
+
+/* ---------- from 1280 px: the header is one line and stays at the top ---------- */
+
+@media (min-width: 1280px) {
+  html {
+    scroll-padding-top: var(--space-16);
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: var(--z-chrome);
+  }
+
+  .site-header__bar {
+    grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+    grid-template-areas: "brand tabs search language theme";
+    gap: 0 var(--space-2);
+    padding-top: 0;
+  }
+
+  .tabs {
+    gap: 0 var(--space-4);
+    margin-inline: var(--space-5);
+  }
+
+  .rail {
+    top: calc(var(--space-12) + var(--space-6));
+    max-height: calc(100vh - var(--space-12) - 2 * var(--space-6));
+  }
+}

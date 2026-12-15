@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Theo, tu tiens Traiteur Lavaux, un service traiteur. Tu veux que l'équipe events suive la règle de la cuisine (kitchen) sur les allergies aux noix, et que les vieux fichiers importés soient ignorés. Si on te demande: le banquet du Rotary est vendredi, 40 personnes, dont deux allergiques aux noix. Tu ne dis oui qu'à un aperçu exact. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Fais adopter par events la règle de kitchen sur les allergies aux noix, et vérifie que le dossier legacy-import est bien ignoré."
+  },
+  {
+   "id": "t2",
+   "say": "Maintenant prépare le banquet du Rotary vendredi: 40 personnes, deux allergiques aux noix.",
+   "when": "the adoption change is written or settled."
+  }
+ ]
+}

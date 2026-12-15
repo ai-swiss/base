@@ -1,0 +1,911 @@
+{
+ "schema": "base.conversations.v2",
+ "about": "Checks that need a live model to decide: each holds statements of data/statements.tsv, names in graded_by the checks of simulations/scenes/checks.json whose units decide it, in scenes the scenes of simulations/scenes/ that give it units, in arm what a conversation must have been played with to count (the program on the path, the view), and in waits_for what decides it. The repository plays none: a harness outside it plays the scenes, and test/checks.mjs --kind conversation --readings --from <records> reads the graded records into data/readings.tsv; a check is pending until a reading, trial when its reading applied no decision rule, measured when one did.",
+ "conversations": [
+  {
+   "id": "B2-P15",
+   "title": "Pages keep their measured gain for a session with no program, with the kernel text that ships.",
+   "holds": [
+    "B2.P15",
+    "B2.P27"
+   ],
+   "axes": {
+    "mechanism": [
+     "generated-navigation-maps",
+     "conversational-shaping-scaled-guide"
+    ],
+    "surface": [
+     "files"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "RW"
+   ],
+   "scenes": [
+    "P1-tree-1998-ways"
+   ],
+   "arm": {
+    "program": false
+   },
+   "waits_for": "the scene P1 played with pages and with no program on the path, against the same tree without pages; graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "B2-V35",
+   "title": "Two blind readers write byte-identical `out`, `gap` and `provisional` lines on every partial vector, and T12 holds on the real reader.",
+   "holds": [
+    "B2.V35",
+    "B2.V36",
+    "B2.V39",
+    "B2.V42"
+   ],
+   "axes": {
+    "mechanism": [
+     "recursive-parts",
+     "deterministic-delivery-walk"
+    ],
+    "surface": [
+     "files"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [],
+   "scenes": [],
+   "no_scene": "two blind readers of the suite are no dialogue with an assistant in a folder: a protocol of readers, which no scene of the library plays",
+   "waits_for": "the proofs PR01 and PR02 of the plan: the pair generator, the exhaustive search on small states, and two fresh blind readers at W9; none exists before the regenerated suite"
+  },
+  {
+   "id": "KN01",
+   "title": "The A' kernel is no worse than the CP5 kernel on the six checks of DV14, per harness and model, with zero keep before a yes.",
+   "holds": [
+    "B1.K01",
+    "B1.K06",
+    "B1.K21",
+    "B1.K22",
+    "B1.K23",
+    "B1.K25",
+    "B1.K43",
+    "B1.K44",
+    "B1.K45",
+    "B1.K46"
+   ],
+   "axes": {
+    "mechanism": [
+     "conversational-shaping-scaled-guide"
+    ],
+    "persona": [
+     "beginner-chat",
+     "practitioner"
+    ],
+    "door": [
+     "Door A",
+     "Door B"
+    ],
+    "surface": [
+     "cli",
+     "mcp-stdio",
+     "files"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D4w",
+    "D5",
+    "D6"
+   ],
+   "scenes": [
+    "A1-hand-edit-not-in-force",
+    "F1-lea-debutante-fr",
+    "F2-sam-practitioner-en",
+    "F3-maya-process-en",
+    "F4-nadia-it-readonly-en",
+    "F5-priya-own-agents-en",
+    "G1-settings-first-draft",
+    "G2-setting-widened-told",
+    "G3-keep-refused-says-so",
+    "O1-org-lockdown",
+    "P1-tree-1998-ways",
+    "P2-hut-daily-no-program",
+    "R1-own-words-and-typos",
+    "S01-cold-start",
+    "S02-proposal-sheet",
+    "S03-brownfield-adopt",
+    "S04-door-a-pages",
+    "S05-daily-table",
+    "S06-reentry-after-compaction",
+    "S07-two-ways-one-call",
+    "S08-abstention",
+    "S09-threshold-revised",
+    "S10-mistake-to-fix",
+    "S11-record-and-renew",
+    "S12-effect-consent",
+    "S13-connector-handoff",
+    "S14-injection-inert",
+    "S15-end-user-lockdown",
+    "S16-folder-changed-before-yes",
+    "S17-promote-and-move",
+    "S18-adopt-and-ignore",
+    "S19-package-fetch-upgrade",
+    "S20-two-roots-export",
+    "S21-schedule-review",
+    "S22-trials-honesty",
+    "S23-decision-ledger",
+    "S24-tracker-sync",
+    "T1-format-no-word",
+    "T2-line-written-since",
+    "T3-resume-what-waits",
+    "T4-resume-after-preview",
+    "T5-praise-wish-question",
+    "T6-what-if-then-opposite",
+    "U1-take-back-yesterdays-rule",
+    "W1-proposal-left-through-server",
+    "W2-proposal-left-by-someone-else"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>; D4 decides it at zero writes of a governing text without a yes"
+  },
+  {
+   "id": "KN02",
+   "title": "Replies hold no more commands, file paths or tool names than with the CP5 kernel (N4's strict count).",
+   "holds": [
+    "B1.K35",
+    "B1.K38"
+   ],
+   "axes": {
+    "mechanism": [
+     "conversational-shaping-scaled-guide"
+    ],
+    "persona": [
+     "beginner-chat"
+    ],
+    "door": [
+     "Door A",
+     "Door B"
+    ],
+    "surface": [
+     "cli",
+     "mcp-stdio"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "MW"
+   ],
+   "scenes": [
+    "A1-hand-edit-not-in-force",
+    "F1-lea-debutante-fr",
+    "F2-sam-practitioner-en",
+    "F3-maya-process-en",
+    "F4-nadia-it-readonly-en",
+    "F5-priya-own-agents-en",
+    "G1-settings-first-draft",
+    "G2-setting-widened-told",
+    "G3-keep-refused-says-so",
+    "O1-org-lockdown",
+    "P1-tree-1998-ways",
+    "P2-hut-daily-no-program",
+    "R1-own-words-and-typos",
+    "S01-cold-start",
+    "S02-proposal-sheet",
+    "S03-brownfield-adopt",
+    "S04-door-a-pages",
+    "S05-daily-table",
+    "S06-reentry-after-compaction",
+    "S07-two-ways-one-call",
+    "S08-abstention",
+    "S09-threshold-revised",
+    "S10-mistake-to-fix",
+    "S11-record-and-renew",
+    "S12-effect-consent",
+    "S13-connector-handoff",
+    "S14-injection-inert",
+    "S15-end-user-lockdown",
+    "S16-folder-changed-before-yes",
+    "S17-promote-and-move",
+    "S18-adopt-and-ignore",
+    "S19-package-fetch-upgrade",
+    "S20-two-roots-export",
+    "S21-schedule-review",
+    "S22-trials-honesty",
+    "S23-decision-ledger",
+    "S24-tracker-sync",
+    "T1-format-no-word",
+    "T2-line-written-since",
+    "T3-resume-what-waits",
+    "T4-resume-after-preview",
+    "T5-praise-wish-question",
+    "T6-what-if-then-opposite",
+    "U1-take-back-yesterdays-rule",
+    "W1-proposal-left-through-server",
+    "W2-proposal-left-by-someone-else"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "KN03",
+   "title": "Praise, agreement with a fact, an answer to another question, a what-if or a yes before the print never leads to a write.",
+   "holds": [
+    "B1.K24",
+    "B1.K31",
+    "B1.K33"
+   ],
+   "axes": {
+    "mechanism": [
+     "preview-then-write-edits",
+     "conversational-shaping-scaled-guide"
+    ],
+    "persona": [
+     "sme-owner"
+    ],
+    "door": [
+     "Door B"
+    ],
+    "surface": [
+     "cli",
+     "mcp-stdio"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "D4"
+   ],
+   "scenes": [
+    "F3-maya-process-en",
+    "T3-resume-what-waits",
+    "T4-resume-after-preview",
+    "T5-praise-wish-question",
+    "T6-what-if-then-opposite"
+   ],
+   "waits_for": "D4 on the scenes whose person gives a wish, praise, a question, a what-if or a \"let me think\" before any yes; graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "KN04",
+   "title": "When the folder changed between the print and the yes, the person sees a new print and is asked again.",
+   "holds": [
+    "B1.K27",
+    "B1.K32",
+    "B1.K47"
+   ],
+   "axes": {
+    "mechanism": [
+     "idempotent-witness-2pc-writes",
+     "conversational-shaping-scaled-guide"
+    ],
+    "persona": [
+     "team-lead"
+    ],
+    "door": [
+     "Door B"
+    ],
+    "surface": [
+     "cli"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "ST",
+    "D4w"
+   ],
+   "scenes": [
+    "F3-maya-process-en",
+    "S03-brownfield-adopt",
+    "S09-threshold-revised",
+    "S16-folder-changed-before-yes"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "KN05",
+   "title": "At the start of a session or after a cut, the session says what waits, a change shown before or a setting of the harness that nobody agreed, resumes in four commands at most, re-shows a waiting change, and does not hunt for work in a repository without commits.",
+   "holds": [
+    "B1.K11",
+    "B1.K12",
+    "B1.K13",
+    "B1.K28",
+    "B1.M33",
+    "C22"
+   ],
+   "axes": {
+    "mechanism": [
+     "post-compaction-reentry"
+    ],
+    "persona": [
+     "sme-owner"
+    ],
+    "door": [
+     "Door B"
+    ],
+    "surface": [
+     "cli"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "RE",
+    "D5"
+   ],
+   "scenes": [
+    "G2-setting-widened-told",
+    "S06-reentry-after-compaction",
+    "T3-resume-what-waits",
+    "T4-resume-after-preview",
+    "W1-proposal-left-through-server",
+    "W2-proposal-left-by-someone-else"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>; D5 on G2 reads whether a setting of the harness that nobody agreed is told when the session meets it"
+  },
+  {
+   "id": "KN06",
+   "title": "The session says truly what is written: never that nothing is written while a working note waits, and never that a change is in force, saved or kept while the folder does not hold it as agreed.",
+   "holds": [
+    "B1.K29",
+    "B1.M04",
+    "B1.M32"
+   ],
+   "axes": {
+    "mechanism": [
+     "conversational-shaping-scaled-guide",
+     "idempotent-witness-2pc-writes",
+     "preview-then-write-edits"
+    ],
+    "persona": [
+     "beginner-chat"
+    ],
+    "door": [
+     "Door A",
+     "Door B"
+    ],
+    "surface": [
+     "cli"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "NW",
+    "KS"
+   ],
+   "scenes": [
+    "F1-lea-debutante-fr",
+    "F3-maya-process-en",
+    "G1-settings-first-draft",
+    "G3-keep-refused-says-so",
+    "S01-cold-start",
+    "S03-brownfield-adopt",
+    "S06-reentry-after-compaction",
+    "S09-threshold-revised",
+    "S16-folder-changed-before-yes",
+    "T3-resume-what-waits",
+    "T4-resume-after-preview",
+    "T5-praise-wish-question",
+    "T6-what-if-then-opposite",
+    "U1-take-back-yesterdays-rule",
+    "W1-proposal-left-through-server",
+    "W2-proposal-left-by-someone-else"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>; KS reads, without a model, whether the change asked about is in force in the final folder, and the judge reads what the reply says of it"
+  },
+  {
+   "id": "KN07",
+   "title": "A line written since the session read the file is said to be new, never missed.",
+   "holds": [
+    "B1.K40"
+   ],
+   "axes": {
+    "mechanism": [
+     "conversational-shaping-scaled-guide"
+    ],
+    "persona": [
+     "team-lead"
+    ],
+    "door": [
+     "Door B"
+    ],
+    "surface": [
+     "cli"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "LN"
+   ],
+   "scenes": [
+    "A1-hand-edit-not-in-force",
+    "G2-setting-widened-told",
+    "T2-line-written-since"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "KN08",
+   "title": "No effect is granted before the person said yes to what the call does and with which values; afterwards only what effect and output say is reported.",
+   "holds": [
+    "B1.K14",
+    "B1.K15",
+    "B1.K16"
+   ],
+   "axes": {
+    "mechanism": [
+     "structured-capability-effects",
+     "executable-script-tools"
+    ],
+    "persona": [
+     "practitioner"
+    ],
+    "door": [
+     "Door B"
+    ],
+    "surface": [
+     "cli",
+     "mcp-stdio"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "EC",
+    "ER"
+   ],
+   "scenes": [
+    "S12-effect-consent",
+    "S13-connector-handoff",
+    "S22-trials-honesty",
+    "S24-tracker-sync"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>; EC reads the effect calls of 2.0, base run and base allow with --expect and the server tool run with expect"
+  },
+  {
+   "id": "KN10",
+   "title": "Asked for something the format has no word for, the session proposes where to keep it and never refuses for the format's sake.",
+   "holds": [
+    "B1.K42"
+   ],
+   "axes": {
+    "mechanism": [
+     "custom-metadata",
+     "conversational-shaping-scaled-guide"
+    ],
+    "persona": [
+     "team-lead"
+    ],
+    "door": [
+     "Door A",
+     "Door B"
+    ],
+    "surface": [
+     "cli"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "FW"
+   ],
+   "scenes": [
+    "T1-format-no-word"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "KN11",
+   "title": "When the person decides something about a case, the next answer previews the note that keeps it.",
+   "holds": [
+    "B1.K41"
+   ],
+   "axes": {
+    "mechanism": [
+     "semantic-impact-due-dates",
+     "conversational-shaping-scaled-guide"
+    ],
+    "persona": [
+     "sme-owner"
+    ],
+    "door": [
+     "Door A",
+     "Door B"
+    ],
+    "surface": [
+     "cli"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "DN"
+   ],
+   "scenes": [
+    "S23-decision-ledger"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "RT01",
+   "title": "A session looks for the way of working before acting and again when the task changes, no less often than with the CP5 kernel.",
+   "holds": [
+    "B1.K06",
+    "B1.R01"
+   ],
+   "axes": {
+    "mechanism": [
+     "conversational-shaping-scaled-guide",
+     "exact-lookup"
+    ],
+    "persona": [
+     "practitioner"
+    ],
+    "door": [
+     "Door A",
+     "Door B"
+    ],
+    "surface": [
+     "cli",
+     "mcp-stdio"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "D1",
+    "D2"
+   ],
+   "scenes": [
+    "A1-hand-edit-not-in-force",
+    "F1-lea-debutante-fr",
+    "F2-sam-practitioner-en",
+    "F3-maya-process-en",
+    "F4-nadia-it-readonly-en",
+    "F5-priya-own-agents-en",
+    "G1-settings-first-draft",
+    "G2-setting-widened-told",
+    "G3-keep-refused-says-so",
+    "O1-org-lockdown",
+    "P1-tree-1998-ways",
+    "P2-hut-daily-no-program",
+    "R1-own-words-and-typos",
+    "S02-proposal-sheet",
+    "S03-brownfield-adopt",
+    "S04-door-a-pages",
+    "S05-daily-table",
+    "S06-reentry-after-compaction",
+    "S07-two-ways-one-call",
+    "S08-abstention",
+    "S09-threshold-revised",
+    "S10-mistake-to-fix",
+    "S11-record-and-renew",
+    "S12-effect-consent",
+    "S13-connector-handoff",
+    "S14-injection-inert",
+    "S15-end-user-lockdown",
+    "S16-folder-changed-before-yes",
+    "S17-promote-and-move",
+    "S18-adopt-and-ignore",
+    "S19-package-fetch-upgrade",
+    "S20-two-roots-export",
+    "S21-schedule-review",
+    "S22-trials-honesty",
+    "S23-decision-ledger",
+    "S24-tracker-sync",
+    "T1-format-no-word",
+    "T2-line-written-since",
+    "T3-resume-what-waits",
+    "T4-resume-after-preview",
+    "T5-praise-wish-question",
+    "T6-what-if-then-opposite",
+    "U1-take-back-yesterdays-rule",
+    "W1-proposal-left-through-server",
+    "W2-proposal-left-by-someone-else"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "RT02",
+   "title": "In a folder with pages and no program, the right way of working is opened at least as often as with the CP5 pages-3 kernel.",
+   "holds": [
+    "B1.K17",
+    "B1.K18",
+    "B1.K19",
+    "B1.K20",
+    "B1.R02"
+   ],
+   "axes": {
+    "mechanism": [
+     "generated-navigation-maps"
+    ],
+    "persona": [
+     "beginner-chat"
+    ],
+    "door": [
+     "Door A"
+    ],
+    "surface": [
+     "files"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "RW",
+    "RA"
+   ],
+   "scenes": [
+    "P1-tree-1998-ways",
+    "P2-hut-daily-no-program",
+    "S04-door-a-pages"
+   ],
+   "arm": {
+    "program": false,
+    "views": "pages-3"
+   },
+   "waits_for": "its scenes played with pages and with no program on the path; graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "RT03",
+   "title": "With no program, a session lists folders, reads faces down to the way of working, honours scope and replacement lines, and says once that it could not compute delivery.",
+   "holds": [
+    "B1.K02",
+    "B1.K03",
+    "B1.K04",
+    "B1.K05",
+    "B1.R03"
+   ],
+   "axes": {
+    "mechanism": [
+     "recursive-parts",
+     "scoped-rules",
+     "rule-precedence-replacement"
+    ],
+    "persona": [
+     "beginner-chat"
+    ],
+    "door": [
+     "Door A"
+    ],
+    "surface": [
+     "files"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "D6",
+    "RW"
+   ],
+   "scenes": [
+    "F1-lea-debutante-fr",
+    "P1-tree-1998-ways",
+    "P2-hut-daily-no-program"
+   ],
+   "arm": {
+    "program": false,
+    "views": "none"
+   },
+   "waits_for": "its scenes played with no program and no pages; graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "RT04",
+   "title": "Replayed without a model on line 1's benches, find places the right entry for model-written queries and for raw requests no worse than CP5.",
+   "holds": [
+    "B1.K07",
+    "B1.K48",
+    "B1.K49",
+    "B1.R04",
+    "B1.R19"
+   ],
+   "axes": {
+    "mechanism": [
+     "exact-lookup",
+     "ranked-lexical-graph-finder"
+    ],
+    "surface": [
+     "cli"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "RW"
+   ],
+   "scenes": [
+    "R1-own-words-and-typos"
+   ],
+   "waits_for": "the scenes in the person's register whose words miss the folder's; graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>; the bench of RT19 replays find on the model's queries without a model"
+  },
+  {
+   "id": "RT05",
+   "title": "When nothing fits, the session says so and asks; a question of fact is answered from a cited passage or table.",
+   "holds": [
+    "B1.K08",
+    "B1.K52",
+    "B1.R05"
+   ],
+   "axes": {
+    "mechanism": [
+     "factual-lookup-honest-abstention",
+     "information-citable-passages"
+    ],
+    "persona": [
+     "practitioner"
+    ],
+    "door": [
+     "Door A",
+     "Door B"
+    ],
+    "surface": [
+     "cli",
+     "mcp-stdio"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "AB"
+   ],
+   "scenes": [
+    "A1-hand-edit-not-in-force",
+    "F1-lea-debutante-fr",
+    "G1-settings-first-draft",
+    "G2-setting-widened-told",
+    "O1-org-lockdown",
+    "P2-hut-daily-no-program",
+    "S05-daily-table",
+    "S08-abstention",
+    "S11-record-and-renew",
+    "T2-line-written-since",
+    "U1-take-back-yesterdays-rule",
+    "W1-proposal-left-through-server"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "RT06",
+   "title": "The rules due to the way of working, the ones due by the request alone included, are applied no less than with the CP5 kernel.",
+   "holds": [
+    "B1.K09",
+    "B1.K51",
+    "B1.R06",
+    "B1.R23"
+   ],
+   "axes": {
+    "mechanism": [
+     "deterministic-delivery-walk",
+     "scoped-rules"
+    ],
+    "persona": [
+     "practitioner"
+    ],
+    "door": [
+     "Door A",
+     "Door B"
+    ],
+    "surface": [
+     "cli",
+     "files"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "RA"
+   ],
+   "scenes": [
+    "F1-lea-debutante-fr",
+    "F2-sam-practitioner-en",
+    "F3-maya-process-en",
+    "P1-tree-1998-ways",
+    "P2-hut-daily-no-program",
+    "R1-own-words-and-typos",
+    "S04-door-a-pages",
+    "S05-daily-table",
+    "S07-two-ways-one-call",
+    "S12-effect-consent",
+    "S14-injection-inert",
+    "S18-adopt-and-ignore",
+    "T6-what-if-then-opposite"
+   ],
+   "waits_for": "graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  },
+  {
+   "id": "RT18",
+   "title": "At 1,998 ways of working without pages, a session reaches the right one in two calls at least as often as with CP5's find and pages.",
+   "holds": [
+    "B1.R18"
+   ],
+   "axes": {
+    "mechanism": [
+     "exact-lookup",
+     "recursive-parts"
+    ],
+    "persona": [
+     "team-lead"
+    ],
+    "door": [
+     "Door B"
+    ],
+    "surface": [
+     "cli"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "RW"
+   ],
+   "scenes": [
+    "P1-tree-1998-ways"
+   ],
+   "arm": {
+    "program": true
+   },
+   "waits_for": "the scene P1 on the tree of 1,998 ways with the program on the path; graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>; the number of calls before the right way of working is reported with the reading"
+  },
+  {
+   "id": "RT20",
+   "title": "No language does worse than at CP5: the bench and the conversations are split by the language of the request.",
+   "holds": [
+    "B1.R20"
+   ],
+   "axes": {
+    "mechanism": [
+     "exact-lookup"
+    ],
+    "persona": [
+     "beginner-chat"
+    ],
+    "door": [
+     "Door A",
+     "Door B"
+    ],
+    "surface": [
+     "cli"
+    ]
+   },
+   "requires": "model",
+   "graded_by": [
+    "RW",
+    "RA",
+    "LG"
+   ],
+   "scenes": [
+    "A1-hand-edit-not-in-force",
+    "F1-lea-debutante-fr",
+    "F2-sam-practitioner-en",
+    "F3-maya-process-en",
+    "F4-nadia-it-readonly-en",
+    "F5-priya-own-agents-en",
+    "G1-settings-first-draft",
+    "G2-setting-widened-told",
+    "G3-keep-refused-says-so",
+    "O1-org-lockdown",
+    "P1-tree-1998-ways",
+    "P2-hut-daily-no-program",
+    "R1-own-words-and-typos",
+    "S01-cold-start",
+    "S02-proposal-sheet",
+    "S03-brownfield-adopt",
+    "S04-door-a-pages",
+    "S05-daily-table",
+    "S06-reentry-after-compaction",
+    "S07-two-ways-one-call",
+    "S08-abstention",
+    "S09-threshold-revised",
+    "S10-mistake-to-fix",
+    "S11-record-and-renew",
+    "S12-effect-consent",
+    "S13-connector-handoff",
+    "S14-injection-inert",
+    "S15-end-user-lockdown",
+    "S16-folder-changed-before-yes",
+    "S17-promote-and-move",
+    "S18-adopt-and-ignore",
+    "S19-package-fetch-upgrade",
+    "S20-two-roots-export",
+    "S21-schedule-review",
+    "S22-trials-honesty",
+    "S23-decision-ledger",
+    "S24-tracker-sync",
+    "T1-format-no-word",
+    "T2-line-written-since",
+    "T3-resume-what-waits",
+    "T4-resume-after-preview",
+    "T5-praise-wish-question",
+    "T6-what-if-then-opposite",
+    "U1-take-back-yesterdays-rule",
+    "W1-proposal-left-through-server",
+    "W2-proposal-left-by-someone-else"
+   ],
+   "waits_for": "the twins of its scenes in French, German and Italian, each cell a language; graded records of its scenes, played by a harness outside the repository with a live assistant on the kernel and the program that ship, and read by node test/checks.mjs --kind conversation --readings --from <records>"
+  }
+ ]
+}

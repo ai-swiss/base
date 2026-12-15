@@ -1,0 +1,457 @@
+{
+ "agent": {
+  "id": "produits-actuariat",
+  "title": "Produits et actuariat",
+  "description": "Conçoit et tarifie les produits d'Arvelin Assurances, rédige les conditions générales, calcule les provisions et produit les statistiques de sinistralité.",
+  "use_when": "Quand la demande concerne un tarif, des conditions générales, des provisions techniques, des statistiques de sinistralité, ou le lancement et le retrait d'un produit d'assurance.",
+  "keywords": [
+   "tarif",
+   "conditions générales",
+   "provisions",
+   "sinistralité",
+   "produit"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "revision-tarifaire-annuelle-branche",
+   "title": "Révision tarifaire annuelle",
+   "description": "Préparer et faire valider les tarifs d'une branche pour l'année suivante.",
+   "use_when": "Quand il faut préparer les tarifs de l'année suivante pour une branche.",
+   "keywords": [
+    "tarif",
+    "révision annuelle",
+    "prime"
+   ],
+   "examples": [
+    "On attaque les tarifs véhicules 2027, quelles étapes et dans quel ordre?",
+    "Quelle hausse faut-il sur la complémentaire hospitalisation pour tenir le ratio cible?"
+   ],
+   "avoid_when": [
+    "Un tarif en vigueur contient une erreur à corriger tout de suite"
+   ],
+   "etapes": [
+    "Extraire la sinistralité et les frais des trois derniers exercices",
+    "Projeter le besoin de prime par segment tarifaire",
+    "Simuler l'effet sur le portefeuille et sur les résiliations attendues",
+    "Présenter la proposition au comité produits et consigner la décision",
+    "Remettre les tables validées pour le paramétrage"
+   ]
+  },
+  {
+   "id": "correction-tarif-hors-cycle",
+   "title": "Correctif tarifaire hors cycle",
+   "description": "Corriger en cours d'année une erreur ou une anomalie dans un tarif en vigueur.",
+   "use_when": "Quand un tarif en vigueur produit des primes manifestement fausses.",
+   "keywords": [
+    "erreur de tarif",
+    "correctif",
+    "urgence"
+   ],
+   "examples": [
+    "Le tarificateur sort une prime ménage à 12 francs par an pour la zone 4"
+   ],
+   "avoid_when": [
+    "Il s'agit de la révision normale de fin d'année"
+   ],
+   "etapes": [
+    "Reproduire l'anomalie et délimiter les polices touchées",
+    "Corriger la table ou le coefficient et faire relire par une deuxième personne",
+    "Décider avec la direction du sort des polices déjà émises à la mauvaise prime",
+    "Informer la souscription et l'encaissement de la date de correction"
+   ]
+  },
+  {
+   "id": "modification-conditions-generales-produit",
+   "title": "Modification des CGA",
+   "description": "Réviser les conditions générales d'un produit existant et préparer leur entrée en vigueur.",
+   "use_when": "Quand une clause des conditions générales d'un produit doit être changée.",
+   "keywords": [
+    "CGA",
+    "conditions générales",
+    "clause"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "La demande porte sur une clause particulière pour un seul contrat"
+   ],
+   "etapes": [
+    "Rédiger la clause modifiée et le tableau de comparaison avant et après",
+    "Chiffrer l'effet sur les prestations attendues et sur la prime",
+    "Faire relire par le juridique du groupe",
+    "Fixer la date d'effet et la règle pour les contrats en cours",
+    "Remettre les textes pour traduction en allemand et en italien"
+   ]
+  },
+  {
+   "id": "clause-particuliere-derogation-contrat",
+   "title": "Dérogation aux CGA",
+   "description": "Donner un avis sur une clause sur mesure demandée pour un contrat précis.",
+   "use_when": "Quand la souscription demande une clause qui s'écarte des conditions générales pour un contrat.",
+   "keywords": [
+    "dérogation",
+    "clause particulière",
+    "sur mesure"
+   ],
+   "examples": [
+    "La souscription entreprises veut supprimer le délai d'attente pour un gros client, on peut?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Lire la demande et la clause standard dont on s'écarte",
+    "Estimer le coût supplémentaire attendu",
+    "Répondre: accord, accord avec surprime, ou refus motivé",
+    "Inscrire la dérogation au registre des clauses particulières"
+   ]
+  },
+  {
+   "id": "lancement-nouveau-produit-assurance",
+   "title": "Lancement d'un produit",
+   "description": "Conduire la mise sur le marché d'un nouveau produit, du dossier d'opportunité à l'ouverture de la vente.",
+   "use_when": "Quand un nouveau produit d'assurance doit être conçu et mis en vente.",
+   "keywords": [
+    "nouveau produit",
+    "lancement",
+    "mise sur le marché"
+   ],
+   "examples": [
+    "La direction veut une assurance vélo électrique pour le printemps, par quoi on commence?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Rédiger le dossier d'opportunité: cible, garanties, concurrence, volume attendu",
+    "Construire le tarif et les hypothèses de sinistralité",
+    "Rédiger les conditions générales et les faire valider par le juridique du groupe",
+    "Obtenir le feu vert du comité produits",
+    "Coordonner le paramétrage, la formation des équipes et la date d'ouverture"
+   ]
+  },
+  {
+   "id": "retrait-produit-fermeture-vente",
+   "title": "Retrait d'un produit",
+   "description": "Fermer un produit aux affaires nouvelles et décider du sort des contrats en cours.",
+   "use_when": "Quand un produit ne doit plus être vendu.",
+   "keywords": [
+    "retrait",
+    "fermeture",
+    "run-off"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Documenter le motif: rentabilité, volume, remplacement par un autre produit",
+    "Fixer la date de fermeture à la vente",
+    "Décider si les contrats en cours sont maintenus, migrés ou non renouvelés",
+    "Informer la souscription, les courtiers et le service à la clientèle"
+   ]
+  },
+  {
+   "id": "migration-portefeuille-produit-ferme",
+   "title": "Migration de portefeuille",
+   "description": "Faire passer les contrats d'un produit fermé vers le produit qui le remplace.",
+   "use_when": "Quand les contrats restants d'un produit fermé doivent passer sur un autre produit.",
+   "keywords": [
+    "migration",
+    "portefeuille",
+    "produit fermé"
+   ],
+   "examples": [
+    "Il reste 3 200 polices sur l'ancienne RC privée, on les bascule quand et comment?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Établir la table de correspondance des garanties entre l'ancien et le nouveau produit",
+    "Chiffrer l'écart de prime par police et repérer les hausses fortes",
+    "Rédiger l'avis de modification à envoyer dans le délai légal",
+    "Suivre les résiliations provoquées par la migration"
+   ]
+  },
+  {
+   "id": "provisions-cloture-trimestrielle",
+   "title": "Provisions: clôture trimestrielle",
+   "description": "Mettre à jour les provisions techniques pour la clôture d'un trimestre avec la méthode simplifiée.",
+   "use_when": "Quand il faut livrer les provisions pour une clôture de trimestre.",
+   "keywords": [
+    "provisions",
+    "trimestre",
+    "IBNR"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Il s'agit de la clôture de fin d'année"
+   ],
+   "etapes": [
+    "Charger les triangles de règlements arrêtés à la fin du trimestre",
+    "Reconduire les facteurs de développement de la dernière clôture annuelle",
+    "Ajuster pour les sinistres graves connus",
+    "Livrer les montants par branche aux finances du groupe"
+   ]
+  },
+  {
+   "id": "provisions-cloture-annuelle-complete",
+   "title": "Provisions: clôture annuelle",
+   "description": "Recalculer entièrement les provisions techniques en fin d'exercice et rédiger le rapport actuariel.",
+   "use_when": "Quand il faut établir les provisions de fin d'exercice.",
+   "keywords": [
+    "provisions",
+    "clôture annuelle",
+    "rapport actuariel"
+   ],
+   "examples": [
+    "Quel est le calendrier de la clôture actuarielle de décembre?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Réestimer les facteurs de développement sur les triangles complets",
+    "Comparer plusieurs méthodes et justifier celle qui est retenue",
+    "Analyser les bonis et malis de liquidation de l'exercice précédent",
+    "Rédiger le rapport actuariel",
+    "Présenter les résultats à la révision externe"
+   ]
+  },
+  {
+   "id": "provision-individuelle-sinistre-grave",
+   "title": "Provision dossier par dossier (sinistre grave)",
+   "description": "Estimer la provision d'un sinistre individuel dont le coût attendu dépasse 500 000 francs.",
+   "use_when": "Quand un sinistre dépasse 500 000 francs de coût attendu.",
+   "keywords": [
+    "sinistre grave",
+    "provision individuelle",
+    "rente"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Recevoir la fiche du sinistre de l'équipe de prestations ou de sinistres",
+    "Estimer le coût final, capitalisation des rentes comprise",
+    "Inscrire la provision et vérifier si le seuil de réassurance est atteint",
+    "Revoir l'estimation à chaque fait nouveau"
+   ]
+  },
+  {
+   "id": "tableau-sinistralite-mensuel",
+   "title": "Tableau S/P mensuel",
+   "description": "Produire le tableau de bord mensuel de sinistralité par branche et par canal.",
+   "use_when": "Quand le tableau de sinistralité du mois doit être produit.",
+   "keywords": [
+    "S/P",
+    "sinistralité",
+    "tableau de bord"
+   ],
+   "examples": [
+    "Le S/P ménage a pris huit points en un mois, c'est une erreur de données?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Extraire primes acquises et charges de sinistres du mois",
+    "Contrôler la cohérence avec la comptabilité",
+    "Calculer les ratios par branche, canal et région",
+    "Commenter les écarts et diffuser à la direction"
+   ]
+  },
+  {
+   "id": "statistique-sinistralite-contrat-collectif",
+   "title": "Statistique de sinistralité sur demande",
+   "description": "Sortir la statistique de sinistres d'un contrat collectif ou d'un portefeuille précis pour une équipe interne.",
+   "use_when": "Quand une équipe demande la sinistralité d'un contrat ou d'un portefeuille donné.",
+   "keywords": [
+    "statistique",
+    "contrat collectif",
+    "extraction"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Il s'agit du tableau de bord régulier de toutes les branches"
+   ],
+   "etapes": [
+    "Préciser le périmètre: contrat, période, type de prestations",
+    "Extraire et rendre les données anonymes s'il y a moins de dix personnes assurées",
+    "Remettre le résultat à l'équipe qui demande, sauf pour un courtier externe: la remise passe alors par la souscription entreprises",
+    "Garder la requête pour le prochain renouvellement"
+   ]
+  },
+  {
+   "id": "etude-rentabilite-segment-portefeuille",
+   "title": "Étude de rentabilité d'un segment",
+   "description": "Analyser en profondeur la rentabilité d'un segment de clientèle ou d'une garantie.",
+   "use_when": "Quand la direction veut comprendre pourquoi un segment gagne ou perd de l'argent.",
+   "keywords": [
+    "rentabilité",
+    "segment",
+    "étude"
+   ],
+   "examples": [
+    "Est-ce qu'on perd de l'argent sur les jeunes conducteurs et conductrices en ville?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Cadrer la question et le segment avec la personne qui commande l'étude",
+    "Assembler primes, sinistres, frais et commissions du segment",
+    "Isoler les facteurs explicatifs",
+    "Rédiger la note avec des options chiffrées"
+   ]
+  },
+  {
+   "id": "cotation-hors-grille-grand-compte",
+   "title": "Cotation hors grille",
+   "description": "Calculer un tarif sur mesure pour un contrat collectif que la grille standard ne couvre pas.",
+   "use_when": "Quand la souscription entreprises demande un tarif pour un contrat qui sort de la grille.",
+   "keywords": [
+    "cotation",
+    "hors grille",
+    "grand compte"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Le contrat entre dans la grille standard: la souscription entreprises le cote elle-même"
+   ],
+   "etapes": [
+    "Vérifier que le cas sort bien de la grille, uniquement au-dessus de 250 personnes assurées ou de 50 véhicules",
+    "Analyser l'historique de sinistres fourni",
+    "Calculer la prime technique et la fourchette de négociation",
+    "Remettre la cotation à la souscription entreprises avec sa durée de validité"
+   ]
+  },
+  {
+   "id": "rabais-campagne-commerciale",
+   "title": "Rabais de campagne",
+   "description": "Chiffrer et paramétrer un rabais temporaire demandé pour une action commerciale.",
+   "use_when": "Quand la distribution veut un rabais temporaire pour une campagne.",
+   "keywords": [
+    "rabais",
+    "campagne",
+    "action commerciale"
+   ],
+   "examples": [
+    "La distribution veut 15 % sur la première année en ménage pour les moins de 30 ans"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Recueillir la cible, la durée et le rabais souhaité",
+    "Chiffrer le coût et le volume nécessaire pour l'amortir",
+    "Faire valider par le comité produits",
+    "Remettre le code de rabais avec ses dates de début et de fin"
+   ]
+  },
+  {
+   "id": "dossier-tarifs-autorite-surveillance",
+   "title": "Dossier pour l'autorité de surveillance",
+   "description": "Préparer le dossier de tarifs et de conditions à soumettre à l'autorité de surveillance pour les produits soumis à approbation.",
+   "use_when": "Quand un tarif ou des conditions doivent être soumis à l'autorité de surveillance.",
+   "keywords": [
+    "autorité de surveillance",
+    "approbation",
+    "dossier"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier que le produit est soumis à approbation préalable",
+    "Assembler les bases techniques, les tarifs et les conditions",
+    "Faire signer par l'actuaire responsable",
+    "Déposer le dossier et suivre les questions de l'autorité"
+   ]
+  },
+  {
+   "id": "reassurance-renouvellement-des-traites",
+   "title": "Renouvellement des traités de réassurance",
+   "description": "Préparer les données et négocier le renouvellement annuel des traités de réassurance.",
+   "use_when": "Quand les traités de réassurance arrivent à renouvellement.",
+   "keywords": [
+    "réassurance",
+    "traité",
+    "renouvellement"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Préparer le dossier de renouvellement: profils de portefeuille, sinistres graves, cumuls",
+    "Simuler plusieurs niveaux de rétention",
+    "Comparer les offres des réassureurs",
+    "Faire signer les traités et mettre à jour les seuils dans les outils"
+   ]
+  },
+  {
+   "id": "reassurance-annonce-sinistre-traite",
+   "title": "Annonce d'un sinistre au réassureur",
+   "description": "Déclarer au réassureur un sinistre ou un événement qui atteint le seuil du traité et récupérer sa part.",
+   "use_when": "Quand un sinistre ou un événement atteint le seuil d'annonce d'un traité de réassurance.",
+   "keywords": [
+    "réassurance",
+    "annonce de sinistre",
+    "récupération"
+   ],
+   "examples": [
+    "L'orage de grêle de juillet dépasse la priorité du traité, on déclare comment?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier le seuil et le délai d'annonce prévus au traité",
+    "Rassembler la fiche du sinistre et l'estimation du coût final",
+    "Envoyer l'annonce au réassureur",
+    "Suivre les appels au comptant et les récupérations avec les finances du groupe"
+   ]
+  },
+  {
+   "id": "recette-tarificateur-avant-production",
+   "title": "Recette du tarificateur",
+   "description": "Tester un nouveau tarif dans l'outil de tarification avant son ouverture aux équipes.",
+   "use_when": "Quand un tarif paramétré doit être contrôlé avant sa mise en service.",
+   "keywords": [
+    "recette",
+    "tarificateur",
+    "tests"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Préparer le jeu de cas tests avec les primes attendues",
+    "Passer les cas dans l'environnement de test et relever les écarts",
+    "Faire corriger le paramétrage et repasser les cas en échec",
+    "Signer le procès-verbal de recette; la mise en production elle-même relève de l'équipe projets et sécurité informatiques du groupe"
+   ]
+  },
+  {
+   "id": "avis-interpretation-clause-cga",
+   "title": "Avis d'interprétation d'une clause",
+   "description": "Dire à une équipe de prestations ou de sinistres ce que le produit entendait couvrir par une clause ambiguë.",
+   "use_when": "Quand une équipe de prestations ou de sinistres hésite sur la portée d'une clause des conditions générales.",
+   "keywords": [
+    "interprétation",
+    "clause",
+    "couverture"
+   ],
+   "examples": [
+    "Les sinistres choses demandent si la clause dégâts d'eau couvre un refoulement de canalisation"
+   ],
+   "avoid_when": [
+    "La personne assurée a déjà saisi un tribunal ou un avocat: c'est le juridique du groupe"
+   ],
+   "etapes": [
+    "Retrouver la version des conditions applicable à la date du sinistre",
+    "Consulter les notes de conception du produit et les avis déjà rendus",
+    "Rédiger l'avis en quelques lignes",
+    "Ajouter le cas au recueil des interprétations et signaler la clause pour la prochaine révision"
+   ]
+  },
+  {
+   "id": "indexation-annuelle-sommes-assurees",
+   "title": "Indexation des sommes assurées",
+   "description": "Calculer l'adaptation annuelle des sommes assurées et des primes des contrats de choses indexés.",
+   "use_when": "Quand l'indice annuel est publié et qu'il faut adapter les contrats indexés.",
+   "keywords": [
+    "indexation",
+    "somme assurée",
+    "indice"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Relever l'indice de référence et calculer le facteur d'adaptation",
+    "Appliquer le facteur aux contrats qui portent la clause d'indexation",
+    "Contrôler un échantillon de polices",
+    "Remettre le fichier à l'encaissement pour la facturation à l'échéance"
+   ]
+  }
+ ]
+}

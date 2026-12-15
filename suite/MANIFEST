@@ -1,0 +1,42 @@
+BASE conformance suite, edition 2.0-draft.1
+text 2bf85bf74a95a942ce8bf0d078d8da4a1d1f7e58ecf6c9e4ff66501f6db725dc  385826  specs/format.md
+text none  specs/program.md
+text none  specs/program.md, Part 1
+5ccc65255540a335f911f2e291e91ac4a73509b15ad9de0592c452c9e65a772b  10288  annex-a.abnf
+415477ad8ca5969ddc4c18d5d14b2df9f0647afa6e3e83a72bb1f9896e5c1a69  27003  casefold.txt
+457229f2db75db5a0c389786014a0cf1e21d367bc2f4b77e328144d5b1b03616  9149  ccc.txt
+f5d5a684ef438ada6ce630185b5e76dd9da424a7d095a03c3aa504b60b76592b  49195  chars.txt
+b883074516b23db0c59f92f778db5a0cf1ce78fcdcbf36e7d75c155007cb3523  4126  codes.tsv
+0d261b5e5a91aacdec817883aa5a88157f0cdb0d8860170fc43dddb9ffd5cdce  43527  compose.txt
+fc1c7b6ca2d919957c6b415fa60cf11eb1867dd5c36293096e1966324f7cd0e8  136065  conservation.tsv
+8b25ef6970a80ed5f6ac079c66e4b01167f106ca19fc2b3c6b0cabc56b156ba5  185941  decomp.txt
+69ed70f743a323f9498a06bb515373e5d02bbae2a41234dfc6238d7be1f8335a  475  effects.tsv
+e794c3550bdc057528b1a2e1d2afb051de3e734abfab18173f7857c8f5ac3695  240  harness-keys.tsv
+60fddd99c72440ad5b22ffd94665d08c41047b813ffe600849d146176a59849b  364  ignorable.txt
+9517a9c13ce8239556b4a359c55fd3e201e0a05a335e3000a06ba7eea8bb0459  947  names-refused.tsv
+9709937d2a2271db667d8de7feb53ac5b78674a6acbbd062db9d50805a674104  395  names.tsv
+a8a5d4ba0bad1a1844bae6407a7ce2750b1c78bf2f47fdcd8659af0ea476e605  15051  nostate.jsonl
+01829fda05e1a4ae566b82b94381be5f0988a1b0fa2b6a65a1820e939763c3c1  46478  notvectors.jsonl
+52234d13a0ec7523ba9b2d6319041713c82516253a58652578305b80484c0822  3220  page-text.tsv
+478025ccd16857229c62c7411fbcff7fa13af8b156aa1a530563d836ac4f40c7  11739  repinned.tsv
+8536d0c199a6ef67ae8300ca6315cb56a048834ab28b60bc1e28ab61a0e04cbf  1709  retired.tsv
+92658ab3b624410526d3d8168caa9e7059617a20bc97c9f716f34e9d64232a8b  7445  tools.jsonl
+0babcde8bbe78f9ae5a87299881fc50e177c1fe3934558e276ccd3c6bf99fabd  98355013  vectors.jsonl
+62c3694dbde408c2e2ce150ca39f8c77d9102168e430668f520e33dd93f0caa6  7802400  vectors.jsonl.gz
+66cef902a6264be6c7958d260d69c882e41c76dfc86acf43c223c4501d5073e1  2085  words.tsv
+table casefold.txt 17.0.0
+table ccc.txt 17.0.0
+table chars.txt 17.0.0
+table compose.txt 16.0.0
+table decomp.txt 17.0.0
+table ignorable.txt 16.0.0
+vectors 15047
+page vectors 2717
+maps that are no state 100
+lines that are no vector 85
+cases of a tool 111
+cases of a name 23
+size vectors 28
+provisional vectors 15047
+open vectors 0
+retired vectors 15

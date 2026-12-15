@@ -1,0 +1,221 @@
+{
+ "agent": {
+  "id": "medecin-conseil",
+  "title": "SMC / GDC",
+  "description": "Service du médecin-conseil et gestion de cas.",
+  "use_when": "Quand la demande concerne le médical.",
+  "keywords": ["médical", "SMC"]
+ },
+ "fiches": [
+  {
+   "id": "avis-smc-sur-facture",
+   "title": "Avis SMC",
+   "description": "Avis du médecin-conseil sur une prestation déjà facturée.",
+   "use_when": "Pour les questions d'avis médical.",
+   "keywords": ["avis", "SMC"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Recevoir la demande des prestations avec la facture et la question posée", "Vérifier que les pièces médicales sont au dossier, sinon les demander", "Soumettre au médecin-conseil", "Renvoyer aux prestations la seule conclusion (oui, non, partiel), sans le diagnostic"]
+  },
+  {
+   "id": "avis-smc-avant-traitement",
+   "title": "Avis SMC GP",
+   "description": "Avis du médecin-conseil avant un traitement ou un séjour prévu.",
+   "use_when": "Pour les questions d'avis médical avant.",
+   "keywords": ["avis", "GP"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Recevoir la demande de garantie avec le rapport du médecin traitant", "Contrôler le délai avant la date du traitement", "Soumettre au médecin-conseil avec la question de l'indication et de la durée", "Rendre la conclusion aux prestations maladie, qui émettent la garantie"]
+  },
+  {
+   "id": "avis-smc-questionnaire-sante",
+   "title": "AMS",
+   "description": "Avis médical sur un questionnaire de santé à l'entrée.",
+   "use_when": "Pour les questions de santé à la souscription.",
+   "keywords": ["AMS"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Recevoir le questionnaire transmis par la souscription particuliers", "Demander les compléments au médecin de la personne candidate si une réponse est floue", "Faire évaluer le risque par le médecin-conseil", "Rendre la recommandation: acceptation, réserve ou refus, sans détail médical"]
+  },
+  {
+   "id": "levee-secret-personne-assuree",
+   "title": "LSM",
+   "description": "Obtenir de la personne assurée l'autorisation de demander ses données médicales.",
+   "use_when": "Pour les questions de secret médical.",
+   "keywords": ["LSM", "secret"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Préparer le formulaire limité aux médecins et à la période utiles", "L'envoyer à la personne assurée avec l'explication du but", "Enregistrer la levée signée et sa date de validité", "En cas de refus, le noter et informer l'équipe qui instruit"]
+  },
+  {
+   "id": "levee-secret-demande-tiers",
+   "title": "LSM tiers",
+   "description": "Répondre à un tiers (employeur, autre assureur, autorité) qui demande des données médicales.",
+   "use_when": "Pour les questions de secret médical.",
+   "keywords": ["LSM", "tiers"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Identifier qui demande et sur quelle base", "Vérifier s'il existe une levée signée qui couvre ce destinataire", "Sans levée valable, refuser et proposer de passer par la personne assurée; sauf pour une demande d'autorité judiciaire, qui part au juridique du groupe", "Consigner la demande et la réponse"]
+  },
+  {
+   "id": "demande-rapport-medecin-traitant",
+   "title": "DRM",
+   "description": "Demander un rapport médical au médecin traitant.",
+   "use_when": "Pour les rapports médicaux.",
+   "keywords": ["DRM", "rapport"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Vérifier la levée du secret", "Choisir le formulaire de rapport selon la question", "Envoyer au cabinet à l'attention du médecin-conseil, sous pli confidentiel", "Noter l'échéance à trente jours"]
+  },
+  {
+   "id": "relance-rapport-medical-manquant",
+   "title": "DRM R2",
+   "description": "Relancer un médecin qui n'a pas rendu le rapport demandé.",
+   "use_when": "Pour les rapports médicaux.",
+   "keywords": ["DRM", "relance"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Vérifier que le rapport n'est pas arrivé par un autre canal", "Appeler le cabinet puis envoyer la relance écrite", "Après deux relances, informer la personne assurée que son dossier est bloqué", "Proposer au médecin-conseil de statuer sur pièces"]
+  },
+  {
+   "id": "expertise-mandat-un-expert",
+   "title": "EXP mono",
+   "description": "Mandater une expertise médicale auprès d'un·e seul·e spécialiste.",
+   "use_when": "Pour les expertises.",
+   "keywords": ["expertise"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Faire rédiger les questions par le médecin-conseil", "Proposer l'expert·e à la personne assurée avec le délai de récusation", "Envoyer le mandat et le dossier", "Suivre la convocation et la date de remise du rapport"]
+  },
+  {
+   "id": "expertise-mandat-plusieurs-disciplines",
+   "title": "EXP pluri",
+   "description": "Mandater une expertise auprès d'un centre qui réunit plusieurs disciplines.",
+   "use_when": "Pour les expertises.",
+   "keywords": ["expertise", "pluri"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Faire valider le besoin de plusieurs disciplines par le médecin-conseil", "Obtenir l'accord de budget de la personne responsable du service", "Attribuer le mandat à un centre selon le tournus", "Coordonner avec les autres assureurs concernés pour éviter une expertise à double"]
+  },
+  {
+   "id": "expertise-contestee-par-assure",
+   "title": "EXP contest.",
+   "description": "Traiter la contestation d'un rapport d'expertise par la personne assurée.",
+   "use_when": "Pour les expertises.",
+   "keywords": ["expertise", "contestation"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Enregistrer les griefs et les pièces nouvelles", "Les soumettre au médecin-conseil, qui décide de questions complémentaires à l'expert·e", "Communiquer la prise de position à l'équipe de prestations", "Si un recours est déposé, remettre le dossier au juridique du groupe"]
+  },
+  {
+   "id": "gestion-cas-ouverture-dossier",
+   "title": "GDC ouv.",
+   "description": "Ouvrir un suivi de gestion de cas.",
+   "use_when": "Pour la gestion de cas.",
+   "keywords": ["GDC"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Recevoir le signalement des prestations (incapacité qui dure, plusieurs intervenants)", "Vérifier les critères d'entrée sur la grille TRI-3", "Obtenir l'accord de la personne assurée", "Fixer le premier entretien et les objectifs"]
+  },
+  {
+   "id": "gestion-cas-cloture-dossier",
+   "title": "GDC clôt.",
+   "description": "Clore un suivi de gestion de cas.",
+   "use_when": "Pour la gestion de cas.",
+   "keywords": ["GDC"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Constater le motif: reprise, rente, refus de collaborer, objectifs atteints", "Rédiger le bilan de clôture", "Informer la personne assurée, l'employeur et les prestations", "Archiver le dossier médical à part du dossier de prestations"]
+  },
+  {
+   "id": "reinsertion-plan-avec-employeur",
+   "title": "Réins. plan",
+   "description": "Établir un plan de retour au travail avec l'employeur.",
+   "use_when": "Pour la réinsertion.",
+   "keywords": ["réinsertion"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Recueillir les limitations fonctionnelles auprès du médecin traitant", "Réunir la personne assurée et l'employeur", "Écrire le plan: tâches, taux, paliers, dates de revue", "Transmettre les taux d'incapacité convenus aux prestations accident et perte de gain pour les indemnités"]
+  },
+  {
+   "id": "reinsertion-reprise-therapeutique-essai",
+   "title": "Réins. RT",
+   "description": "Organiser une reprise thérapeutique à l'essai, sans rendement exigé.",
+   "use_when": "Pour la réinsertion.",
+   "keywords": ["réinsertion", "RT"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Obtenir l'accord écrit du médecin traitant", "Faire signer la convention d'essai par l'employeur (durée, horaire, pas de rendement)", "Confirmer aux prestations que les indemnités restent entières pendant l'essai", "Faire le point à quatre semaines et décider de la suite"]
+  },
+  {
+   "id": "colloque-cas-complexes-mensuel",
+   "title": "Colloque CC",
+   "description": "Présenter un cas complexe au colloque mensuel.",
+   "use_when": "Pour les cas complexes.",
+   "keywords": ["CC", "colloque"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Inscrire le cas à l'ordre du jour une semaine avant", "Préparer la fiche de synthèse d'une page", "Présenter le cas et noter la décision collégiale", "Diffuser les mesures décidées aux équipes concernées"]
+  },
+  {
+   "id": "fraude-medicale-signalement-initial",
+   "title": "FM signal.",
+   "description": "Enregistrer un soupçon de fraude médicale et faire le premier tri.",
+   "use_when": "Pour les questions de fraude.",
+   "keywords": ["FM", "fraude"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Enregistrer le signalement et sa source", "Faire le tri avec le médecin-conseil: incohérence médicale ou simple erreur de facturation", "Classer ou ouvrir une instruction", "Uniquement si le soupçon ne touche pas le médical (vol simulé, faux constat), renvoyer à l'équipe de sinistres concernée"]
+  },
+  {
+   "id": "fraude-medicale-instruction-dossier",
+   "title": "FM instr.",
+   "description": "Instruire un dossier de fraude médicale ouvert après le tri.",
+   "use_when": "Pour les questions de fraude.",
+   "keywords": ["FM", "fraude"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Faire suspendre les paiements liés au dossier", "Rassembler factures, rapports et comparaison avec la pratique du fournisseur de soins", "Entendre la personne ou le fournisseur de soins", "Rédiger le rapport avec le médecin-conseil", "Proposer la suite: restitution, résiliation, plainte via le juridique du groupe"]
+  },
+  {
+   "id": "incapacite-controle-longue-duree",
+   "title": "IT 90",
+   "description": "Contrôle médical d'une incapacité de travail qui atteint 90 jours.",
+   "use_when": "Pour les incapacités.",
+   "keywords": ["IT"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Sortir la liste des incapacités qui atteignent 90 jours", "Demander un rapport intermédiaire au médecin traitant", "Faire apprécier la capacité résiduelle par le médecin-conseil", "Proposer une ouverture de gestion de cas ou une annonce à l'assurance sociale compétente"]
+  },
+  {
+   "id": "incapacite-certificat-court-douteux",
+   "title": "IT flash",
+   "description": "Vérification rapide d'un certificat d'incapacité de courte durée qui paraît douteux.",
+   "use_when": "Pour les incapacités.",
+   "keywords": ["IT", "certificat"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Recevoir le certificat signalé par les prestations (rétroactif, répété, sans date de fin)", "Faire appeler le cabinet par le médecin-conseil", "Rendre la conclusion sous 48 heures", "Si le doute persiste, convoquer à un examen de contrôle"]
+  },
+  {
+   "id": "demande-urgente-avis-medical",
+   "title": "Demande urgente",
+   "description": "Avis médical à rendre dans la journée.",
+   "use_when": "Pour les urgences.",
+   "keywords": ["urgent"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Vérifier que le cas est vraiment urgent: hospitalisation en cours, rapatriement, traitement qui commence sous 24 heures", "Joindre le médecin-conseil de piquet", "Rendre la conclusion par téléphone puis par écrit à l'équipe de prestations", "Régulariser le dossier le lendemain"]
+  },
+  {
+   "id": "acces-assure-dossier-medical",
+   "title": "Sortie DM",
+   "description": "Remettre à la personne assurée la copie de son dossier médical tenu par le service.",
+   "use_when": "Pour les demandes de dossier.",
+   "keywords": ["dossier"],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": ["Vérifier l'identité de la personne qui demande", "Faire relire le dossier par le médecin-conseil pour les pièces à remettre par l'intermédiaire d'un médecin", "Envoyer la copie sous pli recommandé dans les trente jours", "Sauf pour une demande qui porte sur toutes les données détenues par Arvelin, à coordonner avec la protection des données au juridique du groupe"]
+  }
+ ]
+}

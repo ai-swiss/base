@@ -1,0 +1,17 @@
+# BASE format, edition 2.0: vectors of the CP5 suite whose clause no longer exists (MIGRATION 6, step 2).
+id	clause	reason
+b10h:face:26	3.4 A face	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+b3:pair-section-heading-deleted	3.4 A face	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+b3:s19-way-no-use-when	3.4 A face	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+b6:g30	3.4 The field zone	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+b6:s14	3.4 Heading	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+b7h:N-pagebytes:4	3.4 The field zone	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+b8s:face-39	3.4 A face	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+b9b:324-A8-a-way-with-no-Use-when	3.4 A face	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+code:094	3.4 A face	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+s9:bd-value-none	3.4 Field lines	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+w5:32	3.4 A face	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+z1:008	3.4 A face	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+z1:016	3.4 The field zone	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+z1:030	3.4 A face	E241 is withdrawn: a way of working in a face needs no Use when: line any more
+z1:036	3.4 A face	E241 is withdrawn: a way of working in a face needs no Use when: line any more

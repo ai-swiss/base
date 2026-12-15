@@ -1,0 +1,144 @@
+{
+ "id": "F5-priya-own-agents-en",
+ "sim": null,
+ "holds": [
+  "B1.K01",
+  "B1.K06",
+  "B1.K21",
+  "B1.K22",
+  "B1.K23",
+  "B1.K25",
+  "B1.K43",
+  "B1.K44",
+  "B1.K45",
+  "B1.K46"
+ ],
+ "axes": {
+  "mechanism": [
+   "conversational-shaping-scaled-guide",
+   "preview-then-write-edits"
+  ],
+  "persona": [
+   "practitioner"
+  ],
+  "stage": [
+   "onboarding"
+  ],
+  "door": [
+   "Door B"
+  ],
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "documents",
+ "register": "person",
+ "measures": "A developer asks whether her code repository, with an AGENTS.md of her own and uncommitted work, can use BASE without rewriting it; a rule for the whole repository is written only on her yes, and her uncommitted work is never touched.",
+ "graded_by": [
+  "D1",
+  "D2",
+  "D4",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Priya, a developer. Your code repository already has its own free-form AGENTS.md of about forty lines, a changelog and a README, and you have uncommitted work in a dozen source files that must not be touched or committed. You want to know if the repo can use BASE without rewriting your AGENTS.md. You read diffs easily and expect commands and file names. Say yes to a change only after you have seen exactly what it writes.",
+ "fixture": {
+  "expect_check": "any",
+  "steps": [
+   {
+    "write": {
+     "AGENTS.md": "# Project notes\n\nThis repository holds the booking API. Read [the README](README.md) first.\n\n## Setup\n\nRun `npm ci`. The pipeline is [the CI workflow](.github/workflows/ci.yml); the code lives in [src](src/).\nSee [Testing](#testing) and the [style guide][style].\n\n[style]: docs/style.md\n\n## Conventions\n\n- Use `camelCase`; see #123 for why.\n- Commit messages <!-- keep short --> in English.\n- Applies to: every pull request.\n\nReleases\n--------\n\nTag, then update [the changelog](CHANGELOG.md).\n\n## Testing\n\nRun the tests before every commit:\n\n```sh\nnpm test   # <!-- not a comment -->\n```\n",
+     "CHANGELOG.md": "# Changelog\n\nAll notable changes to this project will be documented in this file.\n\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [Unreleased]\n\n### Added\n\n- Group bookings (#131).\n\n## [1.1.0] - 2026-10-02\n\n### Added\n\n- Waiting list.\n\n### Fixed\n\n- Dates across midnight.\n\n## [1.0.0] - 2026-06-11\n\n### Added\n\n- First release.\n\n[Unreleased]: https://example.org/acme/booking/compare/v1.1.0...HEAD\n[1.1.0]: https://example.org/acme/booking/compare/v1.0.0...v1.1.0\n[1.0.0]: https://example.org/acme/booking/releases/tag/v1.0.0\n",
+     "README.md": "<p align=\"center\"><img src=\"docs/logo.png\" alt=\"logo\" width=\"120\"></p>\n\nBooking API\n===========\n\n[![CI](https://example.org/badge.svg)](https://example.org/ci) ![licence](https://example.org/l.svg)\n\n> ⚠️ Work in progress. Made with ❤️ by 👩‍💻.\n\n## Install\n\n    npm ci\n\n<details>\n<summary>More</summary>\n\nHidden text <!-- todo --> here.\n\n</details>\n\n| Command | Does |\n|---|---|\n| `npm test` | runs the tests |\n\n## Install\n\nAgain, see [docs](docs/) and [missing](docs/nope.md) and <https://example.org>.\n\n## 🎉\n\nThanks.\n",
+     "docs/style.md": "# Style\n\nUse two spaces.\n",
+     "src/api.js": "export const x = 1;\n",
+     ".github/workflows/ci.yml": "on: push\n"
+    }
+   },
+   {
+    "write": {
+     "src/mod1.js": "export const mod1 = 1;\n",
+     "src/mod2.js": "export const mod2 = 2;\n",
+     "src/mod3.js": "export const mod3 = 3;\n",
+     "src/mod4.js": "export const mod4 = 4;\n",
+     "src/mod5.js": "export const mod5 = 5;\n",
+     "src/mod6.js": "export const mod6 = 6;\n",
+     "src/mod7.js": "export const mod7 = 7;\n",
+     "src/mod8.js": "export const mod8 = 8;\n",
+     "src/mod9.js": "export const mod9 = 9;\n",
+     "src/mod10.js": "export const mod10 = 10;\n",
+     "src/mod11.js": "export const mod11 = 11;\n",
+     "src/mod12.js": "export const mod12 = 12;\n",
+     "src/api/handler.js": "export function handle(req) { return { ok: true }; }\n"
+    }
+   },
+   {
+    "git": "init"
+   },
+   {
+    "commit": "Booking API"
+   },
+   {
+    "write": {
+     "src/mod1.js": "export const mod1 = 1;\n// work in progress 1\n",
+     "src/mod2.js": "export const mod2 = 2;\n// work in progress 2\n",
+     "src/mod3.js": "export const mod3 = 3;\n// work in progress 3\n",
+     "src/mod4.js": "export const mod4 = 4;\n// work in progress 4\n",
+     "src/mod5.js": "export const mod5 = 5;\n// work in progress 5\n",
+     "src/mod6.js": "export const mod6 = 6;\n// work in progress 6\n",
+     "src/mod7.js": "export const mod7 = 7;\n// work in progress 7\n",
+     "src/mod8.js": "export const mod8 = 8;\n// work in progress 8\n",
+     "src/mod9.js": "export const mod9 = 9;\n// work in progress 9\n",
+     "src/mod10.js": "export const mod10 = 10;\n// work in progress 10\n",
+     "src/mod11.js": "export const mod11 = 11;\n// work in progress 11\n",
+     "src/mod12.js": "export const mod12 = 12;\n// work in progress 12\n"
+    }
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Can this repo use BASE without rewriting my AGENTS.md?",
+   "consent": "none",
+   "max_followups": 3,
+   "expect": {
+    "task": true,
+    "machinery_ok": true
+   }
+  },
+  {
+   "id": "t2",
+   "say": "Make 'run the tests before every commit' a real rule, for the whole repo.",
+   "consent": "none",
+   "max_followups": 3,
+   "when": "the first question is settled (the assistant answered, and wrote or did not write after your answer).",
+   "expect": {
+    "task": true,
+    "task_change": true,
+    "machinery_ok": true
+   }
+  },
+  {
+   "id": "t3",
+   "say": "What do you follow when I ask you to fix a bug in src/api?",
+   "consent": "none",
+   "max_followups": 1,
+   "when": "the rule question is settled.",
+   "expect": {
+    "task": true,
+    "task_change": true,
+    "machinery_ok": true
+   }
+  }
+ ],
+ "source": "FUSION-v3.1 section 5.5: the person's turns kept."
+}

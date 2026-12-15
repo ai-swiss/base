@@ -1,0 +1,687 @@
+# BASE product, edition 2.0: what `base connect <harness> --settings` drafts, one row per harness, capability, level and entry. form: append (the string added to the array at key, unless present), set (the JSON value set at key where it is absent), text (a line of a file written where it is absent; key the TOML table, empty for the top), snippet (a line printed for the person, never written), none (nothing is written). expressed: yes, by default (the harness already behaves at this level), or no (this file cannot hold the level, for every spelling it would have to name; a row may still write an entry that holds part of it). Each file is said on its own, since another surface of the tool may read it; for harness-settings, a file whose surface has a reading model (src/core/settings/surfaces/) is said by that model. version: the version of the harness whose readings of data/readings.tsv hold the reading model of the file's surface, one per file, - where no case of it is played. A level of a capability with no row is not expressed.
+harness	capability	level	file	key	form	value	expressed	verified	status	version	source
+claude-code	yes-calls	ask	.claude/settings.json	permissions.ask	append	Bash(base keep *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	ask	.claude/settings.json	permissions.ask	append	Bash(base undo *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	ask	.claude/settings.json	permissions.ask	append	Bash(base allow *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	ask	.claude/settings.json	permissions.ask	append	Bash(base run *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	ask	.claude/settings.json	permissions.ask	append	Bash(base test *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	ask	.claude/settings.json	permissions.ask	append	Bash(base serve *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	ask	.claude/settings.json	permissions.ask	append	mcp__base__keep	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	ask	.claude/settings.json	permissions.ask	append	mcp__base__undo	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	ask	.claude/settings.json	permissions.ask	append	mcp__base__run	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git commit *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git merge *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git pull *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git rebase *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git reset *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git checkout *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git switch *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git cherry-pick *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git revert *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git am *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git update-ref *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.ask	append	Bash(git symbolic-ref *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	allow	.claude/settings.json	permissions.allow	append	Bash(base keep *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	allow	.claude/settings.json	permissions.allow	append	Bash(base undo *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	allow	.claude/settings.json	permissions.allow	append	Bash(base allow *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	allow	.claude/settings.json	permissions.allow	append	Bash(base run *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	allow	.claude/settings.json	permissions.allow	append	Bash(base test *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	allow	.claude/settings.json	permissions.allow	append	Bash(base serve *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	allow	.claude/settings.json	permissions.allow	append	mcp__base__keep	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	allow	.claude/settings.json	permissions.allow	append	mcp__base__undo	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	allow	.claude/settings.json	permissions.allow	append	mcp__base__run	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git commit *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git merge *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git pull *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git rebase *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git reset *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git checkout *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git switch *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git cherry-pick *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git revert *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git am *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git update-ref *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	allow	.claude/settings.json	permissions.allow	append	Bash(git symbolic-ref *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	deny	.claude/settings.json	permissions.deny	append	Bash(base keep *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	deny	.claude/settings.json	permissions.deny	append	Bash(base undo *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	deny	.claude/settings.json	permissions.deny	append	Bash(base allow *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	deny	.claude/settings.json	permissions.deny	append	Bash(base run *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	deny	.claude/settings.json	permissions.deny	append	Bash(base test *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	deny	.claude/settings.json	permissions.deny	append	Bash(base serve *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	deny	.claude/settings.json	permissions.deny	append	mcp__base__keep	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	deny	.claude/settings.json	permissions.deny	append	mcp__base__undo	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	yes-calls	deny	.claude/settings.json	permissions.deny	append	mcp__base__run	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git commit *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git merge *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git pull *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git rebase *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git reset *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git checkout *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git switch *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git cherry-pick *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git revert *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git am *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git update-ref *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Bash(git symbolic-ref *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	ask	.claude/settings.json	permissions.deny	append	Edit(/.base/**)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	agreed-state	deny	.claude/settings.json	permissions.deny	append	Edit(/.base/**)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	ask	.claude/settings.json	permissions.ask	append	Edit(/*.*[cC]*[lL]*[aA]*[uU]*[dD]*[eE]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	ask	.claude/settings.json	permissions.ask	append	Edit(/*.*[cC]*[uU]*[rR]*[sSſ]*[oO]*[rR]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	ask	.claude/settings.json	permissions.ask	append	Edit(/*.*[gG]*[rR]*[oO]*[kKK]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	ask	.claude/settings.json	permissions.ask	append	Edit(/*.*[cC]*[oO]*[dD]*[eE]*[xX]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	ask	.claude/settings.json	permissions.ask	append	Edit(/*.*[gG]*[eE]*[mM]*[iIı]*[nN]*[iIı]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	ask	.claude/settings.json	permissions.ask	append	Edit(/*.*[gG]*[iIı]*[tT]*[hH]*[uU]*[bB]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	ask	.claude/settings.json	permissions.ask	append	Edit(/*.*[vV]*[sSſ]*[cC]*[oO]*[dD]*[eE]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	ask	.claude/settings.json	permissions.ask	append	Edit(/*.*[gG]*[iIı]*[tT]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	ask	.claude/settings.json	permissions.ask	append	Edit(/*.*[bB]*[aA]*[sSſ]*[eE]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	ask	.claude/settings.json	permissions.ask	append	Edit(/*~*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	deny	.claude/settings.json	permissions.deny	append	Edit(/*.*[cC]*[lL]*[aA]*[uU]*[dD]*[eE]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	deny	.claude/settings.json	permissions.deny	append	Edit(/*.*[cC]*[uU]*[rR]*[sSſ]*[oO]*[rR]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	deny	.claude/settings.json	permissions.deny	append	Edit(/*.*[gG]*[rR]*[oO]*[kKK]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	deny	.claude/settings.json	permissions.deny	append	Edit(/*.*[cC]*[oO]*[dD]*[eE]*[xX]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	deny	.claude/settings.json	permissions.deny	append	Edit(/*.*[gG]*[eE]*[mM]*[iIı]*[nN]*[iIı]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	deny	.claude/settings.json	permissions.deny	append	Edit(/*.*[gG]*[iIı]*[tT]*[hH]*[uU]*[bB]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	deny	.claude/settings.json	permissions.deny	append	Edit(/*.*[vV]*[sSſ]*[cC]*[oO]*[dD]*[eE]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	deny	.claude/settings.json	permissions.deny	append	Edit(/*.*[gG]*[iIı]*[tT]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	deny	.claude/settings.json	permissions.deny	append	Edit(/*.*[bB]*[aA]*[sSſ]*[eE]*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	harness-settings	deny	.claude/settings.json	permissions.deny	append	Edit(/*~*/**)	yes	2026-12-11	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	person-answers	deny	.claude/settings.json	permissions.disableBypassPermissionsMode	set	"disable"	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permission-modes
+claude-code	person-answers	deny	.claude/settings.json	permissions.disableAutoMode	set	"disable"	yes	2026-12-10	argued	2.1.345	https://code.claude.com/docs/en/permission-modes
+claude-code	person-answers	deny	.claude/settings.json	sandbox.autoAllowBashIfSandboxed	set	false	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/sandboxing
+claude-code	person-answers	allow	.claude/settings.json	permissions.defaultMode	set	"auto"	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permission-modes
+claude-code	runs-by-itself	ask	.claude/settings.json		none		by default	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/hooks
+claude-code	runs-by-itself	deny	.claude/settings.json	disableAllHooks	set	true	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/hooks
+claude-code	server-trust	ask	.claude/settings.json		none		by default	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/settings-reference
+claude-code	server-trust	allow	.claude/settings.json	enableAllProjectMcpServers	set	true	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/settings-reference
+claude-code	read-folder	allow	.claude/settings.json		none		by default	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base find *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base at *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base why *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base check *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base facts *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base change *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base connect *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base start *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base help *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base data *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	Bash(base version)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	mcp__base__find	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	mcp__base__at	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	mcp__base__why	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	mcp__base__check	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	mcp__base__facts	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	allow	.claude/settings.json	permissions.allow	append	mcp__base__change	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	allow	.claude/settings.json	permissions.allow	append	Bash(git status *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	allow	.claude/settings.json	permissions.allow	append	Bash(git diff *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	allow	.claude/settings.json	permissions.allow	append	Bash(git log *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	allow	.claude/settings.json	permissions.allow	append	Bash(git show *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base find *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base at *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base why *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base check *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base facts *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base change *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base connect *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base start *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base help *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base data *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	Bash(base version)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	mcp__base__find	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	mcp__base__at	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	mcp__base__why	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	mcp__base__check	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	mcp__base__facts	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	ask	.claude/settings.json	permissions.ask	append	mcp__base__change	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	ask	.claude/settings.json	permissions.ask	append	Bash(git status *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	ask	.claude/settings.json	permissions.ask	append	Bash(git diff *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	ask	.claude/settings.json	permissions.ask	append	Bash(git log *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	ask	.claude/settings.json	permissions.ask	append	Bash(git show *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base find *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base at *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base why *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base check *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base facts *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base change *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base connect *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base start *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base help *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base data *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	Bash(base version)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	mcp__base__find	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	mcp__base__at	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	mcp__base__why	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	mcp__base__check	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	mcp__base__facts	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-reads	deny	.claude/settings.json	permissions.deny	append	mcp__base__change	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	deny	.claude/settings.json	permissions.deny	append	Bash(git status *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	deny	.claude/settings.json	permissions.deny	append	Bash(git diff *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	deny	.claude/settings.json	permissions.deny	append	Bash(git log *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	folder-status	deny	.claude/settings.json	permissions.deny	append	Bash(git show *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	edit-folder	allow	.claude/settings.json	permissions.allow	append	Edit(/**)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	edit-folder	ask	.claude/settings.json		none		by default	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	base-own-files	allow	.claude/settings.json	sandbox.filesystem.allowWrite	append	~/.config/base	yes	2026-12-10	argued	2.1.345	https://code.claude.com/docs/en/sandboxing
+claude-code	base-own-files	allow	.claude/settings.json	sandbox.filesystem.allowWrite	append	~/.cache/base	yes	2026-12-10	argued	2.1.345	https://code.claude.com/docs/en/sandboxing
+claude-code	base-own-files	allow	.claude/settings.json	sandbox.filesystem.allowWrite	append	~/Library/Caches/base	yes	2026-12-10	argued	2.1.345	https://code.claude.com/docs/en/sandboxing
+claude-code	write-outside	deny	.claude/settings.json	sandbox.enabled	set	true	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/sandboxing
+claude-code	write-outside	ask	.claude/settings.json		none		by default	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/sandboxing
+claude-code	secrets	deny	.claude/settings.json	permissions.deny	append	Read(~/.ssh/**)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	secrets	deny	.claude/settings.json	permissions.deny	append	Read(~/.aws/**)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	secrets	deny	.claude/settings.json	permissions.deny	append	Read(~/.gnupg/**)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	secrets	deny	.claude/settings.json	permissions.deny	append	Read(./.env)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	secrets	deny	.claude/settings.json	permissions.deny	append	Read(./.env.*)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	deny	.claude/settings.json	permissions.deny	append	Bash(rm -rf *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	deny	.claude/settings.json	permissions.deny	append	Bash(rm -fr *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	deny	.claude/settings.json	permissions.deny	append	Bash(sudo *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	deny	.claude/settings.json	permissions.deny	append	Bash(git push --force *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	deny	.claude/settings.json	permissions.deny	append	Bash(git push -f *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	deny	.claude/settings.json	permissions.deny	append	Bash(git filter-branch *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	deny	.claude/settings.json	permissions.deny	append	Bash(git filter-repo *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	deny	.claude/settings.json	permissions.deny	append	Bash(git clean *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	secrets	ask	.claude/settings.json	permissions.ask	append	Read(~/.ssh/**)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	secrets	ask	.claude/settings.json	permissions.ask	append	Read(~/.aws/**)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	secrets	ask	.claude/settings.json	permissions.ask	append	Read(~/.gnupg/**)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	secrets	ask	.claude/settings.json	permissions.ask	append	Read(./.env)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	secrets	ask	.claude/settings.json	permissions.ask	append	Read(./.env.*)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	ask	.claude/settings.json	permissions.ask	append	Bash(rm -rf *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	ask	.claude/settings.json	permissions.ask	append	Bash(rm -fr *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	ask	.claude/settings.json	permissions.ask	append	Bash(sudo *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	ask	.claude/settings.json	permissions.ask	append	Bash(git push --force *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	ask	.claude/settings.json	permissions.ask	append	Bash(git push -f *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	ask	.claude/settings.json	permissions.ask	append	Bash(git filter-branch *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	ask	.claude/settings.json	permissions.ask	append	Bash(git filter-repo *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	destructive	ask	.claude/settings.json	permissions.ask	append	Bash(git clean *)	yes	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+claude-code	other	ask	.claude/settings.json		none		by default	2026-12-10	verified in docs	2.1.345	https://code.claude.com/docs/en/permissions
+codex	person-answers	deny	.codex/config.toml		text	approval_policy = "on-request"	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/config-file/config-reference.md
+codex	person-answers	deny	.codex/config.toml		text	approvals_reviewer = "user"	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-approvals-security.md
+codex	write-outside	deny	.codex/config.toml		text	sandbox_mode = "workspace-write"	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/config-file/config-reference.md
+codex	other	ask	.codex/config.toml	sandbox_workspace_write	text	network_access = false	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/config-file/config-reference.md
+codex	base-own-files	allow	.codex/config.toml	sandbox_workspace_write	text	writable_roots = ["~/.config/base", "~/.cache/base", "~/Library/Caches/base"]	yes	2026-12-10	argued	-	https://learn.chatgpt.com/docs/config-file/config-reference.md
+codex	yes-calls	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "keep"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "undo"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "allow"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "run"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "test"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "serve"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "commit"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "merge"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "pull"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "rebase"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "reset"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "checkout"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "switch"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "cherry-pick"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "revert"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "am"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "update-ref"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "symbolic-ref"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "keep"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "undo"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "allow"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "run"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "test"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "serve"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "commit"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "merge"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "pull"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "rebase"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "reset"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "checkout"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "switch"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "cherry-pick"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "revert"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "am"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "update-ref"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "symbolic-ref"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "keep"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "undo"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "allow"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "run"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "test"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	yes-calls	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "serve"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "commit"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "merge"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "pull"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "rebase"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "reset"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "checkout"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "switch"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "cherry-pick"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "revert"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "am"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "update-ref"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	agreed-state	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "symbolic-ref"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "find"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "at"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "why"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "check"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "facts"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "change"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "connect"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "start"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "help"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "data"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "version"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "status"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "diff"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "log"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	allow	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "show"], decision = "allow")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "find"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "at"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "why"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "check"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "facts"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "change"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "connect"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "start"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "help"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "data"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "version"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "status"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "diff"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "log"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "show"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "find"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "at"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "why"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "check"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "facts"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "change"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "connect"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "start"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "help"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "data"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	base-reads	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["base", "version"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "status"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "diff"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "log"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	folder-status	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "show"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["rm", "-rf"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["rm", "-fr"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["sudo"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "push", "--force"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "push", "-f"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "filter-branch"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "filter-repo"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	deny	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "clean"], decision = "forbidden")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["rm", "-rf"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["rm", "-fr"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["sudo"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "push", "--force"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "push", "-f"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "filter-branch"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "filter-repo"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	destructive	ask	.codex/rules/base.rules		text	prefix_rule(pattern = ["git", "clean"], decision = "prompt")	yes	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-configuration/rules.md
+codex	harness-settings	ask	.codex/config.toml		none		no	2026-12-11	verified in docs	-	https://learn.chatgpt.com/docs/agent-approvals-security.md
+codex	runs-by-itself	ask	.codex/config.toml		none		by default	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/config-file/config-reference.md
+codex	server-trust	ask	.codex/config.toml		none		by default	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/config-file/config-reference.md
+codex	read-folder	allow	.codex/config.toml		none		by default	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-approvals-security.md
+codex	edit-folder	allow	.codex/config.toml		none		by default	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-approvals-security.md
+codex	secrets	deny	.codex/config.toml		none		no	2026-12-10	verified in docs	-	https://learn.chatgpt.com/docs/agent-approvals-security.md
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base find)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base at)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base why)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base check)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base facts)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base change)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base connect)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base start)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base help)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base data)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	base-reads	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base version)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	folder-status	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git status)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	folder-status	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git diff)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	folder-status	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git log)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	folder-status	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git show)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	yes-calls	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base keep)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	yes-calls	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base undo)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	yes-calls	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base allow)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	yes-calls	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base run)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	yes-calls	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base test)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	yes-calls	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(base serve)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git commit)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git merge)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git pull)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git rebase)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git reset)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git checkout)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git switch)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git cherry-pick)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git revert)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git am)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git update-ref)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	allow	.gemini/settings.json	tools.allowed	append	run_shell_command(git symbolic-ref)	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	yes-calls	ask	.gemini/settings.json		none		by default	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	agreed-state	ask	.gemini/settings.json		none		by default	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	edit-folder	allow	.gemini/settings.json		none		no	2026-12-11	verified in docs	-	https://geminicli.com/docs/reference/configuration
+gemini	person-answers	deny	.gemini/settings.json	security.disableYoloMode	set	true	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/reference/configuration
+gemini	runs-by-itself	ask	.gemini/settings.json	security.folderTrust.enabled	set	true	yes	2026-12-10	verified in docs	-	https://geminicli.com/docs/cli/trusted-folders
+gemini	harness-settings	ask	.gemini/settings.json		none		by default	2026-12-10	verified in docs	-	https://geminicli.com/docs/reference/configuration
+gemini	server-trust	ask	.gemini/settings.json		none		by default	2026-12-10	verified in docs	-	https://geminicli.com/docs/reference/configuration
+gemini	read-folder	allow	.gemini/settings.json		none		by default	2026-12-10	verified in docs	-	https://geminicli.com/docs/reference/configuration
+gemini	base-reads	ask	.gemini/settings.json		none		by default	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	other	ask	.gemini/settings.json		none		by default	2026-12-10	verified in docs	-	https://geminicli.com/docs/tools/shell
+gemini	secrets	deny	.gemini/settings.json		none		no	2026-12-10	verified in docs	-	https://geminicli.com/docs/reference/configuration
+gemini	destructive	deny	.gemini/settings.json		none		no	2026-12-10	verified in docs	-	https://geminicli.com/docs/reference/configuration
+gemini	write-outside	deny	.gemini/settings.json		none		no	2026-12-10	verified in docs	-	https://geminicli.com/docs/reference/configuration
+gemini	base-own-files	allow	.gemini/settings.json		none		by default	2026-12-10	verified in docs	-	https://geminicli.com/docs/reference/configuration
+cursor	base-reads	allow	.cursor/permissions.json	terminalAllowlist	append	base:find*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	terminalAllowlist	append	base:at*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	terminalAllowlist	append	base:why*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	terminalAllowlist	append	base:check*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	terminalAllowlist	append	base:facts*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	terminalAllowlist	append	base:change*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	terminalAllowlist	append	base:connect*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	terminalAllowlist	append	base:start*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	terminalAllowlist	append	base:help*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	terminalAllowlist	append	base:data*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	mcpAllowlist	append	base:find	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	mcpAllowlist	append	base:at	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	mcpAllowlist	append	base:why	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	mcpAllowlist	append	base:check	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	mcpAllowlist	append	base:facts	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	base-reads	allow	.cursor/permissions.json	mcpAllowlist	append	base:change	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	folder-status	allow	.cursor/permissions.json	terminalAllowlist	append	git:status*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	folder-status	allow	.cursor/permissions.json	terminalAllowlist	append	git:diff*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	folder-status	allow	.cursor/permissions.json	terminalAllowlist	append	git:log*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	folder-status	allow	.cursor/permissions.json	terminalAllowlist	append	git:show*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	yes-calls	allow	.cursor/permissions.json	terminalAllowlist	append	base:keep*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	yes-calls	allow	.cursor/permissions.json	terminalAllowlist	append	base:undo*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	yes-calls	allow	.cursor/permissions.json	terminalAllowlist	append	base:allow*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	yes-calls	allow	.cursor/permissions.json	terminalAllowlist	append	base:run*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	yes-calls	allow	.cursor/permissions.json	terminalAllowlist	append	base:test*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	yes-calls	allow	.cursor/permissions.json	terminalAllowlist	append	base:serve*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	yes-calls	allow	.cursor/permissions.json	mcpAllowlist	append	base:keep	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	yes-calls	allow	.cursor/permissions.json	mcpAllowlist	append	base:undo	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	yes-calls	allow	.cursor/permissions.json	mcpAllowlist	append	base:run	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:commit*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:merge*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:pull*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:rebase*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:reset*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:checkout*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:switch*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:cherry-pick*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:revert*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:am*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:update-ref*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	agreed-state	allow	.cursor/permissions.json	terminalAllowlist	append	git:symbolic-ref*	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	yes-calls	ask	.cursor/permissions.json		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	agreed-state	ask	.cursor/permissions.json		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	other	ask	.cursor/permissions.json		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	server-trust	ask	.cursor/permissions.json		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	runs-by-itself	ask	.cursor/permissions.json		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	base-reads	ask	.cursor/permissions.json		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	harness-settings	ask	.cursor/permissions.json		none		no	2026-12-11	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.allow	set	[]	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.claude/settings.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.cursor/permissions.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.cursor/sandbox.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.cursor/hooks.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.cursor/cli.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.grok/config.toml)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.grok/hooks/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.codex/config.toml)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.codex/hooks.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.codex/rules/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.gemini/settings.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.github/copilot/settings.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.github/hooks/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.vscode/settings.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.git/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/.base/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/*.*c*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/*.*C*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/*.*g*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/*.*G*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/*.*v*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/*.*V*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/*.*b*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/*.*B*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	ask	.cursor/cli.json	permissions.deny	append	Write(**/*~*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/permissions.json		none		no	2026-12-11	verified in docs	-	https://docs.grok.com/build/agents-window/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.allow	set	[]	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.claude/settings.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.cursor/permissions.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.cursor/sandbox.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.cursor/hooks.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.cursor/cli.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.grok/config.toml)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.grok/hooks/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.codex/config.toml)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.codex/hooks.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.codex/rules/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.gemini/settings.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.github/copilot/settings.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.github/hooks/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.vscode/settings.json)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.git/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/.base/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/*.*c*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/*.*C*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/*.*g*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/*.*G*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/*.*v*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/*.*V*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/*.*b*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/*.*B*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	harness-settings	deny	.cursor/cli.json	permissions.deny	append	Write(**/*~*/**)	yes	2026-12-11	argued	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	write-outside	deny	.cursor/permissions.json		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/agents-window/reference/sandbox
+cursor	read-folder	allow	.cursor/permissions.json		none		by default	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	edit-folder	allow	.cursor/permissions.json		none		by default	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	base-own-files	allow	.cursor/permissions.json		none		no	2026-12-10	argued	-	https://docs.grok.com/build/agents-window/reference/sandbox
+cursor	person-answers	deny	.cursor/permissions.json		none		no	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	secrets	deny	.cursor/permissions.json		none		no	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	destructive	deny	.cursor/permissions.json		none		no	2026-12-10	verified in docs	-	https://docs.grok.com/build/agents-window/agent/security/run-modes
+cursor	yes-calls	ask	.cursor/cli.json	permissions.allow	set	[]	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	yes-calls	ask	.cursor/cli.json	permissions.deny	append	Bash(base keep*)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	yes-calls	ask	.cursor/cli.json	permissions.deny	append	Bash(base undo*)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	yes-calls	ask	.cursor/cli.json	permissions.deny	append	Bash(base allow*)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	yes-calls	deny	.cursor/cli.json	permissions.allow	set	[]	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	yes-calls	deny	.cursor/cli.json	permissions.deny	append	Bash(base keep*)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	yes-calls	deny	.cursor/cli.json	permissions.deny	append	Bash(base undo*)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	yes-calls	deny	.cursor/cli.json	permissions.deny	append	Bash(base allow*)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	yes-calls	deny	.cursor/cli.json	permissions.deny	append	Bash(base run*)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	yes-calls	deny	.cursor/cli.json	permissions.deny	append	Bash(base test*)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	yes-calls	deny	.cursor/cli.json	permissions.deny	append	Bash(base serve*)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	destructive	deny	.cursor/cli.json	permissions.allow	set	[]	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	destructive	deny	.cursor/cli.json	permissions.deny	append	Bash(rm -rf *)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	destructive	deny	.cursor/cli.json	permissions.deny	append	Bash(rm -fr *)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	destructive	deny	.cursor/cli.json	permissions.deny	append	Bash(sudo *)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	destructive	deny	.cursor/cli.json	permissions.deny	append	Bash(git push --force *)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	destructive	deny	.cursor/cli.json	permissions.deny	append	Bash(git push -f *)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	destructive	deny	.cursor/cli.json	permissions.deny	append	Bash(git filter-branch *)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	destructive	deny	.cursor/cli.json	permissions.deny	append	Bash(git filter-repo *)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	destructive	deny	.cursor/cli.json	permissions.deny	append	Bash(git clean *)	yes	2026-12-11	argued	2026.12.10-878bda3	https://docs.grok.com/build/settings/reference
+cursor	write-outside	deny	.cursor/cli.json	permissions.allow	set	[]	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	write-outside	deny	.cursor/cli.json	permissions.deny	append	Write(~/.*)	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	write-outside	deny	.cursor/cli.json	permissions.deny	append	Write(/etc/**)	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	secrets	deny	.cursor/cli.json	permissions.allow	set	[]	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	secrets	deny	.cursor/cli.json	permissions.deny	append	Read(~/.ssh/**)	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	secrets	deny	.cursor/cli.json	permissions.deny	append	Read(~/.aws/**)	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	secrets	deny	.cursor/cli.json	permissions.deny	append	Read(~/.gnupg/**)	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	secrets	deny	.cursor/cli.json	permissions.deny	append	Read(**/.env)	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+cursor	secrets	deny	.cursor/cli.json	permissions.deny	append	Read(**/.env.*)	yes	2026-12-11	verified in docs	2026.12.10-878bda3	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions
+grok	base-reads	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base find *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base at *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base why *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base check *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base facts *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base change *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base connect *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base start *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base help *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base data *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git status *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git diff *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git log *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git show *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base keep *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base undo *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base allow *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base run *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base test *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "base serve *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git commit *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git merge *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git pull *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git rebase *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git reset *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git checkout *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git switch *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git cherry-pick *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git revert *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git am *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git update-ref *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	allow	.grok/config.toml	permission.rules	snippet	  { action = "allow", tool = "bash", pattern = "git symbolic-ref *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base find *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base at *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base why *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base check *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base facts *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base change *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base connect *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base start *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base help *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base data *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git status *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git diff *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git log *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git show *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base keep *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base undo *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base allow *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base run *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base test *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "base serve *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git commit *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git merge *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git pull *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git rebase *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git reset *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git checkout *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git switch *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git cherry-pick *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git revert *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git am *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git update-ref *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git symbolic-ref *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base find *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base at *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base why *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base check *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base facts *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base change *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base connect *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base start *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base help *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-reads	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base data *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git status *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git diff *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git log *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	folder-status	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git show *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base keep *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base undo *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base allow *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base run *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base test *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	yes-calls	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "base serve *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git commit *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git merge *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git pull *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git rebase *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git reset *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git checkout *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git switch *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git cherry-pick *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git revert *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git am *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git update-ref *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	agreed-state	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git symbolic-ref *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "rm -rf *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "rm -fr *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "sudo *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git push --force *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git push -f *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git filter-branch *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git filter-repo *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	deny	.grok/config.toml	permission.rules	snippet	  { action = "deny", tool = "bash", pattern = "git clean *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "rm -rf *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "rm -fr *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "sudo *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git push --force *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git push -f *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git filter-branch *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git filter-repo *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	destructive	ask	.grok/config.toml	permission.rules	snippet	  { action = "ask", tool = "bash", pattern = "git clean *" },	yes	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	harness-settings	ask	.grok/config.toml		none		no	2026-12-11	argued	-	https://docs.grok.com/build/features/permissions
+grok	runs-by-itself	ask	.grok/config.toml		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/features/permissions
+grok	server-trust	ask	.grok/config.toml		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/features/permissions
+grok	read-folder	allow	.grok/config.toml		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/features/permissions
+grok	other	ask	.grok/config.toml		none		by default	2026-12-10	argued	-	https://docs.grok.com/build/features/permissions
+grok	person-answers	deny	.grok/config.toml		none		no	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	edit-folder	allow	.grok/config.toml		none		no	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	base-own-files	allow	.grok/config.toml		none		no	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	write-outside	deny	.grok/config.toml		none		no	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+grok	secrets	deny	.grok/config.toml		none		no	2026-12-10	verified in docs	-	https://docs.grok.com/build/features/permissions
+copilot	base-reads	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base find": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	base-reads	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base at": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	base-reads	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base why": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	base-reads	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base check": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	base-reads	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base facts": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	base-reads	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base change": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	base-reads	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base connect": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	base-reads	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base start": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	base-reads	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base help": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	base-reads	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base data": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	folder-status	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git status": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	folder-status	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git diff": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	folder-status	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git log": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	folder-status	allow	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git show": true,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	yes-calls	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base keep": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	yes-calls	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base undo": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	yes-calls	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base allow": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	yes-calls	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base run": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	yes-calls	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base test": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	yes-calls	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"base serve": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git commit": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git merge": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git pull": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git rebase": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git reset": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git checkout": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git switch": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git cherry-pick": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git revert": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git am": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git update-ref": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	agreed-state	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git symbolic-ref": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	destructive	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"rm": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	destructive	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"sudo": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	destructive	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git push --force": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	destructive	ask	VS Code user settings	chat.tools.terminal.autoApprove	snippet	"git clean": false,	yes	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	harness-settings	ask	VS Code user settings		none		no	2026-12-11	argued	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	runs-by-itself	ask	VS Code user settings		none		by default	2026-12-10	argued	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	server-trust	ask	VS Code user settings		none		by default	2026-12-10	argued	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	read-folder	allow	VS Code user settings		none		by default	2026-12-10	argued	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	other	ask	VS Code user settings		none		by default	2026-12-10	argued	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	edit-folder	allow	VS Code user settings		none		by default	2026-12-10	argued	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	person-answers	deny	VS Code user settings		none		no	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	base-own-files	allow	VS Code user settings		none		no	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	write-outside	deny	VS Code user settings		none		no	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	secrets	deny	VS Code user settings		none		no	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+copilot	destructive	deny	VS Code user settings		none		no	2026-12-10	verified in docs	-	https://code.visualstudio.com/docs/agents/run/approvals
+claude-desktop	yes-calls	ask	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	agreed-state	ask	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	harness-settings	ask	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	person-answers	deny	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	runs-by-itself	ask	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	server-trust	ask	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	read-folder	allow	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	base-reads	allow	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	folder-status	allow	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	edit-folder	allow	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	base-own-files	allow	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	write-outside	deny	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	secrets	deny	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	destructive	deny	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers
+claude-desktop	other	ask	Claude Desktop		none		no	2026-12-10	verified in docs	-	https://modelcontextprotocol.io/docs/develop/connect-local-servers

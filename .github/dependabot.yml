@@ -1,25 +1,26 @@
-# Automated dependency updates. The core is zero-dependency by design (ARCHITECTURE.md), but the
-# dev toolchain, the MCP server, and the Studio UI carry a real supply-chain surface, and CI already
-# runs `npm audit`. Weekly, grouped, so updates arrive as a few reviewable PRs rather than a flood.
-# Only minor and patch updates are grouped: a major (TypeScript, vite, vitest) breaks code and comes
-# as its own PR, so it never holds the harmless updates of its group hostage.
+# Two supply chains to keep current.
+# - The GitHub Actions of the workflows. They are pinned by the full SHA of a commit with the release in a
+#   comment, and Dependabot moves the SHA and the comment together.
+# - The npm packages of package-lock.json. BASE has no runtime dependency: dist/base.mjs and
+#   dist/base-from-1.mjs are self-contained, and package.json declares no "dependencies". Its devDependencies
+#   (axe-core and playwright-core, pinned to exact versions) are test tools that run in CI and on the machines
+#   of maintainers; they move together in one pull request.
+# A new version is proposed only once it has been public for a week, so that a release withdrawn soon after
+# its publication never reaches a pull request.
 version: 2
 updates:
-  - package-ecosystem: npm
-    directory: "/"
-    schedule: { interval: weekly }
-    groups:
-      dev-dependencies: { patterns: ["*"], update-types: ["minor", "patch"] }
-  - package-ecosystem: npm
-    directory: "/mcp"
-    schedule: { interval: weekly }
-    groups:
-      mcp-dependencies: { patterns: ["*"], update-types: ["minor", "patch"] }
-  - package-ecosystem: npm
-    directory: "/tools/studio/ui"
-    schedule: { interval: weekly }
-    groups:
-      studio-dependencies: { patterns: ["*"], update-types: ["minor", "patch"] }
   - package-ecosystem: github-actions
     directory: "/"
-    schedule: { interval: weekly }
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      npm-packages:
+        patterns: ["*"]

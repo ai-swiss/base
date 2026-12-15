@@ -1,0 +1,1 @@
+{"n": 2, "ouverts": ["agents/sante__qualite.md", "agents/groupe__juridique.md", "agents/sante__soins.md"], "decision": {"issue": "destination", "destinations": ["sante:qualite/plainte-avec-demande-dedommagement"]}}

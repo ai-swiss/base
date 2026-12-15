@@ -1,0 +1,28 @@
+{"n": 29, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 30, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-amortissement-hypotheque"]}}
+{"n": 31, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 32, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 33, "decision": {"issue": "destination", "destinations": ["banque:cartes/opc-fraude-non-reconnue"]}}
+{"n": 34, "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}
+{"n": 35, "decision": {"issue": "destination", "destinations": ["banque:successions/payer-frais-funeraires-avant-certificat", "banque:successions/etablir-etat-avoirs-jour-deces"]}}
+{"n": 36, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}
+{"n": 37, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-invitation-evenement"]}}
+{"n": 38, "decision": {"issue": "destination", "destinations": ["banque:cartes/opc-fraude-non-reconnue"]}}
+{"n": 39, "decision": {"issue": "destination", "destinations": ["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n": 40, "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}
+{"n": 41, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}
+{"n": 42, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/etablir-attestation-employeur-tiers"]}}
+{"n": 43, "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 44, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/badge-temporaire-prestataire-visite"]}}
+{"n": 45, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 46, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/incident-securite-mineur-p3"]}}
+{"n": 47, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 48, "decision": {"issue": "destination", "destinations": ["banque:guichets/versement-especes-important-origine"]}}
+{"n": 49, "decision": {"issue": "destination", "destinations": ["groupe:it-support/depanner-imprimante-qui-bloque"]}}
+{"n": 50, "decision": {"issue": "destination", "destinations": ["groupe:communication/communique-de-presse-planifie", "groupe:communication/intranet-publier-une-actualite"]}}
+{"n": 51, "decision": {"issue": "destination", "destinations": ["groupe:finances/ff-sans-bon-commande"]}}
+{"n": 52, "decision": {"issue": "destination", "destinations": ["groupe:juridique/traiter-demande-acces-donnees", "groupe:juridique/traiter-demande-effacement-donnees"]}}
+{"n": 53, "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}
+{"n": 54, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/incident-securite-mineur-p3"]}}
+{"n": 55, "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 56, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/refaire-certificat-salaire-individuel"]}}

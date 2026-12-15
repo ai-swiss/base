@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Extension probe</title>
+<style>
+/* The probe is 424 px high, more than the least height Studio gives a frame (20rem): its foot shows only in a
+   frame that took the height of the place it stands in. */
+body { display: flex; flex-direction: column; box-sizing: border-box; min-height: 400px; margin: 12px; font: 14px/1.4 system-ui, sans-serif; color: #0c0c0c; background: #ffffff; }
+p { margin: 0; }
+#foot { margin-top: auto; }
+:root[data-theme="dark"] body { color: #f3f4f6; background: #15181d; }
+</style>
+</head>
+<body>
+<p id="said">Extension probe: no port yet.</p>
+<p id="foot">Extension probe: foot.</p>
+<script>
+// A Studio extension that does nothing but say when the page hands it its port, so a journey can see it mounted,
+// and the theme the page tells it afterwards on that port, so a journey can see that a live frame is told. It
+// takes the ink and the surface of the theme the page names, with the port and on each change, so that a capture
+// of the page in the dark theme shows no light frame. A journey that needs a proposal calls
+// `probePropose(change, note)` in the frame: the probe sends the operation `propose` on its port and shows the
+// answer of the page.
+function followTheme(theme) {
+  if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
+}
+window.addEventListener('message', (event) => {
+  const port = event.ports && event.ports[0];
+  if (!port) return;
+  followTheme(event.data && event.data.theme);
+  document.getElementById('said').textContent = 'Extension probe: port received.';
+  port.onmessage = (told) => {
+    if (told.data && told.data.type === 'theme') {
+      followTheme(told.data.theme);
+      document.getElementById('said').textContent = 'Extension probe: theme ' + told.data.theme + '.';
+    } else if (told.data && told.data.id === 'probe-1') document.getElementById('said').textContent = 'Extension probe: answer ' + JSON.stringify(told.data) + '.';
+  };
+  window.probePropose = (change, note) => port.postMessage({ id: 'probe-1', op: 'propose', change, note });
+});
+</script>
+</body>
+</html>

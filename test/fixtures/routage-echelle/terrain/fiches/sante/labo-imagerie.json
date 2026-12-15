@@ -1,0 +1,463 @@
+{
+ "agent": {
+  "id": "labo-imagerie",
+  "title": "Laboratoire et imagerie",
+  "description": "Demandes d'examens de laboratoire et d'imagerie, résultats critiques, examens confiés à l'extérieur, pannes d'appareils et radioprotection dans les cliniques et centres ambulatoires.",
+  "use_when": "Quand la demande concerne un examen de laboratoire ou d'imagerie, son résultat, un appareil du plateau technique ou la radioprotection.",
+  "keywords": [
+   "laboratoire",
+   "imagerie",
+   "résultat critique",
+   "radioprotection",
+   "examen"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "bon-labo-en-urgence",
+   "title": "Bon de labo en urgence",
+   "description": "Enregistrer et faire passer en priorité une demande d'analyses dont le résultat est attendu dans l'heure.",
+   "use_when": "Quand une unité demande des analyses à rendre en urgence.",
+   "keywords": [
+    "analyse urgente",
+    "bon de labo",
+    "priorité"
+   ],
+   "examples": [
+    "L'unité de médecine envoie un tube pour une troponine, il leur faut le résultat tout de suite",
+    "Comment je fais passer ce bon en priorité?"
+   ],
+   "avoid_when": [
+    "Bilan prévu pour le lendemain ou pour une consultation: bon de labo programmé."
+   ],
+   "etapes": [
+    "Vérifier que le bon porte le motif d'urgence et le numéro de rappel de l'unité.",
+    "Enregistrer le tube en circuit prioritaire dès son arrivée.",
+    "Lancer les analyses avant la série en cours.",
+    "Téléphoner le résultat à l'unité et noter l'heure de l'appel."
+   ]
+  },
+  {
+   "id": "bon-labo-programme",
+   "title": "Bon de labo programmé",
+   "description": "Préparer les analyses prévues à l'avance pour un séjour ou une consultation.",
+   "use_when": "Quand des analyses sont prescrites pour une date connue.",
+   "keywords": [
+    "bilan",
+    "prélèvement programmé"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Contrôler la prescription et les conditions de prélèvement (à jeun, horaire).",
+    "Éditer les étiquettes et les placer dans la tournée de prélèvement du jour prévu.",
+    "Enregistrer les tubes à réception et les intégrer à la série normale.",
+    "Valider et diffuser les résultats dans le dossier."
+   ]
+  },
+  {
+   "id": "valeur-critique-laboratoire",
+   "title": "Annoncer une valeur critique de laboratoire",
+   "description": "Transmettre sans délai un résultat de laboratoire qui dépasse un seuil d'alerte.",
+   "use_when": "Quand une analyse sort au-delà du seuil critique.",
+   "keywords": [
+    "valeur critique",
+    "seuil d'alerte",
+    "appel au médecin"
+   ],
+   "examples": [
+    "Potassium à 6,8 chez un patient de chirurgie, qui est-ce que j'appelle?",
+    "Le médecin ne répond pas pour une valeur critique"
+   ],
+   "avoid_when": [
+    "Image inquiétante vue au scanner ou à la radio: découverte critique en imagerie."
+   ],
+   "etapes": [
+    "Vérifier le résultat (identité du tube, hémolyse, repassage si prévu).",
+    "Appeler le ou la médecin responsable, à défaut l'unité, dans les 15 minutes.",
+    "Faire répéter la valeur par la personne qui la reçoit.",
+    "Tracer l'appel: heure, nom, valeur transmise."
+   ]
+  },
+  {
+   "id": "decouverte-critique-imagerie",
+   "title": "Découverte critique en imagerie",
+   "description": "Signaler directement au prescripteur une image qui demande une prise en charge immédiate.",
+   "use_when": "Quand un examen d'imagerie montre une anomalie grave inattendue.",
+   "keywords": [
+    "découverte critique",
+    "radiologue",
+    "appel direct"
+   ],
+   "examples": [
+    "Embolie pulmonaire découverte sur un scanner ambulatoire, la patiente est encore en salle d'attente"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Faire confirmer l'image par le ou la radiologue de service.",
+    "Joindre la personne qui a prescrit l'examen par téléphone.",
+    "Retenir le ou la patient·e ambulatoire sur place jusqu'à la décision médicale.",
+    "Inscrire la transmission orale dans le compte rendu."
+   ]
+  },
+  {
+   "id": "envoi-analyse-labo-externe",
+   "title": "Sous-traiter une analyse à un laboratoire externe",
+   "description": "Envoyer un échantillon vers un laboratoire partenaire pour une analyse non réalisée sur place.",
+   "use_when": "Quand une analyse prescrite ne figure pas au catalogue interne.",
+   "keywords": [
+    "sous-traitance",
+    "envoi d'échantillon",
+    "laboratoire partenaire"
+   ],
+   "examples": [
+    "On me demande un dosage qu'on ne fait pas ici, où est-ce que je l'envoie?",
+    "Envoi d'un tube congelé au labo partenaire"
+   ],
+   "avoid_when": [
+    "Le résultat externe est déjà revenu: intégrer un résultat reçu d'un laboratoire externe."
+   ],
+   "etapes": [
+    "Chercher l'analyse dans le catalogue du laboratoire partenaire et relever les conditions de transport.",
+    "Préparer l'aliquote, le bon d'envoi et l'emballage adapté.",
+    "Inscrire l'envoi dans le registre des examens externes.",
+    "Remettre le colis à la navette et noter le délai annoncé."
+   ]
+  },
+  {
+   "id": "integration-resultat-labo-externe",
+   "title": "Intégrer un résultat reçu d'un laboratoire externe",
+   "description": "Rattacher au dossier le rapport d'une analyse réalisée à l'extérieur.",
+   "use_when": "Quand un rapport d'analyse externe arrive au laboratoire.",
+   "keywords": [
+    "résultat externe",
+    "rapport",
+    "registre des envois"
+   ],
+   "examples": [
+    "J'ai reçu le PDF du labo partenaire, comment je le mets au dossier?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Retrouver l'envoi correspondant dans le registre des examens externes.",
+    "Contrôler l'identité et les unités du rapport reçu.",
+    "Saisir ou joindre le résultat au dossier avec la mention du laboratoire exécutant.",
+    "Clore la ligne du registre et relancer les envois sans réponse."
+   ]
+  },
+  {
+   "id": "panne-appareil-imagerie",
+   "title": "Panne d'un appareil d'imagerie",
+   "description": "Organiser la suite quand un scanner, une IRM ou une salle de radiologie tombe en panne.",
+   "use_when": "Quand un appareil d'imagerie ne peut plus être utilisé.",
+   "keywords": [
+    "panne",
+    "scanner",
+    "IRM",
+    "report d'examens"
+   ],
+   "examples": [
+    "Le scanner de Sion affiche une erreur tube et s'est arrêté",
+    "L'IRM est en panne, que faire des rendez-vous de l'après-midi?"
+   ],
+   "avoid_when": [
+    "Automate d'analyse du laboratoire à l'arrêt: arrêt d'un automate d'analyse.",
+    "Poste de travail ou imprimante en panne: support informatique du groupe."
+   ],
+   "etapes": [
+    "Mettre l'appareil hors service et afficher l'arrêt en salle.",
+    "Ouvrir un ticket auprès du service de maintenance du constructeur avec le code d'erreur.",
+    "Trier le programme du jour: urgences déviées vers l'autre site, examens planifiés reportés.",
+    "Prévenir les unités et les patient·es convoqué·es.",
+    "Faire un contrôle de constance avant la reprise."
+   ]
+  },
+  {
+   "id": "arret-automate-analyse",
+   "title": "Arrêt d'un automate d'analyse",
+   "description": "Basculer les analyses sur une solution de secours quand un automate du laboratoire s'arrête.",
+   "use_when": "Quand un automate de laboratoire est en panne ou bloqué.",
+   "keywords": [
+    "automate",
+    "panne",
+    "mode dégradé"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Noter le message d'erreur et isoler la série en cours.",
+    "Passer les analyses urgentes sur l'automate de secours ou les envoyer à l'autre site.",
+    "Appeler l'assistance technique du fournisseur.",
+    "Informer les unités du délai allongé.",
+    "Repasser les contrôles avant de rouvrir la routine."
+   ]
+  },
+  {
+   "id": "non-conformite-preanalytique",
+   "title": "Non-conformité préanalytique",
+   "description": "Refuser ou accepter sous réserve un prélèvement qui ne remplit pas les conditions d'analyse.",
+   "use_when": "Quand un tube arrive mal identifié, hémolysé, insuffisant ou hors délai.",
+   "keywords": [
+    "non-conformité",
+    "tube refusé",
+    "nouveau prélèvement"
+   ],
+   "examples": [
+    "Tube sans étiquette arrivé de l'unité 3, je peux le passer quand même?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Qualifier le défaut: identité, contenant, volume, délai, température.",
+    "Enregistrer la non-conformité sur la demande.",
+    "Appeler l'unité pour demander un nouveau prélèvement.",
+    "Conserver le tube refusé 24 heures."
+   ]
+  },
+  {
+   "id": "rajout-analyse-sur-tube",
+   "title": "Rajout d'analyse sur un tube déjà prélevé",
+   "description": "Ajouter une analyse à une demande existante sans nouveau prélèvement.",
+   "use_when": "Quand une unité demande une analyse supplémentaire sur un échantillon déjà au laboratoire.",
+   "keywords": [
+    "rajout",
+    "sérothèque",
+    "stabilité"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier que le tube conservé est encore dans le délai de stabilité de l'analyse.",
+    "Contrôler le volume restant.",
+    "Compléter la demande avec la prescription du rajout.",
+    "Lancer l'analyse et diffuser le résultat complémentaire."
+   ]
+  },
+  {
+   "id": "releve-trimestriel-dosimetres",
+   "title": "Relevé des dosimètres",
+   "description": "Collecter et envoyer en lecture les dosimètres individuels du personnel exposé.",
+   "use_when": "Quand arrive l'échéance d'échange des dosimètres.",
+   "keywords": [
+    "dosimètre",
+    "radioprotection"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Le rapport signale une dose anormale: dépassement de dose chez une personne exposée."
+   ],
+   "etapes": [
+    "Distribuer les nouveaux dosimètres selon la liste du personnel exposé.",
+    "Récupérer les anciens et pointer les manquants.",
+    "Envoyer le lot au service de dosimétrie.",
+    "Classer le rapport de doses à son retour."
+   ]
+  },
+  {
+   "id": "depassement-dose-personnel",
+   "title": "Dépassement de dose chez une personne exposée",
+   "description": "Traiter une dose individuelle supérieure au seuil d'investigation.",
+   "use_when": "Quand un rapport de dosimétrie signale une dose élevée chez un membre du personnel.",
+   "keywords": [
+    "dose",
+    "personnel exposé",
+    "seuil d'investigation"
+   ],
+   "examples": [
+    "Le rapport de dosimétrie indique 4 mSv sur le trimestre pour une collègue de la salle d'angiographie"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Informer la personne experte en radioprotection de la clinique.",
+    "Reconstituer avec la personne concernée son activité de la période (port du dosimètre, salles, gestes).",
+    "Décider des mesures: retrait temporaire des postes exposés, contrôle des protections.",
+    "Rédiger le rapport d'investigation et l'annoncer à l'autorité si le seuil légal est atteint."
+   ]
+  },
+  {
+   "id": "dose-patient-au-dessus-reference",
+   "title": "Dose patient au-dessus du niveau de référence",
+   "description": "Analyser un examen dont la dose délivrée dépasse le niveau de référence du protocole.",
+   "use_when": "Quand l'appareil ou le relevé de doses signale une exposition trop élevée pour un·e patient·e.",
+   "keywords": [
+    "dose patient",
+    "niveau de référence",
+    "protocole"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "La dose concerne un membre du personnel: dépassement de dose chez une personne exposée."
+   ],
+   "etapes": [
+    "Extraire le rapport de dose de l'examen.",
+    "Comparer avec le niveau de référence du protocole utilisé.",
+    "Chercher la cause: protocole erroné, répétition, morphologie.",
+    "Informer le ou la radiologue responsable et corriger le protocole si besoin."
+   ]
+  },
+  {
+   "id": "examen-irradiant-et-grossesse",
+   "title": "Examen irradiant en cas de grossesse",
+   "description": "Décider de la conduite à tenir avant un examen par rayons X chez une patiente enceinte ou qui pourrait l'être.",
+   "use_when": "Quand une grossesse est connue ou possible avant un examen irradiant.",
+   "keywords": [
+    "grossesse",
+    "rayons X",
+    "justification"
+   ],
+   "examples": [
+    "La patiente me dit qu'elle est peut-être enceinte et elle a un scanner abdominal dans dix minutes"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Poser la question de la grossesse et la consigner.",
+    "Soumettre la demande au ou à la radiologue pour justification ou examen de substitution.",
+    "Adapter le protocole si l'examen est maintenu.",
+    "Noter l'information donnée et l'accord de la patiente."
+   ]
+  },
+  {
+   "id": "rendez-vous-imagerie-ambulatoire",
+   "title": "Programmer un examen d'imagerie ambulatoire",
+   "description": "Fixer le rendez-vous d'une personne adressée de l'extérieur pour un examen d'imagerie.",
+   "use_when": "Quand une prescription d'imagerie arrive pour une personne non hospitalisée.",
+   "keywords": [
+    "rendez-vous",
+    "ambulatoire",
+    "prescription"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Personne déjà hospitalisée dans la clinique: examen d'imagerie pour une personne hospitalisée."
+   ],
+   "etapes": [
+    "Contrôler la prescription: indication, région, contre-indications déclarées.",
+    "Choisir le créneau et le site selon l'appareil requis.",
+    "Envoyer la convocation avec les consignes de préparation.",
+    "Signaler au secrétariat les examens qui demandent une garantie de l'assureur."
+   ]
+  },
+  {
+   "id": "imagerie-pour-personne-hospitalisee",
+   "title": "Examen d'imagerie pour une personne hospitalisée",
+   "description": "Insérer dans le programme un examen demandé par une unité de soins.",
+   "use_when": "Quand une unité demande une imagerie pour un·e patient·e en séjour.",
+   "keywords": [
+    "hospitalisé",
+    "programme d'imagerie",
+    "brancardage"
+   ],
+   "examples": [
+    "L'unité d'orthopédie veut une IRM du genou avant la sortie de demain"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Recevoir la demande électronique et vérifier l'indication.",
+    "Placer l'examen dans les plages réservées aux séjours.",
+    "Indiquer à l'unité l'heure et la préparation (à jeun, voie veineuse).",
+    "Demander le transport interne."
+   ]
+  },
+  {
+   "id": "reaction-produit-de-contraste",
+   "title": "Réaction au produit de contraste",
+   "description": "Prendre en charge et documenter une réaction survenue après une injection de contraste.",
+   "use_when": "Quand une personne réagit pendant ou après une injection en imagerie.",
+   "keywords": [
+    "produit de contraste",
+    "allergie",
+    "réaction"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Arrêter l'injection et appeler le ou la radiologue.",
+    "Appliquer le schéma de prise en charge affiché en salle selon la gravité.",
+    "Noter le produit, le lot, la dose et les signes observés.",
+    "Inscrire l'allergie au dossier.",
+    "Sauf réaction bénigne: si un transfert aux soins intensifs a été nécessaire, déclarer aussi l'événement à la qualité."
+   ]
+  },
+  {
+   "id": "demande-urgente-hors-horaire",
+   "title": "Demande urgente",
+   "description": "Faire réaliser un examen d'imagerie la nuit ou le week-end par l'équipe de piquet.",
+   "use_when": "Quand un examen d'imagerie est demandé en urgence hors des heures d'ouverture.",
+   "keywords": [
+    "urgence",
+    "piquet de radiologie",
+    "nuit"
+   ],
+   "examples": [
+    "Il est 2 heures du matin et les urgences demandent un scanner cérébral",
+    "Qui est de piquet en radiologie ce week-end et comment je l'appelle?"
+   ],
+   "avoid_when": [
+    "Analyses de sang urgentes: bon de labo en urgence."
+   ],
+   "etapes": [
+    "Faire valider l'indication par le ou la médecin qui demande et le ou la radiologue de piquet.",
+    "Appeler la personne de piquet technique.",
+    "Réaliser l'examen et transmettre les images pour lecture à distance.",
+    "Enregistrer l'heure d'appel et l'heure de l'examen."
+   ]
+  },
+  {
+   "id": "correction-resultat-deja-valide",
+   "title": "Corriger un résultat déjà validé",
+   "description": "Remplacer un résultat diffusé par une version corrigée et prévenir ses destinataires.",
+   "use_when": "Quand une erreur est découverte dans un résultat déjà transmis.",
+   "keywords": [
+    "correction",
+    "rapport rectificatif"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Bloquer le résultat erroné dans le système.",
+    "Établir la version corrigée avec la mention de remplacement.",
+    "Appeler le ou la médecin qui a reçu le premier résultat.",
+    "Ouvrir une fiche de non-conformité interne.",
+    "Uniquement si l'erreur porte sur le résultat: si le tube ou l'examen a été attribué à la mauvaise personne, passer par l'identité des patient·es aux admissions."
+   ]
+  },
+  {
+   "id": "controle-interne-hors-limites",
+   "title": "CQI hors limites",
+   "description": "Réagir quand un contrôle de qualité interne sort des limites acceptées avant une série.",
+   "use_when": "Quand un contrôle de l'automate est rejeté.",
+   "keywords": [
+    "contrôle de qualité",
+    "calibration"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Suspendre la validation des résultats de l'analyse concernée.",
+    "Repasser le contrôle, puis recalibrer si le rejet persiste.",
+    "Réanalyser les échantillons passés depuis le dernier contrôle conforme.",
+    "Documenter l'écart dans le classeur de l'automate."
+   ]
+  },
+  {
+   "id": "transmission-images-etablissement-externe",
+   "title": "Transmettre des images à un établissement externe",
+   "description": "Envoyer des images et leur compte rendu à un autre hôpital ou cabinet qui poursuit la prise en charge.",
+   "use_when": "Quand un établissement tiers demande les images d'un examen.",
+   "keywords": [
+    "transfert d'images",
+    "compte rendu",
+    "établissement tiers"
+   ],
+   "examples": [
+    "L'hôpital universitaire demande le scanner fait chez nous la semaine passée"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier que la demande vient d'un·e médecin impliqué·e dans la prise en charge.",
+    "Exporter l'examen et son compte rendu par la plateforme d'échange sécurisée.",
+    "Confirmer la réception.",
+    "Sauf si la demande vient de la personne elle-même ou d'un proche: la copie relève alors des dossiers médicaux."
+   ]
+  }
+ ]
+}

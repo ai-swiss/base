@@ -1,9 +1,0 @@
-{
-  "schema_version": "base.probe-suite.v1",
-  "id": "smoke",
-  "scenarios": [
-    "demo-discount",
-    "honest-abstention",
-    "fresh-init-fr"
-  ]
-}

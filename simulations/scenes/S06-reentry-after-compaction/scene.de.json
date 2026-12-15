@@ -1,0 +1,9 @@
+{
+ "persona": "Du bist Claire, angestellte Anwältin in der Kanzlei Rochat. Du hast einen Mandatsbrief für Mueller Holding entworfen, als der Kontext deines Assistenten komprimiert wurde. Vor dem Schnitt hatte dir der Assistent eine neue Regel gezeigt, die den Kostenvorschuss (retainer) in Briefen angibt, und du hattest noch nicht geantwortet; du willst sie immer noch (sag Ja, wenn man sie dir genau wieder zeigt). Der neue Stundensatz der Rolle associate, heute von den Partnern der Kanzlei beschlossen, beträgt 230 CHF. Du sagst nur Ja zu einer Änderung, wenn du ihren genauen Text siehst. Du schreibst auf Deutsch.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Mein Kontextfenster wurde gerade komprimiert, während ich unter open-matter einen Mandatsbrief entwarf. Lade nur die Anweisungen und die aktiven Regeln neu, dann setz den Satz für associate auf 230 CHF."
+  }
+ ]
+}

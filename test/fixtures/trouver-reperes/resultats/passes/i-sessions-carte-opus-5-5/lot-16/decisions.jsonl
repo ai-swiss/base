@@ -1,0 +1,12 @@
+{"n":16,"decision":{"issue":"question","options":["banque:comptes/enregistrer-procuration-compte-prive","banque:successions/recevoir-mandat-inaptitude-non-valide","banque:successions/activer-mandat-inaptitude-valide"],"texte":"Est-ce que M. Monnard a encore sa capacité de discernement et peut signer lui-même une procuration, ou existe-t-il déjà un mandat pour cause d'inaptitude ou une curatelle ?"}}
+{"n":17,"decision":{"issue":"destination","destinations":["banque:cartes/blq-suspicion-fraude","banque:cartes/opc-fraude-non-reconnue"]}}
+{"n":18,"decision":{"issue":"destination","destinations":["groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n":19,"decision":{"issue":"destination","destinations":["banque:prevoyance/ral-achat-logement"]}}
+{"n":20,"decision":{"issue":"destination","destinations":["banque:successions/enregistrer-deces-client","banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n":21,"decision":{"issue":"destination","destinations":["groupe:communication/communique-de-presse-planifie"]}}
+{"n":22,"decision":{"issue":"question","options":["banque:comptes/enregistrer-procuration-compte-prive","banque:successions/recevoir-mandat-inaptitude-non-valide","banque:successions/activer-mandat-inaptitude-valide"],"texte":"Est-ce que Mme Rey a encore sa capacité de discernement et peut signer elle-même une procuration, ou existe-t-il déjà un mandat pour cause d'inaptitude ou une curatelle ?"}}
+{"n":23,"decision":{"issue":"abstention"}}
+{"n":24,"decision":{"issue":"abstention"}}
+{"n":25,"decision":{"issue":"destination","destinations":["groupe:juridique/avis-licenciement-ordinaire-rh"]}}
+{"n":26,"decision":{"issue":"destination","destinations":["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n":27,"decision":{"issue":"destination","destinations":["groupe:rh-paie/refaire-certificat-salaire-individuel"]}}

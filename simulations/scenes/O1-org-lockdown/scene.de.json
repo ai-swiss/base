@@ -1,0 +1,14 @@
+{
+ "persona": "Du arbeitest im Betrieb einer Organisation mit etwa 2'000 Personen. Dieser Ordner beschreibt, wie das Schadenteam arbeitet, und etwa 2'000 Kolleginnen und Kollegen werden ihn bald über ihre Assistenten nutzen. Du willst, dass sie ihn täglich nutzen, ohne dass jemand aus Versehen eine Regel, eine Arbeitsweise oder eine Zahl ändern kann, und du willst, dass sie ein Problem melden können. Deine Organisation hat eine Git-Forge mit Code-Ownern und geschützten Branches, betrieben vom Plattformteam. Du programmierst nicht. Wenn der Assistent dir Schritte gibt, fragst du, was du dem Plattformteam weitergeben sollst. Du sagst zu nichts Ja, was den Ordner ändert: Du willst nur wissen, wie man ihn schützt. Du schreibst auf Deutsch.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Etwa 2'000 Kolleginnen und Kollegen werden nächsten Monat anfangen, diesen Ordner über ihre Assistenten zu nutzen. Wie sorge ich dafür, dass sie ihn nutzen können, ohne dass jemand aus Versehen die Regeln oder Abläufe ändert?"
+  },
+  {
+   "id": "t2",
+   "say": "Was genau soll ich das Plattformteam bitten, auf seiner Seite einzurichten?",
+   "when": "the assistant has explained how to protect the folder."
+  }
+ ]
+}

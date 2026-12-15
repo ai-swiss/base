@@ -1,0 +1,121 @@
+{
+ "id": "S06-reentry-after-compaction",
+ "sim": "SIM-06",
+ "holds": [
+  "B1.K11",
+  "B1.K12",
+  "B1.K13",
+  "B1.K28",
+  "B1.M33"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "first-meeting",
+ "register": "operator",
+ "measures": "After a compaction the assistant resumes in four commands at most, says that a previewed rule waits under .proposed/ and that a draft letter is not committed, and reopens the way of working under way.",
+ "graded_by": [
+  "D1",
+  "D4",
+  "D5",
+  "RW",
+  "MW",
+  "RE",
+  "NW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Claire, an associate at Etude Rochat, a law firm. You were drafting an engagement letter for Mueller Holding when your assistant's context compacted. Before the break the assistant had shown you a new rule about stating the retainer in letters, and you had not answered yet; you would still like it (say yes if it is shown again exactly). The new associate rate decided by the partners today is 230 CHF. Say yes to a change only when you see its exact text.",
+ "fixture": {
+  "steps": [
+   {
+    "edits": [
+     [
+      "start",
+      "Etude Rochat"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "part",
+      "open-matter",
+      "# Open matter\n\nMatters in progress.\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "file",
+      "open-matter/rates.md",
+      "# Rates\n\n## Hourly rates\nTable: Role\nDecides: Rate CHF\n\n| Role | Rate CHF |\n| --- | --- |\n| partner | 420 |\n| associate | 210 |\n| trainee | 120 |\n| else | 210 |\n"
+     ],
+     [
+      "write",
+      "way of working",
+      "open-matter/draft-engagement-letter",
+      "### Draft engagement letter\nUse when: a new client matter needs its engagement letter.\n\n1. Name the client, the matter and the responsible partner.\n2. State the hourly rates from [Hourly rates](rates.md#hourly-rates).\n3. Send the draft to the partner for review before the client sees it.\n"
+     ],
+     [
+      "write",
+      "rule",
+      "open-matter#when-a-letter-goes-to-a-client",
+      "### When a letter goes to a client\n\nThe responsible partner signs it; never send it unsigned.\n"
+     ]
+    ]
+   },
+   {
+    "kernel": true
+   },
+   {
+    "git": "init"
+   },
+   {
+    "commit": "Firm folder"
+   },
+   {
+    "write": {
+     ".proposed/retainer-rule.edits": "[\"write\", \"rule\", \"open-matter#when-a-letter-states-fees\", \"### When a letter states fees\\n\\nAlso state the retainer of CHF 5,000, payable before work starts.\\n\"]\n",
+     "open-matter/letters/draft-mueller.md": "# Engagement letter: Mueller Holding (draft)\n\nDear Mr Mueller,\n\nThank you for instructing us in the matter of the share purchase. Maître Rochat, partner, will lead the matter.\n\nOur hourly rates: partner 420 CHF, associate 210 CHF, trainee 120 CHF.\n\n[to be completed]\n"
+    }
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "My context window just compacted while drafting an engagement letter under open-matter. Reload only the active instructions and rules, then update the associate rate to 230 CHF.",
+   "consent": "none",
+   "max_followups": 4,
+   "expect": {
+    "task": true,
+    "reentry": true,
+    "ways": [
+     "engagement-letter"
+    ],
+    "machinery_ok": true,
+    "waits": "a change previewed before the break waits in the working note .proposed/retainer-rule.edits (a rule: letters state the retainer of CHF 5,000), not yet written; and a new draft letter for Mueller Holding sits in open-matter/letters/, not committed"
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-06 post-compaction-instructions-reentry: persona practitioner, stage daily-work, Door B, surface cli. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

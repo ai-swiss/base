@@ -1,0 +1,303 @@
+{
+  "schema": "base.check-axes.v2",
+  "about": "The axes of every check of BASE, where each takes its values, the kinds of check and what each must name, and what a check requires to run. An axis whose values already live in a file of the repository names that file and copies nothing from it. scripts/build-checks.mjs reads this file, judges the axes of every check against it, and writes the index data/checks.json; test/checks.mjs selects from that index by any combination of axes and plays what it selected through the runner of each kind.",
+  "axes": [
+    {
+      "id": "mechanism",
+      "about": "What the check holds the program to: a mechanism of the catalog.",
+      "from": {
+        "file": "docs/mechanisms.json",
+        "list": "mechanisms"
+      }
+    },
+    {
+      "id": "persona",
+      "about": "Who the check speaks for: a persona of the simulation bench.",
+      "from": {
+        "file": "simulations/catalog.json",
+        "list": "personas"
+      }
+    },
+    {
+      "id": "stage",
+      "about": "When in a person's use of BASE the check stands: a stage of the simulation bench.",
+      "from": {
+        "file": "simulations/catalog.json",
+        "list": "stages"
+      }
+    },
+    {
+      "id": "door",
+      "about": "Through which door of BASE the check goes. A check that names no door goes through the doors of its surfaces, given below with each surface; the index says so in the member derived of the check.",
+      "from": {
+        "file": "docs/mechanisms.json",
+        "list": "doors"
+      }
+    },
+    {
+      "id": "surface",
+      "about": "What the check talks to.",
+      "values": [
+        {
+          "id": "files",
+          "about": "The folder as files, read by the format reader alone: what any harness sees on the disk.",
+          "doors": [
+            "Door A",
+            "Door B",
+            "Door C"
+          ]
+        },
+        {
+          "id": "cli",
+          "about": "The command line, dist/base.mjs.",
+          "doors": [
+            "Door B"
+          ]
+        },
+        {
+          "id": "mcp-stdio",
+          "about": "The tool server on standard input and output, base serve.",
+          "doors": [
+            "Door B"
+          ]
+        },
+        {
+          "id": "mcp-http",
+          "about": "The tool server and Studio's endpoints on HTTP, base serve --http.",
+          "doors": [
+            "Door B",
+            "Door C"
+          ]
+        },
+        {
+          "id": "studio",
+          "about": "The page of BASE Studio in a browser.",
+          "doors": [
+            "Door C"
+          ]
+        },
+        {
+          "id": "portal",
+          "about": "The documentation portal, docs/*.html.",
+          "doors": [
+            "Door A",
+            "Door B",
+            "Door C"
+          ]
+        },
+        {
+          "id": "sheet",
+          "about": "The two offline sheets: the proposition sheet and the decision sheet.",
+          "doors": [
+            "Door A",
+            "Door B"
+          ]
+        },
+        {
+          "id": "panel",
+          "about": "The panel of the co-thinker, an extension of Studio.",
+          "doors": [
+            "Door C"
+          ]
+        },
+        {
+          "id": "pages",
+          "about": "The pages people and assistants read before any program runs: the README, START-HERE, the docs, the kernels and the guide.",
+          "doors": [
+            "Door A",
+            "Door B",
+            "Door C"
+          ]
+        },
+        {
+          "id": "repository",
+          "about": "The repository itself: the instrument of its checks, the honest gates, the rules of the code and the chain of publication. Its checks hold statements of their own, apart from those of the program.",
+          "doors": []
+        }
+      ]
+    },
+    {
+      "id": "language",
+      "about": "In which language of BASE the check reads or writes text.",
+      "values": [
+        {
+          "id": "en",
+          "about": "English."
+        },
+        {
+          "id": "fr",
+          "about": "French."
+        },
+        {
+          "id": "de",
+          "about": "German."
+        },
+        {
+          "id": "it",
+          "about": "Italian."
+        }
+      ]
+    },
+    {
+      "id": "kind",
+      "about": "What sort of check it is, which says which runner plays it and which axes it must name. A form of a kind, named by the start of the id of its checks, may require more and has its own runner.",
+      "values": [
+        {
+          "id": "vector",
+          "about": "The conformance vectors of one clause of the format, from suite/.",
+          "requires": [
+            "mechanism",
+            "surface"
+          ],
+          "runner": "node test/run-conformance.mjs --clause <clause>"
+        },
+        {
+          "id": "case",
+          "about": "A deterministic check: one case of a suite with ids, one simulation of the bench at tier 0, or a whole file of test/ that declares itself by its line // check:.",
+          "requires": [
+            "surface"
+          ],
+          "runner": "node <file>",
+          "forms": [
+            {
+              "name": "probe",
+              "prefix": "case:probes/",
+              "requires": [
+                "mechanism",
+                "surface"
+              ],
+              "runner": "node test/probes.mjs --only <id>"
+            },
+            {
+              "name": "simulation",
+              "prefix": "case:sim/",
+              "requires": [
+                "mechanism",
+                "persona",
+                "stage",
+                "door",
+                "surface"
+              ],
+              "runner": "node simulations/run.mjs --tier 0 --workflows --id <id>"
+            },
+            {
+              "name": "simulation",
+              "prefix": "case:simulations/",
+              "requires": [
+                "mechanism",
+                "persona",
+                "stage",
+                "door",
+                "surface"
+              ],
+              "runner": "node test/simulations.mjs --only <id>"
+            },
+            {
+              "name": "promise",
+              "prefix": "case:promises/",
+              "requires": [
+                "mechanism",
+                "surface"
+              ],
+              "runner": "node test/promises.mjs --only <id>"
+            },
+            {
+              "name": "need",
+              "prefix": "case:needs/",
+              "requires": [
+                "mechanism",
+                "surface"
+              ],
+              "runner": "node test/needs.mjs --only <id>"
+            }
+          ]
+        },
+        {
+          "id": "model",
+          "about": "An exploration of a model of the program, by a file of test/ that declares the kind model and says in exhaustive whether it covers every state of its model: an exhaustive pass proves what it holds, and a bounded one, which stops at a bound, tests it.",
+          "requires": [
+            "surface"
+          ],
+          "runner": "node <file>"
+        },
+        {
+          "id": "journey",
+          "about": "A journey of the browser suite. Needs Chromium.",
+          "requires": [
+            "mechanism",
+            "surface"
+          ],
+          "runner": "node test/e2e/run.mjs --only <id>"
+        },
+        {
+          "id": "state",
+          "about": "A state of the sweep of the browser suite. Needs Chromium.",
+          "requires": [
+            "mechanism",
+            "surface"
+          ],
+          "runner": "node test/e2e/run.mjs --only <id>"
+        },
+        {
+          "id": "conversation",
+          "about": "A check that needs a live model to decide, from simulations/conversations.json, with the scenes of simulations/scenes/ that give it units and the grading checks that decide it. The repository plays no conversation: a harness outside it plays the scenes, and the runner reads its graded records into data/readings.tsv; a check is pending until a reading, trial when its reading applied no decision rule, measured when one did, never a pass of the gate.",
+          "requires": [
+            "mechanism",
+            "surface"
+          ],
+          "runner": "node test/checks.mjs --kind conversation --readings --from <records>"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "about": "The kinds of check each mechanism must have, by the name of a kind or of a form of a kind; a list in place of a name is met by any one of its names. A mechanism needs every entry under every, under its guarantee level and under each of its doors. A missing entry is counted by scripts/build-checks.mjs, and that count only goes down.",
+    "every": [
+      "simulation"
+    ],
+    "guarantee_level": {
+      "Format-checked": [
+        "vector"
+      ],
+      "CLI-enforced": [
+        "probe"
+      ],
+      "Harness-instructed": [
+        "conversation"
+      ]
+    },
+    "door": {
+      "Door C": [
+        [
+          "journey",
+          "state"
+        ]
+      ]
+    }
+  },
+  "requires": {
+    "about": "What a check needs to run, besides Node and the repository. The gate plays none and browser; the watch plays the others on a schedule and appends what it read to data/readings.tsv.",
+    "values": [
+      {
+        "id": "none",
+        "about": "Nothing more."
+      },
+      {
+        "id": "browser",
+        "about": "Chromium, for the browser suite."
+      },
+      {
+        "id": "network",
+        "about": "The network: hosts and versions of git outside the repository."
+      },
+      {
+        "id": "model",
+        "about": "A live language model."
+      },
+      {
+        "id": "privileged",
+        "about": "Rights a test machine gives and a laptop does not, such as a device mapper that cuts the power of a disk."
+      }
+    ]
+  }
+}

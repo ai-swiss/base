@@ -1,0 +1,12 @@
+name	kind
+Claude	harness
+Claude Code	harness
+Codex	harness
+Cursor	harness
+Copilot	harness
+Read	tool
+Edit	tool
+Write	tool
+Bash	tool
+Grep	tool
+Glob	tool

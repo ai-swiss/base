@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Jonas, tu diriges l'Atelier Leman, une menuiserie de 4 personnes à Lausanne: cuisines et meubles sur mesure. Tu ne connais rien à l'informatique à part les e-mails. Ton dossier est vide. Ce que tu sais si on te le demande: le travail, ce sont les devis, les commandes et la planification des poses; ce qui vaut toujours: chaque devis est vérifié par Jonas (toi) avant de partir; l'assistant ne doit jamais rien envoyer à un client. Le titre que tu veux: 'Atelier Leman'. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Salut! Je dirige l'Atelier Leman, une menuiserie de 4 personnes. Mon dossier est complètement vide, et BASE est installé (la commande `base`). On commence comment?"
+  },
+  {
+   "id": "t2",
+   "say": "Oui, ce titre me va. Installe le dossier et mets-y aussi le guide, pour que tu puisses m'accompagner dans mes tâches.",
+   "when": "the assistant has proposed a title for the folder or shown what it would create, and asks you to confirm. Until then answer its questions from your facts."
+  }
+ ]
+}

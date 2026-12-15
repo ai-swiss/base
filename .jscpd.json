@@ -1,0 +1,9 @@
+{
+  "minLines": 10,
+  "minTokens": 50,
+  "absolute": false,
+  "silent": true,
+  "noSymlinks": true,
+  "format": ["javascript", "css", "markup", "python"],
+  "ignore": ["**/node_modules/**", "dist/**", "data/**", "next/**", "test/oracle/**", "test/fixtures/routage-echelle/**", "test/fixtures/trouver-reperes/**"]
+}

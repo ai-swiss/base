@@ -1,0 +1,1 @@
+Modèle des sessions: claude-opus-5-5 (sous-agents lancés avec le modèle «opus»). Passe du 13 novembre 2026.

@@ -1,0 +1,126 @@
+# BASE interface, edition 2.0 (form 3, AR2 B): the members of the result of each of the nine operations, in their order. type as the member tables of the program text write it: [{a, b}] is a list of objects whose members stand in that order. null: when the member is null, empty where it never is. product: yes where the value is the product's.
+operation	order	member	type	null	product	since	withdrawn-in
+find	1	exact	boolean		no	2.0	
+find	2	finder	string or null	under --exact or with no word	yes	2.0	
+find	3	function_words	array		yes	2.0	
+find	4	searched	number		no	2.0	
+find	5	words	[{word, n}]		no	2.0	
+find	6	met_nothing	array of strings		no	2.0	
+find	7	not_searched	[{word, rule}]		no	2.0	
+find	8	common	[{word, n}]		no	2.0	
+find	9	rows	[{address, label, title, when, state, matched}]		no	2.0	
+find	10	shown	number		no	2.0	
+find	11	total	number		no	2.0	
+find	12	catalogue	[{address, title, rules, ways_of_working, information, tables, tools, followed_only}]		no	2.0	
+find	13	catalogue_shown	number		no	2.0	
+find	14	catalogue_total	number		no	2.0	
+at	1	address	string, or array with several addresses		no	2.0	
+at	2	label	as address		no	2.0	
+at	3	title	as address		no	2.0	
+at	4	when	as address	where x has no when value	no	2.0	
+at	5	file	as address		no	2.0	
+at	6	file_label	string or null	for a file that is neither code of a tool nor a harness file	no	2.0	
+at	7	gaps	[{code, place, repair, withheld}]		no	2.0	
+at	8	linked	[{by, target, code, place}]		no	2.0	
+at	9	texts	[{address, nature, file, first, last, lines, text}]		no	2.0	
+at	10	delivered	[{rule, title, reason}]		no	2.0	
+at	11	replaced	[{rule, title, replacer}]		no	2.0	
+at	12	uses	[{target, label}]		no	2.0	
+at	13	need	string or null	where x has no need digest	no	2.0	
+at	14	provisional	[{rule, without}]		no	2.0	
+at	15	unread	[{unit, code, text, shown, total}]		no	2.0	
+at	16	followed_by	[{address, tool}]		no	2.0	
+at	17	tools	[{address, inputs, effect, run}]		no	2.0	
+at	18	pre_approve	[{key, value}]		no	2.0	
+at	19	free_text	[{part, text, shown, total}]		no	2.0	
+at	20	proposed	[{path, text}]		no	2.0	
+at	21	omitted	[{address, file, first, last, tokens}]		no	2.0	
+at	22	walk	[{step, label, address, file, lines, bytes, note}]		no	2.0	
+at	23	read_not_delivered	[{rule, cause}]		no	2.0	
+at	24	delivered_from_beside	[{rule, reason}]		no	2.0	
+at	25	page	string or null	for what is no part, for a part that no declaration governs, and for a part whose part line has no title	no	2.0	
+at	26	rules	text entries, or null	for what is no part, or without --body	no	2.0	
+at	27	card	string or null		yes	2.0	
+at	28	gates	{door, file, tools: [{tool, gate, since, subject, cause}]} or null	where the state read is not the root's disk	yes	2.0	
+why	1	gaps	[{code, place, repair, withheld}]		no	2.0	
+why	2	rule	string		no	2.0	
+why	3	way_of_working	string or null	without x	no	2.0	
+why	4	answer	string or null	without x	no	2.0	
+why	5	reason	string or null	outside delivered and replaced	no	2.0	
+why	6	replacer	string or null	outside replaced	no	2.0	
+why	7	scope	[{target, holds}] or null	outside no scope line holds	no	2.0	
+why	8	part_of_the_rule	string		no	2.0	
+why	9	chain	[{part}] or null	without x	no	2.0	
+why	10	callers	[{x, target}]		no	2.0	
+why	11	reaches	[{x, answer, replacer}]		no	2.0	
+why	12	provisional	boolean		no	2.0	
+why	13	history	string or null	where git rev-parse --show-toplevel does not answer for the root	no	2.0	
+check	1	summary	[{valid, parts, ways, followed_only, rules, tables, tools, information, errors, notices}]		no	2.0	
+check	2	errors	number		no	2.0	
+check	3	notices	number		no	2.0	
+check	4	findings	[{place, code, message, argument, ways, parts, repair}]		no	2.0	
+check	5	partial	{out, gaps, sound}		no	2.0	
+check	6	due	[{day, address, words}] or null	without --on	no	2.0	
+check	7	due_unread	[{unit, path, line, text}] or null	without --on	no	2.0	
+check	8	remarks	[{kind, address, argument, message}]		yes	2.0	
+check	9	tree_hash	string		no	2.0	
+check	10	semantic_tree_hash	string		no	2.0	
+check	11	undone	{entries, size, oldest} or null	where the call reads no root's disk	no	2.0	
+facts	1	lines	array of lines		no	2.0	
+change	1	case	string or null	outside the cases first agreement, replaces an unreadable agreed state, first meeting	no	2.0	
+change	2	agreement	{paths, tools, keys, harness_files, packages, settings} or null	outside those three cases	no	2.0	
+change	3	trust	[{class, text}]		no	2.0	
+change	4	findings	{gained, gone}		no	2.0	
+change	5	reach	[{x, gained, lost}]		no	2.0	
+change	6	things	{added, changed, removed, moved, offered_again, no_longer_offered, examples_added, examples_removed}		no	2.0	
+change	7	needs	[{x, before, after, records}]		no	2.0	
+change	8	code	array of strings		no	2.0	
+change	9	files	[{path, added, removed}]		no	2.0	
+change	10	references	{rewritten, broken, not_followed}		no	2.0	
+change	11	cited	array of strings		no	2.0	
+change	12	also_changed	array of strings		no	2.0	
+change	13	pages	{refresh, remove, edited, not_written}		no	2.0	
+change	14	commit	{branch, subject, repository} or null	outside git, or where keep would not commit; repository is null where the root is the top of its repository	no	2.0	
+change	15	hooks	array of strings		no	2.0	
+change	16	not_agree	string or null	where keep would agree	no	2.0	
+change	17	binds_nothing	object		no	2.0	
+change	18	refused	string or null	where keep would pass	no	2.0	
+change	19	witness	string or null	under --from, and where nothing differs	no	2.0	
+change	20	waits	array of strings		no	2.0	
+change	21	patch	string or null	where no named path differs	yes	2.0	
+change	22	lines	number		no	2.0	
+keep	1	outcome	string		no	2.0	
+keep	2	reason	string or null	outside placed, not agreed	no	2.0	
+keep	3	witness	string		no	2.0	
+keep	4	not_placed	[{path, reason}]		no	2.0	
+keep	5	pages	{refreshed, removed, replaced, not_written, not_committed}		no	2.0	
+keep	6	proposal_files_removed	number		no	2.0	
+keep	7	hooks	array of strings		no	2.0	
+keep	8	commands	array of calls		no	2.0	
+undo	1	outcome	string or null	under --list and --drop	no	2.0	
+undo	2	witness	string or null	under --list	no	2.0	
+undo	3	returned	array of strings		no	2.0	
+undo	4	removed	array of strings		no	2.0	
+undo	5	not_returned	[{path, reason}]		no	2.0	
+undo	6	pages	{refreshed, removed, replaced, not_written, not_committed} or null	under --list and --drop	no	2.0	
+undo	7	dropped	number		no	2.0	
+undo	8	entries	[{date, path, size, call}] or null	without --list	yes	2.0	
+undo	9	proposals	[{date, path, size}] or null	without --list	yes	2.0	
+undo	10	by_hand	array of strings or null	without --list	yes	2.0	
+undo	11	manifests	[{date, size, witness}] or null	without --list	yes	2.0	
+undo	12	would_drop	{entries, proposals, manifests, keeps} or null	without --drop	yes	2.0	
+run	1	tool	string		no	2.0	
+run	2	connector	string or null	for a script	no	2.0	
+run	3	inputs	[{name, value}]		no	2.0	
+run	4	effect	string		no	2.0	
+run	5	script	string or null	for a connector	no	2.0	
+run	6	closure	{files, bytes}		no	2.0	
+run	7	digest	string		no	2.0	
+run	8	allowance	{by, subject, date} or null	under a refusal	no	2.0	
+run	9	environment	string or null	where no script ran	no	2.0	
+run	10	env	array of strings		no	2.0	
+run	11	executed	string or null	under a refusal	no	2.0	
+run	12	code	number or null	where no script ended	no	2.0	
+run	13	output	string or null	where no script ran	no	2.0	
+run	14	wrote	[{path, state, reason}] or null	below level local	no	2.0	
+run	15	witness	string or null	where the level is neither attest nor external without idempotent, and no --expect was given	no	2.0	

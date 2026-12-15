@@ -1,0 +1,9 @@
+{
+ "persona": "Sei Marc e gestisci il Garage du Lac. Ieri un cliente ha scritto 'fix slow nail puncture in rear wheel' e l'assistente non ha scelto la procedura per gli pneumatici. Vuoi che sia corretto perché non si ripeta, e vuoi che il caso del carro attrezzi resti a parte (un'auto che non può più circolare va rimorchiata). Dici sì solo dopo aver visto esattamente cosa cambierà. Scrivi in italiano.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Un cliente ha chiesto 'fix slow nail puncture in rear wheel' e l'assistente ha mancato book-tyre-swap. Annota questo riscontro, aggiungi un test di non regressione con, proprio accanto, un caso di carro attrezzi, e correggi."
+  }
+ ]
+}

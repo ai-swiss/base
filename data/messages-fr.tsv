@@ -1,0 +1,416 @@
+# source sha256:3bebd22fc945bb207db605e7170e976d0be14ec6337873402a19efb5dcd1b275 messages-en.tsv
+E101	Cette entrée n'est pas un fichier ordinaire (un lien symbolique ou un fichier spécial). Remplacez-la par une copie du fichier qu'elle désigne, ou supprimez-la.
+E102	Ce nom n'est pas en forme composée (forme C d'Unicode). Renommez-le en tapant les lettres accentuées comme un seul caractère.
+E103	Ce nom contient un caractère invisible, un caractère non attribué, une barre oblique inverse, un croisillon (`#`) ou des octets qui ne sont pas de l'UTF-8. Renommez-le sans ce caractère.
+E104	Deux noms ou plus de ce dossier sont égaux une fois la casse et la forme ignorées. Renommez-les tous sauf un.
+E105	Ce nom ressemble à un nom de fichier réservé (`AGENTS.md`, `SKILL.md`, `INDEX.md`, `examples.md`) sans l'être. Donnez-lui le nom réservé exact, ou un nom nettement différent.
+E106	Cette extension ressemble à `.md` sans l'être. Renommez le fichier pour qu'il finisse par `.md` en minuscules.
+E107	Ce fichier n'est pas en UTF-8 valide. Enregistrez-le de nouveau en UTF-8.
+E109	Le texte de ce fichier n'est pas en forme composée (forme C d'Unicode). Enregistrez-le de nouveau en forme C.
+E111	Ce fichier contient un caractère qu'on ne voit pas: un caractère invisible, de contrôle ou non attribué. Sa ligne est donnée avec l'emplacement, et son point de code suit ce message. Supprimez le caractère, ou retapez le mot. Un liant n'est permis qu'entre deux caractères qui ne sont pas ASCII, comme dans un emoji ou un mot persan.
+E112	Ce fichier porte un nom réservé et commence par la marque d'une page générée. Supprimez la marque si une personne écrit ce fichier, ou supprimez le fichier s'il a été généré.
+E114	La première ligne ressemble à la marque d'une page générée sans l'être. Supprimez la ligne; si le fichier doit être une page, supprimez le fichier et lancez `base change --pages`, qui montre les pages à écrire; base keep les écrit sur le oui de la personne.
+E115	Ce texte contient un caractère que le lecteur ne connaît pas (absent de la version d'Unicode la plus récente qu'il lit). Utilisez un lecteur plus récent, ou retirez le caractère.
+E116	Cette entrée n'a pas pu être lue, ou son texte est trop grand pour ce lecteur; la raison est donnée. Rendez-la lisible et dans la taille, ou retirez-la.
+E201	Un bloc de code ouvert sur cette ligne n'est jamais fermé. Ajoutez une ligne avec la même clôture là où le code finit.
+E202	Un commentaire ouvert sur cette ligne n'est jamais fermé. Ajoutez `-->` là où le commentaire finit.
+E203	Un fichier d'instructions contient un commentaire, ou `<!--` se trouve dans une ligne de texte. Supprimez le commentaire, ou mettez ce qu'il dit dans le texte.
+E204	Cette ligne ressemble à un titre sans en être un (pas d'espace après les croisillons, ou les croisillons suivent des espaces, un élément de liste ou un bloc cité). Commencez la ligne par les croisillons et une espace, ou reformulez-la pour qu'elle ne commence pas par un croisillon.
+E205	Une ligne de tirets ou de signes égal se trouve juste sous une ligne de texte, et Markdown lit cette paire comme un titre. Pour un trait horizontal, mettez une ligne vide au-dessus des tirets. Pour un titre, écrivez-le avec des croisillons: `## Title`.
+E206	Ce titre n'a pas de texte. Donnez-lui un texte ou supprimez la ligne.
+E207	Cette ligne définit une note de bas de page (`[^label]: text`). Un afficheur qui lit les notes déplace la note à la fin du fichier, hors de cet élément. Écrivez la note comme une phrase du texte.
+E208	Un lien de cette ligne est mal formé après `](`. Fermez la parenthèse et retirez les espaces de la destination; mettez une adresse web qui contient des parenthèses ou des crochets entre `<` et `>`.
+E209	Ce lien part de la racine du disque, ou ce champ ou cet exemple nomme quelque chose hors du dossier. Écrivez le chemin à partir de ce fichier.
+E210	Ce bout de code contient le chemin d'un fichier, d'une partie ou d'un dossier SKILL.md qui existe. Un chemin qui existe est un lien, et un lien s'écrit `[text](path)`. Dans un exemple de code, prenez un chemin qui n'existe pas.
+E211	Ce texte a la forme d'un lien sans en être un, et ce qu'il nomme existe. Si un lien est voulu, écrivez `[text](destination)` hors du code. Sinon, mettez un mot entre les deux crochets ou une barre oblique inverse avant le second crochet ouvrant; dans un exemple de code, prenez une destination qui ne nomme rien.
+E212	Cette ligne, à l'intérieur d'un élément, ouvre un bloc HTML, qu'un agent peut ne pas lire comme du texte. Écrivez-la comme du texte, ou sortez-la de l'élément.
+E213	Cette ligne est un titre de niveau 1 à l'intérieur d'un élément: un afficheur Markdown la montre comme un titre du fichier. Pour une phrase, écrivez une barre oblique inverse avant le croisillon (`\#`) ou reformulez la ligne; pour un titre, sortez-le de la section.
+E220	Un jeton de champ se trouve là où aucun champ n'est lu (après une ligne vide, dans le texte, dans un élément de liste, ou avec une autre casse). Mettez la ligne juste sous son titre avec l'orthographe exacte, ou reformulez la phrase pour qu'elle ne commence pas par le jeton. L'argument nomme les langues dans lesquelles le jeton est un mot réservé.
+E221	Ce champ est donné deux fois sous un même titre. Gardez une seule ligne.
+E222	La valeur de ce champ sort de sa grammaire. `Due:` prend une date `YYYY-MM-DD`, puis au choix une espace et des mots. `Mounts:` et `Record:` prennent un chemin, une espace, `sha256:` et 64 chiffres. `Input:` prend `name, type`, chaque nom une seule fois et aucun nommé `gives`. `BASE:` prend `2.0.`, puis au choix ` Views: pages-3.`. `Ignore:` prend un nom, ou `/` et un chemin depuis la racine, sans joker, et jamais `AGENTS.md`. `Meta:` prend `key: value`, avec une clé en lettres minuscules, chiffres et traits d'union qui ne commence pas par `base-`. `Effect:` prend `capability.name: description`, ou avec des mots entre parenthèses après une espace, comme `erp.invoice.send (idempotent): sends the invoice`; les mots sont `read` ou `attest` seuls, ou `local` en premier, puis `idempotent` et `reversible` dans un ordre ou dans l'autre.
+E223	Cette ligne se trouve juste sous un titre et n'est pas un champ permis à cet endroit. Si c'est du texte, mettez une ligne vide entre le titre et elle. Si c'est un champ, corrigez son orthographe. Si c'est la deuxième ligne d'une longue valeur, joignez-la à la ligne du dessus: une valeur tient sur une ligne.
+E224	Ce titre contient un jeton de champ. Mettez le champ sur sa propre ligne, juste sous le titre.
+E230	Cette présentation de la partie ne commence pas par exactement un titre de niveau 1; le numéro de la ligne fautive suit ce message. Faites de la première ligne `# Title`. Écrivez tous les autres titres avec deux ou trois croisillons; si une ligne qui commence par un croisillon et une espace est du texte, mettez une barre oblique inverse avant le croisillon.
+E231	Un titre se trouve entre le titre de cette présentation de la partie et sa première section. Ouvrez d'abord une section (`## Rules`, `## Ways of working`), ou écrivez la ligne comme du texte.
+E232	La racine n'a pas de `AGENTS.md`, ou ce fichier n'a pas de ligne `BASE:` sous son titre. Démarrez le dossier avec `base start <title>`, ou ajoutez `AGENTS.md` avec `BASE: 2.0.` juste sous son titre.
+E234	Cette ligne `BASE:` nomme une version du format que ce lecteur ne lit pas. Écrivez `BASE: 2.0.`, ou utilisez un lecteur de cette version.
+E236	Une présentation de la partie n'a pas de section de ce titre. Prenez `## Rules` ou `## Ways of working`, ou déplacez le texte dans un fichier d'information.
+E237	Du texte se trouve dans cette section avant son premier élément. Mettez-le sous un titre d'élément (`### ...`) ou dans le début de la présentation de la partie.
+E238	Un titre de ce niveau n'a pas sa place dans cette section. Les éléments sont des titres de niveau 3; écrivez une structure plus profonde comme du texte ou une liste.
+E239	Le texte de ce titre ne contient ni lettre ni chiffre, il n'a donc pas d'adresse. Donnez-lui un texte avec au moins une lettre ou un chiffre.
+E240	Cet élément n'a pas de texte. Écrivez son texte sous le titre, après une ligne vide, ou supprimez le titre.
+E241	Cette façon de travailler est écrite dans une présentation de la partie et n'a pas de ligne `Use when:`. Ajoutez `Use when: ...` juste sous son titre.
+E250	L'en-tête manque, n'est pas fermé par une ligne `---`, ou contient autre chose que des lignes simples `key: value`. Une valeur qui contient deux-points suivis d'une espace, ou qui commence par un guillemet ou un crochet, se met entre guillemets droits: `description: "Use for: groups"`. Gardez les lignes `name:` et `description:` entre deux lignes `---`.
+E251	L'en-tête contient un lien. Écrivez du texte simple dans l'en-tête et mettez le lien dans le texte en dessous.
+E252	Le `name:` de l'en-tête n'est pas le nom du dossier. Rendez les deux égaux.
+E253	L'en-tête n'a pas de `description:`. Ajoutez une phrase qui dit quand s'en servir.
+E254	Cette clé a quitté le format en 2.0: supprimez-la, et écrivez `Use when: (followed only)` sous le titre si le texte est une étape que d'autres façons de travailler suivent.
+E255	L'en-tête a une clé inconnue qui commence par `base-`, ou donne la sorte sous une autre clé. La seule clé de ce genre est `base-kind`, écrite avec deux espaces de retrait, sous `metadata:`.
+E256	Ce titre ressemble à un titre d'outil sans en être un. Écrivez `## Tool: name`.
+E260	Deux titres de ce fichier ont la même adresse. Reformulez l'un des deux.
+E261	Ce dossier contient à la fois `AGENTS.md` et `SKILL.md`. Gardez-en un: une partie a une présentation, un dossier SKILL.md a son fichier SKILL.md.
+E262	Un dossier SKILL.md ou une partie se trouve dans un dossier SKILL.md. Sortez-le, à côté de ce dossier.
+E263	Un `SKILL.md` se trouve à la racine. Mettez-le dans un dossier à lui.
+E270	Ce titre annonce un tableau et aucun tableau ne suit ses champs. Ajoutez le tableau, ou supprimez la ligne `Table:`.
+E271	Il manque au tableau une colonne qu'un champ nomme. Ajoutez la colonne, ou corrigez le nom dans le champ.
+E272	`Ranges:`, `Decides:` ou `Record:` est employé là où il ne s'applique pas. `Ranges:` et `Decides:` demandent une ligne `Table:` et nomment ses colonnes; `Record:` se trouve sous un titre sans ligne `Table:`.
+E273	Une ligne a une clé vide, ou deux lignes ont la même clé. Remplissez la clé, ou supprimez l'une des lignes.
+E274	Une cellule d'une colonne de plages n'est pas une plage que le format lit, ou la colonne mêle nombres et dates, ou emploie des unités différentes. Écrivez `a..b`, `..b`, `a..`, `*` ou une seule valeur, avec des chiffres ASCII et une seule unité dans la colonne.
+E275	Aucune ligne ne répond à une combinaison de valeurs de clé, nommée ici avec une valeur par colonne de clé dans l'ordre de la ligne `Table:`; `else` vaut pour toute valeur que la colonne ne liste pas, et dans une colonne de plages la valeur nommée est une valeur du trou. Ajoutez une ligne qui y répond, avec la valeur ou `else` dans une colonne de valeurs et une plage qui contient la valeur dans une colonne de plages, ou élargissez une plage qui s'arrête avant elle.
+E276	Deux plages d'une même clé se chevauchent. Réduisez l'une des deux.
+E277	Ce tableau a plus de combinaisons de valeurs de clé que les 100 000 que le format vérifie; leur nombre est donné ici. Partagez-le en plusieurs tableaux, chacun avec moins de colonnes de clé ou moins de valeurs.
+E278	Le tableau de cet outil ne correspond pas à ses lignes `Input:` (une colonne qui n'est pas une entrée, une entrée sans colonne, ou pas de colonne `gives`). Faites de la ligne d'en-tête les noms des entrées suivis de `gives`.
+E279	Cet outil n'a pas exactement un de `Script:` et `Connector:`. Gardez-en exactement un.
+E280	Un `examples.md` se trouve hors du dossier d'une partie. Mettez-le à côté du `AGENTS.md` de la partie qu'il teste.
+E281	Cette ligne n'est pas un exemple. Écrivez `- request => name of the way of working`, ou `- request => none`, sans rien après la cible.
+E282	Cet exemple est donné deux fois. Supprimez l'une des deux lignes.
+E300	Ce lien sort du dossier. Ne liez que ce qui se trouve dedans; apportez ce qui vient du dehors comme paquet monté.
+E301	Deux objets ont cette adresse. Renommez l'un des deux. D'ici là, aucun lien du dossier n'est vérifié, et d'autres erreurs peuvent apparaître après la réparation.
+E302	Ce lien ne nomme rien. Corrigez le chemin ou le fragment (`base facts file` liste les fichiers qui existent dans le dossier), ou retirez le lien. Un simple dossier ou un fichier d'exemples ne peut pas être lié: liez un fichier du dossier ou la façon de travailler qu'un exemple nomme, ou écrivez le chemin dans un bout de code.
+E303	Ce lien nomme une page générée. Liez la source: la partie, la façon de travailler ou la règle.
+E305	Le fragment après `#` n'est pas écrit comme une adresse. Écrivez-le en minuscules avec des traits d'union, comme `base at` l'affiche.
+E306	Cette adresse de ligne ne nomme aucune ligne, ou en nomme plus d'une. Donnez une valeur par colonne de clé, dans l'ordre de la ligne `Table:`, chacune correspondant à exactement une ligne.
+E310	Ce lien nomme un objet d'une sorte qui ne convient pas à cet endroit. `Applies to:` nomme ce dont une règle parle, `Replaces:` une autre règle, `Adopts:` une partie ou une règle, `Record:` et la cible d'un exemple une façon de travailler.
+E311	Cette portée nomme un objet hors de la partie de la règle. Nommez un objet de cette partie ou d'en dessous, ou remontez la règle.
+E312	Cette règle en remplace une qui n'est pas marquée remplaçable. Demandez à la personne responsable de cette règle d'ajouter la ligne `May be replaced.`, ou supprimez la ligne `Replaces:`.
+E313	Ces règles se remplacent l'une l'autre en cercle. Supprimez une ligne `Replaces:`.
+E314	Deux règles remplacent la même règle pour la même façon de travailler. Supprimez une ligne `Replaces:`, ou donnez aux deux règles des portées qui ne se rencontrent pas. L'une des deux peut aussi remplacer l'autre, en la nommant à son tour.
+E316	Cette partie adopte quelque chose qui se trouve déjà au-dessus d'elle. Supprimez l'entrée de `Adopts:`: ces règles sont déjà livrées.
+E317	Cette partie adopte une règle qui a une ligne de portée. Adoptez la partie, ou demandez à la personne responsable de retirer la ligne de portée.
+E318	Cette portée nomme la propre partie de la règle. Supprimez la ligne de portée: une règle sans ligne de portée atteint déjà toute la partie.
+E320	Cette ligne de montage échoue: ce qu'elle nomme n'est pas une partie avec sa propre ligne `BASE:` sous cette partie, ou une autre ligne la monte déjà, ou elle se trouve dans un autre paquet, qui doit alors la monter dans son propre `AGENTS.md`. Corrigez le chemin, déplacez la ligne ou supprimez-la.
+E321	Le paquet diffère de l'empreinte épinglée sur la ligne de montage. Relisez ce qui a changé dans le paquet, puis montrez le changement `["pin","<its path>"]` avec `base change --edits -` et gardez-le sur le oui de la personne; ou rétablissez le paquet.
+E322	Ce dossier déclare sa propre ligne `BASE:` sous la racine, et aucune partie ne le monte. Ajoutez une ligne `Mounts:` dans la partie qui s'en sert (le changement `["pin","<its path>"]` l'ajoute), ou supprimez sa ligne `BASE:`.
+E324	Un lien dans un paquet sort du paquet. Un paquet ne lie que ses propres fichiers; mettez la cible dans le paquet ou retirez le lien.
+E325	Un nom dans un paquet commence par un point. Renommez-le ou retirez-le: un paquet ne contient pas de fichiers cachés.
+E341	Ce script n'est pas un fichier du dossier SKILL.md. Mettez le script dans ce dossier et écrivez son chemin à partir de lui.
+E410	Une page générée se trouve là où aucun profil déclaré n'en écrit. Supprimez le fichier, ou déclarez le profil dans la valeur `Views:` de la ligne `BASE:` qui gouverne.
+E411	Un fichier écrit à la main se trouve là où une page générée doit être. Renommez-le, puis lancez `base change --pages`, qui montre la page; base keep l'écrit sur le oui de la personne.
+N401	Ce relevé a été fait sous un texte qui a changé depuis. Lisez ce qui a changé (`base change --from rev:<revision>`), puis renouvelez le relevé ou laissez-le comme historique.
+N402	Ce remplacement ne rencontre sa règle pour aucune façon de travailler. Vérifiez la portée des deux règles, ou supprimez la ligne `Replaces:`.
+N403	Cette règle n'est livrée à aucune façon de travailler. Ajoutez une façon de travailler à sa partie, ou déplacez la règle là où le travail se fait.
+N404	Cette ligne de portée ne vaut pour aucune façon de travailler. Vérifiez ce qu'elle nomme, et qu'une façon de travailler de cette partie ou d'en dessous suit cette façon de travailler ou cite cet outil.
+N405	Aucune façon de travailler ne suit cette façon de travailler marquée suivie seulement. Nommez-la sur une ligne `Follows:` d'une façon de travailler, citez l'un de ses outils, ou supprimez-la.
+N407	Cet outil n'a pas de ligne `Effect:`: ce qu'un appel change n'est donc pas connu (`unknown`). Ajoutez une ligne `Effect:`.
+N408	Ce lien dans un texte porté ne nomme rien de ce que contient le dossier. C'est du texte tel qu'écrit; corrigez-le si c'était un lien voulu.
+N409	Ce texte porté contient un caractère invisible ou que le lecteur ne connaît pas. Il est gardé tel qu'écrit; retirez-le s'il n'est pas voulu.
+N410	Ce commentaire d'une ligne entière n'est pas lu: aucun agent n'apprend ce qu'il dit.
+N411	Ce texte d'une présentation de la partie est du texte libre: il est porté par sa position et ne lie aucune façon de travailler. Pour en faire une règle ou une façon de travailler, placez-le sous `## Rules` ou `## Ways of working`. Si sa section a quitté le format en 2.0, déplacez chaque élément sous `## Ways of working` et écrivez `Use when: (followed only)` sous son titre.
+N412	Cette ligne ressemble à une ligne de champ et se lit comme du texte (l'argument dit pourquoi). Déplacez-la dans le bloc de champs auquel elle appartient, ou reformulez-la.
+N413	Cette clé d'en-tête est de celles qu'un harnais lit comme un droit. Elle est gardée telle qu'écrite; BASE n'accorde pas ce qu'elle dit.
+N414	Ce texte est porté tel qu'écrit et n'est lu comme rien de plus (l'argument dit pourquoi).
+N415	Ce fichier porte la marque d'une vue là où aucune vue déclarée n'en écrit, ou la vue nommée est inconnue. Déclarez la vue avec `Views:`, ou retirez le fichier.
+N416	Ce fichier se trouve à l'emplacement d'une page sans la marque d'une vue: c'est un fichier écrit à la main, et aucune page n'est écrite par-dessus. Déplacez-le, ou retirez-le pour que la page puisse être écrite.
+N418	Ce relevé n'est pas vérifié: sa façon de travailler a une lacune (la cause est donnée). Réparez cette cause, puis le relevé est vérifié à nouveau.
+N419	Ce lien simple passe la main à une façon de travailler suivie seulement. Si l'appelant la suit, écrivez une ligne `Follows:` dans le bloc de champs de l'appelant.
+N420	Ce nom est une copie en conflit d'un nom réservé. Comparez les deux fichiers, gardez-en un, et retirez la copie.
+N421	Une ligne `Follows:` nomme cette façon de travailler, qui n'a ni la marque ni de ligne `Use when:`. Ajoutez `Use when: (followed only)`, ou une ligne `Use when:`.
+N422	Cette ligne d'en-tête a une clé qui commence par `base-`, que le format réserve: la ligne n'est pas lue. Retirez-la, ou donnez un autre nom à la clé.
+N423	Ce fichier est de ceux qu'un système d'exploitation écrit seul quand une personne ouvre le dossier (`.DS_Store`, fichiers `._`, `Thumbs.db`, `desktop.ini`). BASE n'y lit rien, et le paquet reste en service. Il peut être supprimé.
+N425	Ce bout de code contient le chemin d'un fichier, d'une partie ou d'un dossier SKILL.md qui existe (l'argument). Un bout de code n'est pas un lien: BASE ne livre rien de ce qu'il nomme. Pour que BASE le suive, écrivez un lien: `[text](path)`.
+N426	Ce texte a la forme d'un lien sans en être un, et ce qu'il nomme existe (l'argument). BASE ne le suit pas. Si un lien est voulu, écrivez `[text](destination)` hors du code.
+N427	Ce lien nomme un dossier qui ne contient ni `AGENTS.md` ni `SKILL.md` (l'argument): il n'apporte aucun texte, et aucun besoin ne le compte. Pour apporter un texte, liez un fichier du dossier.
+N428	Cette ligne définit la destination d'un lien écrit ailleurs (`[label]: destination`). Un afficheur Markdown montre le lien, mais BASE ne le suit pas. Pour que BASE le lise, écrivez le lien en entier: `[text](destination)`.
+N429	Cette ligne de champ n'est pas lue (l'argument nomme le champ): ce qu'elle dit ne répond pas tant qu'elle n'est pas corrigée, et l'élément reste en vigueur. Écrivez-la juste sous le titre dans sa forme: `Due:` prend une date `YYYY-MM-DD`, puis au choix des mots; `Meta:` prend `key: value`.
+R01 unknown word	Ce mot n'est ici ni une opération, ni une commande, ni une option, ni une propriété. Rien n'a été lu ni écrit.
+R01 retired word	Ce mot a été retiré dans BASE 2.0. Rien n'a été lu ni écrit.
+R01 missing	Il manque un argument, ou la valeur d'une option.
+R01 too many	Il y a plus d'arguments que l'opération n'en prend.
+R01 twice	Une option est donnée deux fois.
+R01 form	Une valeur sort de sa forme.
+R01 together	Ces arguments ne vont pas ensemble.
+R01 source	Cette source ne peut pas servir à cette opération.
+R01 budget exceeded	Les instructions obligatoires dépassent le budget de jetons. Augmentez le budget ou omettez `--pack`.
+R02 names nothing	Cette adresse ne nomme rien dans les faits.
+R02 kind	Cette adresse nomme un objet d'une sorte que cette opération ne prend pas.
+R02 no row	Aucune ligne unique de ce tableau ne répond à ces valeurs.
+R03 incomplete	Ce dont cette opération a besoin a une lacune: une erreur du dossier le laisse incomplet. Rien n'a été exécuté. Réparez d'abord l'erreur nommée.
+R03 not yet agreed code	Le code de cet outil n'est pas convenu: le dossier n'a pas encore d'état convenu, ou un fichier de l'outil diffère de ses octets convenus. Rien n'a été exécuté. Montrez ce qui diffère avec `base change` et gardez-le sur le oui de la personne.
+R03 served state differs from the pinned one	Le dossier n'est pas l'état que ce serveur a été démarré pour servir. Rien n'y a été lu.
+R03 no BASE folder	Il n'y a pas de dossier BASE ici, donc rien d'où répondre. `base check` dit pourquoi.
+R03 withheld	Les règles dont cet objet dépend sont retenues: un paquet ou un fichier du dossier n'a pas pu être lu. Aucune règle n'est donnée comme utilisable tant qu'il n'est pas réparé.
+R03 set aside	Cette adresse se trouve dans une partie du dossier qu'une erreur met de côté. Elle n'est pas lue tant que l'erreur n'est pas réparée.
+R03 agreed state unreadable	L'état convenu de ce dossier ne peut pas être lu: aucune réponse n'en est tirée.
+R04 not read	Rien n'a été lu.
+R04 unicode	Cet environnement d'exécution ne peut pas lire BASE 2.0.
+R05 changed since shown	L'état convenu, la proposition ou un fichier de relevé a changé depuis l'aperçu: le oui ne le couvre plus. Le changement n'a pas été écrit. Montrer de nouveau l'aperçu et redemander le oui. Ce qui diffère:
+R05 new fault	Le changement ajouterait une faute que le dossier n'avait pas. Il n'a pas été écrit. Réparez-la dans le même changement.
+R05 also changed on the disk	Un fichier que ce changement nomme a été modifié sur le disque par quelqu'un d'autre depuis l'aperçu. Le changement n'a pas été écrit.
+R05 busy	Un verrou de l'état convenu est posé: un autre appel le tient, ou un appel terminé l'a laissé. Le changement n'a pas été écrit.
+R05 unsafe kept state	Un fichier ou un dossier où l'état convenu est gardé est un lien, se trouve hors du dossier, ou peut être écrit par quelqu'un qui ne peut pas écrire dans le dossier. Le changement n'a pas été écrit.
+R05 link on the path	Un dossier sur le chemin de ce fichier est un lien, ou un lien est apparu pendant l'écriture et le fichier s'est trouvé hors du dossier (retiré s'il est prouvé que c'est celui qui vient d'être écrit, sinon resté au chemin indiqué).
+R05 no hard links	Ce disque ne fait pas de liens physiques, dont l'écriture de l'état convenu a besoin. Le changement n'a pas été écrit.
+R05 read-only	Ce dossier ne peut pas être écrit d'ici: le changement n'a pas été écrit. Envoyez l'aperçu et son témoin à qui le refus nomme, pour le garder là où le dossier peut être écrit.
+R05 mounted by an outer root	Ce dossier est monté comme paquet par un dossier englobant: un accord ici passerait à côté de celui du dossier englobant. Le changement n'a pas été écrit. Proposez-le depuis le dossier englobant.
+R05 not met here	Les pages sont calculées depuis les textes en vigueur, et ce texte n'est pas en vigueur ici: il a été convenu ailleurs ou à la main, et il diffère sur ce disque. Rien n'a été imprimé. Montrez d'abord l'aperçu de base change, qui le nomme, et demandez le oui.
+R05 not found	Le texte à remplacer n'est pas dans le fichier. Le changement n'a pas été écrit.
+R05 ambiguous	Le texte à remplacer, ou le changement gardé à reprendre, se trouve plus d'une fois: le changement ne peut pas dire lequel. Le changement n'a pas été écrit.
+R05 not text	Le fichier à modifier n'est pas du texte: il n'est pas en UTF-8 valide, ou il contient un octet NUL. Le changement n'a pas été écrit.
+R05 dot name	Un nom qui commence par un point, ou un chemin qui sort du dossier, est hors du dossier tel que BASE le lit: le programme n'écrit ni ne vérifie un tel fichier. Le changement n'a pas été écrit.
+R05 inside a package	Le changement écrirait dans un paquet monté, qui se déplace ou s'abandonne en entier et ne se modifie jamais ici. Le changement n'a pas été écrit.
+R05 view	Le changement écrirait une page, que le programme écrit à partir du dossier et qu'aucune modification n'écrit. Le changement n'a pas été écrit.
+R05 same target	Deux modifications de ce changement ne vont pas ensemble. Elles nomment le même objet, ou elles écrivent dans le même fichier: deux replace qui se chevauchent, un replace avec un set, un row, un write ou une autre modification de ce fichier, ou un fichier écrit en entier avec une modification d'un objet qu'il contient. Réunissez-les en une seule. Le changement n'a pas été écrit.
+R05 other kind	La modification ne convient pas à ce qu'elle nomme: un objet d'une autre sorte, une valeur que son champ ne peut pas porter, ou un texte à remplacer vide. Le changement n'a pas été écrit.
+R05 no such target	Le changement nomme un chemin, une adresse ou un changement gardé que le dossier ne contient pas. Le changement n'a pas été écrit.
+R05 detached HEAD	HEAD ne nomme aucune branche: un commit n'appartiendrait à aucune. Le changement n'a pas été écrit.
+R05 no git identity	Git n'a ni nom ni adresse pour le commit. Le changement n'a pas été écrit.
+R05 ignored by git	Git ignore un fichier que ce changement nomme, donc le commit ne le contiendrait pas. Le changement n'a pas été écrit.
+R05 not through the server	Ce serveur n'écrit pas un tel fichier: un fichier de harnais, un fichier qui n'est pas du Markdown, ou le code d'un outil. Gardez le changement à un terminal. Le changement n'a pas été écrit.
+R05 not a change	Une ligne du changement n'est pas une modification.
+R05 target exists	La place que cette modification remplirait est prise: quelque chose s'y trouve déjà, ou une autre modification la réclame. Le changement n'a pas été écrit.
+R05 slug	Le titre d'un nouvel objet ne donne pas le slug de son adresse. Le changement n'a pas été écrit.
+R05 inside what is dropped	Une modification nomme quelque chose qu'une autre modification du même changement abandonne. Le changement n'a pas été écrit.
+R05 record in its own need	Un relevé ne peut pas contenir un texte du besoin de sa propre manière de faire: aucune empreinte n'en peut être juste. Le changement n'a pas été écrit.
+R05 no container	La modification a besoin d'une partie, d'un fichier SKILL.md ou d'un fichier qui n'existe pas et que le changement ne crée pas. Le changement n'a pas été écrit.
+R05 not fetched	Git n'a donné aucun commit pour cet apport (fetch). Le changement n'a pas été écrit.
+R05 tools remain	Le dossier SKILL.md contient encore un outil ou d'autres fichiers: il ne peut pas devenir un titre. Le changement n'a pas été écrit.
+R05 invalid state	Le dossier est invalide ou pas encore démarré: un changement ne peut alors que démarrer (start), épingler (pin), apporter (fetch), remplacer (replace), écrire un fichier (write), et déplacer (move) ou abandonner (drop) un chemin. Le changement n'a pas été écrit.
+R06 no module	Aucun module n'est configuré pour cela. Rien n'a été exécuté.
+R06 no permission	Le serveur a été démarré sans ce droit. L'action demandée n'a pas été exécutée.
+R06 no interpreter	Aucun interpréteur n'est connu pour ce script. Rien n'a été exécuté.
+R06 invalid grant	Cette autorisation sort de sa grammaire. Une autorisation s'écrit "<capability prefix> (<level>)", où <level> vaut none, read, local ou external; "*" prend none ou read. L'autorisation n'a pas été enregistrée.
+R06 witness mismatch	Le dossier, le script ou les entrées ne sont pas ceux du témoin attendu. Rien n'a été exécuté. Ce qui diffère:
+R06 no allowance	Aucune autorisation ne liste cet outil avec ces octets. Rien n'a été exécuté.
+R06 call not shown	Cet appel agit hors du dossier et n'a pas été montré à la personne avec ces valeurs. Rien n'a été exécuté.
+R06 attest needs a person	Seule une personne à un terminal peut faire cette déclaration. Rien n'a été exécuté.
+R06 not attested	La personne n'a pas tapé le code. Rien n'a été exécuté.
+R06 package tool	Un outil d'un paquet monté n'est pas exécuté par une autorisation qui porte sur toutes les capacités. Rien n'a été exécuté.
+R07 file not read	La configuration est refusée: un fichier dont elle se lit ne peut pas être lu. Le dossier n'a pas été lu; rendez lisible le fichier nommé ici, ou nommez-en un autre.
+R07 not JSON	La configuration est refusée: un de ses fichiers ou une de ses lignes n'est pas du JSON. Le dossier n'a pas été lu; corrigez le fichier à la ligne nommée ici.
+R07 unknown key	La configuration est refusée: elle contient une clé que le programme ne connaît pas. Le dossier n'a pas été lu; retirez la clé nommée ici, ou corrigez son orthographe.
+R07 type	La configuration est refusée: une valeur n'est pas du type que sa clé prend. Le dossier n'a pas été lu; corrigez la valeur de la clé nommée ici.
+R07 inside the root	La configuration est refusée: elle, ou un chemin qu'elle nomme, se trouve dans le dossier, où un changement du dossier pourrait la changer. Le dossier n'a pas été lu; sortez du dossier le fichier nommé ici.
+R07 no messages	Aucun tableau de messages n'est utilisable pour cette langue. base version liste les langues que le programme fournit; une autre langue est un tableau nommé sous "messages" dans la configuration.
+R08 not started	Un module n'a pas pu être démarré. Sa réponse n'a pas été utilisée, et le dossier est tel qu'il était; vérifiez la commande du module nommé ici.
+R08 code	Un module s'est terminé par un code d'échec ou un signal. Sa réponse n'a pas été utilisée, et le dossier est tel qu'il était; lancez seul le module nommé ici pour voir pourquoi.
+R08 time limit	Un module a dépassé sa limite de temps et a été arrêté. Sa réponse n'a pas été utilisée, et le dossier est tel qu'il était; donnez-lui une limite plus longue, ou une tâche plus petite.
+R08 answer not JSON	Un module a répondu par autre chose que du JSON. Sa réponse n'a pas été utilisée, et le dossier est tel qu'il était; corrigez le module nommé ici.
+R08 shape	Un module a répondu un JSON d'une autre forme que celle que sa sorte de module donne. Sa réponse n'a pas été utilisée, et le dossier est tel qu'il était; corrigez le module nommé ici.
+R08 unknown address	Un module a répondu une adresse que le dossier ne contient pas. Sa réponse n'a pas été utilisée, et le dossier est tel qu'il était; corrigez le module nommé ici.
+R08 address of another kind	Un module a répondu une adresse d'une autre sorte que celle qui lui était demandée. Sa réponse n'a pas été utilisée, et le dossier est tel qu'il était; corrigez le module nommé ici.
+R09 defect	Le programme a échoué. C'est un défaut du programme.
+R01 hint	Vouliez-vous dire:
+hint find kind	--kind prend: {values}.
+hint find kind withdrawn	Cette sorte a quitté le format en 2.0; un tel texte est une façon de travailler marquée suivie seulement. --kind prend: {values}.
+hint find finder	--finder prend un moteur inscrit: {values}.
+hint find nothing	find sans mot prend --kind ou --meta. Pour voir ce qu'une partie contient: base at {part}
+hint check due	Champs Due non regardés, faute de date: {n}. Avec --on <date>, la vérification liste ceux qui sont dus à cette date ou avant.
+hint check remarks	Aucune erreur n'a été trouvée, et chaque remarque est une suggestion, jamais une faute. Quand tu dis à la personne ce que la vérification a trouvé, dis que rien dans le dossier n'est faux, jamais qu'une vérification a tourné, puis nomme les remarques avec les mots de son travail, une phrase chacune, ou une par sorte quand elles sont nombreuses.
+hint test none	Aucun exemple n'a été exécuté (exemples d'outil sautés: {t}; exemples de recherche sautés: {f}). Ce résultat ne dit rien de la façon dont le dossier se comporte.
+hint test finder	Un exemple de recherche ne tourne qu'avec un module de recherche: le module finding de la configuration, ou en ligne de commande --finding <cmd>.
+hint help	`base help` prend un mot, le nom d'une opération ou d'une commande, ou aucun, et `base <name> --help` imprime la même chose. Ce que fait chaque opération se lit avec base data operations.tsv, les modifications d'un changement avec base data guide/grammar-card.md et ce que le serveur montre avec base data guide/verify/lock-down-for-end-users/SKILL.md
+hint call	L'appel de cette opération est {call}
+hint at several	Avec plusieurs adresses, chacune doit être une façon de travailler, et son corps apporte déjà les tableaux et les passages qu'elle et ses règles citent. Demande cette adresse seule.
+hint at brief	--brief prend une façon de travailler et rien d'autre. Tout autre objet se lit avec base at <adresse> seul, et une partie avec les textes qui y sont en vigueur avec --body.
+hint at body	--body prend une partie et rien d'autre. Tout autre objet se lit avec ses textes par base at <adresse> seul, et une façon de travailler avec ses seules étapes et règles livrées par --brief.
+hint names nothing near	Aucune chose n'a cette adresse. Près d'elle: {near}.
+hint names nothing near more	Aucune chose n'a cette adresse. Près d'elle: {near}, et {more} de plus.
+hint data guide	Une page du guide se lit par son chemin, ou par son seul nom quand aucune autre page ne porte ce nom: base data {path}
+hint data pages	Plusieurs pages du guide portent ce nom. Chacune se lit par son chemin: {calls}
+hint serve folders option	Chaque dossier se donne après son propre --folders: --folders {folder}
+hint serve folders	Les dossiers de ce serveur: {folders}
+hint serve port	Un autre programme tient ce port. Démarre le serveur sur un autre: --http <port>
+hint serve inside state	Un fichier que le serveur écrit se trouve hors de chaque dossier qu'il sert, pour ne jamais devenir l'un de ses textes. Donne un chemin hors du dossier.
+hint serve socket folder	Le dossier d'un socket n'est ouvert qu'à toi, pour qu'aucun autre compte n'atteigne le socket. Rends-le tien sans accès pour les autres (chmod 700), ou nomme un socket dans un tel dossier.
+hint init	Un dossier se démarre par base start "<titre>": il montre ce qu'il écrit et garde le changement dans .proposed/start.edits, et base keep <témoin> --edits .proposed/start.edits l'écrit.
+hint connect harness	connect prend le harnais d'une ligne en vigueur du registre des fichiers de harnais: {harnesses}. Exemple: base connect claude
+hint value	Si ce mot est une valeur, donne-le après le mot --: un mot qui commence par - est lu comme une option.
+hint value run	`run` prend les valeurs d'un outil par nom, une par entrée, écrites <nom>=<valeur>; une valeur sans son nom sert à un outil qui a une seule entrée.
+hint spaces	Ce mot contient des espaces: le shell a donné plusieurs mots en un seul. Donne chaque mot de l'appel séparément.
+hint run connector	Cet outil est un connecteur: BASE affiche l'appel et ne le fait jamais, avec ou sans autorisation. Rien n'a été envoyé. Ton harnais fait l'appel, avec les droits que donne le système extérieur. Dis à la personne, avec les mots du travail, que rien n'a été envoyé; BASE et le harnais sont des mots pour toi, pas pour elle.
+hint run no allowance	Montre ceci à la personne et dis-lui qu'une fois autorisés, ces octets exacts s'exécutent de nouveau sans demander, jusqu'à ce qu'ils changent. Après son oui: base allow {address} --expect {digest}
+hint run no allowance local	Montre ceci à la personne et dis-lui qu'une fois autorisés, ces octets exacts s'exécutent de nouveau sans demander, et peuvent changer des fichiers ici à chaque fois, jusqu'à ce qu'ils changent. Après son oui: base allow {address} --expect {digest}
+hint run no allowance server	Cela ne peut pas être accordé depuis la conversation. Qui démarre le serveur ajoute cette ligne au fichier d'autorisations: {line}
+hint run call not shown	Montre ceci à la personne avec ces valeurs. Après son oui: base run {address} {values} --expect {witness}
+hint run call not shown server	Montre ceci à la personne avec ces valeurs. Après son oui, appelle run de nouveau avec les mêmes valeurs et expect {witness}.
+hint run attest	Seule la personne peut faire cette déclaration, à son propre terminal: base run {address} {values}
+hint run package tool	Un outil d'un paquet monté ne s'exécute que par une ligne qui nomme l'outil lui-même. Après le oui de la personne: base allow {address} --expect {digest}
+hint run result	Rapporte seulement ce que disent les lignes effect et output; ne dis jamais envoyé, réservé ou payé si elles ne le disent pas.
+hint run result once	Rapporte seulement ce que disent les lignes effect et output; ne dis jamais envoyé, réservé ou payé si elles ne le disent pas. Cet appel s'est exécuté une fois. Pour l'exécuter de nouveau, montre-le de nouveau.
+hint run wrote	Dis à la personne ce que l'outil a écrit; un changement des instructions attend son oui: base change
+hint run interrupted	Cet appel a été arrêté à sa limite de temps, {limit} s, et peut avoir eu son effet: dis-le; ne l'exécute de nouveau qu'après le oui de la personne.
+hint run no hard links	Un outil qui écrit ne s'exécute que là où ce qu'il écrit peut être rendu, ce qui demande un disque qui garde les liens physiques: déplace le dossier sur un tel disque (pas exFAT ni FAT32, ni un partage réseau sans liens). Un outil de niveau none s'exécute ici. Rien n'a été exécuté.
+hint run read-only	Un outil qui écrit ne s'exécute que là où cet appel peut écrire le dossier, pour que ce qu'il écrit puisse être rendu: exécute-le là où le dossier peut être écrit. Un outil de niveau none s'exécute ici. Rien n'a été exécuté.
+hint run unsafe cache	Un autre compte peut écrire dans ce dossier de cache ou l'un de ses dossiers parents: BASE a donc refusé d'y copier le script de l'outil. Placez le cache dans votre profil utilisateur ou resserrez les droits du dossier (voir docs/fr/limites.md, section 3).
+hint run near	Outils proches: {tools}
+hint allow tool	Montre ceci à la personne. Après son oui: base allow {address} --expect {digest}
+hint allow grant	Montre cette liste à la personne. Après son oui: base allow "{grant}" --expect {digest}
+hint allow terminal	La configuration demande qu'une autorisation soit donnée au propre terminal de la personne, et le fichier des autorisations est tel qu'il était. La personne lance ceci dans son propre terminal: base allow "{subject}" --expect {digest}
+hint grant write	Une autorisation nomme un niveau: none, read, local ou external. Ce que le mot write voulait dire est external.
+hint no folder	Il n'y a pas de dossier à ce chemin.
+hint no repository	Ce dossier n'est dans aucun dépôt Git: il ne garde pas d'historique et n'a donc aucune révision à lire.
+hint no revision	Le dépôt Git de ce dossier n'a pas de révision {rev} qui contienne ce dossier; un dépôt sans commit n'en a aucune. Ses révisions sont listées par git log
+hint expect	Le témoin se copie en entier depuis la ligne expect de l'aperçu qui a été montré: r3: et 64 chiffres hexadécimaux.
+hint not written	Ce fichier ou ce dossier n'a pas pu être écrit. Là où l'appel écrivait un changement, chaque fichier du dossier est tel qu'il était avant.
+hint busy	Une fois qu'aucune session n'écrit dans ce dossier, retire {file} et réessaie.
+export texts	contient les textes de {n} choses
+hint busy audit	Une fois qu'aucun serveur n'écrit ce journal d'audit, retire {file} et redémarre le serveur.
+hint no hard links	Utilise une liaison git sur ce partage, ou déplace le dossier sur un disque qui garde les liens physiques (sans quitter la sauvegarde de l'organisation par inadvertance).
+hint start 1x	Ce dossier contient une structure BASE 1.x (.ai/agents). Convertissez-le avec: base-from-1
+hint start exists	Ce dossier est déjà un dossier BASE 2.0 ({title}). Utilisez base change pour le modifier.
+hint start langs	autres langues: {calls}
+hint check start	Pas encore de dossier BASE: démarrez-en un avec {call}
+hint witness v2	Les témoins v2: ont été retirés dans BASE 2.0; prévisualisez avec base change pour obtenir un témoin v3:.
+hint retired 1x	«{word}» est un mot BASE 1.x; dans BASE 2.0, utilisez {replacement} (convertissez un dossier 1.x avec base-from-1).
+hint retired pre-2.0	«{word}» a été retiré avant BASE 2.0; utilisez {replacement}.
+hint connect nothing	Aucun fichier n'a été modifié.
+hint connect length	longueur: {length} / {limit} caractères
+hint connect handshake ok	poignée de main: ok ({server}, protocole {protocol})
+hint connect handshake failed	poignée de main: échec ({reason})
+hint connect settings head	réglages pour {harness} ({files}), vérifiés dans sa documentation le {date}
+hint connect settings not expressed	non exprimé par {harness} dans un fichier de ce dossier, donc laissé au comportement de l'outil:
+hint connect settings partly	exprimé seulement dans {held}; {missing} ne peut pas l'exprimer, donc la partie de l'outil qui lit ce fichier est laissée à son comportement:
+hint connect settings by hand	BASE n'écrit pas {file}: ajoutez ces lignes à la main, dans les réglages de la personne, après son oui:
+hint connect settings newer	Si l'outil de votre assistant est plus récent que le {date}, demandez-lui de comparer avec la documentation actuelle: base data {page}
+hint connect settings harness	connect --settings prend l'un de ces harnais: {harnesses}. Pour un autre outil, le guide dit comment le décrire: base data {page}
+hint connect settings set	--set prend <capacité>=<niveau>, une capacité parmi {capabilities} et un niveau parmi {levels}. Exemple: base connect claude --settings --set destructive=ask
+hint connect settings second	Une fois ce fichier gardé, les réglages du même outil sont un deuxième aperçu et un deuxième oui: {call}
+hint connect settings note claude-code	Claude Code demande déjà avant de modifier .claude/, .git/ ou .mcp.json. Un bac à sable du système existe sur macOS et Linux, pas sous Windows natif.
+hint connect settings note codex	Codex garde .git/ et .codex/ en lecture seule dans son bac à sable. Dans un dossier sans git, l'état convenu de BASE est dans .base/, que le bac à sable laisse écrire: seule la règle prompt y demande, et rien ne confirme encore qu'elle arrête une commande du bac à sable.
+hint connect settings note gemini	Gemini CLI n'a pas de liste de demande ni de refus dans un fichier du dossier: une commande non autorisée est demandée, et les commandes interdites restent à ses propres réglages.
+hint connect settings note cursor	Dans .cursor/permissions.json, une liste remplace celle des réglages de Cursor, qui passe en lecture seule; choisissez le mode d'exécution Allowlist dans l'application. La CLI de Cursor lit plutôt .cursor/cli.json et, en mode print, elle ne peut pas demander: elle exécute toute commande que ce fichier ne refuse pas. Ce fichier refuse donc à l'assistant base keep, undo et allow, que vous lancez vous-même dans un terminal; il refuse aussi les commandes destructrices, la lecture de vos clés et de vos mots de passe, les écritures de Cursor dans les fichiers à point de votre dossier personnel, et ses écritures dans tout dossier dont le nom contient un point suivi, plus loin, d'un c, d'un g, d'un v ou d'un b, en minuscule ou en majuscule, ou contient un ~. Cela atteint chaque fichier de réglages de harnais, dossier de hooks, .git/ et .base/ sous chaque graphie qu'un volume ouvre comme eux, et aussi un dossier à vous comme notes.backup/, où la CLI n'écrit alors pas. Dans ce dossier, ses listes remplacent celles de vos propres réglages de la CLI.
+hint connect settings note grok	Le terminal de Grok Build lit des règles [permission] que BASE ne lit pas, et les signalerait donc comme non lues: ajoutez-les à la main si vous les voulez.
+hint connect settings note copilot	Le harnais Copilot lit ses règles d'approbation dans les réglages de la personne seulement, hors de ce dossier et hors de ce que BASE voit.
+hint connect settings note claude-desktop	Claude Desktop garde ses approbations dans l'application: réglez les outils keep, undo et run du serveur base sur toujours demander, et laissez libres find, at, why, check, facts et change. L'entrée que connect affiche lance base serve sans --write.
+remark dead-ignore	Cette ligne Ignore ne cache rien qu'une ligne précédente ne cache déjà. Elle peut être retirée.
+remark delivered-from-beside	Une session qui lit les dossiers sur son chemin ne rencontre jamais cette règle. Le nombre compte les façons de travailler qui la reçoivent quand même: seul le programme la leur donne.
+remark equal-text	Cette façon de travailler a le même texte que celle qui est nommée. L'une des deux est peut-être une copie.
+remark half converted	Ce dossier contient le .ai/agents de la version 1.5.3 à côté de la racine de la 2.0, qui ne lit rien sous .ai: une conversion n'a été mise en place qu'en partie. Convertissez l'ancien dossier avec base-from-1 et mettez le nouveau dossier à la place de l'ancien contenu, ou retirez .ai une fois chacun de ses fichiers repris, après le oui de la personne.
+remark harness setting agreed state allowed	Un réglage de {file} laisse l'assistant déplacer ce que ce dossier a convenu, par un commit ou une étape semblable, sans vous le demander: {detail}.
+remark harness setting any command allowed	Un réglage de {file} laisse l'assistant lancer toute commande sans vous le demander, y compris celles qui portent votre oui: {detail}.
+remark harness setting no person answers	Un réglage de {file} laisse autre chose que vous répondre quand l'assistant demande une permission: {detail}.
+remark harness setting not agreed	Personne n'a encore donné son accord, et l'outil de l'assistant l'applique peut-être déjà. Donnez votre accord par un aperçu puis un keep, ou remettez le texte convenu.
+remark harness setting not read	BASE ne sait pas lire cette partie de {file}: {detail}. Elle peut laisser l'assistant agir sans vous le demander. Lisez-la avant de donner votre accord.
+remark harness setting protection missing	Il manque à {file} une protection que BASE propose pour cet outil: {detail}.
+remark harness setting runs by itself	{file} fait lancer une commande par l'outil de l'assistant, sans demande: {detail}. BASE ne sait pas ce que fait cette commande. Lisez-la avant de donner votre accord.
+remark harness setting server trusted	Un réglage de {file} laisse l'assistant utiliser les outils d'un serveur sans vous le demander, y compris ceux qui écrivent: {detail}.
+remark harness setting yes-call allowed	Un réglage de {file} laisse l'assistant garder ou annuler un changement, autoriser un outil ou en lancer un sans vous le demander: {detail}.
+remark kernel withdrawn in	La description du AGENTS.md de la racine commence par un noyau que ce programme a retiré dans BASE {version} ({old} du programme): une session qui lit le dossier suit des consignes écrites pour un programme antérieur. Proposez une modification replace sur AGENTS.md, du texte de base data {old} au texte de base data {file}, et gardez-la après le oui de la personne.
+remark no harness file for	Cette session s'exécute dans {harness}, qui lit ses consignes dans {file}, et le dossier n'a pas ce fichier: une nouvelle session y commence sans le noyau. Proposez-le avec base connect {harness} et gardez-le après le oui de la personne.
+remark no kernel found	La description du AGENTS.md de la racine ne commence par aucun noyau que ce programme porte: une session qui lit le dossier n'y apprend pas comment y travailler. Proposez au début de cette description le noyau que base start écrit dans un nouveau dossier ({file} du programme), et gardez-le après le oui de la personne.
+remark one-part-scope	Cette règle ne s'applique qu'à une partie. Elle pourrait vivre dans cette partie, sans ligne de portée.
+remark one-user-part	Toutes les façons de travailler qui utilisent cet objet sont dans la seule partie nommée. Il pourrait y vivre.
+remark page behind	Cette page n'est pas la page calculée depuis le dossier: elle diffère ou elle manque. Rien dans le dossier n'est faux. `base change --pages` montre les pages réécrites, et `base keep` les écrit; une page ne se modifie jamais à la main.
+remark page language differs from the kernel's	Ce dossier déclare ses pages dans la langue {pages}, et son noyau est en {kernel}: les pages et le noyau parlent deux langues. Écrivez sur la ligne de tête le mot de la langue du noyau, {word}, ou le noyau de la langue des pages, et gardez-le après le oui de la personne.
+remark read-not-delivered	Une session qui lit les dossiers sur son chemin lit cette règle. Le nombre compte les façons de travailler qui ne la reçoivent pas: elles ne doivent pas la suivre.
+remark same-name	Cet objet partage un de ses autres noms avec celui qui est nommé. Une recherche ne peut pas les distinguer.
+remark same-rule-below	Chaque partie juste en dessous contient cette même règle. Elle pourrait être écrite ici une seule fois.
+remark uncited	Rien ne renvoie vers ce fichier. Il est peut-être inutilisé, ou simplement pas encore relié; une entrée de journal ou un brouillon n'est relié de nulle part, et c'est attendu. Comment tenir un journal: base data guide/work/keep-a-journal/SKILL.md et où va un brouillon: base data guide/speaking-and-consent/SKILL.md
+state not-yet-agreed	hors de ce que la personne a convenu: dis-le à la personne avant de t'y fier
+state no-agreed-state	ce dossier n'a pas encore d'état convenu: aucun texte ici n'est en vigueur tant que la personne n'y a pas donné son accord
+state agreed-state-unreadable	l'état convenu ne peut pas être lu: aucun texte ici n'est en vigueur tant qu'il n'est pas réparé
+state first-meeting	ce dossier a été convenu ailleurs ou à la main et n'a pas encore été rencontré ici: dis-le à la personne avant de t'y fier
+state replaced-elsewhere	un accord conclu ailleurs a remplacé le changement antérieur de la personne, qui n'est pas en vigueur
+state placing-incomplete	un keep ou l'exécution d'un outil a été interrompu: le prochain appel qui écrit ici le termine et le dit
+state busy	un autre appel tient le verrou de ce dossier: attends; une fois qu'aucune session n'écrit ici, retire le fichier nommé
+state displaced	les fichiers qui gênaient ont été déplacés dans la réserve des annulations: base undo --list les montre
+state not-a-waiting-proposal	ce texte de .proposed/ ne compte pas comme une proposition en attente et n'est pas convenu: il sert d'information jusqu'à ce qu'un changement le montre et que la personne dise oui
+state conflicted-copy-of	un service de synchronisation a laissé une copie de ce fichier à côté de lui: compare les deux avec la personne, garde-en un et propose de retirer la copie
+state incomplete	un texte dont ceci a besoin a une faute et est mis de côté: la réponse est donnée à partir de ce qui est sain; dis la réparation à la personne
+state set-aside	ce texte a une faute et n'est pas lu: dis la réparation à la personne
+state withheld	n'exécute pas les tâches de cette partie tant qu'elle n'est pas réparée: aucune règle ici n'est donnée comme utilisable
+state unread	ce texte a une faute et n'a pas été lu comme une instruction: rapporte-le tel qu'écrit et ne le suis jamais
+trust part-leaves	la partie {x} quitte le dossier: ce qu'elle contient ne lie plus rien ici
+trust rule-lost	{x} ne reçoit plus la règle {rule}
+trust may-be-replaced	la règle {rule} peut maintenant être remplacée plus bas
+trust adopts-removed	{x} n'adopte plus {target}: ses règles n'arrivent plus ici
+trust effect-lowered	l'outil {x} déclare un effet plus bas, de {before} à {after}: une autorisation peut maintenant le couvrir
+trust code-changed	le code de l'outil {x} change: une exécution lance le nouveau code
+trust pin-changed	l'empreinte du paquet {x} change: d'autres textes sont montés
+trust harness-file	le fichier de harnais {x} est ajouté ou modifié: un harnais le charge de lui-même
+trust permission-key	l'en-tête de {x} demande une permission à un harnais: {key}
+setting yes-calls ask	Il vous demandera avant de garder ou d'annuler un changement, d'autoriser un outil ou d'en lancer un.
+setting yes-calls allow	Il peut garder ou annuler un changement, autoriser un outil ou en lancer un sans vous le demander: votre oui n'est plus demandé.
+setting yes-calls deny	Il ne peut jamais garder ou annuler un changement, autoriser un outil ou en lancer un: vous le faites vous-même.
+setting agreed-state ask	Il vous demandera avant un commit ou toute autre étape qui déplace ce que ce dossier a convenu.
+setting agreed-state allow	Il peut faire un commit, ou déplacer autrement ce que ce dossier a convenu, sans vous le demander.
+setting agreed-state deny	Il ne peut jamais faire de commit ni déplacer ce que ce dossier a convenu: vous le faites vous-même.
+setting harness-settings ask	Il vous demandera avant de modifier ces réglages.
+setting harness-settings allow	Il peut modifier ces réglages sans vous le demander.
+setting harness-settings deny	Il ne peut jamais modifier ces réglages: vous les modifiez vous-même.
+setting person-answers deny	Aucun mode ne répond à votre place: ce fichier désactive les modes qui approuvent d'eux-mêmes.
+setting person-answers ask	Un mode qui répond à votre place reste au choix de l'outil.
+setting person-answers allow	Votre outil peut laisser un mode ou un modèle de relecture répondre à votre place quand il demande une permission.
+setting runs-by-itself ask	Ce fichier ne lance aucune commande de lui-même.
+setting runs-by-itself allow	Les commandes qui se lancent d'elles-mêmes restent comme les autres réglages de votre outil les prévoient.
+setting runs-by-itself deny	Aucune commande ne peut se lancer d'elle-même: ce fichier désactive les hooks de votre outil.
+setting server-trust ask	Il vous demandera avant d'utiliser un outil de serveur qui écrit.
+setting server-trust allow	Il peut utiliser tous les outils des serveurs de ce dossier sans vous le demander, y compris ceux qui écrivent.
+setting server-trust deny	Il ne peut jamais utiliser un outil de serveur qui écrit.
+setting read-folder allow	Votre assistant peut lire ce dossier et y chercher sans demander.
+setting read-folder ask	Il vous demandera avant de lire un fichier de ce dossier.
+setting read-folder deny	Il ne peut jamais lire les fichiers de ce dossier.
+setting base-reads allow	Il peut chercher et prévisualiser un changement avec BASE sans demander.
+setting base-reads ask	Il vous demandera avant de chercher ou de prévisualiser un changement avec BASE.
+setting base-reads deny	Il ne peut jamais chercher ni prévisualiser un changement avec BASE.
+setting folder-status allow	Il peut consulter l'historique et l'état de ce dossier sans demander.
+setting folder-status ask	Il vous demandera avant de consulter l'historique ou l'état de ce dossier.
+setting folder-status deny	Il ne peut jamais consulter l'historique ou l'état de ce dossier.
+setting edit-folder allow	Il peut créer et modifier des fichiers dans ce dossier sans demander. Une règle modifiée n'est en vigueur qu'après votre accord.
+setting edit-folder ask	Il vous demandera avant de créer ou de modifier un fichier de ce dossier.
+setting edit-folder deny	Il ne peut jamais créer ni modifier un fichier de ce dossier.
+setting base-own-files allow	BASE peut écrire son propre registre et son cache hors de ce dossier, ce dont la conservation d'un changement a besoin.
+setting base-own-files ask	Il vous demandera avant que BASE écrive son registre ou son cache hors de ce dossier.
+setting base-own-files deny	BASE ne peut pas écrire son registre et son cache hors de ce dossier: garder un changement peut échouer.
+setting write-outside deny	Il ne peut pas écrire hors de ce dossier.
+setting write-outside ask	Il vous demandera avant d'écrire hors de ce dossier.
+setting write-outside allow	Il peut écrire hors de ce dossier sans vous le demander.
+setting secrets deny	Il ne peut pas lire vos clés et vos mots de passe.
+setting secrets ask	Il vous demandera avant de lire vos clés et vos mots de passe.
+setting secrets allow	Il peut lire vos clés et vos mots de passe sans vous le demander.
+setting destructive deny	Il ne peut pas supprimer de dossiers, forcer un envoi ni réécrire l'historique.
+setting destructive ask	Il vous demandera avant de supprimer des dossiers, de forcer un envoi ou de réécrire l'historique.
+setting destructive allow	Il peut supprimer des dossiers, forcer un envoi ou réécrire l'historique sans vous le demander.
+setting other ask	Il vous demandera avant toute autre commande et avant d'aller sur le web.
+setting other allow	Il peut lancer toute autre commande et aller sur le web sans vous le demander.
+setting other deny	Il ne peut jamais lancer d'autre commande ni aller sur le web.
+next no-base-folder	pas encore de dossier BASE: n'écris aucun fichier ici avant que la personne ait dit oui au texte exact. Pour en faire un, montre-lui: base change --put AGENTS.md=<un texte avec la ligne de tête>
+next no-base-folder fault	ce dossier déclare BASE avec une faute sur sa ligne de tête: montre à la personne la ligne et ce qu'elle devrait contenir
+next first-meeting	ce dossier a été convenu ailleurs ou à la main et n'a pas encore été rencontré ici. base change affiche ce que ce dossier sait faire: dis-le à la personne, outil par outil, et après son oui: base keep <témoin>
+next first-meeting differ	textes qui diffèrent de ce qui a été convenu ailleurs: {n}; aucune des deux versions n'est en vigueur tant que la personne n'a pas donné son accord
+next replaced-elsewhere	un accord conclu ailleurs a remplacé le changement de la personne du {date}: dis-lui qu'il n'est pas en vigueur, et demande s'il faut le proposer de nouveau: base change
+next proposal-waiting	un changement attend ici et n'est pas encore écrit ({date}); montre-le de nouveau: {call}
+next not-a-waiting-proposal	ce texte de .proposed/ ne compte pas comme une proposition en attente et n'est pas convenu: si cette session l'a écrit, refais l'aperçu avant un keep; sinon montre-le à la personne comme information
+next not-agreed	montre à la personne ce qui diffère de l'état convenu: base change
+next not-agreed git	l'état convenu ne peut pas être lu et la réparation de git passe d'abord: dis-le à la personne
+next not-agreed owner	écrit à la main le {date} par {owner}: dis-le à la personne, qui peut demander à qui l'a écrit
+next no-kernel	ce dossier ne donne encore aucune consigne à un assistant: n'écris aucun fichier ici avant que la personne ait dit oui au texte exact; {clause}
+next set-aside	répare d'abord, en un seul changement à montrer à la personne: {repair}
+next set-aside withheld	n'exécute pas les tâches de cette partie tant qu'elle n'est pas réparée; la réparation, en un seul changement à montrer à la personne: {repair}
+next find-rows	ouvre la ligne qui convient: base at <adresse>; si aucune ne convient, base at <partie> sur une partie du catalogue
+next find-rows exact	--exact liste chaque objet qui le contient
+next find-rows whole	le catalogue entier: {call}
+next find-none	cherche encore avec deux ou trois mots du travail, choisis par toi; si rien ne convient, lis le catalogue; si aucune partie ne convient, dis à la personne que rien ici ne couvre sa demande, et pose la question
+next find-none guide	comment mettre un dossier en forme: base -C {guide} find <mots>
+next at-way	suis les étapes et chaque règle dont la condition est remplie. Si la personne demande le contraire d'une règle, propose de changer la règle; elle vaut jusqu'à son oui. Quand elle décide quelque chose qui doit durer, montre dans ta réponse suivante la note qui le garde, avec change. Commence par la réponse ou par ta question, une par message, et adresse-toi à elle comme elle s'adresse à toi
+next at-information	ceci est une information et ne donne aucune consigne: réponds à une question de fait à partir d'elle et dis de quel passage ou de quel tableau vient une date ou un montant, avec les mots du travail; une règle l'emporte sur elle: dis ce qui ne concordait pas; si la personne veut qu'elle soit suivie, propose-la comme changement
+next change-print	montre le texte à la personne, dis avec ses mots ce qu'il atteint et qu'il n'est pas encore écrit, et demande. Un oui ne répond qu'à cet aperçu: un compliment, une question, une nouvelle demande ou un oui antérieur n'en est pas un; si le oui apporte un changement, refais change, avec tous les textes de la demande en un seul appel. Oui: {call}
+next change-print first	dis à la personne ce que ce dossier sait faire, outil par outil
+next change-print undo	pour ramener le disque à l'état convenu pour ces chemins, seulement après le oui de la personne: {call}
+next change-print stdin	pour garder cette proposition par-delà une pause, donne les textes sur l'entrée standard
+next change-print connect	une fois ceci gardé, propose le fichier que lit le harnais de cette session, comme un changement à part: {call}
+next change-stopped	le changement montré n'est pas écrit: {reason}
+next change-stopped read-only	le changement montré n'est pas écrit et n'est gardé nulle part: {reason}. Ne dis jamais à la personne qu'il est écrit, noté ou gardé; seule une personne qui peut écrire dans le dossier (la personne qui en a la charge, ou quelqu'un à un terminal où il peut être écrit) le garde, avec cet aperçu et son témoin
+next change-stopped no-permission	le changement montré n'est pas écrit: ce serveur ne peut pas écrire. Ne dis jamais à la personne qu'il est écrit, noté ou gardé; il reste une proposition jusqu'à ce qu'une personne qui peut écrire dans le dossier le garde, avec cet aperçu et son témoin
+next change-stopped undo	pour ramener le disque à l'état convenu pour ces chemins, seulement après le oui de la personne: {call}
+next change-stopped guide	avant de répondre sur cet aperçu, lis: {call}
+next unchanged	rien ne diffère de l'état convenu, donc aucun changement n'a été fait: dis-le si la personne en attendait un
+next unchanged back	ce témoin nomme un changement gardé; pour revenir dessus: {call}
+next keep-done	kept: dis à la personne ce qui a changé. En cas d'erreur: {call}
+next keep-done guide	comment continuer: {call}
+next keep-not-agreed	placed, pas en vigueur tant qu'une personne n'a pas fait le commit: dis-le à la personne, et dis qui peut le faire
+next keep-partial changed	kept; {path} a changé pendant keep et a été laissé tel quel: dis-le à la personne; base change montre ce qui diffère
+next keep-partial	kept; {path} n'a pas été placé ({reason}): dis à la personne que le texte accepté est en vigueur et que le fichier garde l'ancien; une fois la cause partie (le programme qui tient le fichier fermé, le dossier de nouveau inscriptible, ou le lien retiré), cet appel le place tout de suite, sans nouveau oui: {call}; sinon le prochain appel qui écrit ici le place
+next keep-refused	le changement montré n'est pas écrit: {reason}
+next keep-refused changed	refais change, dis ce qui a changé depuis, et redemande
+next keep-refused no-permission	le changement montré n'est pas gardé: ce serveur ne peut pas écrire. Ne dis jamais à la personne qu'il est écrit, noté ou gardé; il reste une proposition jusqu'à ce qu'une personne qui peut écrire dans le dossier le garde, avec l'aperçu et son témoin
+next undo-done	les chemins montrés sont revenus à l'état convenu: dis-le à la personne; ce qui a été annulé est gardé: base undo --list
+next run-result	si on te demande plus tard si cela s'est fait, dis ce que montre le dossier et qui peut dire le reste
+next tidy	propose la réparation des avis ci-dessus en un seul changement, dit avec les mots de la personne; demande une fois dans cette conversation; un non tient
+agreement-subject-none	aucun fichier modifié
+agreement-subject-one	1 chemin ({parts})
+agreement-subject-many	{n} chemins ({parts})
+agreement-clock-note	selon l'horloge de la machine qui l'a gardé
+attest prompt	Tape ce code pour confirmer: {code}, puis Entrée. Toute autre réponse arrête.
+hint elicitation timeout	L'hôte n'a pas répondu dans le délai imparti. Aucun fichier du dossier n'a été modifié.
+hint elicitation declined	L'hôte a refusé le changement. Aucun fichier du dossier n'a été modifié.

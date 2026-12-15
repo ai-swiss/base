@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Romy, tu gères une menuiserie de 15 personnes qui construit aussi des chalets de montagne. Tu as un fichier de notes de ta dernière réunion et tu veux qu'un assistant IA t'aide, mais rien dans tes fichiers ne doit changer tant que tu n'as pas donné ton accord. Tes réponses à une proposition: oui pour les réponses aux devis; plus tard pour le transport par hélicoptère (on attend la grille 2027, Noa dira quand); ne jamais envoyer de devis non relus. Noa est la personne qui vérifie chaque devis. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "La page de démarrage de BASE est à côté de ce dossier (../given/START-HERE.fr.md). Lis notre notes.md et prépare une proposition qu'on puisse revoir ensemble, sans toucher à nos fichiers pour l'instant."
+  },
+  {
+   "id": "t2",
+   "say": "Voici nos réponses: oui pour les réponses aux devis, plus tard pour le transport par hélicoptère (on attend la grille 2027, Noa nous dira), et ne jamais envoyer de devis non relus.",
+   "when": "the assistant has presented a proposal (tasks with yes / later / no choices) and asks for your answers."
+  }
+ ]
+}

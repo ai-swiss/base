@@ -1,0 +1,458 @@
+{
+  "agent": {
+    "id": "it-support",
+    "title": "Support informatique",
+    "description": "Dépanne et équipe le personnel du groupe: postes de travail, comptes et accès, téléphonie, imprimantes, applications de bureau, matériel.",
+    "use_when": "Quand la demande concerne un poste de travail, un compte ou un accès, un téléphone, une imprimante, une application de bureau en panne ou du matériel informatique.",
+    "keywords": [
+      "poste de travail",
+      "compte",
+      "accès",
+      "imprimante",
+      "téléphonie"
+    ]
+  },
+  "fiches": [
+    {
+      "id": "reinit-mdp-compte-bloque",
+      "title": "Reset MDP",
+      "description": "Débloque un compte et réinitialise le mot de passe d'une personne dont l'identité est vérifiée.",
+      "use_when": "Quand une personne ne peut plus ouvrir sa session: mot de passe oublié, expiré ou compte verrouillé.",
+      "keywords": [
+        "mot de passe",
+        "compte bloqué",
+        "réinitialisation"
+      ],
+      "examples": [
+        "J'ai tapé trois fois un faux mot de passe, mon compte est bloqué.",
+        "Mon mot de passe a expiré pendant mes vacances."
+      ],
+      "avoid_when": [
+        "La personne pense que quelqu'un d'autre utilise son compte: incident de sécurité, équipe projets et sécurité informatiques."
+      ],
+      "etapes": [
+        "Vérifier l'identité par rappel sur le numéro interne ou par la hiérarchie.",
+        "Déverrouiller le compte dans l'annuaire.",
+        "Attribuer un mot de passe provisoire à changer à la première connexion.",
+        "Contrôler que la double authentification fonctionne encore."
+      ]
+    },
+    {
+      "id": "creer-compte-nouvelle-arrivee",
+      "title": "Créer le compte d'une nouvelle personne",
+      "description": "Crée le compte, la messagerie et les accès de base d'une personne qui entre au groupe.",
+      "use_when": "Quand une arrivée est annoncée par les ressources humaines et qu'il faut préparer ses accès.",
+      "keywords": [
+        "nouveau compte",
+        "arrivée",
+        "messagerie"
+      ],
+      "examples": [
+        "Nouvelle collègue le 1er décembre aux achats, il lui faut un compte et une adresse de courriel."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que l'annonce d'entrée des ressources humaines est enregistrée.",
+        "Créer le compte et la boîte de messagerie selon la convention de nommage.",
+        "Appliquer le profil d'accès standard de l'équipe d'accueil.",
+        "Remettre les identifiants provisoires à la hiérarchie, sous pli fermé."
+      ]
+    },
+    {
+      "id": "desactiver-compte-depart",
+      "title": "Désactiver le compte d'une personne qui part",
+      "description": "Ferme le compte et les accès d'une personne à sa date de départ.",
+      "use_when": "Quand une personne quitte le groupe et que ses accès doivent être coupés.",
+      "keywords": [
+        "départ",
+        "désactivation",
+        "fermeture de compte"
+      ],
+      "examples": [],
+      "avoid_when": [
+        "La personne change seulement de fonction ou d'entité: voir le retrait d'accès après changement de fonction."
+      ],
+      "etapes": [
+        "Confirmer la date et l'heure de fin avec les ressources humaines.",
+        "Désactiver le compte au dernier jour, à 18 heures.",
+        "Mettre un message d'absence et un renvoi vers la personne désignée par la hiérarchie pendant 90 jours.",
+        "Archiver la boîte puis supprimer le compte après six mois."
+      ]
+    },
+    {
+      "id": "demande-acces-dossier-application",
+      "title": "Donner un accès",
+      "description": "Ouvre à une personne l'accès à un dossier partagé ou à une application de bureau.",
+      "use_when": "Quand une personne a besoin d'un accès qu'elle n'a pas. Sauf pour les droits sensibles (administration, données médicales, données bancaires, paie): ils sont attribués par l'équipe projets et sécurité informatiques.",
+      "keywords": [
+        "accès",
+        "dossier partagé",
+        "droits"
+      ],
+      "examples": [
+        "Je n'arrive pas à ouvrir le dossier partagé du service juridique, il me faut l'accès.",
+        "Il faut donner l'accès en lecture au dossier des budgets à ma stagiaire."
+      ],
+      "avoid_when": [
+        "L'accès demandé est un droit d'administration ou touche des données sensibles: gestion des droits sensibles.",
+        "La personne ne peut pas se connecter au portail client d'une entité: service à la clientèle de l'entité."
+      ],
+      "etapes": [
+        "Identifier la ressource et la personne propriétaire.",
+        "Obtenir l'accord écrit de la personne propriétaire.",
+        "Ajouter la personne au groupe d'accès, jamais en accès nominatif direct.",
+        "Demander de fermer et rouvrir la session, puis vérifier."
+      ]
+    },
+    {
+      "id": "retirer-acces-changement-fonction",
+      "title": "Retirer des accès après un changement de fonction",
+      "description": "Passe en revue et retire les accès de l'ancien poste d'une personne qui a changé de fonction.",
+      "use_when": "Quand une personne change de poste, d'équipe ou d'entité dans le groupe.",
+      "keywords": [
+        "retrait d'accès",
+        "mobilité",
+        "revue des droits"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Lister les groupes d'accès actuels de la personne.",
+        "Faire désigner par l'ancienne hiérarchie ceux à retirer et la date.",
+        "Retirer les groupes et appliquer le profil de la nouvelle équipe.",
+        "Transférer la propriété des dossiers et boîtes partagées."
+      ]
+    },
+    {
+      "id": "preparer-poste-travail-neuf",
+      "title": "Préparer un poste neuf",
+      "description": "Installe et remet un poste de travail standard à une personne.",
+      "use_when": "Quand un poste doit être préparé pour une arrivée ou un renouvellement planifié.",
+      "keywords": [
+        "poste de travail",
+        "installation",
+        "portable"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Sortir un poste du stock et l'inscrire à l'inventaire au nom de la personne.",
+        "Déployer l'image standard et les applications du profil.",
+        "Chiffrer le disque et tester la connexion à distance.",
+        "Remettre le poste contre signature de la charte d'utilisation."
+      ]
+    },
+    {
+      "id": "remplacer-poste-en-panne",
+      "title": "Poste HS",
+      "description": "Diagnostique un poste qui ne démarre plus ou est cassé et fournit un poste de remplacement.",
+      "use_when": "Quand un poste de travail est en panne et que la personne ne peut plus travailler.",
+      "keywords": [
+        "panne",
+        "poste de remplacement",
+        "réparation"
+      ],
+      "examples": [
+        "Mon ordinateur ne s'allume plus depuis ce matin.",
+        "J'ai renversé du café sur mon portable."
+      ],
+      "avoid_when": [
+        "Le poste fonctionne et doit être renouvelé à la date prévue: voir la préparation d'un poste neuf."
+      ],
+      "etapes": [
+        "Faire un diagnostic à distance ou au guichet: alimentation, écran, disque.",
+        "Prêter un poste de remplacement le jour même.",
+        "Récupérer les données locales si le disque est lisible.",
+        "Envoyer en réparation sous garantie ou sortir le poste de l'inventaire."
+      ]
+    },
+    {
+      "id": "depanner-imprimante-qui-bloque",
+      "title": "Dépanner une imprimante",
+      "description": "Remet en service une imprimante d'étage qui n'imprime plus.",
+      "use_when": "Quand une imprimante partagée est bloquée ou imprime mal.",
+      "keywords": [
+        "imprimante",
+        "bourrage",
+        "file d'attente"
+      ],
+      "examples": [
+        "L'imprimante du 3e étage affiche une erreur et plus rien ne sort."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Relever le message affiché et le numéro d'inventaire.",
+        "Vider la file d'attente et redémarrer l'appareil à distance.",
+        "Si l'erreur persiste, ouvrir un appel chez le prestataire de maintenance.",
+        "Indiquer aux personnes de l'étage l'imprimante de secours."
+      ]
+    },
+    {
+      "id": "installer-imprimante-sur-poste",
+      "title": "Ajouter une imprimante à un poste",
+      "description": "Connecte une imprimante existante au poste d'une personne.",
+      "use_when": "Quand une personne ne voit pas l'imprimante dont elle a besoin dans sa liste.",
+      "keywords": [
+        "imprimante",
+        "ajout",
+        "pilote"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Identifier l'imprimante par son nom d'étage.",
+        "L'ajouter depuis le serveur d'impression.",
+        "La définir par défaut si la personne le souhaite.",
+        "Lancer une page de test."
+      ]
+    },
+    {
+      "id": "panne-application-de-bureau",
+      "title": "Incident appli bureautique",
+      "description": "Rétablit une application de bureau qui plante, ne s'ouvre plus ou se fige.",
+      "use_when": "Quand la messagerie, le traitement de texte, le tableur ou une autre application de bureau ne fonctionne plus sur un poste.",
+      "keywords": [
+        "application",
+        "plantage",
+        "messagerie"
+      ],
+      "examples": [
+        "Ma messagerie se ferme toute seule dès que j'ouvre une pièce jointe."
+      ],
+      "avoid_when": [
+        "La panne touche une application métier (dossier patient, système bancaire, facturation): équipe projets et sécurité informatiques."
+      ],
+      "etapes": [
+        "Faire préciser depuis quand et après quelle action.",
+        "Vérifier si d'autres postes sont touchés.",
+        "Réparer le profil ou réinstaller l'application.",
+        "Si plusieurs postes sont touchés, déclarer un incident général."
+      ]
+    },
+    {
+      "id": "installer-logiciel-du-catalogue",
+      "title": "Installer un logiciel du catalogue",
+      "description": "Installe sur un poste un logiciel déjà approuvé au catalogue du groupe.",
+      "use_when": "Quand une personne demande un logiciel qui figure au catalogue.",
+      "keywords": [
+        "logiciel",
+        "catalogue",
+        "licence"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que le logiciel est au catalogue.",
+        "Contrôler qu'une licence est libre, sinon demander l'accord du centre de coût.",
+        "Pousser l'installation à distance.",
+        "Enregistrer l'attribution de la licence."
+      ]
+    },
+    {
+      "id": "demande-logiciel-hors-catalogue",
+      "title": "Demande de logiciel hors catalogue",
+      "description": "Instruit la demande d'un logiciel qui n'est pas approuvé dans le groupe.",
+      "use_when": "Quand une personne demande un logiciel absent du catalogue.",
+      "keywords": [
+        "logiciel",
+        "hors catalogue",
+        "dérogation"
+      ],
+      "examples": [
+        "J'aurais besoin d'un outil de montage vidéo qui n'est pas dans la liste."
+      ],
+      "avoid_when": [
+        "Le logiciel est au catalogue: voir l'installation d'un logiciel du catalogue."
+      ],
+      "etapes": [
+        "Recueillir le besoin et chercher un équivalent au catalogue.",
+        "Soumettre le logiciel à l'équipe projets et sécurité informatiques pour avis.",
+        "Faire valider le coût par le centre de coût et commander par les achats.",
+        "Installer après avis favorable et ajouter au catalogue si l'usage s'étend."
+      ]
+    },
+    {
+      "id": "telephonie-nouvelle-ligne-numero",
+      "title": "Ouvrir une ligne téléphonique",
+      "description": "Attribue un numéro interne et un téléphone logiciel ou mobile à une personne.",
+      "use_when": "Quand une personne a besoin d'un numéro ou d'un abonnement mobile professionnel.",
+      "keywords": [
+        "téléphonie",
+        "numéro",
+        "mobile"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier le droit au mobile selon la fonction.",
+        "Attribuer un numéro libre dans la plage du site.",
+        "Configurer le téléphone logiciel ou commander la carte SIM.",
+        "Mettre à jour l'annuaire interne."
+      ]
+    },
+    {
+      "id": "telephonie-renvoi-et-messagerie",
+      "title": "Renvoi d'appels",
+      "description": "Configure un renvoi, un groupe d'appels ou une messagerie vocale.",
+      "use_when": "Quand une ligne existante doit sonner ailleurs ou à plusieurs.",
+      "keywords": [
+        "renvoi",
+        "messagerie vocale",
+        "groupe d'appels"
+      ],
+      "examples": [
+        "Pendant mon congé, il faut que mes appels arrivent chez ma collègue."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Faire préciser la ligne, la destination et les dates.",
+        "Programmer le renvoi ou le groupe d'appels dans la console de téléphonie.",
+        "Tester par un appel externe.",
+        "Noter la date de fin pour retirer le renvoi."
+      ]
+    },
+    {
+      "id": "appareil-mobile-perdu-ou-vole",
+      "title": "Appareil perdu ou volé",
+      "description": "Bloque et remplace un téléphone ou un portable professionnel perdu ou volé.",
+      "use_when": "Quand une personne signale la perte ou le vol d'un appareil du groupe.",
+      "keywords": [
+        "perte",
+        "vol",
+        "effacement à distance"
+      ],
+      "examples": [
+        "On m'a volé mon téléphone professionnel dans le train hier soir."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Verrouiller puis effacer l'appareil à distance et bloquer la carte SIM.",
+        "Réinitialiser le mot de passe de la personne.",
+        "Signaler le cas à l'équipe projets et sécurité informatiques si l'appareil contenait des données de client·es ou de patient·es.",
+        "Demander la déclaration de vol à la police pour l'assurance.",
+        "Remettre un appareil de remplacement."
+      ]
+    },
+    {
+      "id": "pret-materiel-temporaire",
+      "title": "Prêt de matériel",
+      "description": "Prête un portable, un projecteur ou un casque pour une durée limitée.",
+      "use_when": "Quand une personne a besoin de matériel pour quelques jours.",
+      "keywords": [
+        "prêt",
+        "matériel",
+        "réservation"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier la disponibilité au stock de prêt.",
+        "Enregistrer le prêt avec la date de retour, 30 jours au plus.",
+        "Remettre le matériel contre signature.",
+        "Relancer à l'échéance."
+      ]
+    },
+    {
+      "id": "retour-materiel-fin-usage",
+      "title": "Retour de matériel",
+      "description": "Reprend le matériel d'une personne qui part ou n'en a plus l'usage, efface les données et le remet en stock.",
+      "use_when": "Quand du matériel informatique est rendu.",
+      "keywords": [
+        "retour",
+        "inventaire",
+        "effacement"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Contrôler le matériel rendu par rapport à l'inventaire de la personne.",
+        "Effacer le disque selon la procédure certifiée.",
+        "Remettre en stock, en réparation ou au recyclage selon l'état et l'âge.",
+        "Mettre à jour l'inventaire et signaler tout manque à la hiérarchie."
+      ]
+    },
+    {
+      "id": "connexion-wifi-vpn-ko",
+      "title": "VPN KO",
+      "description": "Rétablit la connexion à distance ou au réseau sans fil d'un poste.",
+      "use_when": "Quand une personne n'arrive pas à se connecter au réseau du groupe, au bureau ou à distance.",
+      "keywords": [
+        "VPN",
+        "wifi",
+        "télétravail"
+      ],
+      "examples": [
+        "En télétravail, la connexion sécurisée tombe toutes les dix minutes."
+      ],
+      "avoid_when": [
+        "Tout un site est coupé du réseau: incident majeur, équipe projets et sécurité informatiques."
+      ],
+      "etapes": [
+        "Vérifier que la connexion internet de la personne fonctionne hors réseau du groupe.",
+        "Contrôler le certificat du poste et la double authentification.",
+        "Réinstaller le client de connexion à distance si nécessaire.",
+        "Tester l'accès à un dossier partagé."
+      ]
+    },
+    {
+      "id": "signalement-courriel-douteux",
+      "title": "Courriel douteux",
+      "description": "Analyse un message suspect signalé par une personne et le retire des boîtes.",
+      "use_when": "Quand une personne signale un courriel suspect. Uniquement si elle n'a ni cliqué ni saisi de mot de passe: sinon c'est un incident de sécurité pour l'équipe projets et sécurité informatiques.",
+      "keywords": [
+        "hameçonnage",
+        "courriel suspect",
+        "signalement"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander de transférer le message en pièce jointe, sans cliquer.",
+        "Vérifier l'expéditeur réel et les liens.",
+        "Bloquer l'expéditeur et retirer le message des autres boîtes.",
+        "Répondre à la personne et la remercier du signalement."
+      ]
+    },
+    {
+      "id": "demande-urgente-blocage-total",
+      "title": "Demande urgente",
+      "description": "Prend en charge en priorité une personne ou une équipe totalement bloquée avant une échéance.",
+      "use_when": "Quand une panne empêche tout travail et qu'une échéance tombe dans les heures qui suivent.",
+      "keywords": [
+        "urgent",
+        "priorité",
+        "blocage"
+      ],
+      "examples": [
+        "Séance du conseil dans une heure et l'écran de la salle ne s'allume pas.",
+        "Toute l'équipe de paie est bloquée et les salaires partent ce soir."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Qualifier l'urgence: qui est bloqué, quelle échéance, quel effet.",
+        "Passer le ticket en priorité 1 et prévenir la personne de piquet.",
+        "Proposer un contournement immédiat: poste de prêt, autre salle, autre imprimante.",
+        "Informer la personne toutes les 30 minutes jusqu'à la résolution."
+      ]
+    },
+    {
+      "id": "boite-partagee-liste-diffusion",
+      "title": "BAL partagée ou liste de diffusion",
+      "description": "Crée ou modifie une boîte de messagerie partagée ou une liste de diffusion.",
+      "use_when": "Quand une équipe veut une adresse commune ou changer les membres d'une liste.",
+      "keywords": [
+        "boîte partagée",
+        "liste de diffusion",
+        "messagerie"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Faire désigner une personne propriétaire de la boîte ou de la liste.",
+        "Créer l'adresse selon la convention de nommage.",
+        "Ajouter les membres et régler les droits d'envoi.",
+        "Vérifier que la boîte apparaît chez chaque membre."
+      ]
+    }
+  ]
+}

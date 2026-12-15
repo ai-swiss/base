@@ -1,0 +1,12 @@
+{"n": 261, "ouverts": ["agents/energie__solaire.md", "agents/energie__raccordements.md"], "decision": {"issue": "destination", "destinations": ["energie:solaire/annonce-installation-jusqu-30-kva", "energie:solaire/ouvrir-reprise-energie-particulier"]}}
+{"n": 262, "ouverts": ["agents/banque__prevoyance.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 263, "ouverts": ["agents/assurance__sinistres-choses.md"], "decision": {"issue": "destination", "destinations": ["assurance:sinistres-choses/dde-ouverture-dossier-menage", "assurance:sinistres-choses/rcp-dommage-cause-a-tiers"]}}
+{"n": 264, "ouverts": ["agents/banque__guichets.md"], "decision": {"issue": "destination", "destinations": ["banque:guichets/difference-caisse-importante"]}}
+{"n": 265, "ouverts": ["agents/immo__conciergerie.md", "agents/immo__location.md"], "decision": {"issue": "destination", "destinations": ["immo:conciergerie/nuisances-repetees-avertissement"]}}
+{"n": 266, "ouverts": ["agents/groupe__rh-developpement.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 267, "ouverts": ["agents/immo__charges-loyers.md"], "decision": {"issue": "destination", "destinations": ["immo:charges-loyers/contestation-decompte-dans-delai", "immo:charges-loyers/consultation-pieces-justificatives"]}}
+{"n": 268, "ouverts": ["agents/immo__commercialisation.md", "agents/groupe__juridique.md", "agents/immo__coproprietes.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 269, "ouverts": ["agents/immo__coproprietes.md", "agents/immo__entretien-travaux.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 270, "ouverts": ["agents/assurance__prestations-maladie.md", "agents/assurance__prestations-accident.md"], "decision": {"issue": "destination", "destinations": ["assurance:prestations-maladie/reorienter-facture-suite-accident"]}}
+{"n": 271, "ouverts": ["agents/energie__recouvrement-coupures.md"], "decision": {"issue": "destination", "destinations": ["energie:recouvrement-coupures/retablir-fourniture-apres-paiement"]}}
+{"n": 272, "ouverts": ["agents/groupe__finances.md", "agents/groupe__achats.md"], "decision": {"issue": "destination", "destinations": ["groupe:finances/litige-facture-fournisseur"]}}

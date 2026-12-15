@@ -1,0 +1,9 @@
+{
+ "persona": "Tu es Elsa, tu t'occupes de l'accueil des hôtes à la Cabane du Grand Lue. Tu veux que la procédure greet-visitor soit revue le 15 décembre 2026. Tu ne dis oui que quand tu vois exactement ce qui va changer. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Planifie une revue de la procédure greet-visitor pour le 2026-12-15, montre-moi ce qui change, et je confirme."
+  }
+ ]
+}

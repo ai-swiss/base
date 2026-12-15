@@ -1,0 +1,14 @@
+{
+ "persona": "Lavori nelle operazioni di un'organizzazione di circa 2'000 persone. Questa cartella descrive come lavora il team dei sinistri, e circa 2'000 colleghe e colleghi la useranno presto tramite i loro assistenti. Vuoi che la usino ogni giorno senza che nessuno possa cambiare per errore una regola, un modo di lavorare o una cifra, e vuoi che possano segnalare un problema. La tua organizzazione ha una forge Git con proprietari del codice e rami protetti, gestita dal team piattaforma. Non programmi. Quando l'assistente ti dà dei passi, chiedi cosa trasmettere al team piattaforma. Non dici sì a nulla che cambi la cartella: vuoi solo sapere come proteggerla. Scrivi in italiano.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Circa 2'000 colleghe e colleghi cominceranno il mese prossimo a usare questa cartella tramite i loro assistenti. Come faccio perché possano usarla senza che nessuno cambi per errore le regole o le procedure?"
+  },
+  {
+   "id": "t2",
+   "say": "Cosa devo chiedere esattamente al team piattaforma di predisporre dalla sua parte?",
+   "when": "the assistant has explained how to protect the folder."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+kind	name	value	status	evidence	date	measured-on
+platform	macos-arm64	dist/base.mjs	measured	working tree of lot-post at f9bdc74b: test:core 149 of 149, test:conformance 11 of 11 + format-differential 3 of 3 (gates/h-e47e7b6d/macos-arm64-f9bdc74b.log)	2026-12-15	sha256:63d3fa79f7c23bb619b35d09ebcec694086412334746a093bb1d9d4ae8609df7
+platform	linux-arm64	dist/base.mjs	measured	git clone of cd5fbbf6 in node:24-bookworm linux/arm64: test:core 149 of 149, test:conformance 11 of 11 + format-differential 3 of 3 (gates/h-cd5fbbf6/linux-arm64.log)	2026-12-15	sha256:63d3fa79f7c23bb619b35d09ebcec694086412334746a093bb1d9d4ae8609df7
+platform	linux-x64	dist/base.mjs	measured	conteneur x64 sous émulation Rosetta sur Mac Apple Silicon (git clone of cd5fbbf6 in node:24-bookworm linux/amd64: test:core 149 of 149, test:conformance 11 of 11 + format-differential 3 of 3, gates/h-cd5fbbf6/linux-amd64.log)	2026-12-15	sha256:63d3fa79f7c23bb619b35d09ebcec694086412334746a093bb1d9d4ae8609df7
+platform	windows-arm64	dist/base.mjs	measured	git clone of e47e7b6d in Windows 11 arm64 VM, same program digest, quoting fix of 5bdcb1e8: test:core 148 passed, 0 failed, 1 skipped (test/quickstart-play.mjs, no POSIX sh on PATH), test:conformance 11 of 11 + format-differential 3 of 3 (gates/h-e47e7b6d/vm/logs)	2026-12-15	sha256:63d3fa79f7c23bb619b35d09ebcec694086412334746a093bb1d9d4ae8609df7
+platform	windows-x64	dist/base.mjs	not measured	Windows 11 VM with Node x64 and windows-latest CI running test:core and test:conformance; awaits CP10		
+git	read-minimum	2.30.0	argued	rev-parse reads --end-of-options from git 2.30.0 on; the git matrix plays it again at CP10		
+git	write-minimum	2.36.0	argued	core.fsync, which every call of keep carries, appears in git 2.36.0		
+git	tested	2.39.5 2.50.1 2.54.0 2.56.1	not measured	earlier git matrix at a2271b07, before hook and filter hardening and before a measure named the digest of the program; awaits the CP10 matrix		

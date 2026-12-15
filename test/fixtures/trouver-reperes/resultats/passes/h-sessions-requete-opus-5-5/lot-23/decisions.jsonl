@@ -1,0 +1,11 @@
+{"n":100,"decision":{"issue":"destination","destinations":["groupe:juridique/repondre-mise-en-demeure-recue"]}}
+{"n":101,"decision":{"issue":"destination","destinations":["groupe:rh-developpement/ouvrir-poste-remplacement-depart","groupe:rh-developpement/rediger-publier-annonce-emploi"]}}
+{"n":102,"decision":{"issue":"destination","destinations":["banque:prevoyance/ral-amortissement-hypotheque"]}}
+{"n":103,"decision":{"issue":"abstention"}}
+{"n":104,"decision":{"issue":"abstention"}}
+{"n":105,"decision":{"issue":"destination","destinations":["groupe:rh-developpement/engager-apprenti-ou-stagiaire","groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n":106,"decision":{"issue":"destination","destinations":["banque:guichets/carte-retenue-automate","banque:guichets/automate-hors-service"]}}
+{"n":107,"decision":{"issue":"abstention"}}
+{"n":108,"decision":{"issue":"destination","destinations":["banque:prevoyance/ral-amortissement-hypotheque"]}}
+{"n":109,"decision":{"issue":"destination","destinations":["groupe:juridique/relire-contrat-fournisseur-important"]}}
+{"n":110,"decision":{"issue":"destination","destinations":["groupe:conformite-risques/rca-cadeau-recu"]}}

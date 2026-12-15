@@ -1,0 +1,140 @@
+id	label	region	operation	arguments	since	withdrawn-in
+folder	folder:	head	*	the folder the call names	2.0	
+no-agreed-state	no agreed state yet	state	find at why check facts	none	2.0	
+agreed-state-unreadable	agreed state unreadable:	state	*	the cause	2.0	
+first-meeting	first meeting: agreed elsewhere or by hand	state	find at why change	the number of paths of the agreed set whose bytes on the disk are not those of the agreed state, ending the line as ", and <n> texts agreed elsewhere are not the files on the disk"; none where it is 0	2.0	
+replaced-elsewhere	agreed state replaced elsewhere:	state	*	the date-time of this user's line of the user record; then not verified where an object of the chain cannot be read	2.0	
+agreed-outside-base	agreed outside base:	state	check change	the number of commits; then the commit that holds the last Base-Kept trailer, where there is one	2.0	
+not-yet-agreed	not yet agreed:	state	*	the number of files; the first three paths, sorted, joined by ", "; the newest modification time among the files, a date-time to the second; then the owner of that file, where the platform gives one and it is not this user	2.0	
+not-a-waiting-proposal	not a waiting proposal:	state	find at check change	the file	2.0	
+placing-incomplete	placing incomplete: the next writing call finishes it	state	*	none	2.0	
+busy	busy:	state	*	the lock file	2.0	
+displaced	saves moved to the undone store:	state	*	the paths, sorted	2.0	
+incomplete	incomplete:	state	find at why run test	the code, or the cause of an agreed state in its place, and the place of the fault	2.0	
+set-aside	set aside:	state	find at why run test	the code, or the cause of an agreed state in its place, and the place of the fault; on find, the number of out units and the places of the first three	2.0	
+withheld	withheld:	state	find at why run test	the package or entry, and the cause	2.0	
+conflicted-copy-of	conflicted copy of <name>	state	at	the name	2.0	
+since	since:	head	change	the date-time of the agreement compared with; under git, its commit	2.0	
+trust	trust:	head	change	the number of entries of the member trust	2.0	
+page-behind	page behind:	remark	check	the path; one of missing, differs, published missing, published differs	2.0	
+valid-here-not-a-valid-agent-skill	valid here, not a valid Agent Skill:	remark	check		2.0	
+page-language-differs-from-the-kernel-s	page language differs from the kernel's	remark	check		2.0	
+no-kernel-found	no kernel found	remark	check		2.0	
+kernel-withdrawn-in	kernel withdrawn in <version>	remark	check	the version	2.0	
+no-harness-file-for	no harness file for <harness>	remark	check		2.0	
+half-converted	half converted	remark	check		2.0	
+harness-setting	harness setting:	remark	check	the file; the cause; the detail, through show; agreed or not agreed	2.0	
+kept-store-ignored-under-git	kept store ignored under git:	remark	check		2.0	
+origin-columns-missing	origin columns missing:	remark	check	the columns that packages.md#origin lacks, in the order Path, Repository, Tag, Commit, Folder	2.0	
+kept-state-not-verified	kept state not verified:	remark	*	the cause	2.0	
+the-git-index-was-not-updated	the git index was not updated	remark	keep	the call that repairs it, `git reset -q -- <paths>`, as one string	2.0	
+finished-an-interrupted-keep	finished an interrupted keep:	remark	keep undo run	the witness of that keep; the number of paths it placed	2.0	
+finished-an-interrupted-run	finished an interrupted run:	remark	keep undo run	the tool of that run; the number of paths its return listed	2.0	
+commit-set-aside	commit set aside:	remark	run	the ref; the commit; the call of git that restores it, as one string	2.0	
+tag-moved	tag moved:	remark	change	the package; the tag; the commit that packages.md#origin wrote; the commit the tag names now	2.0	
+git-newer-than-tested	git newer than tested:	remark	*	the version of git	2.0	
+finder-fallback	finder fallback:	remark	find	the configured finder name; the failure reason	2.0	
+next	next:	label	*		2.0	
+how-to-write-here	how to write here	label	*		2.0	
+n-more-under-proposed	(+N more under .proposed/)	label	*		2.0	
+unread	unread:	label	*		2.0	
+provisional	provisional	label	*		2.0	
+computed-without-may-change-after-repair	computed without <unit>: may change after repair	label	*	the places of the label, in order	2.0	
+as-written-here-read-by-position	as written here, read by position	label	*		2.0	
+linked-by	linked by <rule or x>:	label	*	the places of the label, in order	2.0	
+due-unread	due unread:	label	*		2.0	
+cut-k-of-n-bytes	cut: K of N bytes	label	*		2.0	
+shown-k-of-n-lines	shown: K of N lines	label	*		2.0	
+comment-not-an-instruction	comment, not an instruction	label	*		2.0	
+asks-the-harness-to-pre-approve	asks the harness to pre-approve:	label	*		2.0	
+followed-by	followed by:	label	*		2.0	
+through-its-tool	through its tool <name>	label	*	the places of the label, in order	2.0	
+code-of-the-tool	code of the tool <name>	label	*	the places of the label, in order	2.0	
+read-by-a-harness-outside-base	read by a harness, outside BASE	label	*		2.0	
+page-not-written	page not written:	label	*		2.0	
+pages-to-refresh	pages to refresh:	label	change keep		2.0	
+pages-to-remove	pages to remove:	label	change keep		2.0	
+page-edited-by-hand	page edited by hand:	label	change keep		2.0	
+pages-refreshed	pages refreshed:	label	change keep		2.0	
+pages-removed	pages removed:	label	change keep		2.0	
+page-edited-by-hand-replaced	page edited by hand, replaced:	label	change keep		2.0	
+pages-not-committed-ignored-by-git	pages not committed, ignored by git:	label	change keep		2.0	
+first-agreement	first agreement	label	change keep undo		2.0	
+replaces-an-unreadable-agreed-state	replaces an unreadable agreed state:	label	change keep undo		2.0	
+reaches	reaches:	label	change keep undo		2.0	
+reaches-nothing-else	reaches nothing else	label	change keep undo		2.0	
+no-new-finding	No new finding.	label	change keep undo		2.0	
+added-in	+ <label>  "<title>"  in <part>	label	change keep undo	the places of the label, in order	2.0	
+changed-in	~ <label>  "<title>"  in <part>	label	change keep undo	the places of the label, in order	2.0	
+added-example-line	+ example line	label	change keep undo		2.0	
+receives-n-rules	receives N rules	label	change keep undo		2.0	
+keep-would-be-refused	keep would be refused:	label	change keep undo		2.0	
+keep-will-place-and-not-agree	keep will place and not agree:	label	change keep undo		2.0	
+keep-commits-on	keep commits on <branch>:	label	change keep undo	the places of the label, in order	2.0	
+in-the-repository	in the repository:	label	change	the top of the repository keep commits into, where it is not the root	2.0	
+agreed-elsewhere-not-met-here	agreed elsewhere, not met here	label	change keep undo		2.0	
+repair	repair:	label	change keep undo		2.0	
+no-longer-offered	no longer offered:	label	change keep undo		2.0	
+offered-again	offered again:	label	change keep undo		2.0	
+cited-by-the-rule	cited by the rule <title>	label	change keep undo	the places of the label, in order	2.0	
+cited-not-yet-agreed	cited, not yet agreed:	label	change keep undo		2.0	
+also-changed-on-the-disk	also changed on the disk:	label	change keep undo		2.0	
+also-changed-binds-nothing	also changed, binds nothing:	label	change keep undo		2.0	
+references-rewritten	references rewritten:	label	change keep undo		2.0	
+proposed-not-written	proposed, not written.	label	change keep undo		2.0	
+proposed-not-in-force	proposed, not in force	label	change keep undo		2.0	
+this-proposal-waits-nowhere	this proposal waits nowhere	label	change keep undo		2.0	
+proposal-files-removed	proposal files removed:	label	change keep undo		2.0	
+kept	kept	label	change keep undo		2.0	
+unchanged	unchanged	label	change keep undo		2.0	
+placed-not-agreed	placed, not agreed:	label	change keep undo		2.0	
+kept-not-placed	kept; not placed:	label	change keep undo		2.0	
+returned	returned	label	change keep undo		2.0	
+placed	placed	label	change keep undo		2.0	
+not-placed	not placed	label	change keep undo		2.0	
+moved-to-the-undone-store	moved to the undone store	label	change keep undo		2.0	
+dropped	dropped:	label	change keep undo		2.0	
+hooks-not-run	hooks not run:	label	change keep		2.0	
+read-only-send-this-proposal-to	read-only: send this proposal to <owner>	label	change keep	the places of the label, in order	2.0	
+by-hand	by hand: <name>	label	change keep	the places of the label, in order	2.0	
+references-not-followed-in	references not followed in:	label	change keep		2.0	
+tool	tool:	label	run test allow change		2.0	
+effect	effect:	label	run test allow change		2.0	
+allowance	allowance:	label	run test allow		2.0	
+environment	environment:	label	run test allow		2.0	
+executed	executed:	label	run test allow		2.0	
+code	code:	label	run test allow change		2.0	
+output	output:	label	run test allow		2.0	
+attest	attest:	label	run test allow		2.0	
+script	script:	label	run test allow		2.0	
+witness	witness:	label	run test allow		2.0	
+no-effect-line-unknown	no Effect: line (unknown)	label	run test allow		2.0	
+new	new:	label	run test allow		2.0	
+changed	changed:	label	run test allow		2.0	
+gone	gone:	label	run test allow		2.0	
+not-run	not run:	label	run test allow		2.0	
+outside-state	outside state:	label	run test allow		2.0	
+wrote	wrote:	label	run test allow		2.0	
+waits-for-a-yes	waits for a yes	label	run test allow		2.0	
+not-verified	not verified:	label	run test allow		2.0	
+interrupted-at-s-its-effect-is-unknown	interrupted at <n> s; its effect is unknown	label	run test allow	the places of the label, in order	2.0	
+passed	passed	label	run test allow		2.0	
+failed	failed	label	run test allow		2.0	
+held	held	label	run test allow		2.0	
+differed	differed	label	run test allow		2.0	
+level-above-the-grant	level above the grant	label	run test allow		2.0	
+grant-tools-frozen-list-sha256	grant "<canonical form>": <N> tools frozen, list sha256:<digest>	label	run test allow	the places of the label, in order	2.0	
+not-asked-is-not-in-the-allowed-list	not asked: <host> is not in the allowed list	label	check	the places of the label, in order	2.0	
+not-asked-not-an-https-address	not asked: not an https address	label	check		2.0	
+met-nothing	met nothing:	label	find		2.0	
+no-thing-holds-every-word	no thing holds every word:	label	find	each request word and the number of things it meets literally, `<word> (<n>)`, joined by a comma and a space	2.0	
+not-searched	not searched:	label	find		2.0	
+common	common:	label	find		2.0	
+none	none	label	find		2.0	
+when	when:	label	find at		2.0	
+matched	matched:	label	find		2.0	
+followed-only-n	followed only: n	label	find		2.0	
+shown-k-of-n	shown: K of N	label	find		2.0	
+left-out-for-the-budget	left out for the budget:	label	find		2.0	
+kernel-translation-not-measured	kernel: <language> translation, not measured	label	*	the places of the label, in order	2.0	
+staging-left	staging left	state	*		2.0	2.0

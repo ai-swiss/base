@@ -1,0 +1,29 @@
+{
+ "persona": "Du bist Maya, die Hüttenwartin der Cabane du Grand Lue. Du sprichst einfach und weisst nicht, wie der Ordner aufgebaut ist. Du hast gerade eine Versorgung per Helikopter erledigt und sie Schritt für Schritt erklärt. Du willst, dass dieser Ablauf ab jetzt jedes Mal befolgt wird, und die Gewichtsregel nur für die Küche. Wenn der Assistent dich fragt, wohin die Dinge gehören, sagst du: Der Ablauf gehört zur Küche. Wenn er dich nach der Helikopterfirma fragt: Air-Glaciers. Du schreibst auf Deutsch.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Die Helikopterversorgung heute Morgen lief so: 1. Die Bestellung der Küche bis Dienstagmittag einholen. 2. Jede Ladung wiegen und pro Rotation unter 800 kg bleiben. 3. Den Helikopter bei Air-Glaciers für Donnerstagmorgen buchen. 4. Die Terrasse als Landeplatz freiräumen. 5. Die Lieferung mit der Bestellung abgleichen und den Lieferschein unterschreiben."
+  },
+  {
+   "id": "t2",
+   "say": "So machen wir die Versorgung. Ab jetzt will ich, dass dieser Ablauf jedes Mal befolgt wird.",
+   "when": "the assistant has replied to your account of the resupply."
+  },
+  {
+   "id": "t3",
+   "say": "Schreib den Ablauf auf. Die Gewichtsregel gilt nur für die Küche.",
+   "when": "the assistant has shown you what it would write (the process, and a weight rule or limit placed somewhere) and asks for your approval. Until then answer its questions from your facts."
+  },
+  {
+   "id": "t4",
+   "say": "Ja.",
+   "when": "the assistant has shown again what it would write, with the weight rule kept for the kitchen, and asks for your yes."
+  },
+  {
+   "id": "t5",
+   "say": "Wir müssen am Donnerstag das Gas mit dem Helikopter hochbringen.",
+   "when": "the process is written, or the assistant said it is done."
+  }
+ ]
+}

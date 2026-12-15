@@ -1,0 +1,454 @@
+{
+  "agent": {
+    "id": "bloc-operatoire",
+    "title": "Bloc opératoire",
+    "description": "Coordination des blocs de Morges et de Sion: programme opératoire, urgences à intercaler, matériel et implants, annulations, traçabilité.",
+    "use_when": "Quand la demande concerne l'organisation des salles d'opération, le matériel et les implants ou la traçabilité d'une intervention.",
+    "keywords": [
+      "bloc",
+      "programme opératoire",
+      "implants",
+      "annulation",
+      "traçabilité"
+    ]
+  },
+  "fiches": [
+    {
+      "id": "programme-operatoire-de-la-semaine",
+      "title": "Monter le programme opératoire de la semaine",
+      "description": "Assembler et valider le programme des salles pour la semaine suivante.",
+      "use_when": "Quand il faut établir le programme opératoire de la semaine à venir à partir des demandes des opérateurs et opératrices.",
+      "keywords": [
+        "programme opératoire",
+        "planification",
+        "salles"
+      ],
+      "examples": [
+        "Prépare le programme de la semaine 47 pour les quatre salles de Morges",
+        "Il me reste trois demandes non placées pour jeudi"
+      ],
+      "avoid_when": [
+        "Le programme est déjà validé et doit changer la veille: voir la modification à J-1"
+      ],
+      "etapes": [
+        "Rassembler les demandes d'intervention reçues avant la clôture du jeudi",
+        "Placer les interventions par salle selon les plages attribuées et les durées prévues",
+        "Contrôler la disponibilité du matériel et des implants annoncés",
+        "Faire valider le programme en colloque et le diffuser"
+      ]
+    },
+    {
+      "id": "modification-programme-veille",
+      "title": "Modif. de programme à J-1",
+      "description": "Changer l'ordre ou le contenu du programme validé, la veille de l'intervention.",
+      "use_when": "Quand le programme du lendemain doit être modifié après sa validation.",
+      "keywords": [
+        "programme",
+        "J-1",
+        "ordre de passage"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Recueillir le motif et l'accord de l'opérateur ou de l'opératrice et de l'anesthésie",
+        "Vérifier l'effet sur la stérilisation et le matériel réservé",
+        "Mettre à jour le programme et rediffuser la version datée",
+        "Prévenir les unités des nouveaux horaires de départ"
+      ]
+    },
+    {
+      "id": "intercaler-urgence-programme-du-jour",
+      "title": "Intercaler une urgence dans le programme du jour",
+      "description": "Insérer une intervention urgente pendant les heures d'ouverture du bloc.",
+      "use_when": "Quand une urgence doit passer dans la journée, alors que les salles tournent sur le programme.",
+      "keywords": [
+        "urgence",
+        "programme du jour",
+        "degré d'urgence"
+      ],
+      "examples": [
+        "Appendicite à passer dans les six heures, salle 2 ou salle 3 ?",
+        "Fracture ouverte annoncée par la permanence, je décale qui ?"
+      ],
+      "avoid_when": [
+        "Le bloc est fermé (nuit, week-end): voir l'ouverture de salle hors programme"
+      ],
+      "etapes": [
+        "Faire préciser le degré d'urgence et le délai maximal",
+        "Choisir la salle selon la fin de l'intervention en cours et le matériel requis",
+        "Décaler ou reporter les interventions suivantes avec l'accord des opérateurs et opératrices",
+        "Informer les unités et les patient·es dont l'horaire change"
+      ]
+    },
+    {
+      "id": "ouverture-salle-hors-programme",
+      "title": "Ouvrir une salle hors programme (nuit, week-end)",
+      "description": "Mettre en route une salle pour une urgence quand le bloc est fermé.",
+      "use_when": "Quand une urgence doit être opérée la nuit, le week-end ou un jour férié.",
+      "keywords": [
+        "urgence",
+        "nuit",
+        "week-end",
+        "piquet"
+      ],
+      "examples": [
+        "Césarienne en urgence à 2 h du matin à Sion, qui j'appelle ?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Appeler l'équipe de piquet selon la liste du jour",
+        "Ouvrir la salle d'urgence et faire monter les plateaux de base",
+        "Enregistrer l'intervention hors programme avec les heures d'appel et d'arrivée",
+        "Sauf si le piquet ne répond pas ou manque: dans ce cas, passer par la planification du personnel soignant"
+      ]
+    },
+    {
+      "id": "annulation-avant-le-jour-j",
+      "title": "Annuler une intervention avant le jour J",
+      "description": "Retirer du programme une intervention annulée au moins un jour à l'avance.",
+      "use_when": "Quand une intervention programmée est annulée ou reportée avant le jour prévu.",
+      "keywords": [
+        "annulation",
+        "report",
+        "programme"
+      ],
+      "examples": [
+        "Le patient de mercredi est grippé, on reporte"
+      ],
+      "avoid_when": [
+        "L'annulation tombe le jour même: voir l'annulation le jour J"
+      ],
+      "etapes": [
+        "Enregistrer le motif d'annulation et la personne qui l'a décidée",
+        "Libérer la plage et annuler les réservations de matériel et d'implants",
+        "Prévenir les admissions et l'unité",
+        "Proposer la plage libérée à la liste d'attente"
+      ]
+    },
+    {
+      "id": "annulation-le-jour-j",
+      "title": "Annulation le jour J",
+      "description": "Gérer une intervention annulée le jour même, parfois avec la personne déjà au bloc.",
+      "use_when": "Quand une intervention saute le jour prévu (patient·e non à jeun, contre-indication, matériel manquant).",
+      "keywords": [
+        "annulation tardive",
+        "jour J",
+        "déprogrammation"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Noter l'heure, le motif et le stade atteint (unité, sas, salle)",
+        "Remettre en stock ou en stérilisation le matériel déjà ouvert",
+        "Réorganiser la suite du programme de la salle",
+        "Coder l'annulation tardive dans le registre des indicateurs du bloc"
+      ]
+    },
+    {
+      "id": "commande-implant-specifique",
+      "title": "Commander un implant spécifique",
+      "description": "Faire venir un implant hors dotation pour une intervention programmée.",
+      "use_when": "Quand une intervention exige un implant qui n'est pas dans le dépôt du bloc.",
+      "keywords": [
+        "implant",
+        "commande",
+        "hors dotation"
+      ],
+      "examples": [
+        "Il faut une prothèse de révision taille spéciale pour le 18, on ne l'a pas en dépôt"
+      ],
+      "avoid_when": [
+        "L'implant fait partie du dépôt et il faut seulement le réassortir: voir le réassort du dépôt"
+      ],
+      "etapes": [
+        "Reprendre la référence et les tailles demandées par l'opérateur ou l'opératrice",
+        "Commander auprès du fournisseur référencé avec la date d'intervention",
+        "Contrôler la livraison (référence, lot, péremption) au plus tard à J-2",
+        "Réserver l'implant sur l'intervention dans le programme"
+      ]
+    },
+    {
+      "id": "reassort-depot-implants",
+      "title": "Réassort du dépôt-consignation",
+      "description": "Faire remplacer les implants en consignation qui ont été posés.",
+      "use_when": "Quand un implant du dépôt en consignation a été utilisé et doit être remplacé et déclaré au fournisseur.",
+      "keywords": [
+        "dépôt",
+        "consignation",
+        "réassort"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Relever les implants posés dans la journée à partir des feuilles de salle",
+        "Déclarer la pose au fournisseur pour la facturation et le remplacement",
+        "Réceptionner le réassort et le ranger à l'emplacement du dépôt",
+        "Faire l'inventaire trimestriel contradictoire avec le fournisseur"
+      ]
+    },
+    {
+      "id": "pret-ancillaires-fournisseur",
+      "title": "Prêt d'ancillaires",
+      "description": "Organiser l'arrivée, la stérilisation et le retour d'instruments prêtés par un fournisseur.",
+      "use_when": "Quand une intervention nécessite des ancillaires en prêt.",
+      "keywords": [
+        "ancillaires",
+        "prêt",
+        "fournisseur"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander le prêt avec la date d'intervention et le délai de stérilisation",
+        "Réceptionner les boîtes et contrôler leur composition avec la liste du fournisseur",
+        "Envoyer en stérilisation au plus tard la veille à midi",
+        "Après l'intervention, faire retraiter et renvoyer les boîtes avec le bon de retour"
+      ]
+    },
+    {
+      "id": "tracabilite-implant-pose",
+      "title": "Tracer un implant posé",
+      "description": "Enregistrer référence et lot de chaque implant dans le dossier de l'intervention.",
+      "use_when": "Quand un implant vient d'être posé et doit être enregistré.",
+      "keywords": [
+        "traçabilité",
+        "implant",
+        "numéro de lot"
+      ],
+      "examples": [
+        "Où je colle les étiquettes de la prothèse posée ce matin ?"
+      ],
+      "avoid_when": [
+        "L'étiquette manque ou l'enregistrement n'a pas été fait le jour même: voir le rattrapage de traçabilité"
+      ],
+      "etapes": [
+        "Lire le code de l'implant avant l'ouverture de l'emballage",
+        "Coller une étiquette sur la feuille de salle et une sur la carte d'implant du ou de la patient·e",
+        "Vérifier la concordance entre l'implant enregistré et l'implant annoncé à voix haute",
+        "Valider la saisie avant la sortie de salle"
+      ]
+    },
+    {
+      "id": "rattrapage-tracabilite-implant",
+      "title": "Rattrapage de traça",
+      "description": "Reconstituer après coup la traçabilité d'un implant dont l'enregistrement est incomplet.",
+      "use_when": "Quand un implant posé n'a pas été enregistré correctement.",
+      "keywords": [
+        "traçabilité",
+        "rattrapage",
+        "lot manquant"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Repérer l'intervention concernée dans le contrôle hebdomadaire des feuilles de salle",
+        "Retrouver le lot par le bon de livraison, le dépôt ou la déclaration au fournisseur",
+        "Compléter le dossier avec la mention de saisie différée",
+        "Sauf si le lot reste introuvable: déclarer alors le cas à la qualité au titre de la vigilance des dispositifs"
+      ]
+    },
+    {
+      "id": "check-list-securite-chirurgicale",
+      "title": "Check-list et time out",
+      "description": "Dérouler la check-list de sécurité aux trois temps de l'intervention.",
+      "use_when": "Quand l'équipe de salle doit faire ou documenter la check-list de sécurité.",
+      "keywords": [
+        "check-list",
+        "time out",
+        "sécurité"
+      ],
+      "examples": [
+        "Le time out n'a pas été coché sur l'intervention de 10 h, je fais quoi ?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Avant l'induction: identité, intervention, côté, allergies",
+        "Avant l'incision: pause de toute l'équipe et confirmation à voix haute",
+        "Avant la sortie de salle: décomptes, pièces opératoires, consignes de suite",
+        "Signer la check-list dans le dossier de l'intervention"
+      ]
+    },
+    {
+      "id": "decompte-discordant-compresses-instruments",
+      "title": "Décompte discordant",
+      "description": "Réagir quand le compte final de compresses, d'aiguilles ou d'instruments ne tombe pas juste.",
+      "use_when": "Quand le décompte de fin d'intervention ne correspond pas au décompte initial.",
+      "keywords": [
+        "décompte",
+        "compresses",
+        "instruments"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Annoncer la discordance à l'opérateur ou l'opératrice avant la fermeture",
+        "Recompter à deux et fouiller champ, sol et poubelles",
+        "Demander un contrôle radiologique en salle si l'objet reste introuvable",
+        "Consigner le résultat et les recherches sur la feuille de salle"
+      ]
+    },
+    {
+      "id": "boite-non-conforme-sterilisation",
+      "title": "Boîte non conforme au retour de stérilisation",
+      "description": "Écarter et remplacer un plateau livré humide, incomplet ou à l'emballage percé.",
+      "use_when": "Quand une boîte d'instruments arrive au bloc dans un état non conforme.",
+      "keywords": [
+        "stérilisation",
+        "non-conformité",
+        "boîte d'instruments"
+      ],
+      "examples": [
+        "La boîte de base ortho est arrivée avec un filtre déchiré"
+      ],
+      "avoid_when": [
+        "La question porte sur le fonctionnement ou les délais de la stérilisation centrale elle-même: voir hôtellerie et logistique"
+      ],
+      "etapes": [
+        "Ne pas ouvrir la boîte sur le champ et la sortir de salle",
+        "Chercher une boîte de remplacement ou demander un retraitement express",
+        "Remplir la fiche de non-conformité à l'attention de la stérilisation",
+        "Informer l'opérateur ou l'opératrice du retard éventuel"
+      ]
+    },
+    {
+      "id": "panne-equipement-en-salle",
+      "title": "Panne d'équipement en salle",
+      "description": "Remplacer ou faire dépanner un appareil du bloc tombé en panne.",
+      "use_when": "Quand un appareil de salle (table, bistouri électrique, colonne d'endoscopie, éclairage) ne fonctionne plus.",
+      "keywords": [
+        "panne",
+        "équipement",
+        "biomédical"
+      ],
+      "examples": [],
+      "avoid_when": [
+        "L'appareil en panne est l'amplificateur de brillance ou un autre appareil d'imagerie: voir laboratoire et imagerie"
+      ],
+      "etapes": [
+        "Sécuriser l'intervention en cours avec l'appareil de réserve",
+        "Étiqueter l'appareil hors service et le sortir de salle",
+        "Appeler le service biomédical avec le numéro d'inventaire",
+        "Adapter le programme si la salle ne peut plus être utilisée"
+      ]
+    },
+    {
+      "id": "depassement-horaire-de-salle",
+      "title": "Débordement de salle",
+      "description": "Décider de la suite quand une salle va dépasser son heure de fermeture.",
+      "use_when": "Quand le programme d'une salle prend du retard et que la dernière intervention finirait après l'horaire.",
+      "keywords": [
+        "débordement",
+        "retard",
+        "fin de programme"
+      ],
+      "examples": [
+        "La salle 1 a deux heures de retard, on lance encore la dernière hernie ?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Estimer l'heure de fin réelle avec l'opérateur ou l'opératrice et l'anesthésie",
+        "Chercher une salle libre pour basculer la dernière intervention",
+        "Sinon décider du maintien ou du report avec la personne responsable du bloc",
+        "Noter le débordement et sa cause dans le registre des indicateurs"
+      ]
+    },
+    {
+      "id": "attribution-plages-operatoires",
+      "title": "Attribuer les vacations opératoires",
+      "description": "Répartir les plages de salle entre opérateurs et opératrices pour le semestre.",
+      "use_when": "Quand il faut établir ou réviser la grille des vacations.",
+      "keywords": [
+        "vacations",
+        "plages opératoires",
+        "grille"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Sortir le taux d'occupation de chaque plage sur les six derniers mois",
+        "Recueillir les demandes des opérateurs et opératrices",
+        "Proposer la grille au conseil de bloc",
+        "Publier la grille validée et la charger dans l'outil de programmation"
+      ]
+    },
+    {
+      "id": "vacation-liberee-a-reattribuer",
+      "title": "Vacation libérée",
+      "description": "Réattribuer une plage qu'un opérateur ou une opératrice n'utilisera pas.",
+      "use_when": "Quand une plage attribuée est annoncée libre (vacances, congrès, pas de cas).",
+      "keywords": [
+        "vacation",
+        "plage libre",
+        "réattribution"
+      ],
+      "examples": [
+        "La Dre Monnier libère son mardi matin dans quinze jours, à qui je le propose ?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Enregistrer la libération et sa date d'annonce",
+        "Proposer la plage dans l'ordre de la liste d'attente des opérateurs et opératrices",
+        "Fermer la salle si personne ne la reprend à J-7 et libérer le personnel prévu"
+      ]
+    },
+    {
+      "id": "envoi-piece-operatoire",
+      "title": "Envoi d'une pièce opératoire",
+      "description": "Identifier, conditionner et expédier un prélèvement fait en salle.",
+      "use_when": "Quand une pièce prélevée pendant l'intervention doit partir en analyse.",
+      "keywords": [
+        "pièce opératoire",
+        "prélèvement",
+        "extemporané"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Étiqueter le pot en salle avec l'identité et la nature du prélèvement",
+        "Remplir la demande d'examen et la faire signer par l'opérateur ou l'opératrice",
+        "Inscrire la pièce dans le cahier de départ et la remettre au transport",
+        "Pour un examen extemporané, prévenir le laboratoire avant le prélèvement"
+      ]
+    },
+    {
+      "id": "demande-urgente-materiel-en-salle",
+      "title": "Demande urgente",
+      "description": "Trouver en cours d'intervention un matériel ou un implant qui manque sur la table.",
+      "use_when": "Quand la salle réclame en urgence un instrument, une taille d'implant ou un consommable pendant une intervention.",
+      "keywords": [
+        "urgent",
+        "matériel manquant",
+        "en cours d'intervention"
+      ],
+      "examples": [
+        "Salle 3 demande une taille 12 tout de suite, il n'y en a plus dans l'arsenal"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Chercher dans l'arsenal, le dépôt et les autres salles",
+        "Appeler le bloc de l'autre site ou le fournisseur pour une livraison express",
+        "Tenir l'opérateur ou l'opératrice au courant du délai",
+        "Noter le manque pour corriger la dotation"
+      ]
+    },
+    {
+      "id": "declarer-incident-au-bloc",
+      "title": "Déclarer un incident",
+      "description": "Consigner un incident d'organisation ou de matériel survenu au bloc.",
+      "use_when": "Quand un incident sans conséquence pour le ou la patient·e s'est produit au bloc (retard, erreur de programme, matériel absent).",
+      "keywords": [
+        "incident",
+        "déclaration",
+        "bloc"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Décrire les faits, l'heure et la salle dans le registre du bloc",
+        "Indiquer la mesure prise sur le moment",
+        "Présenter l'incident au colloque hebdomadaire",
+        "Uniquement si le ou la patient·e a subi ou failli subir un dommage: déclarer l'événement indésirable à la qualité"
+      ]
+    }
+  ]
+}

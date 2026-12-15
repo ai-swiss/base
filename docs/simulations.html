@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BASE 2.0: Persona Simulations · AI Swiss</title>
+<style>/* BASE design tokens and element defaults, generated from ui/tokens/. Edit there, then run: node ui/tokens/build-tokens.mjs --write <this file> */
+:root {
+  color-scheme: light;
+
+  --canvas: #fafaf8;
+  --surface: #ffffff;
+  --sunken: #f3f3f0;
+  --hover: #f1f1ee;
+
+  --selected: #ebebe7;
+
+  --line: #e6e6e3;
+  --line-strong: #8a8a85;
+
+  --ink: #0c0c0c;
+  --ink-soft: #404040;
+  --muted: #5f5f5f;
+
+  --action: var(--ink);
+  --action-hover: #33332f;
+  --on-action: #ffffff;
+  --focus: var(--ink);
+
+  --brand: #fe3434;
+
+  --danger: #b3261e;
+  --danger-bg: #fff1f1;
+  --danger-strong: #b81616;
+  --danger-strong-hover: #9a1010;
+  --on-danger: #ffffff;
+
+  --warn: #8a5300;
+  --warn-bg: #fdf4e3;
+  --ok: #146c43;
+  --ok-bg: #e6f4ec;
+  --info: #1d4ed8;
+  --info-bg: #eef2fb;
+
+  --add-ink: #0f5132;
+  --add-bg: #e6f4ec;
+  --add-mark: #bfe5cd;
+  --del-ink: #8c1d18;
+  --del-bg: #fdeceb;
+  --del-mark: #f9cbc7;
+
+  --scrim: rgb(12 12 12 / 0.48);
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --font-kbd: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --text-xs: 0.75rem;
+  --leading-xs: 1rem;
+  --text-sm: 0.8125rem;
+  --leading-sm: 1.125rem;
+  --text-md: 0.875rem;
+  --leading-md: 1.25rem;
+  --text-base: 0.9375rem;
+  --leading-base: 1.375rem;
+  --text-prose: 1rem;
+  --leading-prose: 1.625rem;
+  --text-lg: 1.0625rem;
+  --leading-lg: 1.5rem;
+  --text-xl: 1.25rem;
+  --leading-xl: 1.625rem;
+  --text-2xl: 1.5rem;
+  --leading-2xl: 1.875rem;
+  --text-3xl: 1.875rem;
+  --leading-3xl: 2.25rem;
+
+  --tracking-tight: -0.011em;
+  --measure: 68ch;
+
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 999px;
+
+  --border-w: 1px;
+  --focus-w: 2px;
+  --focus-offset: 2px;
+
+  --shadow-1: 0 1px 2px rgb(12 12 12 / 0.06), 0 8px 24px rgb(12 12 12 / 0.12);
+  --shadow-2: 0 2px 4px rgb(12 12 12 / 0.06), 0 16px 48px rgb(12 12 12 / 0.18);
+
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+
+  --control-sm: 28px;
+  --control-md: 34px;
+  --control-lg: 40px;
+
+  --hit-min: 24px;
+
+  --container: 1200px;
+  --gutter: var(--space-4);
+
+  --z-chrome: 50;
+  --z-drawer: 60;
+  --z-popover: 70;
+  --z-dialog: 80;
+  --z-toast: 90;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --canvas: #0e1013;
+    --surface: #15181d;
+    --sunken: #1b1f25;
+    --hover: #20252c;
+    --selected: #262c35;
+
+    --line: #2a3039;
+    --line-strong: #6f7886;
+
+    --ink: #f3f4f6;
+    --ink-soft: #d4d8df;
+    --muted: #a3abb8;
+
+    --action-hover: #ffffff;
+    --on-action: #0e1013;
+
+    --brand: #ff4d4d;
+
+    --danger: #ff8a80;
+    --danger-bg: #2d1719;
+    --danger-strong: #cc2b2f;
+    --danger-strong-hover: #b32226;
+    --on-danger: #ffffff;
+
+    --warn: #f2c36b;
+    --warn-bg: #2a2010;
+    --ok: #6fd39e;
+    --ok-bg: #12291d;
+    --info: #93b4ff;
+    --info-bg: #17213a;
+
+    --add-ink: #a6e8c0;
+    --add-bg: #12291d;
+    --add-mark: #1d4a32;
+    --del-ink: #ffb3ab;
+    --del-bg: #2d1719;
+    --del-mark: #5c2428;
+
+    --scrim: rgb(0 0 0 / 0.64);
+
+    --shadow-1: 0 0 0 1px var(--line), 0 8px 24px rgb(0 0 0 / 0.48);
+    --shadow-2: 0 0 0 1px var(--line), 0 16px 48px rgb(0 0 0 / 0.6);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --canvas: #0e1013;
+  --surface: #15181d;
+  --sunken: #1b1f25;
+  --hover: #20252c;
+  --selected: #262c35;
+
+  --line: #2a3039;
+  --line-strong: #6f7886;
+
+  --ink: #f3f4f6;
+  --ink-soft: #d4d8df;
+  --muted: #a3abb8;
+
+  --action-hover: #ffffff;
+  --on-action: #0e1013;
+
+  --brand: #ff4d4d;
+
+  --danger: #ff8a80;
+  --danger-bg: #2d1719;
+  --danger-strong: #cc2b2f;
+  --danger-strong-hover: #b32226;
+  --on-danger: #ffffff;
+
+  --warn: #f2c36b;
+  --warn-bg: #2a2010;
+  --ok: #6fd39e;
+  --ok-bg: #12291d;
+  --info: #93b4ff;
+  --info-bg: #17213a;
+
+  --add-ink: #a6e8c0;
+  --add-bg: #12291d;
+  --add-mark: #1d4a32;
+  --del-ink: #ffb3ab;
+  --del-bg: #2d1719;
+  --del-mark: #5c2428;
+
+  --scrim: rgb(0 0 0 / 0.64);
+
+  --shadow-1: 0 0 0 1px var(--line), 0 8px 24px rgb(0 0 0 / 0.48);
+  --shadow-2: 0 0 0 1px var(--line), 0 16px 48px rgb(0 0 0 / 0.6);
+}
+
+@media (pointer: coarse), (max-width: 639px) {
+  :root {
+    --control-sm: 44px;
+    --control-md: 44px;
+    --control-lg: 48px;
+    --hit-min: 44px;
+  }
+}
+
+@media (min-width: 640px) {
+  :root {
+    --gutter: var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter: var(--space-8);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0s;
+    --dur-base: 0s;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  font-weight: var(--weight-regular);
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--text-2xl);
+  line-height: var(--leading-2xl);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+}
+
+h2 {
+  font-size: var(--text-xl);
+  line-height: var(--leading-xl);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+}
+
+h3 {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+  font-weight: var(--weight-semibold);
+}
+
+h4 {
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+b,
+strong {
+  font-weight: var(--weight-semibold);
+}
+
+small {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+a {
+  color: var(--action);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+code {
+  padding: 1px;
+  border-radius: var(--radius-xs);
+  background: var(--sunken);
+  overflow-wrap: anywhere;
+}
+
+pre {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--sunken);
+  font-size: var(--text-sm);
+  line-height: var(--leading-md);
+  overflow-x: auto;
+  tab-size: 2;
+}
+
+pre code {
+  padding: 0;
+  background: none;
+  font-size: inherit;
+  overflow-wrap: normal;
+}
+
+kbd {
+  display: inline-block;
+  min-width: 1.5em;
+  padding: 0 var(--space-1);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-xs);
+  background: var(--surface);
+  color: var(--muted);
+  font-family: var(--font-kbd);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-semibold);
+  text-align: center;
+}
+
+hr {
+  height: 0;
+  margin: 0;
+  border: 0;
+  border-top: var(--border-w) solid var(--line);
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-variant-numeric: tabular-nums;
+}
+
+th,
+td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: var(--border-w) solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+
+th {
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-semibold);
+}
+
+button,
+input,
+select,
+textarea {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+button,
+select,
+summary {
+  cursor: pointer;
+}
+
+:disabled {
+  cursor: default;
+}
+
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: var(--focus-w) solid var(--focus);
+  outline-offset: var(--focus-offset);
+}
+
+::selection {
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.forward {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--space-16) var(--gutter);
+}
+
+.forward p {
+  margin-top: var(--space-3);
+  color: var(--ink-soft);
+}
+
+.forward a {
+  font-weight: var(--weight-semibold);
+}
+</style>
+</head>
+<body>
+<main class="forward">
+  <h1>BASE 2.0: persona simulations</h1>
+  <p>The simulations are a view of the reference portal. <a id="forward-link" href="mechanisms.html#simulations">Open the simulations</a></p>
+  <p lang="fr">Les simulations sont une vue du portail de référence. <a href="mechanisms.html?lang=fr#simulations">Ouvrir les simulations</a></p>
+</main>
+<script>
+location.replace('mechanisms.html' + location.search + (location.hash.length > 1 ? location.hash : '#simulations'));
+</script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+# BASE interface terms: one line per notion, one term in each language of Studio (English, French, German, Italian).
+# Columns: id, en, fr, de, it, keys, not_en, not_fr, not_de, not_it, note. Lists inside a column are separated by |.
+# en, fr, de and it: the term first, then the inflected forms a message may use for it. The German and Italian terms
+# are those the German and Italian tables already used; they await a review by a native speaker (TRANSLATING.md).
+# keys: Studio message keys whose message, in each of the four tables, holds one form of the term of its language.
+# not_en, not_fr, not_de and not_it: words that no message of the Studio table of that language may use, because they
+# name this notion with another word or give its word to another notion. The co-thinker panel, the portal and the
+# sheets take the same terms; their not-lists are checked by the lots that own them.
+# Matching: case-insensitive, on whole words (a form matches where no letter or digit touches either end).
+# Placeholders such as {n} count as text that is not a letter.
+id	en	fr	de	it	keys	not_en	not_fr	not_de	not_it	note
+screen.folder	Folder	Dossier	Ordner	Cartella	S.chrome.tab.folder|S.thing.back					The screen that lists the folder. A sentence that sends the person to a screen names it by its tab label.
+screen.thing	Thing	Objet	Element	Elemento	S.chrome.tab.thing					The screen of one thing.
+screen.try	Try	Essayer	Ausprobieren	Prova	S.chrome.tab.try|S.folder.card.try					The screen that tries a thing, with or without a model.
+screen.runs	Runs	Exécutions	Läufe	Esecuzioni	S.chrome.tab.runs					The screen of the run store.
+screen.changes	Changes	Modifications	Änderungen	Modifiche	S.chrome.tab.change	on Change|of Change	dans Modifier|de Modifier			The screen where kept edits wait to be written. A sentence names it Changes or Modifications, never Change or Modifier, which is the Edit button in French.
+screen.docs	Docs	Docs	Docs	Documenti	S.chrome.tab.docs					The one entry for help. The Guide item of the More menu opens this screen and carries this name.
+part	part|parts	partie|parties	Teil|Teile|Teils	parte|parti	S.kind.part|S.member.part|S.folder.parts					A folder with an AGENTS.md.
+face	face of a part	présentation de la partie	Beschreibung des Teils	presentazione della parte	S.kind.face					The AGENTS.md of a part. French reads présentation, the clearer word Studio already used; the glossary follows.
+way_of_working	way of working|ways of working	façon de travailler|façons de travailler	Arbeitsweise|Arbeitsweisen	modo di lavorare|modi di lavorare	S.kind.way_of_working|S.thing.ways|S.member.ways_of_working|S.try.input.way	Way found|Way opened	Façon trouvée|Façon ouverte			No short form: way alone and façon alone name nothing.
+know_how	know-how	savoir-faire	Know-how	know-how						A word of the format before 2.0. Studio says it nowhere: a way of working that is only followed is a way of working marked followed only (suivie seulement).
+rule	rule|rules	règle|règles	Regel|Regeln	regola|regole	S.kind.rule|S.thing.rules|S.member.rules					A standing condition and what holds when it is true.
+information	information	information	Information|Informationen	informazione|informazioni	S.kind.information|S.member.information					Content to report, never an instruction to follow.
+table	checked table|checked tables|table|tables	tableau vérifié|tableaux vérifiés|tableau|tableaux	geprüfte Tabelle|geprüfte Tabellen|Tabelle|Tabellen	tabella verificata|tabelle verificate|tabella|tabelle	S.kind.table|S.member.table|S.try.input.table|S.try.pick_table	verified table|verified tables|verified decision table	table|tables			A table whose rows the program checks. The adjective is checked, as in the check command; table alone where the kind is already clear. French says tableau, never table.
+tool	tool|tools	outil|outils	Werkzeug|Werkzeuge|Werkzeugs	strumento|strumenti	S.kind.tool|S.thing.tools|S.member.tools|S.try.input.tool					A script or a connector of a SKILL.md, with typed inputs.
+record	record|records	relevé|relevés	Nachweis|Nachweise	registro|registri	S.kind.record|S.thing.tab.record|S.thing.record.renew_btn|S.change.op.renew_record		enregistrement|enregistrements			A dated trace pinned to the fingerprint of its texts (Record:). French reads relevé, as Studio already did; the glossary follows. Enregistrer stays the verb of a run recorded in the run store.
+passage	passage|passages	passage|passages	Abschnitt|Abschnitte	passo|passi	S.kind.passage|S.member.passages					A heading of an information file with its lines.
+example	example|examples	exemple|exemples	Beispiel|Beispiele	esempio|esempi	S.kind.example|S.member.examples|S.folder.lacks_example					A line of examples.md or a row of a tool's examples.
+row	row|rows	ligne|lignes	Zeile|Zeilen	riga|righe	S.kind.row|S.member.row|S.thing.tab.table					A row of a table. French ligne also names a line of a file; the context tells them apart.
+file	file|files	fichier|fichiers	Datei|Dateien	file	S.kind.file|S.member.file					A file of the folder, whatever its kind.
+index_page	index page|index pages	page d'index|pages d'index	Indexseite|Indexseiten	pagina di indice|pagine di indice	S.kind.page					A generated INDEX.md.
+package	package|packages	paquet|paquets	Paket|Pakete	pacchetto|pacchetti	S.member.package|S.folder.packages					A part with its own BASE: line, mounted by another part.
+kind	kind|kinds	sorte|sortes	Art|Arten	tipo|tipi	S.folder.col.kind|S.member.kind|S.folder.kinds					What a thing is: part, rule, way of working, and the rest of this register's kinds.
+thing	thing|things	objet|objets	Element|Elemente	elemento|elementi	S.folder.count_all|S.thing.empty|S.folder.view_empty	this entry|No entries	cette fiche|aucune entrée dans cette vue			Any item the folder holds. French fiche names a sheet and French entrée names an input of a tool.
+address	address|addresses	adresse|adresses	Adresse|Adressen	indirizzo|indirizzi	S.member.address|S.folder.sort.address|S.try.test.col.address	the address it printed|in the address	l'adresse affichée|dans l'adresse|adresse du dépôt			The name of one thing of the folder, as find prints it. A web address is a URL.
+url	URL	URL	URL	URL	S.folder.pkg_repo|S.chrome.err_403|S.chrome.fragment_error					The web address of the server, of a page of Studio or of a repository.
+fingerprint	fingerprint|fingerprints	empreinte|empreintes	Fingerabdruck|Fingerabdrücke	impronta|impronte	S.chrome.health.digest|S.member.digest|S.help.digest	digest|digests|hash	condensé|condensés	Digest|Hash	digest|hash	The digest of the exact contents of the folder or of one text.
+witness	witness	témoin	Zeuge|Zeugen	testimone|testimoni	S.confirm.witness|S.try.input.expect|S.try.input.expect_detail|S.help.witness	confirmation code	code de confirmation	Bestätigungscode	codice di conferma	The code that ties a write or a call to the preview the person read.
+grant	grant|grants	autorisation|autorisations	Freigabe|Freigaben	concessione|concessioni	S.try.run.grant					What allows a tool's declared effect. Only the person who starts the server gives it.
+allowance	allowance|allowances|allowed|allows	autorisation|autorisations|autorisé|autorise	Erlaubnis|Erlaubnisse|erlaubt	autorizzazione|autorizzazioni|autorizzato|autorizza	S.gate.allowed|S.gate.allowance|S.gate.each_call|S.gate.never|S.gate.not_ready|S.gate.unknown					A line of the allowance file: the yes of the person to run a tool with these bytes, which base allow writes.
+permission	permission|permissions	droit|droits	Berechtigung|Berechtigungen|Schreibberechtigung	permesso|permessi	S.chrome.health.permissions|S.change.readonly_notice|S.refusal.R06.no_permission	the right to				What the server was started with: read, write, run, runs.
+effect	declared effect|effect|effects	effet déclaré|effet|effets	deklarierte Wirkung|Wirkung|Wirkungen	effetto dichiarato|effetto|effetti	S.thing.effect|S.try.run.effect|S.field.effect					What a tool says it does beyond giving an answer (Effect:).
+finding	finding|findings	constat|constats	Befund|Befunde	riscontro|riscontri	S.folder.sort.findings|S.change.impact.findings_new|S.change.impact.findings_gone					What check reports. Finding alone always means this; the search sense comes only in finding module and finding example.
+to_repair	to repair	à réparer	zu beheben	da riparare	S.chrome.health.errors|S.folder.to_repair_count					The state of a folder with an error finding.
+note	note|notes	remarque|remarques	Hinweis|Hinweise	nota|note	S.remark.label					A remark of Studio on a thing, which is no finding.
+refusal	refusal|refused	refus|refusé	Ablehnung|abgelehnt	rifiuto|rifiutato	S.refusal.other					A call the program does not carry out.
+delivered	delivered|delivered to	livrée|livrées|livrée à	geliefert|geliefert an	consegnata|consegnate|consegnata a	S.thing.delivered|S.member.delivered|S.thing.tab.rule					A rule that reaches a way of working.
+delivered_from_beside	delivered from beside	livrée d'à côté|livrées d'à côté	von nebenan geliefert	consegnata da accanto|consegnate da accanto	S.thing.delivered_from_beside|S.member.delivered_from_beside					A rule received through Adopts:. The glossary names it adopted and gives this Studio label.
+replaced	replaced|replaced by	remplacée|remplacées|remplacée par	ersetzt|ersetzt durch	sostituita|sostituite|sostituita da	S.thing.replaced|S.member.replaced|S.why.replacer					A rule that another rule, written with Replaces:, takes the place of for a way of working.
+scope	scope|scope line|scope lines	portée|ligne de portée|lignes de portée	Geltungsbereich|Geltungsbereichszeile|Geltungsbereichszeilen	ambito|riga di ambito|righe di ambito	S.why.scope|S.reason.no_scope					The Applies to: lines of a rule. French portée names only this.
+reach	reach	étendue	Reichweite	portata	S.thing.reach|S.member.reach|S.why.reason					Where a rule is delivered, part by part. French portée is the scope, so the reach reads étendue.
+session	session|sessions	session|sessions	Sitzung|Sitzungen	sessione|sessioni	S.thing.tab.way|S.guide.pack_title					An assistant at work on one request.
+model	model|models	modèle|modèles	Modell|Modelle	modello|modelli	S.try.group.model|S.try.group.nomodel					The language model.
+assistant	assistant|assistants	assistant|assistants	Assistent|Assistenten	assistente|assistenti	S.ai.title|S.ai.title_thing|S.folder.copy_assistant|S.assist.prompt.btn	with AI	avec l'IA			The AI assistant the person uses outside Studio (Claude Code, Cursor, Codex, a desktop client).
+shape	shape	façonner	gestalten	modellare|modella	S.ai.btn|S.ai.title|S.ai.title_thing					To build or change the folder by talking with the assistant.
+co_thinker	Co-thinker	Compagnon	Co-thinker	Co-thinker		companion	co-thinker			The drawer of contrib/studio-cothinker: a model plugged into Studio, which proposes edits and cannot write. Its label exists in both languages; Shape with your assistant is the other entry, which copies a prompt for an assistant outside Studio.
+finding_module	finding module|finding modules	module de recherche|modules de recherche	Suchmodul|Suchmodule	modulo di ricerca|moduli di ricerca	S.try.nav.finder|S.try.btn.test_finder|S.try.no_module_finder|S.try.test.finding_not_run	finder|search module				The command that answers the requests of examples.md (--finding).
+finding_example	finding example|finding examples	exemple de recherche|exemples de recherche	Suchbeispiel|Suchbeispiele	esempio di ricerca|esempi di ricerca	S.try.test.list.finding|S.try.test.finding_summary|S.try.test.finding_not_run					A line of examples.md.
+tool_example	tool example|tool examples	exemple d'outil|exemples d'outil	Werkzeugbeispiel|Werkzeugbeispiele	esempio di strumento|esempi di strumento	S.try.test.list.tools|S.try.test.tools_summary					A row of a tool's examples table.
+found	found	trouvé|trouvés	gefunden	trovato|trovati	S.try.test.verdict.holds|S.try.test.part.hold					Verdict of a finding example whose expected ways of working were found. A count takes a message for one and one for many.
+not_found	not found	non trouvé|non trouvés	nicht gefunden	non trovato|non trovati	S.try.test.verdict.lacks|S.try.test.part.lack					Verdict of a finding example whose expected ways of working were not all found. A count takes a message for one and one for many.
+passed	passed	réussi|réussis	bestanden	superato|superati	S.try.test.verdict.passed|S.try.test.part.passed|S.runs.verdict.holds					Verdict of a tool example or of a played case.
+failed	failed	échoué|échoués	fehlgeschlagen	fallito|falliti	S.try.test.verdict.failed|S.try.test.part.failed|S.runs.verdict.lacks					Verdict of a tool example or of a played case.
+not_run	not run	non exécuté|non exécutés	nicht ausgeführt	non eseguito|non eseguiti	S.try.test.verdict.not_executed|S.try.test.part.not_executed	execute|executed|executes|executing				English runs scripts, tools and tests; execute is not used.
+run	run|runs	exécution|exécutions	Lauf|Läufe	esecuzione|esecuzioni	S.runs.empty_default|S.runs.lead					One recorded test of the examples, kept in the run store.
+run_tool	run|ran	exécuter|exécuté	ausführen|ausgeführt	eseguire|esegui|eseguito	S.try.nav.tool|S.try.btn.run					To call a tool's script.
+play	play|played	jouer|joué|joués	durchspielen|durchgespielt	svolgere|svolto|svolti	S.try.test.list.played					To have a model answer a request.
+request	request|requests	demande|demandes	Anfrage|Anfragen	richiesta|richieste	S.member.request|S.try.test.member.request					What a person asks, as written in examples.md.
+case	case|cases	cas	Fall|Fälle	caso|casi	S.runs.tab.cases					One request played in a run.
+trial	trial|trials	essai|essais	Versuch|Versuche	prova|prove	S.runs.trials|S.try.test.member.trials					One play of a case; a run may play a case several times.
+revision	revision|revisions	révision|révisions	Revision|Revisionen	revisione|revisioni	S.runs.filter.commit|S.change.compare_title|S.help.commit|S.change.no_git	commit|commits	commit|commits|version enregistrée	Commit|Commits	commit	A saved state of the folder in its Git history.
+difference	difference|differences	différence|différences	Unterschied|Unterschiede	differenza|differenze			écart|écarts			What differs between two states of the folder. French écart would read as the noun of écarter, the verb that discards.
+compare	compare|compared	comparer|comparé	vergleichen|verglichen	confrontare|confronta|confrontato	S.change.compare_btn|S.runs.compare_with					To show the difference between two states of the folder or two runs.
+change	change|changes	changement|changements	Änderung|Änderungen	cambiamento|cambiamenti	S.confirm.object_change|S.change.refused.new_fault					All the kept edits, previewed and written together under one witness.
+edit	edit|edits	modification|modifications	Bearbeitung|Bearbeitungen	modifica|modifiche	S.change.memory_one|S.change.memory|S.thing.draft_one|S.thing.draft|S.change.edits_empty|S.diff.confirm_discard_edit	drafts|drafted|batch	préparée|préparées|préparé|préparer|lot			One edit of the folder, kept in Changes until it is written.
+edit_verb	edit	modifier	bearbeiten	modificare|modifica	S.thing.act.edit_text|S.change.op.write_text					To change the text of a thing in Studio's editor.
+keep	keep|kept|keeps	garder|garde|gardé|gardée|gardées|gardez	behalten|behält	conservare|conserva|conservato|conservata|conservate	S.change.write|S.confirm.write_btn|S.change.ack.yes|S.confirm.batch_btn|S.thing.inline_hint|S.thing.cell_hint|S.change.ext_keep|S.diff.ask_keep|S.thing.draft_one|S.thing.draft|S.change.memory_one|S.change.memory|S.folder.pkg_stage|S.try.save_example_confirm	stage	conservée|conservées|prépare la modification			To put an edit in Changes, or to leave it there; and to agree a change as its print shows it (`keep`).
+discard	discard|discarding|discarded	écarter|écarte|écartez|écartée|écartées	verwerfen|verwirf|verwirft	scartare|scarta|scartato	S.change.remove|S.diff.discard|S.diff.discard_all|S.diff.ask_discard|S.change.ext_discard|S.diff.discard_unknown	Remove the edit|removes the following|removes the {n} edits	retire la modification|retire les modifications|retire les {n} modifications|Retirez plutôt			To take an edit out of Changes before it is written. Remove is kept for what a written edit takes out of the folder.
+remove	remove|removed	retirer|retiré|retirée	entfernen|entfernt	rimuovere|rimuovi|rimosso	S.thing.act.remove_date					What an edit takes out of a file of the folder: a line, a date, a link.
+write	write|written|writes	écrire|écrit|écrits	schreiben|geschrieben|schreibt|zu schreibende	scrivere|scritto|scritti	S.confirm.writes	save|saved	enregistrer comme			To put kept edits on disk. The only verb for it.
+preview	preview	aperçu|prévisualiser|prévisualisez	Vorschau	anteprima	S.change.preview|S.thing.preview_change|S.folder.correct_submit					French: aperçu is the noun, prévisualiser the verb.
+review	review	relire|relisez|relu	prüfen|zu prüfen	rivedere|rivedi|da rivedere	S.chrome.drafts_badge|S.folder.review_pin		valider|examiner et accepter			To read an edit or a version before it is written or accepted.
+confirm	confirm	confirmer|confirmez	bestätigen|bestätigst	confermare|confermi	S.confirm.title					To say yes to a write or a call that the sheet names.
+cancel	cancel	annuler	abbrechen	annullare|annulla	S.confirm.cancel					To close a sheet without doing what it names.
+link	link|links|linked	lien|liens|lié|liée	Link|Links|verlinkt	collegamento|collegamenti|collegato	S.member.links|S.thing.ref_line|S.member.references|S.change.op.replace_reference|S.folder.correct_old|S.folder.correct_new|S.change.impact.references|S.thing.tab.source	reference|references|citation|citations	référence|références|renvoi|renvois|citation|citations			A Markdown link from one text to another. A rule that links a table cites it.
+start	start|starting	démarrer|démarrage	starten	avviare|avvia	S.start.action|S.change.op.start					To make a plain folder a BASE.
+renew	renew	renouveler	erneuern	rinnovare|rinnova	S.folder.renew|S.thing.record.renew_btn|S.change.op.renew_record					To bring a record or a package up to the text it follows, after a preview.
+accept_version	accept this version	accepter cette version	diese Version akzeptieren|akzeptieren	accettare questa versione|accetta questa versione	S.folder.review_pin|S.change.op.pin	pin	épingler			To take the current state of a mounted package as its accepted version.
+bring_in	bring in	apporter	hereinholen	importare|importa	S.folder.bring_package|S.change.op.fetch	fetch	import			To add a package from a repository.
+update_pages	update pages	mettre à jour les pages	Seiten aktualisieren	aggiornare le pagine|aggiorna le pagine	S.folder.update_pages|S.change.op.rebuild_pages	rebuild				To write the index pages again from the folder.
+feedback	feedback	retour	Rückmeldung|Rückmeldungen	segnalazione|segnalazioni	S.thing.act.add_feedback|S.change.op.add_feedback|S.change.op.close_feedback					What happened and what was expected, written on a thing.
+due_date	due date|due	échéance|échéances	Fälligkeitsdatum	scadenza|scadenze	S.field.due|S.folder.sort.due					A Due: line.
+open_work	open work	travaux ouverts	offene Aufgaben	lavori aperti	S.folder.open_work|S.folder.open_work_count					What is due on or before today.
+search	search	chercher|cherche	suchen	cercare|cerca	S.chrome.search_btn|S.try.btn.search|S.try.nav.words		rechercher			To look for things by their words, without a model. French recherche, the noun, stays in module de recherche.
+walk	walk	parcourir	durchgehen	percorrere|percorri	S.try.nav.walk|S.try.btn.walk					To follow the steps a session takes to read a way of working.
+check	check	vérifier	prüfen	verificare|verifica	S.try.group.nomodel|S.try.nav.row|S.try.btn.check_row					To compute an answer without a model.
+input	input|inputs	entrée|entrées	Eingabe|Eingaben	ingresso|ingressi	S.thing.inputs|S.field.input					A typed input of a tool (Input:). French entrée names only this, besides the Enter key.
+command	command|commands	commande|commandes	Befehl|Befehle	comando|comandi	S.runs.copy_command|S.change.copy_cli	CLI command				A command line to run in a terminal.
+prompt	prompt	invite	Prompt	prompt	S.assist.prompt.btn|S.ai.copy_btn					A text to copy into the assistant.
+exported_view	exported view	vue exportée	exportierte Ansicht	vista esportata	S.chrome.export_notice					The read-only snapshot that serve --export writes.
+read_only	read-only	lecture seule	schreibgeschützt	sola lettura	S.chrome.readonly					A server started without the write permission, or an exported view.
+when_to_open	when to open it	quand l'ouvrir	wann öffnen	quando aprirlo	S.field.use_when|S.folder.when_prefix					Studio's label for the Use when: line, which stays an English token in the file.
+subject	subject	sujet	Gegenstand	soggetto	S.try.test.col.subject					What an event of a played case is about. French objet names a thing.
+hunk	hunk|hunks	bloc|blocs	Abschnitt|Abschnitte	blocco|blocchi	S.diff.hunk_of					One run of changed lines in a difference.
+proposal_sheet	proposal sheet|proposal	fiche de proposition|proposition	Vorschlagsdatei|Vorschlag	scheda di proposta|proposta	S.assist.prompt.text	proposition				The sheet of assets/guide/proposition.html. Its English title reads Proposal.
+decision_sheet	decision sheet	fiche de décision	Entscheidungsdatei	scheda di decisione						The sheet of assets/guide/render-decision-sheet.mjs.
+recommendation	recommendation|recommended	recommandation|recommandé	Empfehlung|Empfehlungen|empfohlen	raccomandazione|raccomandazioni|raccomandato						The answer a sheet proposes for an item.
+accept_recommendations	accept the recommendations	accepter les recommandations	Empfehlungen annehmen	accettare le raccomandazioni|accetta le raccomandazioni		accept all	tout accepter			The bulk action of a sheet.
+not_answered	not answered	sans réponse	nicht beantwortet	senza risposta						An item of a sheet left without an answer; the recommendation applies. The count says not answered, never open.
+door	door|doors	porte|portes	Tür|Türen	porta|porte						The three ways into one folder: plain files (A), the base program (B), Studio (C).
+mechanism	mechanism|mechanisms	mécanisme|mécanismes	Mechanismus|Mechanismen	meccanismo|meccanismi						An entry of the portal's catalog of mechanisms.
+simulation	simulation|simulations	simulation|simulations	Simulation|Simulationen	simulazione|simulazioni						A scripted journey of a persona through BASE.
+persona	persona|personas	profil|profils	Profil|Profile	profilo|profili						The person a simulation plays.
+tier	tier|tiers	palier|paliers	Stufe|Stufen	livello|livelli						The cost level of a simulation run (0, 1, 2).
+lane	lane|lanes	voie|voies	Weg|Wege	via|vie						Who guarantees a mechanism: the format, the program, or the model and a person.

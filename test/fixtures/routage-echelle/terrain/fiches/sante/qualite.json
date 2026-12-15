@@ -1,0 +1,555 @@
+{
+ "agent": {
+  "id": "qualite",
+  "title": "Qualité et sécurité des patient·es",
+  "description": "Traitement des événements indésirables et des plaintes de patient·es, audits, hygiène hospitalière, accréditations et vigilance des dispositifs médicaux pour les deux cliniques et les quatre centres ambulatoires.",
+  "use_when": "Quand la demande concerne un événement indésirable, une plainte de patient·e, un audit, une question d'hygiène hospitalière, une accréditation ou un incident lié à un dispositif médical dans les Cliniques Arvelin.",
+  "keywords": [
+   "événement indésirable",
+   "plainte",
+   "audit",
+   "hygiène hospitalière",
+   "accréditation"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "evenement-indesirable-sans-atteinte",
+   "title": "Enregistrer un événement indésirable sans atteinte",
+   "description": "Traiter une déclaration d'événement ou de presque-accident qui n'a causé aucun dommage ou un dommage mineur.",
+   "use_when": "Quand un membre du personnel a déclaré un événement indésirable et que la personne soignée n'a subi aucune atteinte ou une atteinte légère et passagère.",
+   "keywords": [
+    "événement indésirable",
+    "presque-accident",
+    "déclaration",
+    "classement"
+   ],
+   "examples": [
+    "Une déclaration vient d'arriver pour une erreur d'étiquette repérée avant l'administration, comment je la classe?",
+    "Presque-accident signalé au centre ambulatoire, personne n'a été touché"
+   ],
+   "avoid_when": [
+    "Atteinte grave, durable ou décès: traiter un événement indésirable grave.",
+    "L'événement met en cause un appareil ou un implant: déclarer un incident avec un dispositif médical."
+   ],
+   "etapes": [
+    "Lire la déclaration et compléter les faits manquants auprès de la personne déclarante.",
+    "Classer l'événement par type et par gravité.",
+    "Vérifier que les mesures immédiates ont été prises dans l'unité.",
+    "Envoyer un retour à la personne déclarante dans les dix jours.",
+    "Sauf pour une chute sans blessure: elle reste documentée par l'équipe de soins et n'entre ici que pour la statistique."
+   ]
+  },
+  {
+   "id": "evenement-indesirable-grave",
+   "title": "Traiter un événement indésirable grave",
+   "description": "Conduire la prise en charge d'un événement qui a causé une atteinte grave, une réintervention ou un décès.",
+   "use_when": "Quand un événement déclaré a entraîné pour la personne soignée une atteinte grave, un transfert aux soins intensifs, une nouvelle opération ou un décès.",
+   "keywords": [
+    "événement grave",
+    "cellule de crise",
+    "information au patient",
+    "direction médicale"
+   ],
+   "examples": [
+    "Erreur de côté au bloc ce matin, la patiente a dû être réopérée, que dois-je lancer?",
+    "Un patient est décédé après un surdosage, la déclaration vient de tomber"
+   ],
+   "avoid_when": [
+    "Aucune atteinte ou atteinte légère: enregistrer un événement indésirable sans atteinte.",
+    "La gestion immédiate est faite et il reste à chercher les causes: conduire une analyse des causes."
+   ],
+   "etapes": [
+    "Informer la direction médicale et la direction des soins dans les 24 heures.",
+    "Sécuriser les preuves: dossier, matériel, noms des personnes présentes.",
+    "S'assurer que la personne soignée ou ses proches ont été informés et par qui.",
+    "Ouvrir une analyse des causes et fixer son délai.",
+    "Prévenir le service juridique du groupe si une demande de dédommagement est probable."
+   ]
+  },
+  {
+   "id": "analyse-des-causes-evenement",
+   "title": "Conduire une analyse des causes",
+   "description": "Reconstituer le déroulement d'un événement et en tirer des mesures d'amélioration avec les équipes concernées.",
+   "use_when": "Quand un événement grave ou une série d'événements semblables a été retenu pour une analyse approfondie et qu'il faut l'organiser.",
+   "keywords": [
+    "analyse des causes",
+    "chronologie",
+    "facteurs contributifs",
+    "mesures"
+   ],
+   "examples": [
+    "Je dois organiser l'analyse de l'erreur de côté du mois dernier, quelles sont les étapes?",
+    "Troisième erreur d'identité à la transfusion cette année, on veut une analyse approfondie"
+   ],
+   "avoid_when": [
+    "L'événement vient d'être déclaré et n'a pas encore été pris en charge: traiter un événement indésirable grave."
+   ],
+   "etapes": [
+    "Constituer le groupe d'analyse, sans les supérieur·es directs des personnes impliquées.",
+    "Établir la chronologie à partir du dossier et des entretiens.",
+    "Identifier les facteurs contributifs.",
+    "Formuler des mesures avec responsable et délai.",
+    "Présenter le rapport à la commission qualité."
+   ]
+  },
+  {
+   "id": "reclamation-ecrite-de-patient",
+   "title": "Traiter une réclamation",
+   "description": "Instruire une plainte écrite d'un·e patient·e ou d'un proche et y répondre au nom de la clinique.",
+   "use_when": "Quand une lettre, un courriel ou un formulaire de plainte arrive d'un·e patient·e ou d'un proche au sujet des soins, de l'accueil ou du séjour.",
+   "keywords": [
+    "plainte",
+    "réclamation",
+    "patient",
+    "réponse écrite"
+   ],
+   "examples": [
+    "Une patiente a écrit pour se plaindre de l'attente aux urgences et du ton d'un médecin",
+    "J'ai reçu un courriel de plainte du fils d'un patient, quel est le délai de réponse?"
+   ],
+   "avoid_when": [
+    "La plainte est exprimée de vive voix dans l'unité: recueillir une plainte orale dans l'unité.",
+    "La personne demande de l'argent ou annonce un avocat: plainte avec demande de dédommagement.",
+    "Seul le montant de la facture est contesté: facturation des patient·es."
+   ],
+   "etapes": [
+    "Accuser réception dans les cinq jours ouvrables.",
+    "Demander une prise de position écrite aux services mis en cause.",
+    "Rédiger la réponse et la faire signer par la direction.",
+    "Proposer un entretien si la plainte touche aux soins médicaux.",
+    "Clore le cas avec sa catégorie pour le rapport annuel."
+   ]
+  },
+  {
+   "id": "plainte-orale-dans-unite",
+   "title": "Recueillir une plainte orale dans l'unité",
+   "description": "Consigner et suivre un mécontentement exprimé de vive voix pendant le séjour ou la consultation.",
+   "use_when": "Quand un·e patient·e ou un proche se plaint oralement auprès du personnel pendant qu'il ou elle est encore sur place.",
+   "keywords": [
+    "plainte orale",
+    "mécontentement",
+    "médiation",
+    "séjour en cours"
+   ],
+   "examples": [
+    "Le mari d'une patiente est très fâché à la réception de l'unité, que dois-je consigner?",
+    "Un patient m'a dit en partant qu'il allait se plaindre, je fais quoi?"
+   ],
+   "avoid_when": [
+    "La plainte arrive par lettre, courriel ou formulaire: traiter une réclamation."
+   ],
+   "etapes": [
+    "Écouter la personne à l'écart et reformuler sa demande.",
+    "Régler sur place ce qui peut l'être avec la personne responsable de l'unité.",
+    "Remplir la fiche de plainte orale le jour même.",
+    "Rappeler la personne dans la semaine si une suite avait été promise."
+   ]
+  },
+  {
+   "id": "plainte-avec-demande-dedommagement",
+   "title": "Plainte avec demande de dédommagement",
+   "description": "Orienter une plainte qui contient une prétention financière ou annonce une action en justice.",
+   "use_when": "Quand un·e patient·e ou un proche réclame une indemnité, invoque une faute médicale ou écrit par l'intermédiaire d'un·e avocat·e.",
+   "keywords": [
+    "dédommagement",
+    "faute médicale",
+    "avocat",
+    "responsabilité civile"
+   ],
+   "examples": [
+    "La lettre de plainte demande 20 000 francs pour une infection après l'opération",
+    "Un avocat nous écrit au nom d'une patiente et demande une prise de position"
+   ],
+   "avoid_when": [
+    "Plainte écrite sans prétention financière: traiter une réclamation."
+   ],
+   "etapes": [
+    "Accuser réception sans prendre position sur le fond.",
+    "Transmettre le dossier au service juridique du groupe, qui conduit la suite.",
+    "Rassembler pour lui la chronologie et les pièces du dossier.",
+    "Vérifier si un événement indésirable a été déclaré pour les mêmes faits.",
+    "Uniquement pour la préparation: toute réponse sur la responsabilité part du juridique."
+   ]
+  },
+  {
+   "id": "preparation-audit-interne-planifie",
+   "title": "Préparer un audit interne planifié",
+   "description": "Organiser un audit inscrit au programme annuel, de la convocation au rapport.",
+   "use_when": "Quand un audit du programme annuel approche et que l'équipe qualité doit le préparer avec l'unité auditée.",
+   "keywords": [
+    "audit interne",
+    "programme annuel",
+    "grille d'audit",
+    "rapport"
+   ],
+   "examples": [
+    "L'audit du circuit du médicament est prévu en juin au programme, comment je le prépare?",
+    "Qui peut auditer la salle de réveil?"
+   ],
+   "avoid_when": [
+    "L'audit est décidé à la suite d'un signalement ou d'un événement: audit ciblé après un signalement.",
+    "Il s'agit de la visite d'un organisme externe: préparer une visite de renouvellement d'accréditation."
+   ],
+   "etapes": [
+    "Confirmer la date et le périmètre avec l'unité quatre semaines avant.",
+    "Désigner les auditeurs et auditrices, hors de l'unité auditée.",
+    "Préparer la grille à partir du référentiel et du rapport précédent.",
+    "Conduire l'audit et restituer à chaud.",
+    "Remettre le rapport dans les quinze jours."
+   ]
+  },
+  {
+   "id": "audit-cible-apres-signalement",
+   "title": "Audit ciblé après un signalement",
+   "description": "Mener à bref délai un contrôle limité à un processus mis en cause par un signalement ou une série d'événements.",
+   "use_when": "Quand la direction ou la commission qualité demande un contrôle hors programme après un signalement, une plainte répétée ou plusieurs événements semblables.",
+   "keywords": [
+    "audit ciblé",
+    "hors programme",
+    "signalement",
+    "contrôle"
+   ],
+   "examples": [
+    "Après trois déclarations sur l'identification des prélèvements, la direction veut un contrôle rapide",
+    "On me demande un audit hors programme en dialyse"
+   ],
+   "avoid_when": [
+    "Audit prévu au programme annuel: préparer un audit interne planifié."
+   ],
+   "etapes": [
+    "Faire préciser par écrit le mandat et le périmètre.",
+    "Annoncer l'audit à l'unité 48 heures à l'avance au plus.",
+    "Observer le processus et tirer un échantillon de dossiers.",
+    "Rendre les constats au mandant dans la semaine."
+   ]
+  },
+  {
+   "id": "suivi-actions-correctives-audit",
+   "title": "Suivre les actions correctives d'un audit",
+   "description": "Tenir à jour le plan d'actions issu d'un audit et relancer les responsables jusqu'à la clôture.",
+   "use_when": "Quand un rapport d'audit a été remis et que les mesures décidées doivent être suivies jusqu'à leur réalisation.",
+   "keywords": [
+    "actions correctives",
+    "plan d'actions",
+    "relance",
+    "clôture"
+   ],
+   "examples": [
+    "Où en sont les mesures de l'audit de stérilisation de l'automne?",
+    "Une action corrective est en retard de trois mois, comment je relance?"
+   ],
+   "avoid_when": [
+    "Les écarts viennent du rapport d'un organisme d'accréditation: répondre aux écarts d'un rapport d'accréditation."
+   ],
+   "etapes": [
+    "Inscrire chaque constat au plan d'actions avec responsable et échéance.",
+    "Relancer à l'échéance et demander la preuve de réalisation.",
+    "Vérifier sur place l'efficacité des mesures majeures.",
+    "Présenter l'état d'avancement à la commission qualité."
+   ]
+  },
+  {
+   "id": "cas-isole-germe-multiresistant",
+   "title": "Signalement d'un germe multirésistant",
+   "description": "Prendre en charge l'annonce d'un cas isolé de portage ou d'infection par un germe multirésistant.",
+   "use_when": "Quand le laboratoire ou une unité annonce un germe multirésistant chez une seule personne hospitalisée.",
+   "keywords": [
+    "germe multirésistant",
+    "hygiène hospitalière",
+    "mesures additionnelles",
+    "dépistage"
+   ],
+   "examples": [
+    "Le labo annonce un staphylocoque résistant chez un patient de la chambre 212",
+    "Faut-il dépister le voisin de chambre?"
+   ],
+   "avoid_when": [
+    "Deux cas liés ou plus dans la même unité: gérer une flambée de cas dans une unité."
+   ],
+   "etapes": [
+    "Confirmer le résultat et le type de germe avec le laboratoire.",
+    "Prescrire les mesures additionnelles adaptées et les communiquer à l'unité.",
+    "Rechercher les voisin·es de chambre et décider d'un dépistage.",
+    "Inscrire l'alerte au dossier pour les séjours suivants.",
+    "Uniquement pour la décision et le suivi: l'isolement au lit est mis en place par l'équipe de soins."
+   ]
+  },
+  {
+   "id": "flambee-de-cas-unite",
+   "title": "Gérer une flambée de cas dans une unité",
+   "description": "Coordonner les mesures quand plusieurs infections liées apparaissent dans la même unité.",
+   "use_when": "Quand au moins deux cas d'une même infection transmissible (gastro-entérite, grippe, germe résistant) surviennent en quelques jours dans une unité.",
+   "keywords": [
+    "flambée",
+    "épidémie",
+    "cellule hygiène",
+    "fermeture de lits"
+   ],
+   "examples": [
+    "Cinq patients et deux soignantes avec vomissements depuis hier en médecine 2",
+    "On a trois grippes dans la même unité, est-ce qu'on ferme aux admissions?"
+   ],
+   "avoid_when": [
+    "Un seul cas de germe résistant: signalement d'un germe multirésistant."
+   ],
+   "etapes": [
+    "Établir la liste des cas avec dates de début et chambres.",
+    "Réunir la cellule hygiène et décider des mesures: regroupement, arrêt des admissions, visites limitées.",
+    "Informer l'unité, les admissions et l'hôtellerie des consignes.",
+    "Annoncer aux autorités sanitaires si l'agent est à déclaration obligatoire.",
+    "Lever les mesures et rédiger le bilan."
+   ]
+  },
+  {
+   "id": "observation-hygiene-des-mains",
+   "title": "Observation de l'hygiène des mains",
+   "description": "Réaliser la campagne d'observation de la désinfection des mains et restituer les taux aux équipes.",
+   "use_when": "Quand la campagne périodique d'observation de l'hygiène des mains doit être menée dans une unité ou un centre ambulatoire.",
+   "keywords": [
+    "hygiène des mains",
+    "observation",
+    "taux d'observance"
+   ],
+   "examples": [
+    "La campagne de printemps démarre, combien d'observations par unité?",
+    "Comment je restitue un taux de 58 pour cent à l'équipe de chirurgie?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Planifier les séances d'observation avec les responsables d'unité.",
+    "Observer selon la grille par indication et par profession.",
+    "Saisir les données et calculer les taux.",
+    "Restituer les résultats à l'équipe avec un objectif pour la campagne suivante."
+   ]
+  },
+  {
+   "id": "accident-exposition-au-sang",
+   "title": "Accident d'exposition au sang",
+   "description": "Assurer la prise en charge et le suivi d'une piqûre, coupure ou projection chez un membre du personnel.",
+   "use_when": "Quand un membre du personnel annonce une piqûre, une coupure ou une projection avec du sang ou un liquide biologique.",
+   "keywords": [
+    "exposition au sang",
+    "piqûre",
+    "personnel",
+    "suivi sérologique"
+   ],
+   "examples": [
+    "Une collègue s'est piquée avec une aiguille usagée au bloc il y a vingt minutes",
+    "Projection de sang dans l'œil pendant un pansement, quelle est la marche à suivre?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier que les premiers soins ont été faits et que la personne a consulté dans les heures qui suivent.",
+    "Obtenir les prélèvements de la personne source avec son accord.",
+    "Enregistrer l'accident et son mécanisme.",
+    "Programmer le suivi sérologique.",
+    "Signaler l'accident comme accident professionnel à l'administration du personnel."
+   ]
+  },
+  {
+   "id": "visite-renouvellement-accreditation",
+   "title": "Préparer une visite de renouvellement d'accréditation",
+   "description": "Organiser la visite périodique d'un organisme pour un service déjà accrédité.",
+   "use_when": "Quand un service déjà accrédité reçoit l'annonce de sa visite de surveillance ou de renouvellement.",
+   "keywords": [
+    "accréditation",
+    "renouvellement",
+    "visite",
+    "organisme"
+   ],
+   "examples": [
+    "Le laboratoire a sa visite de renouvellement en septembre, par quoi commencer?",
+    "Quelles preuves faut-il réactualiser avant la visite de surveillance?"
+   ],
+   "avoid_when": [
+    "Le service n'a jamais été accrédité: dossier de première accréditation.",
+    "La visite a eu lieu et le rapport est arrivé: répondre aux écarts d'un rapport d'accréditation."
+   ],
+   "etapes": [
+    "Reprendre le rapport précédent et vérifier la clôture de chaque écart.",
+    "Mettre à jour le dossier de preuves par exigence.",
+    "Organiser une visite à blanc avec le service.",
+    "Fixer le programme de la visite et prévenir les personnes à interroger."
+   ]
+  },
+  {
+   "id": "dossier-premiere-accreditation",
+   "title": "Dossier de première accréditation",
+   "description": "Monter la candidature d'un service qui demande une accréditation pour la première fois.",
+   "use_when": "Quand la direction décide de faire accréditer un service ou un centre qui ne l'a jamais été.",
+   "keywords": [
+    "première accréditation",
+    "candidature",
+    "référentiel",
+    "état des lieux"
+   ],
+   "examples": [
+    "La direction veut faire accréditer le centre ambulatoire de Vevey, il ne l'a jamais été",
+    "Comment on choisit le référentiel pour la stérilisation?"
+   ],
+   "avoid_when": [
+    "Le service est déjà accrédité et attend sa visite périodique: préparer une visite de renouvellement d'accréditation."
+   ],
+   "etapes": [
+    "Choisir le référentiel avec la direction et délimiter le périmètre.",
+    "Faire l'état des lieux exigence par exigence.",
+    "Établir le plan de mise en conformité et son calendrier.",
+    "Déposer la candidature et les documents demandés par l'organisme."
+   ]
+  },
+  {
+   "id": "reponse-ecarts-rapport-accreditation",
+   "title": "Répondre aux écarts d'un rapport d'accréditation",
+   "description": "Préparer et envoyer la réponse aux non-conformités relevées par l'organisme après sa visite.",
+   "use_when": "Quand le rapport d'une visite d'accréditation est arrivé avec des écarts à lever dans un délai fixé.",
+   "keywords": [
+    "écarts",
+    "non-conformité",
+    "rapport d'accréditation",
+    "preuves"
+   ],
+   "examples": [
+    "Le rapport liste deux écarts majeurs et sept mineurs, on a trois mois pour répondre",
+    "Quelle preuve joindre pour lever un écart sur la formation?"
+   ],
+   "avoid_when": [
+    "Les constats viennent d'un audit interne: suivre les actions correctives d'un audit."
+   ],
+   "etapes": [
+    "Répartir les écarts entre les responsables concernés.",
+    "Rédiger pour chacun l'analyse, la correction et la preuve.",
+    "Faire valider la réponse par la direction.",
+    "Envoyer dans le délai et suivre la décision de l'organisme."
+   ]
+  },
+  {
+   "id": "incident-avec-dispositif-medical",
+   "title": "Déclarer un incident avec un dispositif médical",
+   "description": "Instruire et annoncer un incident survenu dans l'établissement avec un appareil, un implant ou un consommable.",
+   "use_when": "Quand un dispositif médical a mal fonctionné chez nous et a mis ou aurait pu mettre en danger une personne soignée ou un membre du personnel.",
+   "keywords": [
+    "matériovigilance",
+    "dispositif médical",
+    "incident",
+    "annonce"
+   ],
+   "examples": [
+    "Une pompe à perfusion a délivré le double du débit programmé cette nuit",
+    "Une agrafeuse s'est bloquée pendant l'intervention, à qui je l'annonce?"
+   ],
+   "avoid_when": [
+    "L'alerte vient du fabricant ou de l'autorité et non d'un incident chez nous: traiter un avis de sécurité d'un fabricant.",
+    "Simple panne sans risque pour une personne: service biomédical."
+   ],
+   "etapes": [
+    "Faire mettre le dispositif de côté, sans le nettoyer ni le jeter.",
+    "Relever la référence, le lot ou le numéro de série et les circonstances.",
+    "Évaluer si l'incident est grave et doit être annoncé à l'autorité de surveillance.",
+    "Faire l'annonce dans le délai et informer le fabricant.",
+    "Suivre la réponse et clore."
+   ]
+  },
+  {
+   "id": "avis-securite-fabricant-dispositif",
+   "title": "Traiter un avis de sécurité d'un fabricant",
+   "description": "Appliquer dans l'établissement un rappel ou une consigne de sécurité reçue pour un dispositif médical.",
+   "use_when": "Quand un fabricant ou l'autorité de surveillance envoie un avis de sécurité, un rappel de lot ou une consigne d'utilisation pour un dispositif médical.",
+   "keywords": [
+    "avis de sécurité",
+    "rappel",
+    "dispositif médical",
+    "traçabilité"
+   ],
+   "examples": [
+    "Le fabricant rappelle un lot de cathéters, est-ce qu'on en a en stock?",
+    "Avis de sécurité reçu sur un modèle de prothèse de hanche posé l'an dernier"
+   ],
+   "avoid_when": [
+    "Le problème a été constaté chez nous sur un dispositif: déclarer un incident avec un dispositif médical."
+   ],
+   "etapes": [
+    "Enregistrer l'avis et vérifier si le dispositif ou le lot est présent dans l'établissement.",
+    "Faire bloquer les stocks concernés et diffuser la consigne aux services utilisateurs.",
+    "Rechercher les personnes déjà traitées si l'avis le demande (implants).",
+    "Renvoyer l'accusé de réception au fabricant et archiver.",
+    "Sauf pour un médicament: le retrait d'un lot se traite à la pharmacie."
+   ]
+  },
+  {
+   "id": "revision-document-qualite-existant",
+   "title": "Réviser un document qualité",
+   "description": "Mettre à jour une procédure ou un formulaire déjà enregistré dans le système documentaire.",
+   "use_when": "Quand une procédure existante arrive à sa date de révision ou doit être corrigée après un changement de pratique.",
+   "keywords": [
+    "révision",
+    "procédure",
+    "gestion documentaire",
+    "version"
+   ],
+   "examples": [
+    "La procédure d'identitovigilance a trois ans, elle doit être révisée",
+    "Je veux corriger une étape dans le protocole de pose de sonde"
+   ],
+   "avoid_when": [
+    "Aucun document n'existe encore sur le sujet: créer une nouvelle procédure."
+   ],
+   "etapes": [
+    "Sortir la version en vigueur et demander les modifications à son auteur·e.",
+    "Faire relire par les services utilisateurs.",
+    "Faire approuver, publier la nouvelle version et retirer l'ancienne.",
+    "Annoncer le changement aux équipes concernées."
+   ]
+  },
+  {
+   "id": "creation-nouvelle-procedure-qualite",
+   "title": "Créer une nouvelle procédure",
+   "description": "Faire entrer dans le système documentaire un document sur un sujet qui n'en avait pas.",
+   "use_when": "Quand un service a besoin d'une procédure ou d'un formulaire qui n'existe pas encore dans le système documentaire.",
+   "keywords": [
+    "nouvelle procédure",
+    "modèle",
+    "codification",
+    "approbation"
+   ],
+   "examples": [
+    "On n'a rien d'écrit sur la prise en charge des patients sous hypnose au bloc",
+    "Le centre de Nyon veut un formulaire de consentement pour un nouvel acte"
+   ],
+   "avoid_when": [
+    "Le document existe et doit être mis à jour: réviser un document qualité."
+   ],
+   "etapes": [
+    "Vérifier qu'aucun document existant ne couvre déjà le sujet.",
+    "Attribuer le code et fournir le modèle à la personne qui rédige.",
+    "Organiser la relecture et l'approbation.",
+    "Publier et prévoir la date de première révision."
+   ]
+  },
+  {
+   "id": "exploitation-questionnaires-satisfaction",
+   "title": "Exploiter les questionnaires de satisfaction",
+   "description": "Dépouiller les questionnaires remis à la sortie et restituer les résultats aux services.",
+   "use_when": "Quand les questionnaires de satisfaction d'un trimestre sont rentrés et doivent être analysés pour les unités et la direction.",
+   "keywords": [
+    "satisfaction",
+    "questionnaire",
+    "indicateurs",
+    "restitution"
+   ],
+   "examples": [
+    "Les questionnaires du troisième trimestre sont rentrés, quelle synthèse faut-il produire?",
+    "Un commentaire libre décrit un problème sérieux, je le traite comment?"
+   ],
+   "avoid_when": [
+    "Lettre ou courriel de plainte nominatif: traiter une réclamation."
+   ],
+   "etapes": [
+    "Saisir ou importer les réponses de la période.",
+    "Calculer les taux par unité et les comparer au trimestre précédent.",
+    "Extraire les commentaires libres et repérer ceux qui valent plainte.",
+    "Envoyer la synthèse aux responsables d'unité et à la direction."
+   ]
+  }
+ ]
+}

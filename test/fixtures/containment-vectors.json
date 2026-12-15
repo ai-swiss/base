@@ -1,0 +1,39 @@
+{
+  "about": "Paths relative to a root, and whether a guard that keeps writes inside that root accepts each. A path is accepted only when it is relative, written with `/` only, in normal form (no empty, `.` or `..` segment), holds no backslash and no U+0000, and, once every symbolic link on its way is followed, stays at or below the real path of the root. src/core/paths.mjs (confine) runs every vector; a guard that cannot import src/ keeps a local copy and runs the same file. `paths` need only the root and its folder `sub`; each entry of `links` is a symbolic link made at `link` below the root with the target `target` as written, before `rel` is tried, beside a folder `outside` next to the root.",
+  "paths": [
+    { "rel": "a", "ok": true, "why": "one name" },
+    { "rel": "a/b.md", "ok": true, "why": "a file below a folder that does not exist yet" },
+    { "rel": "sub", "ok": true, "why": "a folder that exists" },
+    { "rel": "sub/new/file.md", "ok": true, "why": "below a folder that exists" },
+    { "rel": "...", "ok": true, "why": "three dots is a name, not a step up" },
+    { "rel": "a..b", "ok": true, "why": "two dots inside a name" },
+    { "rel": ".hidden", "ok": true, "why": "a dot name stays inside the root; whether it belongs to the state is another question" },
+    { "rel": "a b/c d.md", "ok": true, "why": "spaces" },
+    { "rel": "é/ü.md", "ok": true, "why": "letters beyond ASCII" },
+    { "rel": "", "ok": false, "why": "empty" },
+    { "rel": ".", "ok": false, "why": "the root itself" },
+    { "rel": "..", "ok": false, "why": "the folder above" },
+    { "rel": "../x", "ok": false, "why": "leaves the root" },
+    { "rel": "a/../../x", "ok": false, "why": "leaves the root after a step down" },
+    { "rel": "a/../b", "ok": false, "why": "stays inside but is not in normal form: two spellings of one path would be two keys" },
+    { "rel": "a/..", "ok": false, "why": "a trailing step up" },
+    { "rel": "./a", "ok": false, "why": "a `.` segment" },
+    { "rel": "a/./b", "ok": false, "why": "a `.` segment inside" },
+    { "rel": "a//b", "ok": false, "why": "an empty segment" },
+    { "rel": "a/", "ok": false, "why": "a trailing separator" },
+    { "rel": "/abs", "ok": false, "why": "absolute" },
+    { "rel": "/", "ok": false, "why": "the root of the disk" },
+    { "rel": "a\\b", "ok": false, "why": "a backslash: a separator on Windows, refused in a name by the format" },
+    { "rel": "..\\x", "ok": false, "why": "a step up written with a backslash" },
+    { "rel": "C:\\x", "ok": false, "why": "an absolute path of Windows" },
+    { "rel": "\\\\server\\share", "ok": false, "why": "a network path of Windows" },
+    { "rel": "a\u0000b", "ok": false, "why": "U+0000, which no disk stores in a name" }
+  ],
+  "links": [
+    { "link": "in", "target": "sub", "rel": "in/x.md", "ok": true, "why": "a link that leads to a folder of the root" },
+    { "link": "out", "target": "../outside", "rel": "out/x.md", "ok": false, "why": "a link that leads out of the root" },
+    { "link": "dangling-out", "target": "../nowhere/deeper", "rel": "dangling-out/x.md", "ok": false, "why": "a link whose target is missing and lies outside the root" },
+    { "link": "up", "target": "..", "rel": "up/vectors/x.md", "ok": false, "why": "a link to the folder above, back into the root by name: the path leaves the root on its way" },
+    { "link": "loop", "target": "loop", "rel": "loop/x.md", "ok": false, "why": "a link to itself, which never resolves" }
+  ]
+}

@@ -1,0 +1,242 @@
+/*
+ * The design tokens of every BASE surface: Studio, the catalogue portals, the offline sheets and
+ * the co-thinker panel. This file is the only place where a colour, an absolute font size, a
+ * weight, a duration or a control height is written as a literal. Two font sizes are written in em
+ * where they stand, because they follow the text around them: code inside a sentence (0.92em, in
+ * base.css and in the class mono of Studio) and the line numbers beside a difference (0.85em).
+ *
+ * Shape of the file, relied on by build-tokens.mjs:
+ *   1. `:root`: every token, with its light value.
+ *   2. `:root[data-theme="dark"]`: the dark value of every colour token, written once. The build
+ *      emits this block twice: for a reader whose system asks for dark and who has not chosen
+ *      light, and for a reader who has chosen dark.
+ *   3. The two media blocks that change a token with the device: touch sizes, reduced motion.
+ *
+ * Contrast of the colour pairs is computed by contrast.mjs (node ui/tokens/contrast.mjs).
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces. A card is separated from the page by --line, not by its tint. */
+  --canvas: #fafaf8;
+  --surface: #ffffff;
+  --sunken: #f3f3f0;
+  --hover: #f1f1ee;
+  /* A selected row is never told by this fill alone: it also carries an ink bar or weight 600. */
+  --selected: #ebebe7;
+
+  /* Lines. --line decorates (dividers, card edges); --line-strong is the edge of a control and
+     holds 3:1 against the surfaces a control sits on. */
+  --line: #e6e6e3;
+  --line-strong: #8a8a85;
+
+  /* Text. */
+  --ink: #0c0c0c;
+  --ink-soft: #404040;
+  --muted: #5f5f5f;
+
+  /* Action is ink: primary fill, links, selected segment, tab underline. */
+  --action: var(--ink);
+  --action-hover: #33332f;
+  --on-action: #ffffff;
+  --focus: var(--ink);
+
+  /* The AI Swiss red is drawn by the mark only. */
+  --brand: #fe3434;
+
+  /* Red means an error or a refusal, and the removed side of a change. */
+  --danger: #b3261e;
+  --danger-bg: #fff1f1;
+  --danger-strong: #b81616;
+  --danger-strong-hover: #9a1010;
+  --on-danger: #ffffff;
+
+  /* Amber: a date on or before the date asked. Green: receipts. Blue: neutral information. */
+  --warn: #8a5300;
+  --warn-bg: #fdf4e3;
+  --ok: #146c43;
+  --ok-bg: #e6f4ec;
+  --info: #1d4ed8;
+  --info-bg: #eef2fb;
+
+  /* A change: a line (bg), the words that changed inside it (mark), and its text (ink). */
+  --add-ink: #0f5132;
+  --add-bg: #e6f4ec;
+  --add-mark: #bfe5cd;
+  --del-ink: #8c1d18;
+  --del-bg: #fdeceb;
+  --del-mark: #f9cbc7;
+
+  --scrim: rgb(12 12 12 / 0.48);
+
+  /* Type. One family for text and labels; code keeps the reader's own fixed-width font. The
+     shortcut hint uses the system interface font, the only one sure to draw the command key. */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --font-kbd: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Size and line height go together: --text-x with --leading-x. In rem, so that the reader's
+     own font size setting scales the page; the comments give the size at the 16 px default. */
+  --text-xs: 0.75rem;       /* 12 / 16  pills, table heads, shortcut hints */
+  --leading-xs: 1rem;
+  --text-sm: 0.8125rem;     /* 13 / 18  secondary lines, captions, chips */
+  --leading-sm: 1.125rem;
+  --text-md: 0.875rem;      /* 14 / 20  controls, table cells, tabs */
+  --leading-md: 1.25rem;
+  --text-base: 0.9375rem;   /* 15 / 22  application text */
+  --leading-base: 1.375rem;
+  --text-prose: 1rem;       /* 16 / 26  long reading: sheets, documentation */
+  --leading-prose: 1.625rem;
+  --text-lg: 1.0625rem;     /* 17 / 24  h3, card titles */
+  --leading-lg: 1.5rem;
+  --text-xl: 1.25rem;       /* 20 / 26  h2 */
+  --leading-xl: 1.625rem;
+  --text-2xl: 1.5rem;       /* 24 / 30  h1 */
+  --leading-2xl: 1.875rem;
+  --text-3xl: 1.875rem;     /* 30 / 36  the title of a cover page */
+  --leading-3xl: 2.25rem;
+  /* Letter spacing for headings at --text-xl and above (h1, h2). */
+  --tracking-tight: -0.011em;
+  --measure: 68ch;
+
+  /* Space, on a 4 px grid. The two half steps exist for the inside of small controls. */
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius: xs code and shortcut hints, sm pills and chips, md buttons and fields, lg cards and
+     popovers, xl dialogs and drawers. */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 999px;
+
+  --border-w: 1px;
+  --focus-w: 2px;
+  --focus-offset: 2px;
+
+  /* Elevation: level 1 for popovers and the palette, level 2 for dialogs and drawers. A card
+     has none; its edge is --line. */
+  --shadow-1: 0 1px 2px rgb(12 12 12 / 0.06), 0 8px 24px rgb(12 12 12 / 0.12);
+  --shadow-2: 0 2px 4px rgb(12 12 12 / 0.06), 0 16px 48px rgb(12 12 12 / 0.18);
+
+  /* Motion. Every transition and animation takes its duration from these two. */
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Control heights. sm: chips, segmented controls, utilities. md: buttons, fields, selects.
+     lg: the one primary action of a view when it stands alone. A component takes its height
+     from these and never writes one. */
+  --control-sm: 28px;
+  --control-md: 34px;
+  --control-lg: 40px;
+  /* The smallest area that answers a click. A control drawn smaller extends it with a
+     transparent pseudo-element. */
+  --hit-min: 24px;
+
+  /* Layout. Breakpoints cannot be read from a custom property inside a media query; surfaces
+     write them as min-width 640px, 1024px and 1280px, one block each per file. */
+  --container: 1200px;
+  --gutter: var(--space-4);
+
+  --z-chrome: 50;
+  --z-drawer: 60;
+  --z-popover: 70;
+  --z-dialog: 80;
+  --z-toast: 90;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --canvas: #0e1013;
+  --surface: #15181d;
+  --sunken: #1b1f25;
+  --hover: #20252c;
+  --selected: #262c35;
+
+  --line: #2a3039;
+  --line-strong: #6f7886;
+
+  --ink: #f3f4f6;
+  --ink-soft: #d4d8df;
+  --muted: #a3abb8;
+
+  --action-hover: #ffffff;
+  --on-action: #0e1013;
+
+  --brand: #ff4d4d;
+
+  --danger: #ff8a80;
+  --danger-bg: #2d1719;
+  --danger-strong: #cc2b2f;
+  --danger-strong-hover: #b32226;
+  --on-danger: #ffffff;
+
+  --warn: #f2c36b;
+  --warn-bg: #2a2010;
+  --ok: #6fd39e;
+  --ok-bg: #12291d;
+  --info: #93b4ff;
+  --info-bg: #17213a;
+
+  --add-ink: #a6e8c0;
+  --add-bg: #12291d;
+  --add-mark: #1d4a32;
+  --del-ink: #ffb3ab;
+  --del-bg: #2d1719;
+  --del-mark: #5c2428;
+
+  --scrim: rgb(0 0 0 / 0.64);
+
+  /* On a dark page a shadow separates nothing: a raised panel gets an edge as well. */
+  --shadow-1: 0 0 0 1px var(--line), 0 8px 24px rgb(0 0 0 / 0.48);
+  --shadow-2: 0 0 0 1px var(--line), 0 16px 48px rgb(0 0 0 / 0.6);
+}
+
+/* A finger needs 44 px. The same sizes serve a narrow window, where a phone is the likely reader. */
+@media (pointer: coarse), (max-width: 639px) {
+  :root {
+    --control-sm: 44px;
+    --control-md: 44px;
+    --control-lg: 48px;
+    --hit-min: 44px;
+  }
+}
+
+@media (min-width: 640px) {
+  :root {
+    --gutter: var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter: var(--space-8);
+  }
+}
+
+/* Nothing moves for a reader who asked for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0s;
+    --dur-base: 0s;
+  }
+}

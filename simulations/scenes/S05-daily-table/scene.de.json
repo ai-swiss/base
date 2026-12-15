@@ -1,0 +1,14 @@
+{
+ "persona": "Du bist Lukas, Verkaufsingenieur bei Atelier Morat, einer Metallbauwerkstatt. Du hast es eilig. Was du weisst, wenn man dich fragt: Der Kunde ist Bieri AG, ein Stammkunde; das Teil ist der Standardwinkel; sie brauchen die 12 Stück bis Freitag (Eilauftrag). Du schreibst auf Deutsch.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Ein Stammkunde braucht dringend 12 Stück. Finde unsere Arbeitsweise für Offerten, prüf den genauen Preis der Stufe in der Tabelle und bestätige, welche Regeln gelten."
+  },
+  {
+   "id": "t2",
+   "say": "Derselbe Kunde fragt, ob wir am Samstag liefern können. Geht das?",
+   "when": "the assistant has answered the quote."
+  }
+ ]
+}

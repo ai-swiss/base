@@ -1,0 +1,445 @@
+{
+  "agent": {
+    "id": "entretien-travaux",
+    "title": "Entretien et travaux",
+    "description": "Pannes et réparations dans les immeubles gérés, devis et commandes aux entreprises, rénovations, contrats d'entretien, amiante et suivi de chantier.",
+    "use_when": "Quand la demande concerne une panne, une réparation, un devis, un chantier ou un contrat d'entretien dans un immeuble.",
+    "keywords": [
+      "panne",
+      "réparation",
+      "devis",
+      "chantier",
+      "contrat d'entretien"
+    ]
+  },
+  "fiches": [
+    {
+      "id": "panne-urgente-hors-heures",
+      "title": "Demande urgente",
+      "description": "Faire intervenir une entreprise de piquet pour une panne qui ne peut pas attendre le lendemain.",
+      "use_when": "Quand une panne met en danger des personnes ou le bâtiment, ou tombe hors des heures de bureau.",
+      "keywords": [
+        "urgence",
+        "piquet",
+        "intervention"
+      ],
+      "examples": [
+        "Plus d'électricité dans toute la cage d'escalier du chemin des Vergers 2, il est 19 heures.",
+        "La porte du garage est bloquée ouverte un samedi."
+      ],
+      "avoid_when": [
+        "La panne peut attendre un jour ouvrable: voir Bon de travail pour une panne courante"
+      ],
+      "etapes": [
+        "Qualifier l'urgence: danger, logement inhabitable, risque de dégât",
+        "Appeler l'entreprise de piquet de la liste de l'immeuble et noter l'heure",
+        "Informer la personne qui a signalé et le ou la concierge",
+        "Régulariser le bon de travail le jour ouvrable suivant"
+      ]
+    },
+    {
+      "id": "bon-travail-panne-courante",
+      "title": "Bon de travail pour une panne courante",
+      "description": "Commander une réparation ordinaire signalée par un ou une locataire ou par la conciergerie.",
+      "use_when": "Quand une réparation simple est signalée et peut être planifiée dans les jours qui suivent.",
+      "keywords": [
+        "bon de travail",
+        "réparation"
+      ],
+      "examples": [
+        "Le store du séjour ne remonte plus chez la locataire du 2e.",
+        "Fais un bon pour le robinet qui goutte au studio 7."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Faire préciser le défaut, si possible avec une photo",
+        "Vérifier si la réparation est à charge du ou de la propriétaire",
+        "Émettre le bon à l'entreprise agréée du corps de métier, avec le contact du ou de la locataire",
+        "Clore le bon à réception du rapport d'intervention"
+      ]
+    },
+    {
+      "id": "panne-chauffage-collectif",
+      "title": "Panne de chauffage",
+      "description": "Rétablir le chauffage ou l'eau chaude d'un immeuble, sauf si l'immeuble est raccordé au chauffage à distance.",
+      "use_when": "Quand plusieurs logements d'un immeuble n'ont plus de chauffage ou d'eau chaude.",
+      "keywords": [
+        "chauffage",
+        "eau chaude",
+        "chaudière"
+      ],
+      "examples": [
+        "Tout le monde a froid à la rue du Midi 5 depuis ce matin."
+      ],
+      "avoid_when": [
+        "L'immeuble est raccordé au chauffage à distance: la panne côté sous-station se signale à Arvelin Énergies"
+      ],
+      "etapes": [
+        "Vérifier dans la fiche technique le type de production de chaleur",
+        "Demander au ou à la concierge de relever le code d'erreur et le niveau de combustible",
+        "Appeler l'entreprise sous contrat d'entretien de la chaufferie",
+        "Afficher un avis dans l'entrée avec le délai annoncé",
+        "Au-delà de 48 heures, prêter des radiateurs d'appoint et prévenir charges et loyers"
+      ]
+    },
+    {
+      "id": "ascenseur-a-l-arret",
+      "title": "Ascenseur à l'arrêt",
+      "description": "Faire remettre en service un ascenseur et suivre le délai de l'entreprise.",
+      "use_when": "Quand un ascenseur est en panne ou qu'une personne y est restée bloquée.",
+      "keywords": [
+        "ascenseur",
+        "panne"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Si une personne est bloquée, appeler le numéro d'alarme de l'ascensoriste puis les secours si l'attente dépasse 30 minutes",
+        "Ouvrir un ticket auprès de l'entreprise sous contrat",
+        "Afficher l'arrêt et identifier les locataires à mobilité réduite pour un appui de la conciergerie",
+        "Exiger le rapport de panne et le classer au registre de l'ascenseur"
+      ]
+    },
+    {
+      "id": "menus-travaux-charge-locataire",
+      "title": "Menus travaux à charge du ou de la locataire",
+      "description": "Répondre à une demande de réparation qui relève du petit entretien du ou de la locataire.",
+      "use_when": "Quand un ou une locataire demande une intervention pour un petit élément d'usage courant.",
+      "keywords": [
+        "petit entretien",
+        "locataire"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Comparer la demande à la liste du petit entretien (joints, flexible de douche, ampoules, filtre de hotte)",
+        "Expliquer par écrit que la réparation est à sa charge, avec la limite de 150 francs par cas",
+        "Proposer l'intervention de l'entreprise agréée à ses frais s'il ou elle le souhaite"
+      ]
+    },
+    {
+      "id": "commande-directe-sous-seuil",
+      "title": "Commande directe sous 5 000 francs",
+      "description": "Adjuger des travaux sur un seul devis quand le montant reste sous le seuil.",
+      "use_when": "Quand des travaux planifiés sont estimés à moins de 5 000 francs.",
+      "keywords": [
+        "devis",
+        "commande",
+        "seuil"
+      ],
+      "examples": [
+        "J'ai un devis à 3 200 francs pour remplacer la porte de la buanderie, je peux commander?"
+      ],
+      "avoid_when": [
+        "Le montant atteint 5 000 francs: voir Mise en concurrence"
+      ],
+      "etapes": [
+        "Demander un devis à l'entreprise agréée du corps de métier",
+        "Vérifier que le montant entre dans le budget d'entretien de l'immeuble",
+        "Signer la commande et fixer la date d'exécution",
+        "Informer les locataires touchés"
+      ]
+    },
+    {
+      "id": "mise-en-concurrence-trois-devis",
+      "title": "Mise en concurrence",
+      "description": "Comparer trois devis pour des travaux à partir de 5 000 francs.",
+      "use_when": "Quand des travaux sont estimés à 5 000 francs ou plus.",
+      "keywords": [
+        "devis",
+        "comparatif",
+        "adjudication"
+      ],
+      "examples": [],
+      "avoid_when": [
+        "Le montant est inférieur à 5 000 francs: voir Commande directe"
+      ],
+      "etapes": [
+        "Rédiger le descriptif des travaux avec les quantités",
+        "Demander trois devis avec la même date de retour",
+        "Établir le tableau comparatif: prix, délais, variantes, garanties",
+        "Proposer l'adjudication au ou à la propriétaire"
+      ]
+    },
+    {
+      "id": "accord-proprietaire-hors-budget",
+      "title": "Accord propriétaire hors budget",
+      "description": "Obtenir l'accord écrit du ou de la propriétaire pour une dépense qui dépasse la compétence de la gérance.",
+      "use_when": "Quand une dépense n'est pas prévue au budget de l'immeuble ou dépasse le plafond du mandat de gérance.",
+      "keywords": [
+        "accord",
+        "propriétaire",
+        "budget"
+      ],
+      "examples": [
+        "La chaudière est morte, 28 000 francs non budgétés, prépare la demande d'accord."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier le plafond de compétence dans le mandat de gérance",
+        "Rédiger la demande: motif, devis, urgence, effet sur les loyers",
+        "Demander à la comptabilité des propriétaires l'état des liquidités de l'immeuble",
+        "Classer l'accord écrit avant toute commande"
+      ]
+    },
+    {
+      "id": "renovation-logement-vacant",
+      "title": "Rénovation à la relocation",
+      "description": "Rénover un logement vide entre deux locataires.",
+      "use_when": "Quand un logement se libère et que cuisine, salle de bain ou sols sont à refaire.",
+      "keywords": [
+        "rénovation",
+        "vacant",
+        "relocation"
+      ],
+      "examples": [],
+      "avoid_when": [
+        "Le logement reste habité pendant les travaux: voir Travaux en logement occupé"
+      ],
+      "etapes": [
+        "Visiter avec le procès-verbal de sortie et fixer le programme",
+        "Vérifier l'année de construction pour le diagnostic amiante",
+        "Adjuger selon les seuils et établir le planning par corps de métier",
+        "Annoncer la date de fin à la commercialisation et aux états des lieux",
+        "Transmettre le coût final à charges et loyers pour le calcul du nouveau loyer"
+      ]
+    },
+    {
+      "id": "travaux-en-logement-occupe",
+      "title": "Travaux en logement occupé",
+      "description": "Organiser des travaux importants chez des locataires qui restent dans les lieux.",
+      "use_when": "Quand des travaux touchent des logements habités: colonnes sanitaires, fenêtres, cuisines.",
+      "keywords": [
+        "rénovation",
+        "locataires",
+        "annonce"
+      ],
+      "examples": [
+        "On remplace les colonnes de chute de l'avenue du Collège 14 en mars, prépare l'annonce aux locataires."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Annoncer les travaux par écrit au moins trois mois avant, avec durée et gênes",
+        "Fixer avec chaque ménage les jours d'accès au logement",
+        "Prévoir sanitaires provisoires ou cuisine d'appoint si une coupure dépasse deux jours",
+        "Signaler à charges et loyers les demandes de réduction de loyer"
+      ]
+    },
+    {
+      "id": "modification-par-le-locataire",
+      "title": "Travaux voulus par le ou la locataire",
+      "description": "Autoriser ou refuser une modification que le ou la locataire veut faire à ses frais.",
+      "use_when": "Quand un ou une locataire demande à modifier son logement.",
+      "keywords": [
+        "autorisation",
+        "modification"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander un descriptif et, pour les installations techniques, le nom de l'entreprise",
+        "Vérifier la faisabilité: raccordements, charge, bruit pour les voisins",
+        "Répondre par écrit: accord avec conditions de remise en état à la sortie, ou refus",
+        "Classer l'accord dans le dossier de l'objet pour le futur état des lieux"
+      ]
+    },
+    {
+      "id": "contrat-entretien-conclure",
+      "title": "Conclure un contrat d'entretien",
+      "description": "Mettre en place un nouveau contrat d'entretien pour une installation.",
+      "use_when": "Quand une installation neuve ou sans contrat doit être mise sous entretien.",
+      "keywords": [
+        "contrat d'entretien",
+        "abonnement"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Lister les prestations voulues: nombre de visites, dépannage inclus, pièces",
+        "Demander deux offres au moins",
+        "Vérifier durée, reconduction et préavis avant signature",
+        "Saisir le contrat et son échéance dans le registre de l'immeuble"
+      ]
+    },
+    {
+      "id": "contrat-entretien-echeance",
+      "title": "Contrat d'entretien à l'échéance",
+      "description": "Décider de reconduire, renégocier ou résilier un contrat d'entretien existant.",
+      "use_when": "Quand un contrat d'entretien arrive à son préavis de résiliation.",
+      "keywords": [
+        "contrat d'entretien",
+        "renouvellement",
+        "résiliation"
+      ],
+      "examples": [
+        "Le contrat de l'ascenseur de la Grand-Rue 30 se reconduit dans quatre mois, on fait quoi?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Sortir du registre les contrats dont le préavis tombe dans les six mois",
+        "Relever les pannes et les coûts de la période écoulée",
+        "Demander une contre-offre si le prix a monté de plus de 5 %",
+        "Résilier en recommandé dans le préavis ou laisser reconduire, et noter la décision"
+      ]
+    },
+    {
+      "id": "diagnostic-amiante-avant-travaux",
+      "title": "Diag amiante avant travaux",
+      "description": "Faire diagnostiquer les matériaux avant des travaux dans un bâtiment d'avant 1991.",
+      "use_when": "Quand des travaux sont prévus dans un immeuble construit avant 1991.",
+      "keywords": [
+        "amiante",
+        "diagnostic"
+      ],
+      "examples": [],
+      "avoid_when": [
+        "Un matériau suspect apparaît alors que le chantier a commencé: voir Amiante découvert en cours de chantier"
+      ],
+      "etapes": [
+        "Vérifier l'année de construction et l'existence d'un rapport antérieur",
+        "Mandater un bureau de diagnostic pour les zones touchées par les travaux",
+        "Joindre le rapport aux demandes de devis",
+        "Si un assainissement est requis, le faire chiffrer par une entreprise reconnue et adapter le planning"
+      ]
+    },
+    {
+      "id": "amiante-decouvert-en-chantier",
+      "title": "Amiante découvert en cours de chantier",
+      "description": "Arrêter un chantier et sécuriser la zone après la découverte d'un matériau suspect.",
+      "use_when": "Quand une entreprise signale un matériau suspect pendant des travaux.",
+      "keywords": [
+        "amiante",
+        "arrêt de chantier"
+      ],
+      "examples": [
+        "Le carreleur a trouvé une colle noire sous l'ancien sol, il a tout arrêté."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Faire arrêter les travaux et fermer la zone",
+        "Faire prélever et analyser en urgence",
+        "Informer les occupant·es et le ou la propriétaire",
+        "Si l'analyse est positive, commander l'assainissement avant toute reprise",
+        "Consigner l'événement dans le dossier technique de l'immeuble"
+      ]
+    },
+    {
+      "id": "suivi-chantier-seances",
+      "title": "PV de chantier",
+      "description": "Tenir les séances de chantier et suivre délais et coûts.",
+      "use_when": "Quand un chantier de plusieurs corps de métier est en cours.",
+      "keywords": [
+        "chantier",
+        "procès-verbal",
+        "planning"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Tenir une séance hebdomadaire avec les entreprises",
+        "Rédiger le procès-verbal: avancement, décisions, personne responsable et délai par point",
+        "Faire valider par écrit toute plus-value avant exécution",
+        "Tenir à jour la situation financière: adjugé, plus-values, acomptes payés"
+      ]
+    },
+    {
+      "id": "reception-des-travaux",
+      "title": "Réception des travaux",
+      "description": "Réceptionner un ouvrage terminé et lister les retouches.",
+      "use_when": "Quand une entreprise annonce la fin de ses travaux.",
+      "keywords": [
+        "réception",
+        "retouches"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Convoquer l'entreprise sur place",
+        "Contrôler l'ouvrage par rapport à la commande",
+        "Dresser le procès-verbal de réception avec la liste des retouches et leur délai",
+        "Noter la date de départ des garanties et demander les documents de l'ouvrage"
+      ]
+    },
+    {
+      "id": "avis-defauts-sous-garantie",
+      "title": "Défaut sous garantie",
+      "description": "Faire réparer par l'entreprise un défaut apparu après la réception.",
+      "use_when": "Quand un défaut apparaît sur un ouvrage réceptionné depuis moins de cinq ans.",
+      "keywords": [
+        "garantie",
+        "défaut",
+        "avis"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Retrouver le procès-verbal de réception et vérifier le délai de garantie",
+        "Envoyer l'avis de défauts à l'entreprise sans attendre, avec photos",
+        "Fixer un délai de réparation",
+        "Sans réaction, faire appel à la garantie bancaire ou transmettre au juridique du groupe"
+      ]
+    },
+    {
+      "id": "visa-facture-entreprise",
+      "title": "Visa technique d'une facture",
+      "description": "Contrôler une facture d'entreprise par rapport à la commande; le paiement se fait à la comptabilité des propriétaires.",
+      "use_when": "Quand une facture d'entreprise arrive pour des travaux commandés par l'équipe.",
+      "keywords": [
+        "facture",
+        "visa"
+      ],
+      "examples": [
+        "La facture du peintre dépasse le devis de 600 francs, je la vise?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Rapprocher la facture du bon de travail ou du devis adjugé",
+        "Vérifier que les travaux sont faits et les plus-values validées",
+        "En cas d'écart, renvoyer la facture avec la demande de correction",
+        "Viser avec l'imputation (immeuble, objet, locataire éventuel) et transmettre pour paiement"
+      ]
+    },
+    {
+      "id": "reclamation-sur-intervention",
+      "title": "Traiter une réclamation",
+      "description": "Répondre à un ou une locataire mécontente d'une intervention ou d'un chantier.",
+      "use_when": "Quand un ou une locataire se plaint d'un travail mal fait, d'un retard ou des nuisances d'un chantier.",
+      "keywords": [
+        "réclamation",
+        "entreprise",
+        "nuisances"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Reprendre le bon de travail et le rapport d'intervention",
+        "Appeler le ou la locataire pour faire préciser le grief",
+        "Demander à l'entreprise de repasser ou de s'expliquer sous cinq jours",
+        "Répondre par écrit avec la mesure prise"
+      ]
+    },
+    {
+      "id": "recherche-de-fuite",
+      "title": "Recherche de fuite",
+      "description": "Localiser l'origine d'une trace d'humidité ou d'une infiltration, uniquement tant qu'il n'y a pas de dégât à déclarer.",
+      "use_when": "Quand une tache, une odeur d'humidité ou une consommation d'eau anormale fait soupçonner une fuite.",
+      "keywords": [
+        "fuite",
+        "infiltration",
+        "humidité"
+      ],
+      "examples": [
+        "Une auréole grandit au plafond de la salle de bain du 1er, personne ne sait d'où ça vient."
+      ],
+      "avoid_when": [
+        "L'eau coule ou des dégâts sont visibles chez plusieurs personnes: le dossier s'ouvre aux sinistres d'immeuble"
+      ],
+      "etapes": [
+        "Faire couper l'eau du logement suspect si la trace progresse",
+        "Mandater une entreprise sanitaire pour la recherche (caméra, mise en pression)",
+        "Faire réparer la conduite ou l'étanchéité en cause",
+        "Si des dommages au bâtiment apparaissent, transmettre le rapport aux sinistres d'immeuble"
+      ]
+    }
+  ]
+}

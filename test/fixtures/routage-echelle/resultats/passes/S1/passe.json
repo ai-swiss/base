@@ -1,0 +1,9 @@
+{
+ "mode": "deux-etages",
+ "taille": 20,
+ "avecRacine": false,
+ "confirmation": false,
+ "cas": "commun/un-tour.jsonl",
+ "n": 272,
+ "lots": 14
+}

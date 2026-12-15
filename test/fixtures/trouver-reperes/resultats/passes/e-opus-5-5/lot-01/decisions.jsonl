@@ -1,0 +1,20 @@
+{"n": 1, "decision": {"issue": "destination", "destinations": ["groupe:achats/renouveler-contrat-cadre-echeance", "groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n": 2, "decision": {"issue": "destination", "destinations": ["banque:comptes/ouvrir-compte-personne-mineure"]}}
+{"n": 3, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 4, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 5, "decision": {"issue": "destination", "destinations": ["groupe:finances/rie-refacturation-trimestrielle", "groupe:finances/rie-contestation-entite"]}}
+{"n": 6, "decision": {"issue": "destination", "destinations": ["banque:paiements/contester-prelevement-dans-delai"]}}
+{"n": 7, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-nouvelle-creation", "groupe:rh-developpement/rediger-publier-annonce-emploi"]}}
+{"n": 8, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-amortissement-hypotheque"]}}
+{"n": 9, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 10, "decision": {"issue": "destination", "destinations": ["groupe:juridique/repondre-mise-en-demeure-recue"]}}
+{"n": 11, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 12, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 13, "decision": {"issue": "destination", "destinations": ["groupe:it-support/connexion-wifi-vpn-ko"]}}
+{"n": 14, "decision": {"issue": "destination", "destinations": ["banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n": 15, "decision": {"issue": "destination", "destinations": ["banque:hypotheques/augmentation-hypotheque-pour-travaux"]}}
+{"n": 16, "decision": {"issue": "destination", "destinations": ["groupe:juridique/relire-contrat-fournisseur-important"]}}
+{"n": 17, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 18, "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 19, "decision": {"issue": "question", "texte": "L'automate continue-t-il à fonctionner normalement et faut-il seulement traiter les cartes retenues, ou avale-t-il les cartes à cause d'un défaut et doit-il être mis hors service?", "options": ["banque:guichets/carte-retenue-automate", "banque:guichets/automate-hors-service"]}}
+{"n": 20, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/enregistrer-entree-nouvelle-personne"]}}

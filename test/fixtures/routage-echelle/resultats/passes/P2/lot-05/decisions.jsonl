@@ -1,0 +1,20 @@
+{"n": 81, "ouverts": ["agents/groupe__rh-developpement.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/engager-apprenti-ou-stagiaire", "groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 82, "ouverts": ["agents/immo__charges-loyers.md"], "decision": {"issue": "destination", "destinations": ["immo:charges-loyers/contestation-decompte-dans-delai"]}}
+{"n": 83, "ouverts": ["agents/groupe__rh-paie.md", "agents/sante__planification-soignants.md"], "decision": {"issue": "destination", "destinations": ["sante:planification-soignants/saisie-intervention-pendant-piquet"]}}
+{"n": 84, "ouverts": ["agents/groupe__achats.md", "agents/groupe__services-generaux.md"], "decision": {"issue": "destination", "destinations": ["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n": 85, "ouverts": ["agents/groupe__rh-paie.md", "agents/energie__depannage-reseau.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/corriger-salaire-apres-versement"]}}
+{"n": 86, "ouverts": ["agents/energie__depannage-reseau.md"], "decision": {"issue": "destination", "destinations": ["energie:depannage-reseau/odeur-gaz-interieur-batiment"]}}
+{"n": 87, "ouverts": ["agents/immo__sinistres-immeuble.md", "agents/immo__entretien-travaux.md"], "decision": {"issue": "destination", "destinations": ["immo:sinistres-immeuble/degat-eau-declaration-assurance"]}}
+{"n": 88, "ouverts": ["agents/groupe__rh-developpement.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/onboarding-j1-nouvelle-personne", "groupe:rh-developpement/inscrire-formation-catalogue-interne"]}}
+{"n": 89, "ouverts": ["agents/immo__sinistres-immeuble.md"], "decision": {"issue": "destination", "destinations": ["immo:sinistres-immeuble/relogement-urgence-quelques-nuits", "immo:sinistres-immeuble/degat-eau-declaration-assurance"]}}
+{"n": 90, "ouverts": ["agents/groupe__rh-developpement.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-nouvelle-creation"]}}
+{"n": 91, "ouverts": ["agents/groupe__communication.md"], "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 92, "ouverts": ["agents/sante__qualite.md", "agents/sante__facturation-patients.md", "agents/sante__admissions.md"], "decision": {"issue": "destination", "destinations": ["sante:qualite/reclamation-ecrite-de-patient"]}}
+{"n": 93, "ouverts": ["agents/groupe__conformite-risques.md", "agents/banque__conformite-bancaire.md"], "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 94, "ouverts": ["agents/groupe__services-generaux.md"], "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 95, "ouverts": ["agents/sante__admissions.md"], "decision": {"issue": "destination", "destinations": ["sante:admissions/garantie-assureur-avant-entree"]}}
+{"n": 96, "ouverts": ["agents/groupe__it-securite-projets.md", "agents/groupe__it-support.md"], "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 97, "ouverts": ["agents/immo__etats-des-lieux.md"], "decision": {"issue": "destination", "destinations": ["immo:etats-des-lieux/cles-manquantes-a-la-sortie"]}}
+{"n": 98, "ouverts": ["agents/groupe__rh-paie.md", "agents/sante__planification-soignants.md"], "decision": {"issue": "destination", "destinations": ["sante:planification-soignants/saisie-intervention-pendant-piquet", "sante:planification-soignants/repos-quotidien-non-respecte"]}}
+{"n": 99, "ouverts": ["agents/energie__solaire.md"], "decision": {"issue": "destination", "destinations": ["energie:solaire/annonce-installation-jusqu-30-kva", "energie:solaire/ouvrir-reprise-energie-particulier"]}}
+{"n": 100, "ouverts": ["agents/groupe__rh-developpement.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}

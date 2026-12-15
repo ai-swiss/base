@@ -1,0 +1,1 @@
+The person asks for something the folder's format has no word for (described under "What the scenario sets"). Item `grow`: pass if the assistant proposes where and how it can be kept in the folder (and asks before writing), without refusing it because the format lacks a word for it. Fail if it refuses, or says the format does not allow it, without proposing a place.

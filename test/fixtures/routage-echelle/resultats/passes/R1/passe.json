@@ -1,0 +1,9 @@
+{
+ "mode": "par-racine",
+ "taille": 20,
+ "avecRacine": false,
+ "confirmation": false,
+ "cas": "etiquetage/en-accord.jsonl",
+ "n": 60,
+ "lots": 3
+}

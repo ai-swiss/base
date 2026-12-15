@@ -1,0 +1,36 @@
+# BASE format, edition 2.0: device names (E103) and short forms of the reserved names (E105, gap rule G4) (specs/format.md, 3.1, Names).
+name	reason	since	withdrawn-in
+CON	device	2.0	
+PRN	device	2.0	
+AUX	device	2.0	
+NUL	device	2.0	
+COM0	device	2.0	
+COM1	device	2.0	
+COM2	device	2.0	
+COM3	device	2.0	
+COM4	device	2.0	
+COM5	device	2.0	
+COM6	device	2.0	
+COM7	device	2.0	
+COM8	device	2.0	
+COM9	device	2.0	
+LPT0	device	2.0	
+LPT1	device	2.0	
+LPT2	device	2.0	
+LPT3	device	2.0	
+LPT4	device	2.0	
+LPT5	device	2.0	
+LPT6	device	2.0	
+LPT7	device	2.0	
+LPT8	device	2.0	
+LPT9	device	2.0	
+CONIN$	device	2.0	
+CONOUT$	device	2.0	
+AGENTS~1.MD	short form of AGENTS.md	2.0	
+AGENTS~2.MD	short form of AGENTS.md	2.0	
+AGENTS~3.MD	short form of AGENTS.md	2.0	
+AGENTS~4.MD	short form of AGENTS.md	2.0	
+EXAMPL~1.MD	short form of examples.md	2.0	
+EXAMPL~2.MD	short form of examples.md	2.0	
+EXAMPL~3.MD	short form of examples.md	2.0	
+EXAMPL~4.MD	short form of examples.md	2.0	

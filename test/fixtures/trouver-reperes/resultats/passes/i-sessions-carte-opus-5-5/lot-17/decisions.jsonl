@@ -1,0 +1,12 @@
+{"n":28,"decision":{"issue":"abstention"}}
+{"n":29,"decision":{"issue":"destination","destinations":["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n":30,"decision":{"issue":"abstention"}}
+{"n":31,"decision":{"issue":"destination","destinations":["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n":32,"decision":{"issue":"question","options":["banque:cartes/opc-fraude-non-reconnue","banque:cartes/opc-litige-commercant"],"texte":"M. Rossier ne connaît pas du tout ce site et pense que quelqu'un a utilisé sa carte, ou s'agit-il d'un abonnement chez un commerçant qu'il conteste?"}}
+{"n":33,"decision":{"issue":"destination","destinations":["banque:guichets/difference-caisse-importante"]}}
+{"n":34,"decision":{"issue":"destination","destinations":["groupe:it-support/depanner-imprimante-qui-bloque"]}}
+{"n":35,"decision":{"issue":"question","options":["groupe:it-support/remplacer-poste-en-panne","groupe:it-support/demande-urgente-blocage-total"],"texte":"Sans la station d'accueil, votre portable fonctionne-t-il seul, assez pour tenir la visio de 14h sur son propre écran?"}}
+{"n":36,"decision":{"issue":"destination","destinations":["groupe:it-support/creer-compte-nouvelle-arrivee","groupe:it-support/preparer-poste-travail-neuf","groupe:it-support/telephonie-nouvelle-ligne-numero"]}}
+{"n":37,"decision":{"issue":"destination","destinations":["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n":38,"decision":{"issue":"destination","destinations":["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n":39,"decision":{"issue":"destination","destinations":["banque:successions/enregistrer-deces-client","banque:successions/etablir-etat-avoirs-jour-deces","banque:successions/payer-frais-funeraires-avant-certificat"]}}

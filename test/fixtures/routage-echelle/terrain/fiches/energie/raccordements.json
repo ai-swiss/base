@@ -1,0 +1,368 @@
+{
+  "agent": {
+    "id": "raccordements",
+    "title": "Raccordements",
+    "description": "Traite les demandes de raccordement au réseau d'électricité et de gaz d'Arvelin Énergies: nouveaux raccordements, augmentations de puissance, provisoires de chantier, suppressions.",
+    "use_when": "Quand la demande concerne la création, la modification ou la suppression d'un raccordement au réseau.",
+    "keywords": ["raccordement", "puissance", "provisoire de chantier", "introduction", "suppression"]
+  },
+  "fiches": [
+    {
+      "id": "nouveau-raccordement-villa-individuelle",
+      "title": "Nouveau raccordement électrique d'une villa",
+      "description": "Instruire la demande de raccordement électrique d'une maison individuelle neuve, de la réception du formulaire à la commande des travaux.",
+      "use_when": "Quand un·e propriétaire ou son installateur·trice demande le raccordement électrique d'une villa neuve.",
+      "keywords": ["nouveau raccordement", "villa", "construction neuve"],
+      "examples": [
+        "J'ai reçu une demande de raccordement pour une villa en construction à Échandens, par où je commence?",
+        "Le bureau d'architectes veut savoir ce qu'il faut pour raccorder une maison individuelle."
+      ],
+      "avoid_when": [
+        "Le bâtiment compte plusieurs logements ou des commerces: voir le raccordement d'un immeuble collectif.",
+        "La parcelle est hors zone à bâtir."
+      ],
+      "etapes": [
+        "Vérifier que le formulaire de demande porte le numéro de parcelle, le permis de construire et la puissance souhaitée.",
+        "Contrôler sur le plan de réseau la distance au point de dérivation le plus proche.",
+        "Établir l'offre de contribution de raccordement et l'envoyer à la personne qui commande.",
+        "À la signature, ouvrir l'ordre de travaux et annoncer la date de pose du coffret."
+      ]
+    },
+    {
+      "id": "nouveau-raccordement-immeuble-collectif",
+      "title": "Nouveau raccordement d'un immeuble collectif",
+      "description": "Instruire le raccordement électrique d'un bâtiment de plusieurs logements ou à usage mixte, avec dimensionnement de la colonne et du local de comptage.",
+      "use_when": "Quand la demande porte sur un bâtiment neuf de plusieurs logements ou locaux.",
+      "keywords": ["immeuble", "local de comptage", "nouveau raccordement", "PPE"],
+      "examples": [
+        "Un promoteur annonce 24 appartements et deux arcades, quelle puissance faut-il prévoir au raccordement?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Demander le bilan de puissance par logement et pour les communs à l'installateur·trice.",
+        "Vérifier la capacité du poste de quartier et demander une étude si la puissance dépasse le seuil du poste.",
+        "Valider l'emplacement et les dimensions du local de comptage sur les plans.",
+        "Établir l'offre de contribution de raccordement et planifier la pose avec le chantier."
+      ]
+    },
+    {
+      "id": "nouveau-raccordement-gaz-batiment",
+      "title": "Nouveau branchement gaz",
+      "description": "Traiter la demande de branchement d'un bâtiment au réseau de gaz, y compris la vérification de la desserte de la rue.",
+      "use_when": "Quand un bâtiment doit être raccordé pour la première fois au réseau de gaz.",
+      "keywords": ["gaz", "branchement", "desserte"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que la rue est desservie par une conduite de gaz en service et que la zone n'est pas promise au chauffage à distance.",
+        "Recueillir la puissance des appareils prévus et l'emplacement souhaité du poste de détente.",
+        "Chiffrer le branchement et envoyer l'offre.",
+        "Après acceptation, commander la fouille et la pose, puis demander l'essai d'étanchéité."
+      ]
+    },
+    {
+      "id": "augmentation-puissance-jusqu-63a",
+      "title": "Augmentation de puissance jusqu'à 63 A",
+      "description": "Traiter une demande de renforcement du raccordement existant lorsque le nouveau calibre reste inférieur ou égal à 63 A.",
+      "use_when": "Quand un·e client·e demande un calibre plus élevé sans dépasser 63 A.",
+      "keywords": ["augmentation de puissance", "calibre", "63 A", "fusible"],
+      "examples": [
+        "Une cliente passe de 25 à 40 A pour sa borne de recharge, que dois-je lui facturer?",
+        "L'électricien demande de monter l'introduction à 63 A, est-ce que le câble existant suffit?"
+      ],
+      "avoid_when": [
+        "Le calibre demandé dépasse 63 A: une étude de réseau est nécessaire."
+      ],
+      "etapes": [
+        "Relever le calibre actuel et la section du câble d'introduction dans la fiche du raccordement.",
+        "Vérifier que le câble et le coffret supportent le nouveau calibre.",
+        "Calculer le complément de contribution de raccordement et l'envoyer pour accord.",
+        "Ouvrir l'ordre de remplacement des fusibles d'introduction."
+      ]
+    },
+    {
+      "id": "augmentation-puissance-au-dessus-63a",
+      "title": "Augmentation de puissance au-dessus de 63 A",
+      "description": "Instruire un renforcement de raccordement qui exige une étude de réseau, pour un atelier, un commerce ou un immeuble.",
+      "use_when": "Quand le calibre demandé dépasse 63 A.",
+      "keywords": ["augmentation de puissance", "étude de réseau", "renforcement"],
+      "examples": [],
+      "avoid_when": [
+        "Le calibre demandé reste à 63 A ou en dessous."
+      ],
+      "etapes": [
+        "Demander le bilan de puissance et la simultanéité à l'installateur·trice.",
+        "Transmettre la demande au bureau d'études pour vérifier le poste et le départ.",
+        "Chiffrer le renforcement du câble ou du poste et établir l'offre.",
+        "Planifier les travaux avec la coupure nécessaire et confirmer la date."
+      ]
+    },
+    {
+      "id": "pose-provisoire-chantier",
+      "title": "Pose d'un provisoire de chantier",
+      "description": "Mettre à disposition une armoire de chantier alimentée pour la durée des travaux d'une entreprise de construction.",
+      "use_when": "Quand une entreprise demande l'électricité pour un chantier de construction. Sauf pour une manifestation ou un stand de moins de 30 jours, qui suit le mode d'emploi du provisoire de manifestation.",
+      "keywords": ["provisoire", "chantier", "armoire de chantier"],
+      "examples": [
+        "L'entreprise de maçonnerie veut du courant de chantier dès le 3 mars, 40 A, comment je lance ça?"
+      ],
+      "avoid_when": [
+        "Le chantier est terminé et l'armoire doit être retirée.",
+        "Il s'agit d'une fête, d'un marché ou d'un stand de courte durée."
+      ],
+      "etapes": [
+        "Recueillir l'adresse du chantier, la puissance, la durée prévue et l'adresse de facturation de l'entreprise.",
+        "Vérifier le point d'alimentation disponible à proximité.",
+        "Réserver une armoire de chantier et un compteur, puis ouvrir l'ordre de pose.",
+        "Confirmer la date de mise sous tension et le forfait de location."
+      ]
+    },
+    {
+      "id": "depose-provisoire-chantier",
+      "title": "Dépose d'un provisoire de chantier",
+      "description": "Retirer l'armoire de chantier à la fin des travaux et clôturer la location.",
+      "use_when": "Quand une entreprise annonce la fin de son chantier ou que la durée convenue est échue.",
+      "keywords": ["provisoire", "dépose", "fin de chantier"],
+      "examples": [],
+      "avoid_when": [
+        "Le bâtiment définitif n'est pas encore sous tension et le chantier a encore besoin de courant."
+      ],
+      "etapes": [
+        "Confirmer avec l'entreprise la date de fin et l'état du raccordement définitif.",
+        "Ouvrir l'ordre de dépose et demander le relevé final du compteur de chantier.",
+        "Contrôler l'état de l'armoire au retour et noter les dégâts éventuels.",
+        "Transmettre la durée de location et l'index final pour la facture de clôture."
+      ]
+    },
+    {
+      "id": "provisoire-manifestation-courte-duree",
+      "title": "Raccordement provisoire pour une manifestation",
+      "description": "Alimenter une fête, un marché ou un stand pour une durée inférieure à 30 jours.",
+      "use_when": "Quand une société locale, une commune ou un·e forain·e demande du courant pour un événement de courte durée.",
+      "keywords": ["manifestation", "forain", "provisoire", "fête"],
+      "examples": [
+        "La société de jeunesse de Vuarrens organise un giron en juillet et veut trois coffrets sur la place de fête.",
+        "Un forain demande 63 A pour un carrousel pendant dix jours."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Faire préciser les dates, l'emplacement, la puissance et la personne responsable sur place.",
+        "Vérifier s'il existe une borne événementielle fixe à cet endroit.",
+        "Réserver les coffrets et planifier pose et dépose aux dates de l'événement.",
+        "Établir le forfait événementiel et l'envoyer à l'organisation."
+      ]
+    },
+    {
+      "id": "suppression-raccordement-demolition",
+      "title": "Suppression d'un raccordement avant démolition",
+      "description": "Supprimer définitivement le raccordement d'un bâtiment voué à la démolition et délivrer l'attestation de mise hors réseau.",
+      "use_when": "Quand un·e propriétaire annonce la démolition d'un bâtiment raccordé. Uniquement si les contrats de fourniture du bâtiment sont clôturés; sinon la clôture passe d'abord par la facturation de l'énergie.",
+      "keywords": ["suppression", "démolition", "attestation"],
+      "examples": [
+        "L'entreprise de démolition a besoin de l'attestation de coupure pour la ferme de la route du Moulin, que dois-je vérifier avant?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier qu'aucun contrat de fourniture n'est encore actif sur le bâtiment.",
+        "Ouvrir l'ordre de dépose du compteur et de sectionnement du câble à la dérivation.",
+        "Pour le gaz, demander l'obturation du branchement à la conduite.",
+        "Délivrer l'attestation de mise hors réseau à la personne propriétaire."
+      ]
+    },
+    {
+      "id": "mise-hors-service-temporaire",
+      "title": "Mise hors service temporaire d'un raccordement",
+      "description": "Mettre un raccordement hors tension pour une durée limitée, sans le supprimer, pendant une transformation ou une vacance prolongée.",
+      "use_when": "Quand un bâtiment reste raccordé mais doit être mis hors tension pour quelques semaines ou mois.",
+      "keywords": ["mise hors service", "temporaire", "transformation"],
+      "examples": [],
+      "avoid_when": [
+        "Le bâtiment va être démoli: la suppression est définitive."
+      ],
+      "etapes": [
+        "Faire confirmer par écrit la durée prévue et le motif.",
+        "Ouvrir l'ordre de retrait des fusibles d'introduction et de plombage du coffret.",
+        "Noter la date de remise en service prévue dans la fiche du raccordement.",
+        "Rappeler qu'au-delà de 24 mois le raccordement est considéré comme abandonné."
+      ]
+    },
+    {
+      "id": "offre-contribution-raccordement",
+      "title": "Établir une offre de CRR",
+      "description": "Calculer la contribution de raccordement au réseau et la contribution aux coûts du réseau pour une demande déjà instruite techniquement.",
+      "use_when": "Quand il faut chiffrer un raccordement ou un renforcement dont la solution technique est arrêtée.",
+      "keywords": ["CRR", "offre", "contribution"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Reprendre la longueur de câble, la fouille sur parcelle privée et le calibre dans le dossier technique.",
+        "Appliquer le barème de contribution en vigueur à la date de la demande.",
+        "Ajouter la part de coûts du réseau selon le calibre.",
+        "Émettre l'offre avec une validité de trois mois."
+      ]
+    },
+    {
+      "id": "reclamation-offre-raccordement",
+      "title": "Traiter une réclamation",
+      "description": "Répondre à une personne qui conteste le montant ou le contenu d'une offre de raccordement.",
+      "use_when": "Quand un·e client·e conteste une offre de raccordement ou d'augmentation de puissance.",
+      "keywords": ["réclamation", "offre", "contestation"],
+      "examples": [
+        "Un propriétaire trouve que 9 800 francs pour raccorder sa villa c'est exagéré, comment je lui réponds?",
+        "L'architecte dit que la fouille facturée est plus longue que la réalité."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Reprendre l'offre et vérifier les métrés sur le plan et le barème appliqué.",
+        "Corriger l'offre si une erreur de longueur ou de calibre est constatée.",
+        "Sinon, répondre par écrit en détaillant le calcul poste par poste.",
+        "Si la personne conteste le barème lui-même, transmettre à l'équipe tarifs et régulation."
+      ]
+    },
+    {
+      "id": "deplacement-coffret-introduction",
+      "title": "Déplacement du coffret d'introduction",
+      "description": "Déplacer le point d'introduction d'un bâtiment existant à la demande du ou de la propriétaire, lors d'une transformation ou d'une isolation de façade.",
+      "use_when": "Quand un·e propriétaire veut déplacer le coffret ou le câble d'introduction sans changer la puissance.",
+      "keywords": ["coffret", "introduction", "déplacement"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander un plan avec l'ancien et le nouvel emplacement.",
+        "Vérifier si le câble existant peut être rallongé ou doit être remplacé.",
+        "Chiffrer le déplacement, entièrement à la charge de la personne qui demande.",
+        "Planifier l'intervention avec la coupure du bâtiment."
+      ]
+    },
+    {
+      "id": "reception-avis-installation",
+      "title": "Réception d'un AI",
+      "description": "Enregistrer et contrôler l'avis d'installation déposé par une entreprise d'installation électrique avant des travaux sur une installation raccordée.",
+      "use_when": "Quand une entreprise d'installation dépose un avis d'installation.",
+      "keywords": ["AI", "avis d'installation", "installateur"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que l'entreprise dispose d'une autorisation d'installer valable.",
+        "Contrôler que l'avis décrit les récepteurs ajoutés et leur puissance.",
+        "Accepter l'avis, ou le retourner avec les points à compléter.",
+        "Si une installation de production figure sur l'avis, signaler le dossier à l'équipe solaire."
+      ]
+    },
+    {
+      "id": "demande-urgente-raccordement",
+      "title": "Demande urgente",
+      "description": "Avancer la date d'un raccordement déjà commandé lorsque la personne invoque une urgence justifiée.",
+      "use_when": "Quand un·e client·e demande d'avancer une pose ou une mise sous tension déjà planifiée.",
+      "keywords": ["urgent", "délai", "priorité"],
+      "examples": [
+        "La famille emménage dans dix jours et la mise sous tension est prévue dans un mois, on peut faire quelque chose?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que l'offre est signée et que le rapport de sécurité est attendu à temps.",
+        "Regarder les créneaux libres des équipes de pose sur les deux prochaines semaines.",
+        "Proposer une date avancée avec le supplément d'intervention prioritaire.",
+        "Confirmer par écrit la nouvelle date."
+      ]
+    },
+    {
+      "id": "raccordement-bornes-recharge-parking",
+      "title": "Raccordement de bornes de recharge dans un parking collectif",
+      "description": "Instruire l'alimentation de plusieurs bornes de recharge dans un parking d'immeuble ou d'entreprise, avec gestion de charge.",
+      "use_when": "Quand une gérance, une PPE ou une entreprise veut équiper un parking de plusieurs bornes.",
+      "keywords": ["bornes de recharge", "parking", "gestion de charge"],
+      "examples": [
+        "La PPE Les Tilleuls veut douze bornes au sous-sol, faut-il un nouveau raccordement ou renforcer l'existant?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Demander le nombre de places, la puissance par borne et le système de gestion de charge prévu.",
+        "Comparer la puissance résultante au calibre actuel du bâtiment.",
+        "Décider entre renforcement de l'introduction existante et raccordement séparé du parking.",
+        "Établir l'offre correspondante."
+      ]
+    },
+    {
+      "id": "demande-raccordement-pompe-chaleur",
+      "title": "DRT pour une pompe à chaleur",
+      "description": "Traiter la demande de raccordement technique d'une pompe à chaleur: contrôle du courant de démarrage et des conditions de blocage.",
+      "use_when": "Quand une demande de raccordement technique arrive pour une pompe à chaleur. Uniquement si le calibre du bâtiment reste inchangé; sinon le dossier suit une augmentation de puissance.",
+      "keywords": ["DRT", "pompe à chaleur", "courant de démarrage"],
+      "examples": [],
+      "avoid_when": [
+        "Le calibre du raccordement doit être augmenté."
+      ],
+      "etapes": [
+        "Vérifier la puissance et le courant de démarrage indiqués sur la demande.",
+        "Contrôler que le raccordement actuel suffit avec les autres récepteurs annoncés.",
+        "Fixer les conditions de délestage applicables.",
+        "Retourner la demande approuvée à l'installateur·trice."
+      ]
+    },
+    {
+      "id": "mise-sous-tension-apres-rapport-securite",
+      "title": "Mise sous tension après RS",
+      "description": "Libérer la mise sous tension d'un nouveau raccordement une fois le rapport de sécurité de l'installation intérieure reçu.",
+      "use_when": "Quand le rapport de sécurité d'une installation neuve est déposé et que le bâtiment attend le courant.",
+      "keywords": ["RS", "rapport de sécurité", "mise sous tension"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Contrôler que le rapport de sécurité est signé et correspond à l'avis d'installation.",
+        "Vérifier que la contribution de raccordement est payée.",
+        "Demander la pose du compteur à l'équipe de comptage.",
+        "Ouvrir l'ordre de mise sous tension et informer la personne qui commande."
+      ]
+    },
+    {
+      "id": "changement-adresse-point-raccordement",
+      "title": "Changement d'adresse",
+      "description": "Mettre à jour l'adresse d'un point de raccordement après une nouvelle numérotation de rue ou une division de parcelle.",
+      "use_when": "Quand l'adresse officielle d'un bâtiment raccordé change.",
+      "keywords": ["adresse", "parcelle", "numérotation"],
+      "examples": [
+        "La commune a renuméroté le chemin des Vergers, il faut corriger une quinzaine de raccordements."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Obtenir la décision communale ou l'extrait du registre foncier.",
+        "Corriger l'adresse et le numéro de parcelle dans la fiche du raccordement.",
+        "Reporter la correction sur le plan de réseau.",
+        "Prévenir l'équipe de facturation de l'énergie pour les contrats rattachés."
+      ]
+    },
+    {
+      "id": "raccordement-hors-zone-batir",
+      "title": "Raccordement hors zone à bâtir",
+      "description": "Instruire le raccordement d'un chalet d'alpage, d'un rural ou d'une installation isolée situés hors zone à bâtir, dont les coûts sont entièrement à la charge de la personne qui demande.",
+      "use_when": "Quand la parcelle à raccorder est située hors zone à bâtir.",
+      "keywords": ["hors zone", "alpage", "rural"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Faire confirmer l'affectation de la parcelle et l'existence d'une autorisation de construire.",
+        "Faire étudier le tracé depuis le réseau le plus proche.",
+        "Chiffrer la totalité de l'extension, sans part mutualisée.",
+        "Envoyer l'offre en précisant les servitudes à inscrire."
+      ]
+    },
+    {
+      "id": "relance-dossier-raccordement-incomplet",
+      "title": "Relance d'un dossier de raccordement incomplet",
+      "description": "Relancer la personne qui a déposé une demande incomplète, puis classer le dossier s'il reste sans réponse.",
+      "use_when": "Quand une demande de raccordement attend des pièces depuis plus de trente jours.",
+      "keywords": ["relance", "dossier incomplet", "classement"],
+      "examples": [
+        "J'ai six demandes de raccordement sans plan de situation depuis l'automne, qu'est-ce que j'en fais?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Lister les pièces manquantes de chaque dossier.",
+        "Envoyer une relance avec un délai de trente jours.",
+        "Sans réponse à l'échéance, classer le dossier sans suite et en informer la personne.",
+        "Libérer la capacité réservée sur le poste de quartier."
+      ]
+    }
+  ]
+}

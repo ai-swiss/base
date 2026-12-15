@@ -1,0 +1,27 @@
+BASE: Build Assistants with a Structure of Expertise
+Copyright 2026 Charles-Edouard Bardyn and contributors
+
+Published by AI Suisse (AI Swiss), an association under articles 60 and
+following of the Swiss Civil Code, Neuchâtel, IDE CHE-338.248.751,
+under a license from the author. https://a-i.swiss
+
+The license of each file is given by REUSE.toml, and the full license texts
+are under LICENSES/. LICENSING.md is the summary.
+
+This product includes:
+
+- data derived from the Unicode Character Database,
+  Copyright (c) 1991-2026 Unicode, Inc., under the Unicode License v3
+  (LICENSES/Unicode-3.0.txt);
+
+- a subset of the Inter font,
+  Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter),
+  under the SIL Open Font License, Version 1.1 (LICENSES/OFL-1.1.txt);
+
+- a code of conduct adapted from the Contributor Covenant, version 2.1
+  (https://www.contributor-covenant.org), under the Creative Commons
+  Attribution 4.0 International license (LICENSES/CC-BY-4.0.txt).
+
+The licenses grant no right in the names "BASE", "BASE 2.0", "BASE Studio"
+and "AI Swiss" or in their logos. A modified version takes another name:
+see TRADEMARKS.md.

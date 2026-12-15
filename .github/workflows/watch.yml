@@ -1,0 +1,57 @@
+name: Watch
+
+# The checks the gate does not play: those that need a network or a privileged machine (requires in data/checks.json).
+# Once a week the job plays them on the program the commit builds, appends one reading per check to
+# data/readings.tsv, and fails on an alarm: a verdict that differs from the last reading of the same check in the same
+# environment. The readings and the run store (base.run-store.v1, which the Runs screen of Studio reads) are kept as
+# an artifact; a person copies the readings into the repository with the commit that answers them. The conversations,
+# which need a live model, are not played here until they have a runner.
+on:
+  schedule:
+    - cron: '41 5 * * 2'
+  workflow_dispatch:
+
+# The job only reads the repository.
+permissions:
+  contents: read
+
+concurrency:
+  group: watch-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    name: Checks that need a network or a privileged machine
+    runs-on: ubuntu-latest
+    # test/checks.mjs gives each runner at most 20 minutes (RUNNER_MS) and tells it so (BASE_CHECK_LIMIT_MS). The git
+    # matrix, the one check played here today, takes that limit less one minute as its budget: it stops its last docker
+    # call there, and a version it could not finish is read void, never fail. Its four versions, three of them built
+    # from source, are expected to take about 15 minutes (a few minutes per build of git, about a minute per play and per
+    # suite), which is not yet measured on this runner. 60 leaves room for the install, the build and two runners at the
+    # limit.
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - name: Install
+        run: npm ci
+      - name: Build the program the readings name
+        run: npm run build
+      # The git version matrix (test/git-matrix.mjs) needs the docker engine and curl of the runner, the network to
+      # pull its images and the tarballs of kernel.org, and the program built above. Its reading is that of the row
+      # git tested of data/platforms.tsv (git:tested).
+      - name: Play the checks that need a network or a privileged machine, and read them
+        run: node test/checks.mjs --requires network --requires privileged --readings --out "$RUNNER_TEMP/runs"
+      - name: Keep the readings and the run store
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: watch-${{ github.run_id }}
+          path: |
+            data/readings.tsv
+            ${{ runner.temp }}/runs
+          if-no-files-found: error

@@ -1,0 +1,20 @@
+{"n": 1, "ouverts": [], "decision": {"issue": "question", "texte": "S'agit-il de la puissance électrique du raccordement (et dans ce cas, le calibre demandé reste-t-il à 63 A au plus ou le dépasse-t-il ?) ou de la puissance souscrite d'un contrat de chauffage à distance ?", "options": ["energie:raccordements/augmentation-puissance-jusqu-63a", "energie:raccordements/augmentation-puissance-au-dessus-63a", "energie:chauffage-distance/adapter-puissance-souscrite-chaleur"]}}
+{"n": 2, "ouverts": [], "decision": {"issue": "destination", "destinations": ["assurance:sinistres-choses/dde-ouverture-dossier-menage"]}}
+{"n": 3, "ouverts": [], "decision": {"issue": "destination", "destinations": ["sante:admissions/garantie-assureur-avant-entree"]}}
+{"n": 4, "ouverts": [], "decision": {"issue": "destination", "destinations": ["sante:facturation-patients/contestation-facture-par-patient"]}}
+{"n": 5, "ouverts": [], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 6, "ouverts": [], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 7, "ouverts": [], "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}
+{"n": 8, "ouverts": [], "decision": {"issue": "destination", "destinations": ["assurance:prestations-accident/enregistrer-accident-avec-incapacite"]}}
+{"n": 9, "ouverts": [], "decision": {"issue": "destination", "destinations": ["sante:qualite/plainte-avec-demande-dedommagement"]}}
+{"n": 10, "ouverts": [], "decision": {"issue": "destination", "destinations": ["groupe:communication/communique-de-presse-planifie"]}}
+{"n": 11, "ouverts": [], "decision": {"issue": "destination", "destinations": ["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n": 12, "ouverts": [], "decision": {"issue": "question", "texte": "De quel montant s'agit-il: une facture de prime d'assurance, un décompte de remboursement de soins, une facture de clinique, une facture d'électricité ou de gaz, ou un décompte de charges de son logement ?", "options": ["assurance:encaissement-contentieux/contestation-facture-prime-particulier", "assurance:prestations-maladie/traiter-reclamation-sur-decompte", "sante:facturation-patients/contestation-facture-par-patient", "energie:facturation-energie/reclamation-facture-particulier", "immo:charges-loyers/contestation-decompte-dans-delai"]}}
+{"n": 13, "ouverts": [], "decision": {"issue": "destination", "destinations": ["immo:charges-loyers/corriger-cle-de-repartition"]}}
+{"n": 14, "ouverts": [], "decision": {"issue": "destination", "destinations": ["sante:planification-soignants/saisie-intervention-pendant-piquet"]}}
+{"n": 15, "ouverts": [], "decision": {"issue": "destination", "destinations": ["energie:depannage-reseau/odeur-gaz-interieur-batiment"]}}
+{"n": 16, "ouverts": [], "decision": {"issue": "destination", "destinations": ["immo:sinistres-immeuble/relogement-urgence-quelques-nuits", "immo:sinistres-immeuble/degat-eau-declaration-assurance"]}}
+{"n": 17, "ouverts": [], "decision": {"issue": "question", "texte": "Karim Bensaïd quitte-t-il le groupe (démission, licenciement ou fin de contrat, ou départ à la retraite) ou change-t-il seulement d'équipe ou d'entité, et souhaitez-vous traiter sa sortie ou ouvrir son remplacement ?", "options": ["groupe:rh-paie/traiter-depart-fin-contrat", "groupe:rh-paie/traiter-depart-retraite", "groupe:rh-developpement/mobilite-interne-meme-entite", "groupe:rh-developpement/mobilite-interne-entre-entites", "groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 18, "ouverts": [], "decision": {"issue": "destination", "destinations": ["sante:admissions/garantie-assureur-avant-entree"]}}
+{"n": 19, "ouverts": [], "decision": {"issue": "destination", "destinations": ["energie:solaire/annonce-installation-jusqu-30-kva", "energie:solaire/ouvrir-reprise-energie-particulier"]}}
+{"n": 20, "ouverts": [], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}

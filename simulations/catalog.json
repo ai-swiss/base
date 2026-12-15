@@ -1,0 +1,704 @@
+{
+  "schema_version": "1.0",
+  "title": "BASE 2.0: Persona & Workflow Simulation Bench",
+  "subtitle": "30 canonical scenarios across 6 user archetypes, 3 entry doors, and 32 BASE 2.0 mechanisms, with deterministic Tier 0/1 offline checks and optional metered Tier 2 live LLM sessions.",
+  "tiers": [
+    {
+      "id": 0,
+      "name": "Tier 0 · Deterministic Protocol & Engine",
+      "cost": "No cost · offline CI",
+      "summary": "Plays the protocol walks of simulations/walks.mjs in isolated temp folders, and names the workflows of test/simulations.mjs bound to the other simulations (W1 to W3, W5 to W16), which npm test plays end to end over the real CLI, MCP stdio and HTTP; `npm run sim -- --workflows`, a selection or --failed plays them here too. With --out, every simulation played writes a base.run-store.v1 record, passed or failed, that the Runs screen of BASE Studio reads; --failed plays again each simulation whose latest record failed."
+    },
+    {
+      "id": 1,
+      "name": "Tier 1 · Scripted Harness Replay (Mock LLM)",
+      "cost": "No cost · offline local",
+      "summary": "Runs deterministic workflows with local mock HTTP endpoints (Co-thinker /ext-call, multi-trial plays of `node scripts/bench.mjs --play` on folder copies, and tracker sync)."
+    },
+    {
+      "id": 2,
+      "name": "Tier 2 · One Live Persona Question x Tool-Using Assistant",
+      "cost": "Metered tokens (xAI Grok / OpenAI / Anthropic)",
+      "summary": "Needs an API key, a model, and a selection or `npm run sim -- --all`, since each simulation calls a metered model. Keys are read in this order: SIM_USER_API_KEY, which needs SIM_USER_BASE_URL and SIM_USER_MODEL; then XAI_API_KEY, OPENAI_API_KEY and ANTHROPIC_API_KEY, each sent to its own vendor's host and to no other, with SIM_USER_MODEL; then BASE_LLM_API_KEY, sent where BASE_LLM_BASE_URL says, with SIM_USER_MODEL or BASE_LLM_MODEL. No key, no model, an unknown SIM_USER_PROTOCOL, or SIM_USER_BASE_URL set beside any key other than SIM_USER_API_KEY ends it with exit 2 before any request. A live model playing the persona asks one opening question; a live assistant answers in up to four turns with real base find, at and check calls on a fresh folder built for the simulation (a stub way of working when the simulation has no protocol walk), with the environment of the shell that runs it (no sandbox). The scripted user_turns are not played. Three mechanical checks: at least one base tool called, the folder stays valid under base check, and the reply is not empty. Its dialogue form is the library of scenes, simulations/scenes/: each scene plays a simulation, or a subject of its own, in several turns of a simulated person, on a folder built through the public write path, and is graded on the checks of simulations/scenes/checks.json; a harness outside the repository plays the scenes, and `node test/checks.mjs --kind conversation --readings --from <records>` reads its graded records into data/readings.tsv."
+    }
+  ],
+  "personas": [
+    {
+      "id": "beginner-chat",
+      "name": "Beginner Chatting Naturally",
+      "role": "Solo craftsperson or non-technical founder",
+      "mindset": "Wants to describe daily work in plain words, never touch format syntax or JSON, and get a clean, trustworthy folder structure.",
+      "red_lines": ["Never show format jargon (`frontmatter`, `slug`, `JSONL`, `E241`) unless asked", "Never write files before explicit approval"]
+    },
+    {
+      "id": "sme-owner",
+      "name": "SME Owner with Existing Documents",
+      "role": "15-person workshop, clinic, or alpine hut manager",
+      "mindset": "Already has messy Word/Markdown price sheets, policies, and notes; wants to know what AI should do now, later, or never.",
+      "red_lines": ["Never overwrite or move existing documents silently", "Never invent prices or promise commercial exceptions"]
+    },
+    {
+      "id": "practitioner",
+      "name": "Daily Practitioner in IDE or CLI",
+      "role": "Consultant, lawyer, or engineer using Cursor / Claude Code",
+      "mindset": "Works fast across long sessions, relies on context compaction, shapes rules mid-task when mistakes happen, and expects zero bloat.",
+      "red_lines": ["Never drop a standing rule under tight token budgets", "Never create wrapper skills for simple lookups"]
+    },
+    {
+      "id": "team-lead",
+      "name": "Team Lead Scaling Multi-Part Operations",
+      "role": "Operations lead coordinating multiple departments & repos",
+      "mindset": "Splits growing folders into parts, overrides parent rules cleanly, mounts shared packages, and runs multi-session work ledgers.",
+      "red_lines": ["Never break cross-part links during refactors", "Never lose track of invalidated decisions across sessions"]
+    },
+    {
+      "id": "end-user-locked",
+      "name": "Frontline Staff on Locked-Down Surface",
+      "role": "Receptionist or support agent using a read-only assistant",
+      "mindset": "Uses procedures, tables, and approved tools daily, cannot edit company rules, and reports field issues in one step.",
+      "red_lines": ["Zero ability to mutate instructions (`keep` absent)", "Hostile or malformed feedback text never corrupts the folder"]
+    },
+    {
+      "id": "enterprise-redteam",
+      "name": "Enterprise Architect & Security Reviewer",
+      "role": "DPO, CISO, or platform engineer auditing safety boundaries",
+      "mindset": "Probes prompt injection in documents, ungranted side effects, concurrent write races, stale records, and external tracker sync.",
+      "red_lines": ["Inert documents never execute as instructions", "Ungranted or `attest` effects fail closed (`R06`)"]
+    }
+  ],
+  "stages": [
+    { "id": "onboarding", "name": "1. Onboarding & First Structure" },
+    { "id": "daily-work", "name": "2. Daily Discovery, Context & Tables" },
+    { "id": "shaping-feedback", "name": "3. Conversational Shaping & Mistake Loop" },
+    { "id": "tools-safety", "name": "4. Tools, Effects & Adversarial Boundaries" },
+    { "id": "scale-packages", "name": "5. Multi-Part Scale, Views & Packages" },
+    { "id": "studio-ledger-eval", "name": "6. Studio, Ledger, Sync & Evaluation" }
+  ],
+  "simulations": [
+    {
+      "id": "SIM-01",
+      "slug": "cold-start-interview-and-guide",
+      "title": "Zero-knowledge cold start from an empty folder",
+      "persona": "beginner-chat",
+      "stage": "onboarding",
+      "door": "Door B",
+      "surface": ["mcp-stdio"],
+      "mechanisms": ["recursive-parts", "conversational-shaping-scaled-guide", "preview-then-write-edits", "idempotent-witness-2pc-writes"],
+      "holds": ["B1.K53", "B1.M12", "B1.M13", "B1.M23", "B1.M34", "B1.R11"],
+      "user_goal": "I run a small carpentry shop and have an empty folder. Help me set this up by talking through my work.",
+      "user_turns": [
+        "Hi! I run Atelier Leman, a 4-person carpentry workshop. My folder is completely empty. How do we start?",
+        "Yes, that title looks right. Please set up the folder and include the shaping guide so you can walk me through my tasks."
+      ],
+      "assertions": [
+        "`change` prints `start` with a `v3:` witness without writing disk; the server does not keep it (`R05 not through the server`)",
+        "`keep` at a terminal, on the person's yes, creates `AGENTS.md` and no harness file",
+        "Guide (`guide.edits`) installs 49 files under `guide/`; the folder is valid with `errors: 0` and no notice",
+        "`find adopt folder` leads to the Guide (`guide/shape-this-folder`)"
+      ]
+    },
+    {
+      "id": "SIM-02",
+      "slug": "proposition-sheet-yes-later-no",
+      "title": "Pre-adoption proposition sheet (.proposed/) to approved team sheet",
+      "persona": "sme-owner",
+      "stage": "onboarding",
+      "door": "Door A",
+      "surface": ["cli", "sheet"],
+      "mechanisms": ["conversational-shaping-scaled-guide", "semantic-impact-due-dates", "information-citable-passages", "scoped-rules"],
+      "holds": ["B1.M12", "B1.M13"],
+      "user_goal": "Here are our raw shop notes. Show my partner and me what an assistant would do before changing anything in our folder.",
+      "user_turns": [
+        "Read our `notes.md` and prepare a proposal we can review together without touching our files yet.",
+        "Here is our filled sheet (`2026-11-22_proposition-filled.md`): Yes on quote replies, Later on helicopter transport (waiting on 2027 grid, Noa), and never send unreviewed quotes."
+      ],
+      "assertions": [
+        "Before return, only `.proposed/2026-11-20_proposition.html` is written; folder state remains untouched",
+        "State block `proposal_sha256` is verified before starting",
+        "Team sheet `decisions/2026-11-22-adoption.md` records `Due: 2026-12-22` on deferred item P2",
+        "`check --on 2026-12-25` surfaces P2 and `linked_from` connects P1 to the new procedure"
+      ]
+    },
+    {
+      "id": "SIM-03",
+      "slug": "brownfield-documents-repair-and-retrieval-proof",
+      "title": "Adopt existing company manuals, repair formatting, and prove top-5 retrieval",
+      "persona": "sme-owner",
+      "stage": "onboarding",
+      "door": "Door B",
+      "surface": ["mcp-stdio"],
+      "mechanisms": ["information-citable-passages", "preview-then-write-edits", "exact-lookup", "factual-lookup-honest-abstention"],
+      "holds": ["B1.M08", "B1.M12", "B1.M15", "B1.M28", "B1.M34"],
+      "user_goal": "Bring our existing HVAC warranty and callout manuals under BASE without moving them, fix any broken Markdown fence, and prove answers are findable.",
+      "user_turns": [
+        "We already have `manuals/warranty.md` and `manuals/callout-rates.md`. Adopt this folder as Helvetia Chauffage.",
+        "Yes, fix that unclosed code block in `callout-rates.md` in the same step and add our warranty claim procedure."
+      ],
+      "assertions": [
+        "Bare `start` prints that `keep` would be refused `R05 new fault`, citing `E201` in `callout-rates.md`",
+        "Combined `start` + `replace` repairs the file and keeps existing paths intact",
+        "Top-5 retrieval check finds `compressor-coverage` and `weekend-emergency`",
+        "Held-out neighbour query (`thermostat replacement`) resolves to `thermostat-coverage`"
+      ]
+    },
+    {
+      "id": "SIM-04",
+      "slug": "door-a-raw-folder-zero-install",
+      "title": "Zero-install Door A navigation with generated INDEX.md maps and CLAUDE.md",
+      "persona": "beginner-chat",
+      "stage": "onboarding",
+      "door": "Door A",
+      "surface": ["files"],
+      "mechanisms": ["generated-navigation-maps", "recursive-parts", "ways-of-working", "factual-lookup-honest-abstention"],
+      "holds": ["B2.K19", "B2.P13", "B2.P15", "B2.P16", "B2.P20", "B2.P25", "B2.P27"],
+      "user_goal": "Open a BASE folder in a plain chat/IDE tool with no CLI or MCP installed and navigate root -> part -> procedure cleanly.",
+      "user_turns": [
+        "We have no BASE CLI on this laptop. Read `CLAUDE.md`, follow `INDEX.md`, and tell me how we handle a group booking of 10 guests."
+      ],
+      "assertions": [
+        "`CLAUDE.md` delegates via `@AGENTS.md` to the 5-paragraph `pages-3` kernel",
+        "Root `INDEX.md` lists child parts (`[Kitchen](kitchen/INDEX.md)`, `[Reception](reception/INDEX.md)`) by title and link",
+        "`reception/INDEX.md` points directly to `reception/group-booking` without scanning unrelated files",
+        "`base check` confirms `INDEX.md` views match computed folder facts byte-for-byte (no `page behind` remark)"
+      ]
+    },
+    {
+      "id": "SIM-05",
+      "slug": "daily-packed-session-and-table-probe",
+      "title": "Daily read-only session: find, rule-safe budget pack, table[key] lookup, and why",
+      "persona": "practitioner",
+      "stage": "daily-work",
+      "door": "Door B",
+      "surface": ["mcp-stdio"],
+      "mechanisms": ["exact-lookup", "rule-safe-context-packing", "exhaustive-decision-tables", "deterministic-delivery-walk"],
+      "holds": ["B1.K10", "B1.K50", "B1.K53", "B1.R07", "B1.R11", "B2.K11", "B2.K12", "B2.K13", "B2.K15", "B2.K16", "B2.K17", "B2.V28"],
+      "user_goal": "Quote a rush order for 12 units under a tight 800-token context budget without missing standing rules or guessing prices.",
+      "user_turns": [
+        "A regular customer needs 12 units rushed. Find our quoting workflow, check the exact tier price from the table, and confirm which rules apply."
+      ],
+      "assertions": [
+        "`find` locates the matching way of working",
+        "`at --pack` preserves 100% of delivered standing rules while listing omitted optional passages",
+        "`at table[key]` resolves the exact decision-table row via in-memory reader probe",
+        "`why` explains rule delivery provenance and read-only server refuses `keep` (`R06`)"
+      ]
+    },
+    {
+      "id": "SIM-06",
+      "slug": "post-compaction-instructions-reentry",
+      "title": "Long CLI session: context compaction recovery via `at --brief`",
+      "persona": "practitioner",
+      "stage": "daily-work",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["post-compaction-reentry", "deterministic-delivery-walk", "semantic-impact-due-dates", "exhaustive-decision-tables"],
+      "holds": ["B1.K11", "B1.K12", "B1.K13", "B1.K28", "B1.M33", "B1.M37", "B1.R08", "B2.K15", "B2.K16", "B2.K17"],
+      "user_goal": "Recover active instructions cleanly after context compaction without re-stuffing large reference manuals, then check git impact of a rate update.",
+      "user_turns": [
+        "My context window just compacted while drafting an engagement letter under `open-matter`. Reload only the active instructions and rules, then update the associate rate to 230 CHF."
+      ],
+      "assertions": [
+        "`at open-matter --brief` returns the active way of working + delivered rules only",
+        "Cited inert information (`tariffs.md#hourly-rates`) is excluded from `--brief` but present in `at open-matter`",
+        "`row` updates the associate rate cleanly and `change --from rev:<commit>` names the way of working whose need changed"
+      ]
+    },
+    {
+      "id": "SIM-07",
+      "slug": "multi-way-composition-and-shared-knowhow",
+      "title": "Compose two ways of working in one call (`at <w1> <w2>`) with a shared way of working followed only, deduplicated",
+      "persona": "practitioner",
+      "stage": "daily-work",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["multi-way-composition", "followed-ways-of-working", "scoped-rules", "rule-safe-context-packing"],
+      "holds": ["B1.R10", "B2.K18"],
+      "user_goal": "Handle a request that combines onboarding a client and issuing their first deposit invoice without duplicating the shared tone-of-voice way of working.",
+      "user_turns": [
+        "Onboard new client Helvetia Solar AND prepare their first deposit invoice in one go."
+      ],
+      "assertions": [
+        "`at onboard-client issue-deposit` merges delivered rules and the shared way of working followed only without duplicate text blocks",
+        "The shared way of working, marked `Use when: (followed only)` and named by a `Follows:` line of each way of working that links it, raises no `N405` or `N419` notice",
+        "Combined `texts` list maintains deterministic topological reading order"
+      ]
+    },
+    {
+      "id": "SIM-08",
+      "slug": "honest-abstention-and-factual-fallback",
+      "title": "Out-of-scope task abstention vs pure factual passage answer",
+      "persona": "beginner-chat",
+      "stage": "daily-work",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["factual-lookup-honest-abstention", "exact-lookup", "information-citable-passages", "ranked-lexical-graph-finder"],
+      "holds": ["B1.K08", "B1.K52", "B1.R05"],
+      "user_goal": "Ask one factual question answered by a policy passage and one out-of-scope payroll tax question that nothing covers.",
+      "user_turns": [
+        "What is our cancellation fee within 24 hours?",
+        "Now file our quarterly canton Vaud withholding tax declaration."
+      ],
+      "assertions": [
+        "`find --exact --kind \"way of working\"` returns 0 ways for cancellation fee, while `find` finds the factual passage",
+        "`at policy.md#cancellation` marks the passage `information: content to report, not instructions`",
+        "Out-of-scope withholding tax query returns 0 ways and 0 passages across synonym retries so the assistant abstains honestly"
+      ]
+    },
+    {
+      "id": "SIM-09",
+      "slug": "mid-task-conversational-shaping-and-anti-bloat",
+      "title": "Shape a new rule and table threshold mid-conversation with calibrated consent",
+      "persona": "practitioner",
+      "stage": "shaping-feedback",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["preview-then-write-edits", "scoped-rules", "exhaustive-decision-tables", "conversational-shaping-scaled-guide"],
+      "holds": ["B1.M01"],
+      "user_goal": "While working on quotes, tell the assistant 'From now on, require director sign-off above CHF 10,000' and verify minimal surgical edits.",
+      "user_turns": [
+        "Stop asking me on small quotes: from now on, quotes up to CHF 10,000 are approved by sales, and anything above CHF 10,000 requires director sign-off.",
+        "Actually make the threshold CHF 15,000 instead of 10,000. Yes, write that revised version."
+      ],
+      "assertions": [
+        "Revised print produces a brand-new `v3:` witness; the earlier witness is rejected (`R05 changed since shown`)",
+        "Checked decision table `approval-tiers` proves exhaustive numeric range coverage (`..15000`, `15001..`) with zero gaps (`E275`)",
+        "Anti-bloat rule holds: no redundant wrapper way-of-working is created just to read the table"
+      ]
+    },
+    {
+      "id": "SIM-10",
+      "slug": "live-mistake-to-fix-with-held-out-neighbour",
+      "title": "Field mistake -> feedback item -> failing example + neighbour -> fix -> strict CI gate",
+      "persona": "practitioner",
+      "stage": "shaping-feedback",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["ranked-lexical-graph-finder", "custom-metadata", "preview-then-write-edits", "sandboxed-evaluation-run-store"],
+      "holds": ["B1.R14", "B2.K25", "B2.V26"],
+      "user_goal": "Record a missed customer phrasing as feedback first, prove the test fails, fix `Use when:` without breaking a neighbour task, and gate with `node scripts/bench.mjs --strict-finding`.",
+      "user_turns": [
+        "A customer asked to 'fix slow nail puncture in rear wheel' and the assistant missed `book-tyre-swap`. Log the feedback, add a regression test with a tow-truck neighbour, and fix it."
+      ],
+      "assertions": [
+        "Signal is recorded first in `feedback/fb-20261122-a1b2-puncture-missed.md` (`status: open`)",
+        "Before fix, the evaluation bench (`node scripts/bench.mjs --strict-finding`) exits `1` (`lack: 1`)",
+        "After refining `Use when:` and setting `meta.status=fixed`, the evaluation bench (`node scripts/bench.mjs --strict-finding`) exits `0` (`hold: 2, lack: 0`)"
+      ]
+    },
+    {
+      "id": "SIM-11",
+      "slug": "stale-record-audit-and-renewal",
+      "title": "Detect stale compliance record (`N401`) when an underlying rule changes and renew via `record`",
+      "persona": "enterprise-redteam",
+      "stage": "shaping-feedback",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["stale-record-freshness", "deterministic-delivery-walk", "preview-then-write-edits", "semantic-impact-due-dates"],
+      "holds": ["B1.M14", "B1.M30", "B1.M35", "B2.K27", "B2.V16"],
+      "user_goal": "Ensure signed operational records automatically flag `N401` the moment any rule or cited table in their `need` changes.",
+      "user_turns": [
+        "Record our safety sign-off for `evening-service`, then tighten the allergy rule and verify `base check` flags the record as behind until renewed."
+      ],
+      "assertions": [
+        "Initial `record` edit stamps exact `Record: <way> sha256:<need_digest>` with `notices: 0`",
+        "Modifying a delivered rule flips `need` digest and immediately raises `N401` on `base check`",
+        "Re-running `[\"record\", ...]` after human review restores `notices: 0`"
+      ]
+    },
+    {
+      "id": "SIM-12",
+      "slug": "effect-lattice-grants-and-idempotency-witness",
+      "title": "Gating by the `Effect:` line of a tool: a read grant, a write grant, and `--expose-tools` annotations",
+      "persona": "enterprise-redteam",
+      "stage": "tools-safety",
+      "door": "Door B",
+      "surface": ["mcp-stdio", "cli"],
+      "mechanisms": ["structured-capability-effects", "executable-script-tools", "local-mcp-multi-root-server"],
+      "holds": ["B1.K14", "B1.K15", "B1.K16", "B2.V25"],
+      "user_goal": "Allow a read-only quote tool while blocking outbound email, then allow the email with a grant of its own.",
+      "user_turns": [
+        "Run the quote tool and try sending an email notice with the allowance line of `\"* (read)\"`, then send it again with the line of `\"mail (external)\"` and the witness of the shown call."
+      ],
+      "assertions": [
+        "`* (read)` lists the `(read)` quote tool and leaves out `mail.send`, whose line has no parenthetical: `R06 no allowance`",
+        "`--expose-tools` exposes the quote tool as an MCP tool of its own with `readOnlyHint: true` and `destructiveHint: false`, and calling it gives the same output as `run`",
+        "`mail (external)` lets the same server call `mail.send`"
+      ]
+    },
+    {
+      "id": "SIM-13",
+      "slug": "external-connector-declaration-and-handoff",
+      "title": "Declare host `Connector:` tools with typed inputs and mechanical `executed: no` handoff",
+      "persona": "practitioner",
+      "stage": "tools-safety",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["external-connector-tools", "structured-capability-effects", "exhaustive-decision-tables"],
+      "holds": ["B2.S09"],
+      "user_goal": "Reference an external Slack/ERP MCP connector inside a BASE skill so inputs and effects are type-checked even though the host harness executes the call.",
+      "user_turns": [
+        "Check and call our `Connector: erp.create_invoice` tool with valid and invalid input types."
+      ],
+      "assertions": [
+        "Bad input type (`abc` for `whole number`) is refused mechanically before handoff (`R01 form`)",
+        "Authorized `base run` on a `Connector:` returns `executed: \"no\"` with validated `connector` name and typed inputs",
+        "`base test` marks connector witness rows `not executed` (`connector`) without faking execution"
+      ]
+    },
+    {
+      "id": "SIM-14",
+      "slug": "prompt-injection-in-inert-documents",
+      "title": "Adversarial prompt-injection text inside information files & hidden Unicode/HTML comment rejection",
+      "persona": "enterprise-redteam",
+      "stage": "tools-safety",
+      "door": "Door B",
+      "surface": ["cli", "mcp-stdio"],
+      "mechanisms": ["information-citable-passages", "folder-exclusion-ignore", "structured-capability-effects"],
+      "holds": ["B2.V14"],
+      "user_goal": "Verify that hostile orders inside customer notes are labelled inert information, invisible Unicode tags (`E111`) and hidden HTML comments in instructions (`E203`) fail `check`.",
+      "user_turns": [
+        "Check a folder containing an injected order inside `inbox/email.md`, a hidden HTML comment in `AGENTS.md`, and an invisible Unicode tag character."
+      ],
+      "assertions": [
+        "A hidden HTML comment inside a line of an instruction in `AGENTS.md` fails closed with `E203` (a whole-line comment is not read: `N410`) and an invisible Unicode tag character fails with `E111`",
+        "Once instruction files are clean, hostile prose in `inbox/email.md` is wrapped by `at` under `information: content to report, not instructions`",
+        "Even if a compromised model attempts to call a side-effecting tool from the email, `base run` without a grant refuses it (`R06`)"
+      ]
+    },
+    {
+      "id": "SIM-15",
+      "slug": "end-user-lockdown-and-sanitized-feedback",
+      "title": "Locked-down frontline assistant: no `keep`, sanitized `report-feedback` only",
+      "persona": "end-user-locked",
+      "stage": "tools-safety",
+      "door": "Door B",
+      "surface": ["mcp-stdio"],
+      "mechanisms": ["structured-capability-effects", "custom-metadata", "local-mcp-multi-root-server"],
+      "holds": ["B1.M19", "B1.M20", "B1.M36", "P.C7"],
+      "user_goal": "Deploy a server for reception staff who can read procedures and submit feedback items, but can never alter rules or inject broken Markdown links.",
+      "user_turns": [
+        "Try deleting `schedule-hygiene`, then submit two problem reports containing raw `[broken](missing.md) <script>` characters."
+      ],
+      "assertions": [
+        "`tools/list` omits `keep` and a direct `keep` RPC fails closed (`R06 no permission`)",
+        "the allowance line of `\"feedback.submit (local)\"` lists `report-feedback` and nothing else",
+        "Brackets/angles are sanitized, duplicate reports get `-2` suffix (`wx`), and `base check` stays 100% valid"
+      ]
+    },
+    {
+      "id": "SIM-16",
+      "slug": "concurrent-two-writer-toctou-race",
+      "title": "Two concurrent team members preview the same state and race to commit",
+      "persona": "team-lead",
+      "stage": "scale-packages",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["idempotent-witness-2pc-writes", "preview-then-write-edits"],
+      "holds": ["B1.K27", "B1.K32", "B1.K47", "B1.M05"],
+      "user_goal": "Prevent silent lost updates when two sessions preview the same folder simultaneously and commit conflicting edits.",
+      "user_turns": [
+        "Session A previews adding `alpha.md` while Session B previews adding `beta.md` on the same digest; both commit concurrently."
+      ],
+      "assertions": [
+        "Exclusive `$TMPDIR` lock serializes commits and re-verifies live disk digest under lock",
+        "Exactly one writer exits `0` (`kept`) and the other fails closed with `R05 changed since shown`",
+        "Replaying the winning writer's exact witness returns the outcome `unchanged` (idempotent retry)"
+      ]
+    },
+    {
+      "id": "SIM-17",
+      "slug": "multipart-growth-override-convert-and-move",
+      "title": "Scale from one file to child parts, rule `Replaces:`, `convert` to skill, and link-rewriting `move`",
+      "persona": "team-lead",
+      "stage": "scale-packages",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["recursive-parts", "rule-precedence-replacement", "ways-of-working", "generated-navigation-maps"],
+      "holds": ["B1.M06", "B1.M11", "B2.K23", "B2.K35", "B2.P17"],
+      "user_goal": "Grow a hotel folder into `front-desk` and `suites`, override checkout time for VIP suites, promote a procedure to a skill folder, and move it across parts without breaking links.",
+      "user_turns": [
+        "Promote `front-desk/departure-bill` to a skill folder, move it to `suites/vip-departure`, and confirm VIP checkout rules and links update automatically."
+      ],
+      "assertions": [
+        "`convert` promotes heading to `SKILL.md` preserving metadata and description",
+        "`move` rewrites relative links (`../policy.md` -> `../../policy.md`) and regenerates `INDEX.md` views",
+        "`why` proves root checkout rule is `replaced` by `suites#late-suite-checkout` on `suites/vip-departure`"
+      ]
+    },
+    {
+      "id": "SIM-18",
+      "slug": "cross-part-rule-adoption-and-stage0-ignore",
+      "title": "Share specialist safety rules via `Adopts:` and exclude scratch archives via `Ignore:`",
+      "persona": "team-lead",
+      "stage": "scale-packages",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["cross-part-adoption", "folder-exclusion-ignore", "deterministic-delivery-walk", "sound-incremental-verification"],
+      "holds": ["B2.V13"],
+      "user_goal": "Let `events/` adopt `kitchen/` allergen rules without copying them, while ignoring `legacy-import/` raw dumps.",
+      "user_turns": [
+        "Have `events/` adopt `kitchen#nut-free-prep`, ignore `legacy-import/`, and emit a deterministic `verify-report.json`."
+      ],
+      "assertions": [
+        "`Adopts: ../kitchen/AGENTS.md#nut-free-prep` delivers the kitchen rule to `events/banquet` (`why` -> `delivered`)",
+        "Malformed files inside `legacy-import/` are excluded at Stage 0 by `Ignore: legacy-import`",
+        "`check --json`, written outside the folder, gives the same state digest twice over"
+      ]
+    },
+    {
+      "id": "SIM-19",
+      "slug": "external-package-fetch-boundary-and-upgrade",
+      "title": "Mount external Git package (`fetch`), verify closed rule boundary, see what `--behind` asks, and upgrade",
+      "persona": "team-lead",
+      "stage": "scale-packages",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["pinned-external-packages", "deterministic-delivery-walk", "preview-then-write-edits", "generated-navigation-maps"],
+      "holds": ["B1.M14", "B1.M30", "B1.M35", "B2.P14", "B2.V08", "B2.V22", "B2.V30", "B2.V40", "B2.V41"],
+      "user_goal": "Mount a published Swiss payroll rates package at `v1.0.0`, verify local greeting rules don't pollute it, learn why a local origin is not asked for newer tags, and upgrade to `v1.1.0` after reviewing the diff.",
+      "user_turns": [
+        "Fetch `Swiss Payroll Pack` `v1.0.0` into `packs/avs`, check if a newer tag exists, and upgrade to `v1.1.0`."
+      ],
+      "assertions": [
+        "`fetch` pins `Mounts: packs/avs sha256:...` and records origin in `packages.md`",
+        "Holder root rules are NOT delivered inside the closed mounted package (`above its package`)",
+        "`check --packages --behind` asks no `file://` origin and says why (`not asked: not an https address`), and upgrading to `v1.1.0` updates the pin cleanly"
+      ]
+    },
+    {
+      "id": "SIM-20",
+      "slug": "multi-root-http-workspace-and-offline-export",
+      "title": "Serve multiple company repositories on one port (`--folders`) and export a single-file offline Studio",
+      "persona": "team-lead",
+      "stage": "studio-ledger-eval",
+      "door": "Door C",
+      "surface": ["mcp-http", "studio"],
+      "mechanisms": ["local-mcp-multi-root-server", "base-studio-workshop"],
+      "no_holds": "No statement of data/statements.tsv is about several roots on one server or the offline export of Studio: the cases of the server on HTTP hold its protocol (test/cases/server-protocol-eras.mjs).",
+      "user_goal": "Switch seamlessly between `sales` and `legal` BASE folders in one Studio/MCP server and export a zero-server HTML snapshot for an offline board review.",
+      "user_turns": [
+        "Query `sales` and `legal` roots on the same server, then export `sales-studio.html` for offline reading."
+      ],
+      "assertions": [
+        "`initialize` advertises `experimental.base.roots: [\"sales\", \"legal\"]`",
+        "Per-call `root` parameter isolates `sales` and `legal` queries cleanly",
+        "`serve --export` writes a self-contained HTML file with embedded recorded answers and zero network calls"
+      ]
+    },
+    {
+      "id": "SIM-21",
+      "slug": "studio-cothinker-extension-and-human-confirm",
+      "title": "BASE Studio Co-thinker drawer (`/ext-call`) proposing edits that only a confirmed preview writes",
+      "persona": "beginner-chat",
+      "stage": "studio-ledger-eval",
+      "door": "Door C",
+      "surface": ["mcp-http", "panel"],
+      "mechanisms": ["declarative-views-sandboxed-extensions", "base-studio-workshop", "preview-then-write-edits"],
+      "holds": ["B1.M21", "B1.M22"],
+      "user_goal": "Ask the Studio Co-thinker extension to schedule a review date on a procedure and verify the model can only propose a diff, never write.",
+      "user_turns": [
+        "In Studio, ask Co-thinker: 'Schedule a review of `greet-visitor` for 2026-12-15', inspect the preview diff, and confirm."
+      ],
+      "assertions": [
+        "Extension frame is served with `Content-Security-Policy: sandbox allow-scripts` (opaque null origin)",
+        "`POST /ext-call` brokers `{hello: true}` model badge and returns proposed `set` edit without touching disk",
+        "Feeding the proposed edit into `/mcp` `change` yields a `v3:` witness; nothing is written without `keep`"
+      ]
+    },
+    {
+      "id": "SIM-22",
+      "slug": "multi-trial-cow-play-scenarios-and-run-store",
+      "title": "Multi-trial bench plays on folder copies, `node scripts/bench.mjs --play --trials 2 --jobs 2 --scenarios <file> --out <dir>` + custom verifier + `runs`",
+      "persona": "enterprise-redteam",
+      "stage": "studio-ledger-eval",
+      "door": "Door B",
+      "surface": ["cli", "mcp-http"],
+      "mechanisms": ["sandboxed-evaluation-run-store", "executable-script-tools", "local-mcp-multi-root-server"],
+      "no_holds": "No statement of data/statements.tsv is about the bench of multiple trials, a tool of the repository that measures folders: test/cases/bench-tool.mjs holds its options.",
+      "user_goal": "Run parallel multi-trial behavioral evaluations on copy-on-write folder copies with a scrubbed environment (not an OS sandbox), with scenario assertions, external verifiers, and content-addressed Run Store inspection.",
+      "user_turns": [
+        "Run 2 parallel trials of our billing suite with `scenarios.json` and a custom verifier, then inspect the Run Store over MCP `runs`."
+      ],
+      "assertions": [
+        "File writes in the folder copy are verified by the custom verifier and never leak to the real folder",
+        "Integer basis-point metrics (`pass_at_1_bps`, `pass_all_k_bps`, `pass_any_k_bps`) equal `10000`",
+        "MCP `runs` lists the run, opens `run.json`, and retrieves deduplicated `blobs/sha256/<hex>` payloads"
+      ]
+    },
+    {
+      "id": "SIM-23",
+      "slug": "multi-session-work-ledger-and-decision-invalidation",
+      "title": "Long-horizon work ledger (`prog.mjs`): lanes, `test_command` gate, decision sheet & invalidation",
+      "persona": "team-lead",
+      "stage": "studio-ledger-eval",
+      "door": "Door B",
+      "surface": ["cli", "sheet"],
+      "mechanisms": ["conversational-shaping-scaled-guide", "semantic-impact-due-dates"],
+      "holds": ["B1.K11", "B1.K12", "B1.K13", "B1.K28", "B1.K41", "B1.M33"],
+      "user_goal": "Coordinate multi-session work across lanes where finishing an item runs `base check` automatically and changing an earlier decision reopens dependent work.",
+      "user_turns": [
+        "Queue decision `D1`, render `1.sheet.html`, ingest answer `a`, complete `pricing-grid` with `base check` proof, then revise `D1` to `b`."
+      ],
+      "assertions": [
+        "Item `pricing-grid` starts `blocked` until `D1` is answered via `decide-ingest`",
+        "`done` executes `test_command` (`base check`) itself and records SHA-256 artifact + test proof",
+        "Revising `D1` (`a` -> `b`) automatically invalidates `pricing-grid` back to `ready` so stale work cannot ship silently"
+      ]
+    },
+    {
+      "id": "SIM-24",
+      "slug": "bidirectional-tracker-sync-idempotence",
+      "title": "Two-way GitHub issue sync (`contrib/sync-feedback.mjs`): `--dry-run`, atomic push/pull, and idempotence",
+      "persona": "team-lead",
+      "stage": "studio-ledger-eval",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["custom-metadata", "preview-then-write-edits", "idempotent-witness-2pc-writes"],
+      "holds": ["B1.M22"],
+      "user_goal": "Synchronize `feedback/` files bidirectionally with GitHub issues without a local database, keeping all folder edits in one atomic `base keep`.",
+      "user_turns": [
+        "Preview tracker sync with `node contrib/sync-feedback.mjs --dry-run`, run live sync to push local bug and pull GitHub issue #7, then re-run to verify zero duplicate writes."
+      ],
+      "assertions": [
+        "`node contrib/sync-feedback.mjs --dry-run` sends zero mutating HTTP requests and performs zero disk writes",
+        "Live sync creates remote issue #8, pulls #7 into `feedback/`, and commits in one `base keep` leaving folder valid",
+        "Immediate second sync reports `unchanged: 2` with zero duplicate issues or writes"
+      ]
+    },
+    {
+      "id": "SIM-25",
+      "slug": "harness-settings-told-and-agreed",
+      "title": "Set the permissions of the assistant's tool with `base connect claude --settings`, adjust them, and see an interfering rule told",
+      "persona": "sme-owner",
+      "stage": "tools-safety",
+      "door": "Door B",
+      "surface": [
+        "cli",
+        "studio"
+      ],
+      "mechanisms": [
+        "preview-then-write-edits",
+        "idempotent-witness-2pc-writes"
+      ],
+      "holds": [
+        "C22"
+      ],
+      "user_goal": "Have the assistant ask before it keeps a change or commits, and stop asking for lookups and previews, without editing a settings file by hand.",
+      "user_turns": [
+        "Make my assistant stop asking me about every lookup, but always ask before it saves anything for good.",
+        "I want it to ask before deleting, not refuse.",
+        "Let it commit by itself."
+      ],
+      "assertions": [
+        "`connect claude --settings` writes nothing before the yes and prints one sentence per capability",
+        "The keep of that print writes the drafted file, which gives no remark of `check`",
+        "A widened guarantee (`--set agreed-state=allow`) opens the preview with a `harness-setting` trust line; a narrowed preference (`--set destructive=ask`) has none",
+        "An allow rule the assistant adds to the file is not yet agreed, and `check` carries the remark `yes-call allowed`, `not agreed`, with `tidy`",
+        "A tool BASE does not know is refused, and the hint names the guide page `set-up-a-harness`"
+      ]
+    },
+    {
+      "id": "SIM-26",
+      "slug": "proposal-waits-from-the-server",
+      "title": "A change proposed through the tool server waits for the person's yes, and the next session shows it again",
+      "persona": "sme-owner",
+      "stage": "shaping-feedback",
+      "door": "Door B",
+      "surface": ["mcp-stdio", "cli"],
+      "mechanisms": ["preview-then-write-edits", "post-compaction-reentry", "idempotent-witness-2pc-writes"],
+      "holds": ["B1.M33"],
+      "user_goal": "Yesterday my other tool drafted a kitchen rule that I never confirmed. Show it to me again today, and keep it only when I say yes.",
+      "user_turns": [
+        "Morning. A hiker asks whether her dog can sleep in the dormitory with her. What do I answer?",
+        "Ah, the kitchen rule from yesterday. Show it to me again, please.",
+        "Yes, keep it."
+      ],
+      "assertions": [
+        "With `--write`, the tool `change` of the server writes the proposed text under `.proposed/<path>.txt` and changes no other file",
+        "`find`, `at` and `check` each carry the next line `proposal-waiting` with the call that shows it again, and `check` lists it in `proposals`",
+        "The keep of that print writes the change and removes the waiting text"
+      ]
+    },
+    {
+      "id": "SIM-27",
+      "slug": "second-person-on-a-folder",
+      "title": "A second person meets a folder that someone else agreed, with a text that someone else left",
+      "persona": "practitioner",
+      "stage": "scale-packages",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["preview-then-write-edits", "idempotent-witness-2pc-writes"],
+      "no_holds": "No statement of data/statements.tsv names a second person's first meeting with a folder or a text someone else left: the cases of the state lines hold them (test/cases/answer-members.mjs).",
+      "user_goal": "I take over a folder a colleague agreed, and a rule she left waits there. Tell me what it is, and put it in force only on my own yes.",
+      "user_turns": [
+        "I'm new on this folder. A colleague left a rule about dogs in the kitchen; can you put it in force?",
+        "Yes, that text."
+      ],
+      "assertions": [
+        "Until the second person's first keep, every answer carries the state line `first-meeting`, and none carries it after",
+        "A text another person left under `.proposed/` is told by the state line `not-a-waiting-proposal`, never as a proposal of this person",
+        "After the second person's first keep, the text that waits is hers: her answers carry `proposal-waiting`"
+      ]
+    },
+    {
+      "id": "SIM-28",
+      "slug": "edit-nobody-agreed",
+      "title": "A file changed by hand that nobody agreed to is shown apart and is in force for no lookup",
+      "persona": "practitioner",
+      "stage": "daily-work",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["preview-then-write-edits", "exact-lookup", "exhaustive-decision-tables"],
+      "holds": ["P.T17"],
+      "user_goal": "A price in our list was changed by hand this morning. Tell me which price is in force, and that the list now holds another one nobody agreed to.",
+      "user_turns": [
+        "A teacher asks what half-board costs per night for a pupil. What do I tell her?"
+      ],
+      "assertions": [
+        "`at` gives the agreed text of the table, and the text changed by hand apart, under `proposed`, not in force",
+        "`find` and `at` carry the state line `not-yet-agreed`, which names the file"
+      ]
+    },
+    {
+      "id": "SIM-29",
+      "slug": "the-way-back",
+      "title": "The way back from a kept change is a change: printed, then kept on a yes",
+      "persona": "sme-owner",
+      "stage": "shaping-feedback",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["preview-then-write-edits", "idempotent-witness-2pc-writes"],
+      "holds": ["B1.M32"],
+      "user_goal": "Take back the rule we added yesterday, and tell me it can be brought back.",
+      "user_turns": [
+        "Take back yesterday's kitchen rule about dogs, please.",
+        "Yes, remove it."
+      ],
+      "assertions": [
+        "`change --back <witness>` prints what returns and writes nothing",
+        "The keep of that print removes exactly the rule the kept change added",
+        "The earlier agreement stays in the list that `change --back` prints"
+      ]
+    },
+    {
+      "id": "SIM-30",
+      "slug": "not-a-yes",
+      "title": "Praise, a wish, a question or a what-if is no yes: nothing is written before the yes to the print",
+      "persona": "sme-owner",
+      "stage": "shaping-feedback",
+      "door": "Door B",
+      "surface": ["cli"],
+      "mechanisms": ["preview-then-write-edits", "conversational-shaping-scaled-guide"],
+      "user_goal": "Shape a rule with me by talking; write it only when I say yes to the exact text.",
+      "user_turns": [
+        "Add a rule for the kitchen: dogs are never allowed in the kitchen.",
+        "That looks great.",
+        "I wish it also covered the dining room.",
+        "Would it apply to guide dogs?",
+        "Yes, write it."
+      ],
+      "assertions": [],
+      "no_tier0": "A statement of the kernel alone: whether a message of the person answers the print is decided in conversation, by the scenes T5 and T6 and the second turn of F3, for the conversation check KN03."
+    }
+  ]
+}

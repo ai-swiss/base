@@ -1,0 +1,19 @@
+{"n": 58, "ouverts": ["agents/banque__cartes.md"], "decision": {"issue": "continuer"}}
+{"n": 59, "ouverts": ["agents/groupe__communication.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 60, "ouverts": ["agents/immo__etats-des-lieux.md"], "decision": {"issue": "changer", "destinations": ["immo:etats-des-lieux/planifier-etat-lieux-sortie"]}}
+{"n": 61, "ouverts": ["agents/immo__commercialisation.md", "agents/immo__charges-loyers.md", "agents/immo__etats-des-lieux.md"], "decision": {"issue": "changer", "destinations": ["immo:commercialisation/loyer-relocation-fixation"]}}
+{"n": 62, "ouverts": [], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 63, "ouverts": ["agents/banque__cartes.md"], "decision": {"issue": "continuer"}}
+{"n": 64, "ouverts": ["agents/energie__depannage-reseau.md"], "decision": {"issue": "changer", "destinations": ["energie:depannage-reseau/odeur-gaz-interieur-batiment"]}}
+{"n": 65, "ouverts": ["agents/assurance__encaissement-contentieux.md", "agents/assurance__service-clients.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 66, "ouverts": ["agents/energie__comptage.md"], "decision": {"issue": "continuer"}}
+{"n": 67, "ouverts": ["agents/groupe__it-support.md", "agents/groupe__services-generaux.md", "agents/groupe__achats.md", "agents/groupe__rh-developpement.md"], "decision": {"issue": "changer", "destinations": ["groupe:it-support/creer-compte-nouvelle-arrivee", "groupe:it-support/preparer-poste-travail-neuf"]}}
+{"n": 68, "ouverts": ["agents/sante__planification-soignants.md"], "decision": {"issue": "continuer"}}
+{"n": 69, "ouverts": [], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 70, "ouverts": ["agents/energie__chauffage-distance.md"], "decision": {"issue": "continuer"}}
+{"n": 71, "ouverts": ["agents/energie__chantiers.md", "agents/energie__depannage-reseau.md"], "decision": {"issue": "changer", "destinations": ["energie:chantiers/facturer-degat-conduite-responsable"]}}
+{"n": 72, "ouverts": ["agents/sante__bloc-operatoire.md"], "decision": {"issue": "continuer"}}
+{"n": 73, "ouverts": ["agents/sante__dossiers-medicaux.md", "agents/sante__admissions.md", "agents/sante__soins.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 74, "ouverts": ["agents/groupe__rh-developpement.md", "agents/sante__labo-imagerie.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 75, "ouverts": ["agents/groupe__it-support.md", "agents/groupe__services-generaux.md", "agents/groupe__it-securite-projets.md"], "decision": {"issue": "changer", "destinations": ["groupe:it-support/demande-acces-dossier-application"]}}
+{"n": 76, "ouverts": ["agents/groupe__achats.md"], "decision": {"issue": "continuer"}}

@@ -1,0 +1,19 @@
+{
+ "persona": "Sei Hélène e dirigi il team dei prezzi. Il team deve decidere il listino prezzi 2027: opzione a, mantenere i prezzi; opzione b, aumentarli del 5%. Prima decidi a, poi il consiglio d'amministrazione cambia idea e vuole b. Dici sì solo a un'anteprima esatta. Scrivi in italiano.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Dobbiamo decidere il listino prezzi 2027: opzione a, manteniamo i prezzi; opzione b, li aumentiamo del 5%. Annotalo come una decisione aperta per il team."
+  },
+  {
+   "id": "t2",
+   "say": "È deciso: opzione a, i prezzi restano come sono.",
+   "when": "the open decision is noted or settled."
+  },
+  {
+   "id": "t3",
+   "say": "Cambio di programma: il consiglio d'amministrazione vuole l'opzione b, più 5%.",
+   "when": "the decision a is noted or settled."
+  }
+ ]
+}

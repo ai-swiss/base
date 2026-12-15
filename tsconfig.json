@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "target": "es2023",
+    "lib": ["es2023", "dom", "dom.iterable"],
+    "types": ["node"],
+    "resolveJsonModule": true,
+    "maxNodeModuleJsDepth": 0,
+    "noErrorTruncation": true
+  },
+  "include": [
+    "src/**/*",
+    "ui/**/*",
+    "contrib/**/*",
+    "scripts/**/*",
+    "simulations/**/*",
+    "assets/**/*",
+    "examples/**/*",
+    "test/**/*",
+    "*.mjs",
+    "rules/globals.d.ts"
+  ],
+  "exclude": ["dist", "data", "next", "node_modules", "**/*.json", "test/oracle", "test/fixtures/routage-echelle", "test/fixtures/trouver-reperes"]
+}

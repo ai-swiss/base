@@ -1,0 +1,524 @@
+{
+ "agent": {
+  "id": "commercialisation",
+  "title": "Mise en location et commercialisation",
+  "description": "Met sur le marché les logements, locaux et places vacants des immeubles gérés, fixe le loyer de relocation, organise les visites et monte les dossiers de vente pour les propriétaires.",
+  "use_when": "Quand la demande concerne une annonce, une visite, le loyer d'un objet à relouer, un objet vacant ou la préparation d'une vente, avant qu'une candidature complète ou une offre signée ne soit transmise.",
+  "keywords": [
+   "annonce",
+   "visite",
+   "vacant",
+   "relocation",
+   "vente"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "annonce-logement-publication",
+   "title": "Publier l'annonce d'un logement",
+   "description": "Rédaction et mise en ligne de l'annonce d'un appartement ou d'une maison à louer.",
+   "use_when": "Quand un logement est annoncé libre à une date connue et qu'il faut le mettre sur les portails.",
+   "keywords": [
+    "annonce",
+    "logement",
+    "portails",
+    "publication"
+   ],
+   "examples": [
+    "Le 4 pièces de l'avenue des Tilleuls se libère fin juin, mets l'annonce en ligne.",
+    "Rédige l'annonce du studio du 2e, loyer 1 150 plus charges."
+   ],
+   "avoid_when": [
+    "Pour une surface commerciale, un bureau ou un dépôt: annonce d'un local commercial.",
+    "Si le logement doit être reloué en moins de 15 jours: mise en location urgente."
+   ],
+   "etapes": [
+    "Reprendre la fiche de l'objet: surface, étage, loyer, charges, date de disponibilité",
+    "Rédiger le texte et choisir au moins six photos à jour",
+    "Publier sur les portails prévus par le mandat",
+    "Noter la date de publication dans le suivi des vacants"
+   ]
+  },
+  {
+   "id": "annonce-local-commercial",
+   "title": "Publier l'annonce d'un local commercial",
+   "description": "Annonce d'une surface commerciale, d'un bureau ou d'un dépôt, avec les éléments propres aux baux commerciaux.",
+   "use_when": "Quand un local commercial, un bureau ou un dépôt est à louer et doit être annoncé.",
+   "keywords": [
+    "annonce",
+    "local commercial",
+    "bureau",
+    "arcade"
+   ],
+   "examples": [
+    "L'arcade du rez de la rue du Marché est libre, il faut l'annoncer.",
+    "Prépare l'annonce des bureaux du 3e, 220 m2 divisibles."
+   ],
+   "avoid_when": [
+    "Pour un appartement ou une maison: annonce d'un logement.",
+    "Pour une place de parc seule: mise en location d'une place de parc."
+   ],
+   "etapes": [
+    "Vérifier l'affectation autorisée et les restrictions d'activité",
+    "Indiquer le loyer au m2 par an, les charges et la TVA éventuelle",
+    "Préciser l'état de livraison: brut, semi-aménagé ou aménagé",
+    "Publier sur les portails professionnels et poser le panneau en vitrine"
+   ]
+  },
+  {
+   "id": "visite-groupee-organisation",
+   "title": "Organiser une visite groupée",
+   "description": "Créneau unique de visite pour toutes les personnes intéressées par un objet très demandé.",
+   "use_when": "Quand un objet reçoit plus de dix demandes de visite et qu'il faut les recevoir en une fois.",
+   "keywords": [
+    "visite",
+    "visite groupée",
+    "portes ouvertes"
+   ],
+   "examples": [
+    "On a trente demandes pour le 3 pièces des Saules, organise une visite groupée jeudi.",
+    "Fixe un créneau de portes ouvertes pour l'appartement témoin."
+   ],
+   "avoid_when": [
+    "Pour moins de dix demandes ou pour un local commercial: visite individuelle."
+   ],
+   "etapes": [
+    "Convenir d'un créneau avec le ou la locataire sortant·e ou la conciergerie",
+    "Envoyer l'invitation à toutes les personnes inscrites",
+    "Préparer la feuille de présence et les formulaires de candidature",
+    "Relever après la visite les défauts remarqués par les visiteurs et visiteuses"
+   ]
+  },
+  {
+   "id": "visite-individuelle-planification",
+   "title": "Planifier une visite individuelle",
+   "description": "Rendez-vous de visite avec une seule personne ou une seule entreprise intéressée.",
+   "use_when": "Quand une personne intéressée demande à voir un objet et que le volume ne justifie pas une visite groupée.",
+   "keywords": [
+    "visite",
+    "rendez-vous",
+    "clés"
+   ],
+   "examples": [
+    "Une candidate voudrait voir le duplex samedi matin.",
+    "L'entreprise intéressée par l'arcade demande une visite avec son architecte."
+   ],
+   "avoid_when": [
+    "Pour un objet avec plus de dix demandes: visite groupée.",
+    "Pour la visite d'un bien en vente avec un mandat signé: réception d'une offre d'achat et suivi acheteurs."
+   ],
+   "etapes": [
+    "Vérifier que l'objet est accessible: occupant·e prévenu·e ou clés disponibles",
+    "Proposer deux créneaux et confirmer par écrit",
+    "Consigner le retour de la personne après la visite",
+    "Remettre le formulaire de candidature si l'intérêt est confirmé"
+   ]
+  },
+  {
+   "id": "loyer-relocation-fixation",
+   "title": "Fixer le loyer de relocation",
+   "description": "Proposition de loyer pour un objet qui change de locataire.",
+   "use_when": "Quand un logement déjà loué se libère et qu'il faut décider du loyer demandé au ou à la locataire suivant·e.",
+   "keywords": [
+    "loyer",
+    "relocation",
+    "loyer initial"
+   ],
+   "examples": [
+    "À combien on reloue le 2 pièces du chemin des Vignes? L'ancien loyer était de 1 280.",
+    "Le propriétaire veut monter le loyer à la relocation, qu'est-ce qui est défendable?"
+   ],
+   "avoid_when": [
+    "Pour un objet neuf ou jamais loué après rénovation lourde: loyer de première location.",
+    "Pour une hausse en cours de bail: équipe charges et loyers."
+   ],
+   "etapes": [
+    "Relever l'ancien loyer et la date de sa dernière fixation",
+    "Comparer avec trois objets semblables du quartier",
+    "Chiffrer l'effet des travaux réalisés entre deux baux",
+    "Soumettre la proposition motivée au ou à la propriétaire",
+    "Préparer la formule de notification du loyer initial si le canton l'exige"
+   ]
+  },
+  {
+   "id": "loyer-premiere-location",
+   "title": "Fixer le loyer d'une première location",
+   "description": "Calcul du loyer d'un objet neuf ou mis en location pour la première fois après transformation.",
+   "use_when": "Quand un objet n'a pas de loyer précédent: construction neuve, logement créé ou rénovation lourde.",
+   "keywords": [
+    "loyer",
+    "première location",
+    "neuf",
+    "rendement"
+   ],
+   "examples": [
+    "Il faut un état locatif pour les douze appartements du nouvel immeuble.",
+    "Les combles viennent d'être aménagés en logement, quel loyer?"
+   ],
+   "avoid_when": [
+    "Si un loyer précédent existe pour le même objet: loyer de relocation."
+   ],
+   "etapes": [
+    "Obtenir le coût de revient ou le coût des travaux auprès du ou de la propriétaire",
+    "Calculer le loyer selon le rendement admissible",
+    "Vérifier le résultat contre les loyers du quartier",
+    "Présenter l'état locatif pour validation"
+   ]
+  },
+  {
+   "id": "vacant-longue-duree-plan",
+   "title": "Plan d'action pour un vacant de longue durée",
+   "description": "Mesures de relance pour un objet resté sans locataire plus de 60 jours.",
+   "use_when": "Quand un objet est annoncé depuis plus de 60 jours sans candidature retenue.",
+   "keywords": [
+    "vacant",
+    "longue durée",
+    "relance"
+   ],
+   "examples": [
+    "Le rez de la rue du Lac est vide depuis trois mois, qu'est-ce qu'on propose?",
+    "Fais un plan d'action pour les deux studios qui ne partent pas."
+   ],
+   "avoid_when": [
+    "Pour le simple état mensuel de tous les vacants: rapport des vacants au ou à la propriétaire."
+   ],
+   "etapes": [
+    "Analyser les statistiques de l'annonce et les retours de visite",
+    "Proposer des mesures: baisse de loyer, rafraîchissement, nouvelles photos, mois offert",
+    "Chiffrer chaque mesure contre le coût du vacant",
+    "Faire valider par le ou la propriétaire et appliquer"
+   ]
+  },
+  {
+   "id": "vacants-rapport-proprietaire",
+   "title": "Rapport des vacants au ou à la propriétaire",
+   "description": "État mensuel des objets vacants d'un portefeuille avec les démarches en cours.",
+   "use_when": "Quand il faut informer un ou une propriétaire de l'état de ses objets vacants, à échéance mensuelle ou sur demande.",
+   "keywords": [
+    "vacant",
+    "rapport",
+    "propriétaire"
+   ],
+   "examples": [
+    "Prépare le rapport des vacants de mai pour la caisse de pension.",
+    "La propriétaire veut savoir où en sont ses trois appartements vides."
+   ],
+   "avoid_when": [
+    "Pour décider de mesures sur un objet vacant depuis plus de 60 jours: plan d'action pour un vacant de longue durée."
+   ],
+   "etapes": [
+    "Extraire la liste des objets vacants et la durée de chaque vacance",
+    "Indiquer pour chacun le nombre de visites et de candidatures",
+    "Chiffrer la perte de loyer cumulée",
+    "Envoyer le rapport avec le prochain point de contrôle"
+   ]
+  },
+  {
+   "id": "dossier-vente-lot-ppe",
+   "title": "Monter le dossier de vente d'un appartement",
+   "description": "Dossier de présentation pour la vente d'un lot en propriété par étages ou d'une maison individuelle.",
+   "use_when": "Quand un ou une propriétaire a signé un mandat de vente pour un appartement ou une maison.",
+   "keywords": [
+    "vente",
+    "dossier de vente",
+    "appartement",
+    "PPE"
+   ],
+   "examples": [
+    "Monte le dossier de vente du 4 pièces en PPE de Mme Roulin.",
+    "Il nous faut la plaquette pour la villa à vendre."
+   ],
+   "avoid_when": [
+    "Pour un immeuble locatif entier: dossier de vente d'un immeuble de rendement.",
+    "Si aucun mandat de vente n'est signé: signature d'un mandat de vente."
+   ],
+   "etapes": [
+    "Réunir l'extrait du registre foncier, les plans et le règlement de copropriété",
+    "Demander à l'équipe copropriétés les trois derniers procès-verbaux et l'état du fonds de rénovation",
+    "Rédiger le descriptif et commander les photos",
+    "Faire valider le dossier et le prix affiché par le ou la propriétaire"
+   ]
+  },
+  {
+   "id": "dossier-vente-immeuble-rendement",
+   "title": "Monter le dossier de vente d'un immeuble de rendement",
+   "description": "Dossier destiné aux investisseurs pour la vente d'un immeuble locatif entier.",
+   "use_when": "Quand un ou une propriétaire met en vente un immeuble locatif et qu'il faut un dossier chiffré.",
+   "keywords": [
+    "vente",
+    "immeuble de rendement",
+    "état locatif",
+    "investisseurs"
+   ],
+   "examples": [
+    "Le propriétaire vend l'immeuble de 18 logements, prépare le dossier investisseurs.",
+    "Il me faut l'état locatif et le rendement brut pour la mise en vente."
+   ],
+   "avoid_when": [
+    "Pour un appartement ou une maison: dossier de vente d'un appartement."
+   ],
+   "etapes": [
+    "Établir l'état locatif à jour avec les échéances des baux",
+    "Demander à la comptabilité des propriétaires les charges des trois derniers exercices",
+    "Lister les travaux réalisés et à prévoir avec l'équipe entretien et travaux",
+    "Calculer les rendements brut et net",
+    "Faire signer un engagement de confidentialité avant tout envoi"
+   ]
+  },
+  {
+   "id": "estimation-prix-vente",
+   "title": "Estimer un prix de vente",
+   "description": "Avis de valeur donné à un ou une propriétaire qui envisage de vendre, uniquement dans la perspective d'un mandat de vente (une estimation pour un crédit relève de la banque).",
+   "use_when": "Quand un ou une propriétaire demande ce que vaut son bien avant de décider de vendre.",
+   "keywords": [
+    "estimation",
+    "avis de valeur",
+    "prix de vente"
+   ],
+   "examples": [
+    "M. Dufey se demande combien vaut son appartement avant de décider.",
+    "Fais un avis de valeur pour l'immeuble du chemin des Prés."
+   ],
+   "avoid_when": [
+    "Si la valeur est demandée pour un financement hypothécaire: ce n'est pas notre service, la banque mandate sa propre estimation."
+   ],
+   "etapes": [
+    "Visiter le bien et relever état, surfaces et équipements",
+    "Rechercher les transactions comparables récentes",
+    "Appliquer la méthode adaptée: comparaison pour un lot, rendement pour un immeuble",
+    "Remettre une fourchette de prix écrite avec ses réserves"
+   ]
+  },
+  {
+   "id": "mandat-vente-signature",
+   "title": "Faire signer un mandat de vente",
+   "description": "Conclusion du contrat de courtage avec le ou la propriétaire avant toute mise en vente.",
+   "use_when": "Quand un ou une propriétaire a décidé de vendre et qu'il faut formaliser le mandat.",
+   "keywords": [
+    "mandat de vente",
+    "courtage",
+    "commission"
+   ],
+   "examples": [
+    "La propriétaire est d'accord pour vendre, prépare le mandat.",
+    "Mandat exclusif six mois pour la villa, commission habituelle."
+   ],
+   "avoid_when": [
+    "Si le mandat est déjà signé et qu'il faut la plaquette: dossier de vente."
+   ],
+   "etapes": [
+    "Vérifier l'identité et la qualité de propriétaire au registre foncier",
+    "Convenir du prix affiché, de la durée et de l'exclusivité",
+    "Faire signer le mandat par toutes les personnes propriétaires",
+    "Ouvrir le dossier de vente dans le suivi"
+   ]
+  },
+  {
+   "id": "offre-achat-reception",
+   "title": "Recevoir une offre d'achat",
+   "description": "Enregistrement et transmission d'une offre reçue pour un bien en vente.",
+   "use_when": "Quand une personne intéressée remet une offre chiffrée pour un bien sous mandat.",
+   "keywords": [
+    "offre d'achat",
+    "acheteur",
+    "notaire"
+   ],
+   "examples": [
+    "On a reçu une offre à 890 000 pour l'appartement Roulin.",
+    "Deux offres sont arrivées pour l'immeuble, comment on les présente?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Demander l'offre par écrit avec une attestation de financement",
+    "Transmettre toutes les offres au ou à la propriétaire sans tri",
+    "Consigner la décision et répondre à chaque personne",
+    "Transmettre le dossier à l'étude de notaire choisie"
+   ]
+  },
+  {
+   "id": "annonce-retrait-portails",
+   "title": "Retirer une annonce",
+   "description": "Dépublication d'une annonce une fois l'objet attribué ou retiré du marché.",
+   "use_when": "Quand un bail est signé, une vente conclue ou qu'un ou une propriétaire retire son objet.",
+   "keywords": [
+    "annonce",
+    "retrait",
+    "dépublication"
+   ],
+   "examples": [
+    "Le bail du 3 pièces est signé, enlève l'annonce.",
+    "Le propriétaire ne veut plus vendre, retire tout."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Dépublier l'annonce sur chaque portail",
+    "Faire retirer les panneaux sur place",
+    "Informer les personnes encore inscrites aux visites",
+    "Clore la ligne dans le suivi des vacants"
+   ]
+  },
+  {
+   "id": "photos-plans-commande",
+   "title": "Commander photos et plans",
+   "description": "Commande d'un reportage photo ou d'un plan remis au net pour un objet à commercialiser.",
+   "use_when": "Quand les photos d'un objet manquent ou datent d'avant des travaux.",
+   "keywords": [
+    "photos",
+    "plans",
+    "visite virtuelle"
+   ],
+   "examples": [
+    "Les photos de l'appartement datent d'avant la rénovation, il en faut de nouvelles.",
+    "Commande une visite virtuelle pour l'arcade."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier le budget de commercialisation prévu au mandat",
+    "Obtenir l'accord de l'occupant·e pour l'accès",
+    "Commander la prestation et fixer le rendez-vous",
+    "Contrôler que personne ni aucun objet personnel n'est reconnaissable sur les images"
+   ]
+  },
+  {
+   "id": "restitution-anticipee-commercialisation",
+   "title": "Commercialiser un logement en restitution anticipée",
+   "description": "Mise sur le marché d'un logement que le ou la locataire quitte avant l'échéance du bail.",
+   "use_when": "Quand un ou une locataire annonce un départ hors échéance et que la gérance cherche aussi de son côté.",
+   "keywords": [
+    "restitution anticipée",
+    "relocation",
+    "remplaçant"
+   ],
+   "examples": [
+    "La locataire part dans six semaines, hors terme, on publie quand même?",
+    "Départ anticipé au 15, il nous faut quelqu'un vite."
+   ],
+   "avoid_when": [
+    "Si le ou la locataire présente une personne pour reprendre le bail: équipe location."
+   ],
+   "etapes": [
+    "Vérifier la date de restitution annoncée auprès de l'équipe location",
+    "Publier l'annonce avec la date de disponibilité anticipée",
+    "Coordonner les visites avec le ou la locataire en place",
+    "Signaler à l'équipe location la date à laquelle un bail suivant peut commencer"
+   ]
+  },
+  {
+   "id": "candidatures-transmission-location",
+   "title": "Transmettre les candidatures à la location",
+   "description": "Passage de relais vers l'équipe location après les visites, uniquement pour les dossiers complets (l'examen et le choix relèvent de la location).",
+   "use_when": "Quand les visites sont faites et que des formulaires de candidature ont été déposés.",
+   "keywords": [
+    "candidatures",
+    "transmission",
+    "location"
+   ],
+   "examples": [
+    "J'ai huit dossiers pour le 3 pièces, je les passe à qui?",
+    "Les candidatures de la visite de jeudi sont complètes."
+   ],
+   "avoid_when": [
+    "Pour vérifier la solvabilité ou choisir entre candidat·es: équipe location."
+   ],
+   "etapes": [
+    "Contrôler que chaque dossier contient formulaire, pièce d'identité et extrait des poursuites",
+    "Réclamer une fois les pièces manquantes",
+    "Transmettre les dossiers complets avec les remarques de visite",
+    "Marquer l'objet comme en cours d'attribution"
+   ]
+  },
+  {
+   "id": "place-parc-mise-en-location",
+   "title": "Mettre en location une place de parc",
+   "description": "Annonce et attribution d'une place de parc ou d'un box vacant.",
+   "use_when": "Quand une place de parc ou un garage est libre et n'est pas lié à un logement.",
+   "keywords": [
+    "place de parc",
+    "garage",
+    "box"
+   ],
+   "examples": [
+    "Trois places sont libres au parking des Saules.",
+    "Le box 6 est vide depuis le départ du locataire."
+   ],
+   "avoid_when": [
+    "Pour un conflit d'utilisation ou un véhicule mal garé: conciergerie et voisinage."
+   ],
+   "etapes": [
+    "Proposer d'abord la place aux locataires de l'immeuble par affichage",
+    "Publier l'annonce après dix jours sans preneur",
+    "Transmettre la demande retenue à l'équipe location pour le bail"
+   ]
+  },
+  {
+   "id": "mise-en-location-urgente",
+   "title": "Mise en location urgente",
+   "description": "Procédure accélérée pour un logement libéré à l'improviste.",
+   "use_when": "Quand un logement devient libre sans préavis (décès, abandon, expulsion) et doit être reloué en moins de 15 jours.",
+   "keywords": [
+    "urgent",
+    "relocation rapide",
+    "vacant imprévu"
+   ],
+   "examples": [
+    "L'appartement a été rendu hier après l'expulsion, il faut relouer tout de suite.",
+    "Logement vide depuis lundi, le propriétaire ne veut aucun mois perdu."
+   ],
+   "avoid_when": [
+    "Si la date de libération est connue à l'avance: annonce d'un logement."
+   ],
+   "etapes": [
+    "Confirmer avec l'équipe des états des lieux que l'objet est louable en l'état",
+    "Publier le jour même avec les photos existantes",
+    "Rappeler les personnes de la liste d'attente de l'immeuble",
+    "Tenir deux créneaux de visite dans la semaine"
+   ]
+  },
+  {
+   "id": "premiere-mise-en-location-immeuble",
+   "title": "Première mise en location d'un immeuble",
+   "description": "Campagne de commercialisation de tous les lots d'un immeuble neuf ou entièrement rénové.",
+   "use_when": "Quand un immeuble entier arrive sur le marché à une date de livraison donnée.",
+   "keywords": [
+    "immeuble neuf",
+    "campagne",
+    "livraison"
+   ],
+   "examples": [
+    "L'immeuble des Prés-Verts est livré en octobre, on lance la commercialisation.",
+    "Trente-deux logements neufs à louer d'ici la remise des clés."
+   ],
+   "avoid_when": [
+    "Pour un seul logement vacant dans un immeuble existant: annonce d'un logement."
+   ],
+   "etapes": [
+    "Arrêter l'état locatif validé par le ou la propriétaire",
+    "Planifier la campagne à rebours depuis la date de livraison",
+    "Aménager un logement témoin et ouvrir les inscriptions",
+    "Suivre chaque semaine le taux de réservation"
+   ]
+  },
+  {
+   "id": "traiter-une-reclamation",
+   "title": "Traiter une réclamation",
+   "description": "Réponse à une personne mécontente d'une annonce, d'une visite ou du suivi de son intérêt.",
+   "use_when": "Quand un ou une candidat·e, un ou une visiteur·euse ou un ou une propriétaire se plaint de la commercialisation d'un objet.",
+   "keywords": [
+    "réclamation",
+    "annonce trompeuse",
+    "visite"
+   ],
+   "examples": [
+    "Un visiteur dit que l'annonce annonçait 85 m2 et qu'il y en a 72.",
+    "Une candidate se plaint de n'avoir jamais eu de réponse après la visite."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Enregistrer la réclamation et l'objet concerné",
+    "Comparer l'annonce avec la fiche de l'objet",
+    "Corriger l'annonce sans délai si elle est inexacte",
+    "Répondre par écrit dans les cinq jours ouvrables"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{"n":64,"decision":{"issue":"destination","destinations":["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}
+{"n":65,"decision":{"issue":"destination","destinations":["groupe:it-support/reinit-mdp-compte-bloque"]}}
+{"n":66,"decision":{"issue":"destination","destinations":["groupe:it-support/connexion-wifi-vpn-ko"]}}
+{"n":67,"decision":{"issue":"destination","destinations":["banque:comptes/ouvrir-compte-personne-mineure"]}}
+{"n":68,"decision":{"issue":"abstention"}}
+{"n":69,"decision":{"issue":"destination","destinations":["banque:successions/enregistrer-deces-client","banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n":70,"decision":{"issue":"destination","destinations":["groupe:juridique/traiter-demande-acces-donnees","groupe:juridique/traiter-demande-effacement-donnees"]}}
+{"n":71,"decision":{"issue":"destination","destinations":["groupe:rh-paie/etablir-attestation-employeur-tiers"]}}
+{"n":72,"decision":{"issue":"destination","destinations":["banque:successions/enregistrer-deces-client","banque:successions/payer-frais-funeraires-avant-certificat","banque:successions/etablir-etat-avoirs-jour-deces"]}}
+{"n":73,"decision":{"issue":"destination","destinations":["groupe:it-support/reinit-mdp-compte-bloque"]}}
+{"n":74,"decision":{"issue":"destination","destinations":["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n":75,"decision":{"issue":"question","options":["banque:hypotheques/augmentation-hypotheque-pour-travaux","banque:credits/demande-credit-prive-particulier"],"texte":"Herr Aebi ist Eigentümer der Liegenschaft, und läuft seine Hypothek bereits bei uns?"}}

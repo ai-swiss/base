@@ -1,0 +1,64 @@
+name: T12 evidence
+
+# Property T12 (a repair elsewhere never changes what a sound way of working or part is given) is universal, so it
+# has evidence of its own beside the suite: 10,000 pairs (S, S') per unit kind on the reference reader, with a fresh
+# seed each run (printed first, and with every failure), and the exhaustive search on the Datalog annex up to the
+# bound of PREUVES 5.1, item 12. Every commit runs a seeded sample of both (test/t12/cases.mjs, in test:core); this
+# job runs them whole once a week, and RELEASING.md runs them before each release. The job `consent` runs the two
+# release tests of the layer under consent the same week: the model checker at its release bounds, which fails when an
+# enumeration was capped, and a keep on a real exFAT volume, refused before any write.
+on:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+
+# The job only reads the repository.
+permissions:
+  contents: read
+
+concurrency:
+  group: t12-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  t12:
+    name: T12 pairs and exhaustive search
+    runs-on: ubuntu-latest
+    # Both runs take about two minutes on a developer's machine; 30 leaves room for a slower runner.
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - name: Pairs (S, S') on the reference reader, 10,000 per unit kind
+        run: node test/t12/pairs.mjs
+      - name: Exhaustive search on the Datalog annex
+        run: node test/t12/exhaustive.mjs
+
+  consent:
+    name: Layer under consent at its release bounds, and keep on exFAT
+    runs-on: ubuntu-latest
+    # The model checker took 67 minutes on a developer's machine shared with other runs (4033 s of checking, 179 runs);
+    # the volume test takes under a minute. A hosted runner of 4 cores may take twice as long.
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - name: Model checker of the layer under consent at its release bounds
+        timeout-minutes: 150
+        run: node test/consent/release.mjs --log "$RUNNER_TEMP/release-consent.log"
+      # volume-exfat.mjs formats a file with mkfs.exfat and mounts it with `sudo -n mount -o loop`; the runner's sudo
+      # asks no password.
+      - name: exFAT tools
+        timeout-minutes: 5
+        run: sudo apt-get update && sudo apt-get install -y exfatprogs
+      - name: A keep on an exFAT volume is refused before any write, and a lookup answers
+        timeout-minutes: 5
+        run: node test/consent/volume-exfat.mjs

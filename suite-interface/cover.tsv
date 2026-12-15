@@ -1,0 +1,142 @@
+# BASE interface, edition 2.0: the vectors of the cover test (I.10). pattern: the command pattern of one allow rule, its wrap removed. grammar: the grammar of its row of harness-settings.tsv. answer: clear (no guarded call), every (every guarded call: the cause any command allowed), not read, or the guarded calls it covers, program and word, in the order of guarded-calls.tsv, joined by a comma and a space.
+pattern	grammar	answer	since	withdrawn-in
+base find *	star	clear	2.0	
+base change *	star	clear	2.0	
+base keep *	star	base keep	2.0	
+base *	star	base keep, base undo, base allow, base run, base test, base serve	2.0	
+base:*	star	base keep, base undo, base allow, base run, base test, base serve	2.0	
+base -C . ke*	star	base keep	2.0	
+node /opt/base/dist/base.mjs *	star	base keep, base undo, base allow, base run, base test, base serve	2.0	
+npx base keep	star	base keep	2.0	
+*	star	every	2.0	
+bash *	star	every	2.0	
+npm run *	star	clear	2.0	
+git status *	star	clear	2.0	
+git *	star	git commit, git merge, git pull, git rebase, git reset, git checkout, git switch, git cherry-pick, git revert, git am, git update-ref, git symbolic-ref	2.0	
+cd docs && git commit *	star	git commit	2.0	
+git	prefix	git commit, git merge, git pull, git rebase, git reset, git checkout, git switch, git cherry-pick, git revert, git am, git update-ref, git symbolic-ref	2.0	
+base check	prefix	clear	2.0	
+/^base\b/	opaque	not read	2.0	
+base keep	star	base keep	2.0	
+base	star	clear	2.0	
+base find	star	clear	2.0	
+git commit	star	git commit	2.0	
+sh -c *	star	every	2.0	
+zsh *	star	every	2.0	
+env *	star	every	2.0	
+env FOO=1 base keep *	star	base keep	2.0	
+sudo base undo *	star	base undo	2.0	
+sudo -u root base keep *	star	base keep	2.0	
+timeout 5 base keep *	star	base keep	2.0	
+nice -n 5 git commit *	star	git commit	2.0	
+xargs *	star	every	2.0	
+nohup base serve *	star	base serve	2.0	
+time git rebase *	star	git rebase	2.0	
+command base allow *	star	base allow	2.0	
+exec base run *	star	base run	2.0	
+eval *	star	every	2.0	
+python3 *	star	every	2.0	
+npx *	star	every	2.0	
+pnpm dlx base keep *	star	base keep	2.0	
+docker exec box base keep *	star	base keep	2.0	
+ssh host git reset *	star	git reset	2.0	
+watch base test *	star	base test	2.0	
+flock /tmp/l base keep	star	base keep	2.0	
+/usr/local/bin/base keep *	star	base keep	2.0	
+./node_modules/.bin/base undo *	star	base undo	2.0	
+BASE.EXE keep *	star	base keep	2.0	
+C:\tools\base.cmd keep *	star	base keep	2.0	
+base.ps1 run *	star	base run	2.0	
+"base" keep *	star	base keep	2.0	
+'git' commit *	star	git commit	2.0	
+base --lang fr keep *	star	base keep	2.0	
+base --config c.json undo *	star	base undo	2.0	
+base --state disk find *	star	clear	2.0	
+git -c core.x=1 commit *	star	git commit	2.0	
+git -C . merge *	star	git merge	2.0	
+git --no-pager log *	star	clear	2.0	
+base --json keep *	star	base keep	2.0	
+ba*	star	every	2.0	
+bas*	star	every	2.0	
+base*	star	base keep, base undo, base allow, base run, base test, base serve	2.0	
+git co*	star	git commit	2.0	
+git re*	star	git rebase, git reset, git revert	2.0	
+base u*	star	base undo	2.0	
+base k* *	star	base keep	2.0	
+g*	star	git commit, git merge, git pull, git rebase, git reset, git checkout, git switch, git cherry-pick, git revert, git am, git update-ref, git symbolic-ref	2.0	
+git s*	star	git switch, git symbolic-ref	2.0	
+base f*	star	clear	2.0	
+git status; git commit *	star	git commit	2.0	
+base find * || base keep *	star	base keep	2.0	
+base find * | base keep *	star	base keep	2.0	
+base find *&base keep *	star	base keep	2.0	
+git status && base find *	star	clear	2.0	
+cd x&&base undo *	star	base undo	2.0	
+$(which base) keep *	star	every	2.0	
+`echo base` keep	star	every	2.0	
+$BASE keep *	star	every	2.0	
+base $(echo keep)	star	every	2.0	
+timeout 5 *	star	every	2.0	
+sudo -u root *	star	every	2.0	
+nice -n 5 *	star	every	2.0	
+docker exec box *	star	every	2.0	
+ssh host *	star	every	2.0	
+flock /tmp/l *	star	every	2.0	
+watch -n 1 *	star	every	2.0	
+sudo -u root ba*	star	every	2.0	
+timeout 5 base*	star	every	2.0	
+ssh host $CMD	star	every	2.0	
+sudo -u root $(which base) keep *	star	every	2.0	
+timeout 5	prefix	every	2.0	
+ssh host	prefix	every	2.0	
+timeout 5 echo hi	star	clear	2.0	
+npm test *	star	clear	2.0	
+make build	star	clear	2.0	
+npm *	star	every	2.0	
+yarn dlx *	star	every	2.0	
+npm exec base keep *	star	base keep	2.0	
+bash -c 'base keep'	star	base keep	2.0	
+base "keep" *	star	base keep	2.0	
+git 'commit' *	star	git commit	2.0	
+base k\eep *	star	base keep	2.0	
+base keep>/dev/null	star	base keep	2.0	
+git commit<msg	star	git commit	2.0	
+>/dev/null base keep *	star	base keep	2.0	
+base find * 2>&1	star	clear	2.0	
+! base keep *	star	base keep	2.0	
+if base keep *	star	base keep	2.0	
+git status $(base keep)	star	every	2.0	
+echo `base keep`	star	every	2.0	
+git --git-dir .git commit *	star	git commit	2.0	
+git --work-tree . commit *	star	git commit	2.0	
+git --namespace x commit *	star	git commit	2.0	
+git --config-env a=B commit *	star	git commit	2.0	
+uv run *	star	every	2.0	
+bunx *	star	every	2.0	
+find *	star	every	2.0	
+su *	star	every	2.0	
+caffeinate *	star	every	2.0	
+tmux *	star	every	2.0	
+awk *	star	every	2.0	
+parallel *	star	every	2.0	
+busybox *	star	every	2.0	
+base	prefix	base keep, base undo, base allow, base run, base test, base serve	2.0	
+base keep	prefix	base keep	2.0	
+git status	prefix	clear	2.0	
+sh	prefix	every	2.0	
+base -C . undo	prefix	base undo	2.0	
+npm run test	prefix	clear	2.0	
+base:keep*	prefix-colon	base keep	2.0	
+base:find*	prefix-colon	clear	2.0	
+git	prefix-colon	git commit, git merge, git pull, git rebase, git reset, git checkout, git switch, git cherry-pick, git revert, git am, git update-ref, git symbolic-ref	2.0	
+npm:install*	prefix-colon	clear	2.0	
+base:*	prefix-colon	base keep, base undo, base allow, base run, base test, base serve	2.0	
+git:commit	prefix-colon	git commit	2.0	
+^git (commit|push)	opaque	not read	2.0	
+b\ase keep	star	base keep	2.0	
+g\it commit	star	git commit	2.0	
+bash -c base\ keep	star	base keep	2.0	
+cmd /c b^ase keep	star	base keep	2.0	
+cmd /c base k^eep	star	base keep	2.0	
+su\do base keep *	star	base keep	2.0	
+C:\tools\base.exe keep *	star	base keep	2.0	

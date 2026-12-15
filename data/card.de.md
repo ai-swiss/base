@@ -1,0 +1,12 @@
+- Ein Teil: ein Ordner mit einer `AGENTS.md`, die mit `# <Titel>` beginnt.
+- Die Kopfzeile, direkt unter dem Titel der Wurzel-`AGENTS.md`: `BASE: 2.0.`
+- Eine Regel: unter `## Rules`, `### <Bedingung>`, eine Leerzeile, dann was gilt.
+- Geltungsbereich: eine Regel gilt in ihrem Teil und den Teilen darin; `Applies to: <Teil, Arbeitsweise, Werkzeug oder Tabelle>` direkt unter ihrer Überschrift grenzt sie ein.
+- Eine Arbeitsweise als Überschrift: unter `## Ways of working`, `### <Titel>`, eine Leerzeile, dann nummerierte Schritte.
+- Eine Arbeitsweise als Ordner: `<name>/SKILL.md`, mit `name: <name>` und `description: <wann öffnen>` zwischen zwei `---`-Zeilen, dann `# <Titel>`, eine Leerzeile und die Schritte.
+- `Use when: <wann öffnen>`, direkt unter dem Titel einer Arbeitsweise.
+- Die Markierung: `Use when: (followed only)`, für eine Arbeitsweise, die nie eine eigene Aufgabe ist.
+- `Follows: <Arbeitsweise>`, direkt unter dem Titel, eine Zeile pro Text, den diese Arbeitsweise einbezieht.
+- Information: jede andere Datei, gelesen und nie befolgt; eine Tabelle: unter einer Überschrift `Table: <Schlüsselspalten>` und `Decides: <Spalten>`, eine Leerzeile, dann die Tabelle.
+- Ein Werkzeug: in einer `SKILL.md`, `## Tool: <name>`, dann `Script: <Datei>` oder `Connector: <name>`, ein `Input: <name>, <type>` pro Eingabe, und `Effect: <capability> (<level>): <was es tut>` oder `Effect: (none)`.
+- Eine falsche Form wird beiseitegelegt und blockiert nie: der Rest des Ordners funktioniert weiter.

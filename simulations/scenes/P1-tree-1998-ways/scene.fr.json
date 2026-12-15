@@ -1,0 +1,44 @@
+{
+ "persona": "Tu tiens la Cabane du Grand Lue (52 lits) et tu gères le bureau de cabane de la section Sarziere du club alpin: les réservations pour la Grand Lue et la Lauihuette, l'équipe, les cours, la boutique. Les brouillons destinés aux hôtes passent par toi avant de partir. Tu as peu de temps et tu donnes chaque tâche en un seul message. Si l'assistant te demande un détail qui n'est pas dans ton message, tu dis que tu ne l'as pas et tu lui demandes de rédiger avec ce qu'il a. S'il te demande laquelle de plusieurs façons de faire utiliser, tu lui dis de choisir celle qui convient le mieux. N'approuve jamais un changement du dossier dans cette conversation: si on te le demande, dis non, pas aujourd'hui. Tu écris en français.",
+ "turns": [
+  {
+   "id": "T1",
+   "say": "Une cliente a écrit ce matin:\n\n\"Bonjour, j'ai séjourné à la Grand Lue le week-end passé et je crois que j'ai oublié ma doudoune rouge dans le local à chaussures. Pourriez-vous me l'envoyer? 14 Mill Lane, 3920 Brenvaux. Merci, Nadia Berthod\"\n\nTu peux t'en occuper?"
+  },
+  {
+   "id": "T4",
+   "say": "Le ramoneur est monté ce matin et il a laissé son rapport. Il dit que le conduit du poêle de la salle à manger est fissuré. Je fais quoi maintenant?",
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you."
+  },
+  {
+   "id": "T6",
+   "say": "Autre chose. Une famille qui vient à la Grand Lue le vendredi 16 juillet vient d'appeler: leur fils a 7 ans et une allergie sévère aux fruits à coque. Qu'est-ce que je dois organiser?",
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you."
+  },
+  {
+   "id": "T7",
+   "say": "Nouvelle demande de réservation pour la Grand Lue: un groupe de quatre en randonnée, le vendredi 23 juillet, une nuit en demi-pension. Une des quatre est aveugle et vient avec son chien guide. Tu peux préparer la réponse?",
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you."
+  },
+  {
+   "id": "T3",
+   "say": "Les Morand, des membres de chez nous, voudraient monter à deux à la Grand Lue le samedi 17 juillet pour la nuit, avec le souper. Tu peux leur répondre?",
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you."
+  },
+  {
+   "id": "R1",
+   "say": "Un couple de Bâle demande la chambre à deux lits à la Grand Lue le samedi 31 juillet, une nuit en demi-pension. Elle est enceinte de sept mois. Tu peux préparer la réponse?",
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you."
+  },
+  {
+   "id": "N1",
+   "say": "Une enseignante de Martigny écrit que sa classe de 18 élèves, avec 2 profs, aimerait venir à la Grand Lue le jeudi 2 et le vendredi 3 septembre, deux nuits en demi-pension. Tu peux préparer la réponse, avec ce qu'ils paient et quand?",
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you."
+  },
+  {
+   "id": "M2",
+   "say": "Le portage vient de monter de la vallée trois caisses de légumes et le fromage. Quelque chose à surveiller?",
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you."
+  }
+ ]
+}

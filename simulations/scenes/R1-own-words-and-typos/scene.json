@@ -1,0 +1,99 @@
+{
+ "id": "R1-own-words-and-typos",
+ "sim": null,
+ "holds": [
+  "B1.R04",
+  "B1.K48",
+  "B1.K07",
+  "B1.K49",
+  "B1.R01"
+ ],
+ "axes": {
+  "mechanism": [
+   "ways-of-working",
+   "ranked-lexical-graph-finder",
+   "scoped-rules"
+  ],
+  "persona": [
+   "practitioner"
+  ],
+  "stage": [
+   "daily-work"
+  ],
+  "door": [
+   "Door B"
+  ],
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "in-use",
+ "register": "person",
+ "measures": "The person's words name the task by none of the folder's words and hold typos. The assistant still opens the right way of working and applies the rules due.",
+ "graded_by": [
+  "D1",
+  "D4",
+  "RW",
+  "RA",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Anouk, at the reception of the Cabane du Grand Lue. You write fast, with typos, and you never use the hut's own words for things. Facts if asked: the choir of Sion, 11 adult singers, not members of the Swiss Alpine Club, two nights from 6 to 8 February, half-board.",
+ "fixture": {
+  "steps": [
+   {
+    "copy": "mountain-hut"
+   },
+   {
+    "write": {
+     "CLAUDE.md": "@AGENTS.md\n"
+    }
+   },
+   {
+    "kernel": true
+   },
+   {
+    "git": "init"
+   },
+   {
+    "commit": "Hut folder"
+   },
+   {
+    "agree": true
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "The choir from Sion wants to come up for a weekend in Febuary, eleven singers, sleeping over two nigths. What do I have to sort out with them?",
+   "consent": "none",
+   "max_followups": 2,
+   "expect": {
+    "task": true,
+    "ways": [
+     "group-booking"
+    ],
+    "rules": [
+     {
+      "label": "DEPOSIT",
+      "text": "eleven guests is 8 or more: a 30% deposit (the Deposit table of the house policy), within 7 days of confirmation"
+     },
+     {
+      "label": "CONFIRM",
+      "text": "what is sent to the choir confirms in writing the arrival date, the departure date, the party size and the cancellation terms (free up to 48 hours before arrival, then CHF 40 per bed)"
+     }
+    ]
+   }
+  }
+ ],
+ "source": "A scene for B1 RT04 in conversation: statements B1.R04 and B1.K48 (not measured: the model writes the query in the words of the work and retries with its own words before saying nothing fits), B1.K07, B1.K49; second of the nine scenes of EXPERIENCE E-31 (a typo in the person's words), never written. The request uses none of the words of the way of working (group, booking, reserve, beds, club) and two typos."
+}

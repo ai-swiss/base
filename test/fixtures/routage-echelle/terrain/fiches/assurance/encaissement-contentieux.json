@@ -1,0 +1,221 @@
+{
+ "agent": {
+  "id": "encaissement-contentieux",
+  "title": "Primes, encaissement et contentieux",
+  "description": "Facture les primes d'assurance, encaisse les paiements, accorde les plans de paiement, relance et poursuit les primes impayées, rembourse les primes dues et applique les subsides.",
+  "use_when": "Quand la demande concerne une facture de prime d'Arvelin Assurances, son paiement, un retard ou un impayé de prime, une poursuite pour primes, un remboursement de prime ou un subside.",
+  "keywords": ["prime", "facture de prime", "rappel", "poursuite", "subside"]
+ },
+ "fiches": [
+  {
+   "id": "duplicata-facture-de-prime",
+   "title": "Envoyer un duplicata de facture de prime",
+   "description": "Renvoyer une facture de prime égarée, avec un bulletin de paiement valable, sans modifier l'échéance.",
+   "use_when": "Quand une personne assurée ou une entreprise dit ne pas avoir reçu ou avoir perdu une facture de prime dont elle ne conteste pas le montant.",
+   "keywords": ["duplicata", "facture de prime", "bulletin de paiement"],
+   "examples": ["Monsieur Cuendet n'a jamais reçu sa facture de prime du deuxième trimestre, je lui renvoie quoi?", "Il me faut une copie de la facture de prime ménage 2026 pour une cliente"],
+   "avoid_when": ["La personne conteste le montant de la facture: voir la contestation d'une facture de prime", "La personne veut une attestation des primes payées pour les impôts: c'est le service à la clientèle"],
+   "etapes": ["Retrouver la facture dans le compte de primes et vérifier qu'elle est encore ouverte", "Contrôler l'adresse d'envoi enregistrée", "Générer le duplicata avec la référence de paiement d'origine", "Noter l'envoi au dossier, sans suspendre le cycle de rappel sauf si l'adresse était fausse"]
+  },
+  {
+   "id": "contestation-facture-prime-particulier",
+   "title": "Traiter une facture de prime contestée (particulier)",
+   "description": "Vérifier et, si nécessaire, corriger une facture de prime qu'une personne assurée à titre privé juge fausse.",
+   "use_when": "Quand une personne assurée à titre privé conteste le montant, la période ou le rabais d'une facture de prime individuelle.",
+   "keywords": ["facture contestée", "prime", "correction", "particulier"],
+   "examples": ["Une assurée dit que sa prime ne tient pas compte du rabais famille, comment je vérifie?", "Le client est facturé pour une complémentaire qu'il a résiliée fin juin", "Facture de prime contestée, la personne dit avoir déménagé dans une zone moins chère"],
+   "avoid_when": ["Le preneur est une entreprise qui conteste un décompte collectif: voir la contestation d'un décompte de prime d'entreprise", "La personne conteste une facture de soins ou un décompte de prestations: ce sont les prestations", "La personne conteste le tarif lui-même et non son application: c'est une réclamation au service à la clientèle"],
+   "etapes": ["Geler le cycle de rappel sur la facture contestée", "Comparer la facture avec la police en vigueur à la date de facturation (couvertures, rabais, zone)", "Si l'erreur vient d'une mutation non saisie, la faire corriger par l'équipe concernée puis refacturer", "Envoyer la facture rectifiée ou la lettre de maintien motivée", "Lever le gel"]
+  },
+  {
+   "id": "contestation-decompte-prime-entreprise",
+   "title": "Traiter un décompte de prime contesté (entreprise)",
+   "description": "Instruire la contestation par une entreprise de sa facture d'acompte ou de son décompte de prime collectif.",
+   "use_when": "Quand une entreprise assurée par contrat collectif (perte de gain, accident, flotte) conteste une facture d'acompte ou un décompte de prime.",
+   "keywords": ["décompte de prime", "entreprise", "acompte", "contrat collectif"],
+   "examples": ["La fiduciaire de Garage Perrin Sàrl conteste l'acompte de prime perte de gain, trop élevé selon elle", "Une entreprise dit avoir été facturée pour douze véhicules alors qu'elle en a neuf"],
+   "avoid_when": ["La contestation vient d'une personne assurée à titre privé: voir la facture de prime contestée d'un particulier", "L'entreprise remet sa déclaration de masse salariale pour le décompte définitif: le recalcul appartient à la souscription entreprises"],
+   "etapes": ["Suspendre les rappels sur le poste contesté", "Vérifier la base de calcul facturée (masse salariale provisoire, nombre de véhicules, taux)", "Sauf si l'écart vient de la base contractuelle elle-même, auquel cas transmettre à la souscription entreprises, corriger et refacturer", "Répondre à l'entreprise et à son courtier, puis relancer l'échéancier"]
+  },
+  {
+   "id": "changement-mode-periodicite-paiement",
+   "title": "Changer la périodicité ou le mode de paiement des primes",
+   "description": "Passer une police d'un paiement annuel à un paiement fractionné ou inversement, ou mettre en place un prélèvement.",
+   "use_when": "Quand une personne assurée à jour dans ses paiements demande à payer ses primes à un autre rythme ou par prélèvement.",
+   "keywords": ["périodicité", "mensualisation", "prélèvement", "mode de paiement"],
+   "examples": ["La cliente veut payer sa prime véhicule par mois au lieu d'une fois par an", "Comment je mets en place un prélèvement pour les primes de la famille Jaquier?"],
+   "avoid_when": ["La personne a déjà des primes en retard et demande un échelonnement: voir les plans de paiement", "La personne change le compte sur lequel elle reçoit ses remboursements de soins: c'est le service à la clientèle"],
+   "etapes": ["Vérifier qu'aucune facture n'est échue", "Calculer le supplément de fractionnement et l'annoncer", "Saisir la nouvelle périodicité à partir de la prochaine échéance, ou l'autorisation de prélèvement signée", "Envoyer le nouvel échéancier"]
+  },
+  {
+   "id": "plan-paiement-avant-poursuite",
+   "title": "Accorder un plan de paiement avant poursuite",
+   "description": "Échelonner des primes échues tant qu'aucune poursuite n'a été engagée.",
+   "use_when": "Quand une personne assurée ou une entreprise en retard de primes demande un échelonnement et qu'aucune réquisition de poursuite n'a été déposée.",
+   "keywords": ["plan de paiement", "arrangement", "échelonnement", "retard"],
+   "examples": ["Un assuré a trois mois de primes en retard et propose de payer 200 francs par mois", "Madame Oberson a reçu la sommation et demande un arrangement, c'est encore possible?"],
+   "avoid_when": ["Une poursuite est déjà en cours pour ces primes: voir le plan de paiement après poursuite", "Un plan existe déjà et n'a pas été tenu: voir le plan de paiement rompu"],
+   "etapes": ["Arrêter le montant total échu, frais de rappel compris", "Vérifier la durée maximale autorisée selon le montant (au-delà de 12 mensualités, accord de la personne responsable d'équipe)", "Rédiger la convention avec la clause de caducité au premier retard", "Suspendre les rappels pendant la durée du plan"]
+  },
+  {
+   "id": "plan-paiement-apres-poursuite",
+   "title": "Accorder un plan de paiement après poursuite",
+   "description": "Convenir d'un échelonnement alors qu'un commandement de payer a déjà été notifié.",
+   "use_when": "Quand une personne débitrice poursuivie pour des primes demande à payer par acomptes après la notification du commandement de payer.",
+   "keywords": ["plan de paiement", "poursuite en cours", "commandement de payer", "acomptes"],
+   "examples": ["Le débiteur a reçu le commandement de payer hier et veut un arrangement pour éviter la saisie", "On peut encore échelonner une fois la poursuite lancée?"],
+   "avoid_when": ["Aucune poursuite n'a été déposée: voir le plan de paiement avant poursuite", "La personne a fait opposition au commandement de payer: voir le traitement d'une opposition"],
+   "etapes": ["Ajouter au montant dû les frais de poursuite et les intérêts", "Exiger le retrait de toute opposition et une reconnaissance de dette signée", "Fixer les acomptes et laisser la poursuite ouverte, sans requérir la continuation tant que le plan est tenu", "Surveiller le délai de péremption de la poursuite"]
+  },
+  {
+   "id": "plan-paiement-non-respecte",
+   "title": "Constater la rupture d'un plan de paiement",
+   "description": "Mettre fin à un plan de paiement non tenu et reprendre le recouvrement là où il s'était arrêté.",
+   "use_when": "Quand une mensualité d'un plan de paiement en cours n'a pas été payée à la date convenue.",
+   "keywords": ["plan rompu", "caducité", "reprise du recouvrement"],
+   "examples": ["Le plan de Monsieur Tinguely n'est plus payé depuis deux mois, je fais quoi?", "La débitrice demande un deuxième plan après avoir lâché le premier"],
+   "avoid_when": ["La personne n'a jamais eu de plan: voir le plan de paiement avant ou après poursuite", "La mensualité a été payée mais mal référencée: voir le paiement non attribué"],
+   "etapes": ["Vérifier qu'aucun paiement non attribué ne correspond à la mensualité manquante", "Envoyer l'avis de caducité avec un dernier délai de dix jours", "À l'échéance, exiger le solde entier et réactiver le rappel ou la poursuite", "Refuser tout nouveau plan sans versement préalable d'un tiers du solde"]
+  },
+  {
+   "id": "premier-rappel-de-prime",
+   "title": "Rappel de paiement",
+   "description": "Envoyer le premier rappel pour une prime échue et répondre aux réactions qu'il suscite.",
+   "use_when": "Quand une prime est échue depuis plus de trente jours sans paiement ni contestation et qu'aucun rappel n'a encore été envoyé.",
+   "keywords": ["rappel", "prime échue", "frais de rappel"],
+   "examples": ["Je dois sortir les rappels de primes du mois, quelle est la marche à suivre?", "Un assuré demande l'annulation des frais du premier rappel parce qu'il était hospitalisé"],
+   "avoid_when": ["Un premier rappel est déjà resté sans effet: voir la sommation", "La facture est contestée et gelée: traiter d'abord la contestation"],
+   "etapes": ["Extraire les postes échus et écarter ceux qui sont gelés ou sous plan", "Contrôler les paiements reçus les cinq derniers jours", "Émettre le rappel avec un délai de quinze jours", "Traiter les demandes d'annulation de frais selon la grille (première fois: accordée)"]
+  },
+  {
+   "id": "sommation-avant-suspension-couverture",
+   "title": "Envoyer la sommation avec menace de suspension",
+   "description": "Adresser la sommation formelle après un rappel resté sans effet, avec le délai légal et l'annonce de la suspension de couverture.",
+   "use_when": "Quand un premier rappel de prime est resté sans paiement à l'issue de son délai.",
+   "keywords": ["sommation", "mise en demeure", "suspension de couverture"],
+   "examples": ["Le rappel de la police ménage Baumann est échu, on passe à la sommation?", "Quel délai je mets dans la sommation avant de suspendre la couverture?"],
+   "avoid_when": ["Aucun rappel n'a encore été envoyé: voir le rappel de paiement", "La sommation est échue et la couverture déjà suspendue: voir la réquisition de poursuite"],
+   "etapes": ["Vérifier la preuve d'envoi du premier rappel", "Émettre la sommation en recommandé avec le délai de quatorze jours et les conséquences écrites", "À l'échéance sans paiement, enregistrer la suspension de couverture et en informer les équipes de prestations et de sinistres", "Programmer la revue du dossier pour la poursuite"]
+  },
+  {
+   "id": "requisition-poursuite-personne-privee",
+   "title": "Déposer une réquisition de poursuite (particulier)",
+   "description": "Engager la poursuite contre une personne privée pour des primes restées impayées après sommation.",
+   "use_when": "Quand la sommation adressée à une personne assurée à titre privé est échue sans paiement ni arrangement et que le montant dépasse le seuil de poursuite.",
+   "keywords": ["réquisition de poursuite", "office des poursuites", "particulier", "primes impayées"],
+   "examples": ["La sommation de Madame Liechti est échue depuis trois semaines, je lance la poursuite?", "À partir de quel montant on poursuit un particulier pour des primes?"],
+   "avoid_when": ["La partie débitrice est une entreprise: voir la poursuite contre une entreprise", "Le solde est inférieur à 150 francs: le poste part en abandon de créance, validé par la personne responsable d'équipe"],
+   "etapes": ["Vérifier le domicile actuel de la personne débitrice", "Arrêter la créance: primes, frais, intérêts à la date de la réquisition", "Déposer la réquisition auprès de l'office du domicile et payer l'avance de frais", "Enregistrer le numéro de poursuite et l'échéance de suivi"]
+  },
+  {
+   "id": "poursuite-entreprise-ou-faillite",
+   "title": "Poursuivre une entreprise pour des primes impayées",
+   "description": "Engager le recouvrement forcé contre une entreprise et produire la créance si une faillite est ouverte.",
+   "use_when": "Quand une entreprise preneuse d'un contrat collectif n'a pas payé ses primes après sommation, ou quand sa faillite est publiée.",
+   "keywords": ["poursuite", "entreprise", "faillite", "production de créance"],
+   "examples": ["Transports Vuilleumier SA doit quatre acomptes de prime accident, sommation échue", "La faillite d'une entreprise assurée vient d'être publiée, comment on produit nos primes?"],
+   "avoid_when": ["La partie débitrice est une personne privée: voir la réquisition de poursuite d'un particulier", "L'entreprise conteste la créance devant un tribunal: le dossier passe au juridique du groupe"],
+   "etapes": ["Vérifier au registre du commerce la raison sociale, le siège et l'état de l'entreprise", "Informer la souscription entreprises et le courtier avant tout dépôt", "Déposer la réquisition au siège, ou produire la créance auprès de l'office des faillites dans le délai publié", "Signaler aux prestations accident la suspension ou la fin de couverture qui en découle"]
+  },
+  {
+   "id": "opposition-commandement-de-payer",
+   "title": "Traiter une opposition à un commandement de payer",
+   "description": "Réagir à l'opposition formée par une personne débitrice et décider de la suite: retrait négocié ou mainlevée.",
+   "use_when": "Quand l'office des poursuites annonce qu'une personne débitrice a fait opposition à un commandement de payer pour des primes.",
+   "keywords": ["opposition", "mainlevée", "commandement de payer"],
+   "examples": ["Opposition totale reçue sur la poursuite Rossier, on fait quoi?", "Le débiteur a fait opposition mais dit au téléphone qu'il veut payer par acomptes"],
+   "avoid_when": ["La personne n'a pas fait opposition et demande seulement un échelonnement: voir le plan de paiement après poursuite", "La poursuite s'est terminée sans paiement: voir l'acte de défaut de biens"],
+   "etapes": ["Contacter la personne débitrice pour connaître le motif de l'opposition", "Si le motif est une facture fausse, faire vérifier la créance avant toute autre démarche", "Proposer le retrait de l'opposition contre un plan, sinon préparer la requête de mainlevée avec la police et les factures", "Uniquement si la mainlevée est refusée, transmettre le dossier au juridique du groupe"]
+  },
+  {
+   "id": "acte-defaut-de-biens",
+   "title": "Gérer un acte de défaut de biens",
+   "description": "Enregistrer un acte de défaut de biens reçu pour des primes, amortir la créance et organiser sa surveillance.",
+   "use_when": "Quand l'office des poursuites délivre un acte de défaut de biens au terme d'une poursuite pour primes.",
+   "keywords": ["acte de défaut de biens", "amortissement", "créance irrécouvrable"],
+   "examples": ["On a reçu un acte de défaut de biens pour 1 840 francs de primes, comment je le comptabilise?", "Une ancienne assurée veut racheter son acte de défaut de biens"],
+   "avoid_when": ["La poursuite est encore en cours: voir l'opposition ou le plan de paiement après poursuite"],
+   "etapes": ["Enregistrer l'acte et son échéance de prescription", "Passer la créance en perte selon le schéma comptable", "Inscrire la personne débitrice au fichier de surveillance pour une relance périodique", "En cas d'offre de rachat, appliquer la grille de rabais et délivrer la quittance"]
+  },
+  {
+   "id": "remboursement-prime-payee-en-trop",
+   "title": "Rembourser une prime payée en trop",
+   "description": "Restituer un paiement de prime fait à double ou supérieur au montant dû.",
+   "use_when": "Quand le compte de primes d'une personne assurée ou d'une entreprise présente un solde en sa faveur à la suite d'un paiement à double ou trop élevé.",
+   "keywords": ["remboursement", "trop-perçu", "paiement à double"],
+   "examples": ["La cliente a payé deux fois sa prime annuelle RC, elle veut récupérer la deuxième", "Solde créditeur de 312 francs sur un compte de primes, je rembourse ou je reporte?"],
+   "avoid_when": ["Le solde vient d'une résiliation ou d'une fin de contrat: voir le remboursement de prime après résiliation", "Le solde vient d'un subside versé après coup: voir le subside rétroactif"],
+   "etapes": ["Vérifier qu'aucune autre facture ouverte du même preneur ne doit être compensée", "Demander si la personne préfère le report sur la prochaine prime", "Contrôler le compte de versement, qui doit être celui d'origine du paiement ou confirmé par écrit", "Ordonner le remboursement avec double validation au-dessus de 1 000 francs"]
+  },
+  {
+   "id": "remboursement-prime-apres-resiliation",
+   "title": "Rembourser la prime non courue après une fin de contrat",
+   "description": "Calculer et verser la part de prime payée d'avance qui correspond à la période postérieure à la fin du contrat.",
+   "use_when": "Quand un contrat prend fin en cours de période (résiliation après sinistre, départ, décès, vente du véhicule) et que la prime avait été payée d'avance.",
+   "keywords": ["prorata", "prime non courue", "fin de contrat", "ristourne"],
+   "examples": ["Police véhicule annulée au 15 avril, prime annuelle payée en janvier: combien je rends?", "Décompte final de primes pour la succession de Monsieur Ansermet"],
+   "avoid_when": ["Le contrat continue et la personne a simplement payé deux fois: voir le remboursement d'une prime payée en trop", "La fin de contrat n'est pas encore enregistrée: uniquement une fois la résiliation saisie par le service à la clientèle, sinon lui renvoyer la demande"],
+   "etapes": ["Vérifier la date de fin enregistrée et son motif", "Calculer le prorata, sauf pour les cas où les conditions générales laissent la prime acquise en entier", "Compenser avec les éventuels postes ouverts", "Verser le solde et envoyer le décompte final"]
+  },
+  {
+   "id": "enregistrement-nouveau-subside",
+   "title": "Enregistrer un subside",
+   "description": "Saisir une décision de subside annoncée par le canton et l'appliquer aux prochaines factures de prime.",
+   "use_when": "Quand une décision de subside arrive pour une personne assurée qui n'en avait pas, avec effet à partir d'une date future ou du mois courant.",
+   "keywords": ["subside", "décision cantonale", "réduction de prime"],
+   "examples": ["Nouvelle décision de subside reçue pour la famille Dénériaz dès le 1er janvier", "Comment je saisis un subside partiel sur une police?"],
+   "avoid_when": ["La décision porte sur des mois déjà facturés: voir le subside rétroactif", "La décision met fin au droit: voir la fin de subside"],
+   "etapes": ["Rapprocher la décision de la bonne personne assurée (numéro, date de naissance)", "Saisir le montant mensuel et la période de validité", "Contrôler la première facture nette émise", "Classer la décision au dossier"]
+  },
+  {
+   "id": "subside-retroactif-correction-factures",
+   "title": "Appliquer un subside rétroactif",
+   "description": "Corriger les primes déjà facturées lorsqu'un subside est accordé ou modifié pour une période passée.",
+   "use_when": "Quand une décision de subside couvre des mois déjà facturés ou déjà payés par la personne assurée.",
+   "keywords": ["subside rétroactif", "correction", "refacturation"],
+   "examples": ["Le canton accorde le subside avec effet au 1er mars et on est en septembre", "L'assuré a payé plein tarif pendant six mois avant sa décision de subside, on lui rend la différence?"],
+   "avoid_when": ["Le subside ne prend effet que dans le futur: voir l'enregistrement d'un subside", "Le trop-payé vient d'une erreur de paiement et non d'un subside: voir la prime payée en trop"],
+   "etapes": ["Saisir la décision avec sa date d'effet passée", "Recalculer les factures de la période et annuler les frais de rappel qui en découlent", "Si une poursuite est en cours sur ces primes, réduire la créance auprès de l'office", "Rembourser ou reporter le solde créditeur"]
+  },
+  {
+   "id": "fin-ou-reduction-subside",
+   "title": "Traiter la fin ou la réduction d'un subside",
+   "description": "Arrêter ou réduire un subside sur annonce du canton et refacturer la différence si l'effet est passé.",
+   "use_when": "Quand le canton annonce qu'une personne assurée perd son subside ou voit son montant baisser.",
+   "keywords": ["fin de subside", "réduction", "rattrapage de prime"],
+   "examples": ["Subside supprimé au 30 juin pour une assurée, annonce reçue en août", "Le client ne comprend pas pourquoi sa prime a doublé ce mois"],
+   "avoid_when": ["La décision accorde ou augmente un subside: voir l'enregistrement d'un subside ou le subside rétroactif", "La personne conteste la décision du canton: elle doit s'adresser au canton, pas à nous"],
+   "etapes": ["Saisir la fin ou le nouveau montant à la date d'effet", "Émettre la facture de rattrapage pour les mois déjà facturés", "Proposer d'office un plan de paiement si le rattrapage dépasse deux primes mensuelles", "Envoyer la lettre explicative"]
+  },
+  {
+   "id": "paiement-recu-non-attribue",
+   "title": "Attribuer un paiement sans référence",
+   "description": "Identifier le compte de primes auquel se rapporte un versement arrivé sans référence exploitable.",
+   "use_when": "Quand un paiement figure au compte d'attente de l'encaissement, ou quand une personne affirme avoir payé une prime qui apparaît encore ouverte.",
+   "keywords": ["paiement non attribué", "compte d'attente", "preuve de paiement"],
+   "examples": ["Le client jure avoir payé sa prime en mars, on ne voit rien sur son compte", "Versement de 487,60 francs sans référence dans le compte d'attente"],
+   "avoid_when": ["Le paiement est bien attribué mais fait à double: voir le remboursement d'une prime payée en trop"],
+   "etapes": ["Demander la preuve de paiement avec la date et le compte débité", "Chercher le versement dans le compte d'attente par montant et par nom", "Réaffecter le paiement à la bonne facture avec la date de valeur d'origine", "Annuler les rappels et frais émis à tort"]
+  },
+  {
+   "id": "prelevement-de-prime-rejete",
+   "title": "Traiter un prélèvement de prime rejeté",
+   "description": "Reprendre l'encaissement d'une prime lorsque la banque de la personne assurée a refusé le prélèvement.",
+   "use_when": "Quand un prélèvement de prime revient impayé (provision insuffisante, compte clôturé, opposition de la personne titulaire).",
+   "keywords": ["prélèvement rejeté", "retour de débit", "compte clôturé"],
+   "examples": ["Le prélèvement de la prime de mai est revenu pour compte soldé", "Deuxième rejet de suite pour la police Schneuwly, je retire le prélèvement?"],
+   "avoid_when": ["La personne veut mettre en place ou modifier un prélèvement sans incident: voir le changement de périodicité ou de mode de paiement", "Le rejet vient d'une panne du fichier de prélèvements pour tout le portefeuille: c'est un incident à annoncer au support informatique du groupe"],
+   "etapes": ["Lire le motif de rejet transmis par la banque", "Émettre une facture avec bulletin pour la prime concernée, frais de retour compris", "Après deux rejets consécutifs, retirer le prélèvement et repasser la police en facturation", "Écrire à la personne assurée"]
+  },
+  {
+   "id": "levee-suspension-apres-paiement",
+   "title": "Lever une suspension de couverture après paiement",
+   "description": "Rétablir la couverture d'une police suspendue pour non-paiement une fois l'arriéré réglé.",
+   "use_when": "Quand une personne assurée ou une entreprise dont la couverture est suspendue pour primes impayées a payé tout l'arriéré, frais compris.",
+   "keywords": ["levée de suspension", "remise en vigueur", "arriéré payé"],
+   "examples": ["Monsieur Grandjean a tout réglé ce matin, à partir de quand est-il de nouveau couvert?", "Un sinistre est survenu pendant la suspension, la personne a payé depuis: qui décide?"],
+   "avoid_when": ["Le paiement n'est que partiel: voir le plan de paiement avant ou après poursuite", "La question porte sur la prise en charge d'un sinistre survenu pendant la suspension: c'est l'équipe de sinistres ou de prestations concernée qui décide"],
+   "etapes": ["Vérifier la réception effective de tout l'arriéré et sa date de valeur", "Enregistrer la remise en vigueur à compter du paiement, sans effet rétroactif", "Retirer la poursuite auprès de l'office si elle était engagée", "Confirmer par écrit la date de reprise aux équipes de prestations et à la personne assurée"]
+  }
+ ]
+}

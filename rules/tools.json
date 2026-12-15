@@ -1,0 +1,12 @@
+{
+  "about": "Versions of the rule tools that npm does not install. scripts/check-rules.mjs refuses a different version, because a count measured by another version is not comparable with rules/ceilings.json. The npm tools are pinned in devDependencies of package.json. Print the install commands with: node scripts/check-rules.mjs --print-install",
+  "pip": {
+    "ruff": "0.17.6",
+    "mypy": "2.4.1",
+    "reuse": "6.3.0",
+    "zizmor": "1.33.1"
+  },
+  "go": {
+    "actionlint": { "module": "github.com/rhysd/actionlint/cmd/actionlint", "version": "1.7.12" }
+  }
+}

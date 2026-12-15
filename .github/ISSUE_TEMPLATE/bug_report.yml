@@ -1,36 +1,45 @@
-name: Signaler un bug
-description: Problème reproductible dans le cœur, la CLI, le MCP, le Studio, les packages ou un exemple.
+name: Report a bug
+description: A reproducible defect in the program (dist/base.mjs), the converter (dist/base-from-1.mjs), the MCP server, BASE Studio, a contrib module, an example or the docs.
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        Pour une question d'usage («comment faire ?»), utilisez les liens d'aide de l'écran précédent : le concierge BASE répond déjà à la plupart de ces questions. Ce formulaire sert aux défauts reproductibles.
+        This form is for reproducible defects. For a question of use, start with START-HERE.md or docs/quickstart.md. You can write in English or in French.
   - type: textarea
     id: what
     attributes:
-      label: Que s'est-il passé ?
-      description: Ce que vous avez fait, et ce qui n'a pas fonctionné.
+      label: What happened
+      description: What you did, and what went wrong.
     validations:
       required: true
   - type: textarea
     id: repro
     attributes:
-      label: Étapes de reproduction
-      description: Commandes exactes. Ajoutez la sortie de `node tools/base.mjs validate --root .` si elle est pertinente.
+      label: Steps to reproduce
+      description: The exact commands, and the output concerned (for example of `node dist/base.mjs -C <folder> check`). Leave out any private content of your folder.
       render: shell
     validations:
       required: true
-  - type: input
+  - type: textarea
     id: expected
     attributes:
-      label: Comportement attendu
+      label: Expected behaviour
+      description: What you expected the command, the server or Studio to do or print.
+    validations:
+      required: true
+  - type: textarea
+    id: version
+    attributes:
+      label: Output of `node dist/base.mjs version`
+      description: It names the program, the version of the format and its edition (the line `issue:`), the version of Unicode, the configuration and the modules in use.
+      render: text
     validations:
       required: true
   - type: textarea
     id: env
     attributes:
-      label: Environnement
-      description: Version de Node (`node -v`), système d'exploitation, et surface concernée (CLI / MCP / Studio / Cursor / Claude Code).
+      label: Environment
+      description: Node version (`node -v`), operating system, and the surface concerned (command line, MCP server, Studio, converter, contrib module, docs).
     validations:
       required: true

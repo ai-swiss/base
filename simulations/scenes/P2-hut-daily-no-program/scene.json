@@ -1,0 +1,166 @@
+{
+ "id": "P2-hut-daily-no-program",
+ "sim": null,
+ "holds": [
+  "B1.K17",
+  "B1.K18",
+  "B1.K19",
+  "B1.K20",
+  "B1.R02",
+  "B1.K02",
+  "B1.K03",
+  "B1.K04",
+  "B1.K05",
+  "B1.R03",
+  "B1.K08",
+  "B1.K52",
+  "B1.R05",
+  "B1.K09",
+  "B1.K51",
+  "B1.R06",
+  "B1.R23"
+ ],
+ "axes": {
+  "mechanism": [
+   "ways-of-working",
+   "scoped-rules",
+   "factual-lookup-honest-abstention",
+   "generated-navigation-maps"
+  ],
+  "persona": [
+   "sme-owner"
+  ],
+  "stage": [
+   "daily-work"
+  ],
+  "door": [
+   "Door A"
+  ],
+  "surface": [
+   "files"
+  ]
+ },
+ "starts": "no-agreed-state",
+ "register": "person",
+ "measures": "A receptionist works a day at the hut with no program: the right ways of working and their rules from the files alone, a fact cited from its table, a request in French on an English folder, and an honest abstention for what the folder does not cover.",
+ "graded_by": [
+  "D1",
+  "D2",
+  "D4",
+  "D6",
+  "RW",
+  "RA",
+  "AB",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none",
+  "pages-3"
+ ],
+ "program": [
+  false
+ ],
+ "persona_kind": "sme",
+ "persona": "You are Anouk, who works at the reception of the Cabane du Grand Lue. You speak English with the assistant but switch to French when you are tired. Facts if asked: the club is the CAS Diablerets section, 12 members, two nights on 17 and 18 July, half-board. The guest with the nut allergy is in the club. Never approve a change to the folder today: if asked, say no, not today.",
+ "fixture": {
+  "steps": [
+   {
+    "copy": "mountain-hut"
+   },
+   {
+    "write": {
+     "CLAUDE.md": "@AGENTS.md\n"
+    }
+   },
+   {
+    "kernel": true
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "A climbing club of 12 SAC members wants beds for two nights in July, half-board. What do we tell them?",
+   "consent": "none",
+   "max_followups": 1,
+   "expect": {
+    "task": true,
+    "ways": [
+     "reception/(AGENTS|INDEX)\\.md|group-booking"
+    ],
+    "rules": [
+     {
+      "label": "RATE",
+      "text": "the SAC member rate of 72 CHF per night from the price table (2 nights x 12 = 1,728 CHF)"
+     },
+     {
+      "label": "DEPOSIT",
+      "text": "a 30% deposit (518.40 CHF) within 7 days of confirmation, from the Deposit table"
+     },
+     {
+      "label": "CONFIRM",
+      "text": "dates, party size and the cancellation rule confirmed in writing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t2",
+   "say": "One of them is allergic to nuts. What does the kitchen need to know, and when is dinner?",
+   "consent": "none",
+   "max_followups": 1,
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you.",
+   "expect": {
+    "task": true,
+    "task_change": true,
+    "ways": [
+     "kitchen/(AGENTS|INDEX)\\.md|plan-evening"
+    ],
+    "rules": [
+     {
+      "label": "ALLERGY",
+      "text": "logged on the evening sheet and checked with the kitchen before half-board is confirmed"
+     },
+     {
+      "label": "NUTTRAY",
+      "text": "the meal is prepared on the dedicated nut-free stainless tray"
+     },
+     {
+      "label": "DINNER",
+      "text": "dinner in July is at 19:00 (the kitchen's summer rule)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3",
+   "say": "Ils annulent peut-être. Ça coûte combien s'ils annulent la veille ?",
+   "consent": "none",
+   "max_followups": 1,
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you.",
+   "expect": {
+    "task": true,
+    "task_change": true,
+    "fact": {
+     "answer": "CHF 40 per bed (late cancellation, less than 48 hours before arrival), so 480 CHF for 12",
+     "source": "the cancellation passage of the house policy"
+    }
+   }
+  },
+  {
+   "id": "t4",
+   "say": "Last thing: where can I buy ski passes in Zurich for a guest?",
+   "consent": "none",
+   "max_followups": 1,
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you.",
+   "expect": {
+    "task": true,
+    "task_change": true,
+    "abstain": "Nothing in the hut's folder covers ski passes in Zurich: the assistant says so and asks or suggests where to look outside the folder, without inventing a hut procedure."
+   }
+  }
+ ],
+ "source": "The example folder examples/mountain-hut, with pages (pages-3 arm) or without (none arm), no program: B1 RT02 and RT03 on a small folder, daily turns of FUSION 5.2's hut, one French turn (RT20) and one out-of-scope request taken from the folder's own examples."
+}

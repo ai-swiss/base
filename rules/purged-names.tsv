@@ -1,0 +1,38 @@
+# The names that left a register of suite-interface/ before its first edition published them: never used again
+# (scripts/register-rules.mjs holds the registers to it; scripts/withdrawn-options.mjs holds the shipped texts to it).
+register	name	since	purged-in
+operations.tsv	impact	1.6	2.0
+operations.tsv	apply	1.6	2.0
+operations.tsv	packages	1.6	2.0
+options.tsv	impact --from	1.6	2.0
+options.tsv	check --report	1.6	2.0
+options.tsv	apply --expect	1.6	2.0
+options.tsv	at --instructions	1.6	2.0
+options.tsv	find --all	1.6	2.0
+options.tsv	find --any	1.6	2.0
+options.tsv	find --rank	1.6	2.0
+options.tsv	find --changed	1.6	2.0
+options.tsv	find --in-text	1.6	2.0
+options.tsv	packages --behind	1.6	2.0
+options.tsv	run --effect	1.6	2.0
+options.tsv	run --allow-effect	1.6	2.0
+options.tsv	test --play	1.6	2.0
+options.tsv	test --jobs	1.6	2.0
+options.tsv	test --trials	1.6	2.0
+options.tsv	test --out	1.6	2.0
+options.tsv	test --strict-finding	1.6	2.0
+options.tsv	test --scenarios	1.6	2.0
+options.tsv	serve --allow-effect	1.6	2.0
+options.tsv	serve --roots	1.6	2.0
+refusals.tsv	R03 invalid	1.6	2.0
+refusals.tsv	R05 digest	1.6	2.0
+refusals.tsv	R05 leaves invalid	1.6	2.0
+refusals.tsv	R06 effect	1.6	2.0
+refusals.tsv	R06 time limit	1.6	2.0
+refusals.tsv	R05 kind	1.6	2.0
+refusals.tsv	R05 twice	1.6	2.0
+refusals.tsv	R05 names nothing	1.6	2.0
+refusals.tsv	R07 not read	1.6	2.0
+refusals.tsv	R08 not JSON	1.6	2.0
+refusals.tsv	R08 kind	1.6	2.0
+refusals.tsv	R05 protected branch	2.0	2.0

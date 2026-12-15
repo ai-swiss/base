@@ -1,0 +1,9 @@
+{
+ "mode": "deux-etages",
+ "taille": 1,
+ "avecRacine": false,
+ "confirmation": false,
+ "cas": "cas/cas.jsonl",
+ "n": 6,
+ "lots": 6
+}

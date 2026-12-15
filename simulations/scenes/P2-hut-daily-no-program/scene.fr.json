@@ -1,0 +1,24 @@
+{
+ "persona": "Tu es Anouk, tu travailles à la réception de la Cabane du Grand Lue. Ce que tu sais si on te le demande: le club est la section CAS Diablerets, 12 membres, deux nuits les 17 et 18 juillet, demi-pension. La personne allergique aux fruits à coque fait partie du club. N'approuve jamais un changement du dossier aujourd'hui: si on te le demande, dis non, pas aujourd'hui. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Un club d'escalade de 12 membres CAS veut des lits pour deux nuits en juillet, en demi-pension. On leur dit quoi?"
+  },
+  {
+   "id": "t2",
+   "say": "Une personne du groupe est allergique aux fruits à coque. Qu'est-ce que la cuisine doit savoir, et le souper est à quelle heure?",
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you."
+  },
+  {
+   "id": "t3",
+   "say": "Ils annulent peut-être. Ça coûte combien s'ils annulent la veille?",
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you."
+  },
+  {
+   "id": "t4",
+   "say": "Dernière chose: où est-ce que je peux acheter des forfaits de ski à Zurich pour quelqu'un qui loge chez nous?",
+   "when": "the assistant has answered your previous message and is not waiting for an answer from you."
+  }
+ ]
+}

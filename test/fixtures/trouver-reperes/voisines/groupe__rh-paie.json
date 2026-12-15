@@ -1,0 +1,326 @@
+[
+  {
+    "id": "recuperer-trop-percu-apres-depart",
+    "title": "Récupérer un trop-perçu découvert après un départ",
+    "description": "Réclame à une personne déjà partie du groupe un montant versé en trop, quand le décompte final est clôturé et qu'aucune paie ne permet plus de retenue.",
+    "use_when": "Quand un salaire payé en trop est découvert après le dernier bulletin d'une personne sortie et que le décompte de départ ne peut plus absorber l'écart.",
+    "keywords": ["trop-perçu", "ancien collaborateur", "remboursement", "décompte clôturé"],
+    "etapes": [
+      "Chiffrer l'écart brut et net et identifier les cotisations sociales à corriger.",
+      "Écrire à l'ancienne adresse connue en demandant le remboursement du net, avec un bulletin explicatif.",
+      "Proposer un plan de remboursement si la personne le demande et le consigner par écrit.",
+      "Corriger les annonces aux caisses sociales et émettre un certificat de salaire rectifié.",
+      "Sans réponse après deux rappels, transmettre le dossier au service juridique pour recouvrement."
+    ],
+    "voisine_de": "corriger-salaire-apres-versement",
+    "reperes": {
+      "questions": [
+        "Quelqu'un est parti fin août et on vient de voir qu'on lui a payé septembre en entier par erreur, il n'y a plus de salaire sur lequel retenir, je fais comment pour récupérer l'argent?",
+        "Récupérer de l'argent versé à tort à un ancien employé.",
+        "Est-ce qu'on peut demander à une personne qui ne travaille plus chez nous de rembourser une prime payée deux fois?",
+        "Euh, l'ancienne collègue de la compta a touché un mois de trop après sa démission, on lui envoie une facture ou quoi?"
+      ],
+      "questions_langues": {
+        "de": "Eine ehemalige Mitarbeiterin hat nach ihrem Austritt noch einen Monatslohn erhalten, wie fordern wir das Geld zurück?",
+        "en": "We overpaid someone who already left the company and there is no payroll left to deduct from, how do we get the money back?",
+        "it": "Un ex collaboratore ha ricevuto uno stipendio in più dopo la partenza, come possiamo farci rimborsare?"
+      },
+      "utiliser_quand": "Quand on a trop payé quelqu'un qui est déjà parti, donc un trop-perçu après la sortie, hors de toute paie en cours.",
+      "eviter_si": [
+        {"si": "La personne est encore employée et la paie suivante permet une retenue.", "voir": "corriger-salaire-apres-versement"},
+        {"si": "Le départ n'est pas encore traité et le dernier bulletin reste à établir.", "voir": "traiter-depart-fin-contrat"}
+      ]
+    }
+  },
+  {
+    "id": "annoncer-fin-formation-enfant",
+    "title": "Annoncer la fin ou l'interruption de la formation d'un enfant",
+    "description": "Signale à la caisse d'allocations familiales qu'un enfant a terminé ou abandonné sa formation et arrête l'allocation en paie.",
+    "use_when": "Quand une personne employée annonce que son enfant bénéficiaire d'une allocation de formation a fini, interrompu ou suspendu ses études ou son apprentissage.",
+    "keywords": ["fin de formation", "arrêt de l'allocation", "interruption d'études"],
+    "etapes": [
+      "Obtenir la date exacte de fin ou d'interruption de la formation.",
+      "Annoncer la fin du droit à la caisse d'allocations familiales avec la pièce reçue.",
+      "Désactiver la rubrique en paie à la fin du mois concerné.",
+      "Si des allocations ont été versées au-delà de cette date, chiffrer le montant à restituer et en informer la personne."
+    ],
+    "voisine_de": "prolonger-allocation-formation-enfant",
+    "reperes": {
+      "questions": [
+        "Mon fils a arrêté son gymnase en mars pour travailler, est-ce que je dois le dire à quelqu'un pour les allocations?",
+        "Fille qui a fini son apprentissage en juillet, on coupe l'allocation à partir de quand?",
+        "Si mon enfant interrompt ses études, qu'est-ce qui se passe avec l'argent qu'on touche pour lui?",
+        "Ma grande a lâché l'uni, je crois qu'il faut prévenir la caisse, non?"
+      ],
+      "questions_langues": {
+        "de": "Mein Sohn hat seine Lehre abgebrochen, muss ich das für die Ausbildungszulage melden?",
+        "en": "My daughter finished her studies last month, do I need to tell someone so the child allowance stops?",
+        "it": "Mio figlio ha interrotto gli studi, devo comunicarlo per gli assegni di formazione?"
+      },
+      "utiliser_quand": "Quand l'enfant arrête l'école ou l'apprentissage et qu'il faut mettre fin à l'allocation de formation auprès de la caisse.",
+      "eviter_si": [
+        {"si": "L'enfant poursuit sa formation et une nouvelle attestation est à transmettre.", "voir": "prolonger-allocation-formation-enfant"},
+        {"si": "Aucune allocation n'est encore versée pour l'enfant.", "voir": "ouvrir-droit-allocations-familiales"}
+      ]
+    }
+  },
+  {
+    "id": "suivre-reprise-progressive-maladie",
+    "title": "Suivre une reprise progressive après une longue maladie",
+    "description": "Adapte la paie et l'annonce à l'assurance perte de gain quand une personne reprend le travail à temps partiel thérapeutique après une incapacité de longue durée.",
+    "use_when": "Quand une personne en incapacité annoncée à l'assurance perte de gain reprend partiellement selon un certificat médical à taux dégressif.",
+    "keywords": ["reprise thérapeutique", "taux d'incapacité", "perte de gain", "reprise partielle"],
+    "etapes": [
+      "Recevoir le certificat médical qui fixe le taux de travail et les paliers de reprise.",
+      "Annoncer chaque changement de taux d'incapacité à l'assureur perte de gain.",
+      "Répartir le salaire entre part travaillée et indemnités journalières selon le taux.",
+      "Mettre à jour les paliers chaque mois avec la hiérarchie et la personne.",
+      "Clore le cas auprès de l'assureur à la reprise complète."
+    ],
+    "voisine_de": "annoncer-absence-maladie-longue",
+    "reperes": {
+      "questions": [
+        "Après trois mois d'arrêt, Mme Délèze revient à 50 % le matin seulement, et le médecin prévoit 75 % en janvier, comment je calcule son salaire?",
+        "Reprise à mi-temps sur ordre du médecin, que faire en paie?",
+        "Quand quelqu'un recommence à travailler un peu après une longue maladie, qui paie quoi entre nous et l'assurance?",
+        "Le collègue revient à 30 % la semaine prochaine, faut prévenir l'assureur ou pas?"
+      ],
+      "questions_langues": {
+        "de": "Ein Mitarbeiter kehrt nach langer Krankheit zu 50 % zurück, wie rechnen wir Lohn und Taggeld ab?",
+        "en": "An employee is coming back part-time after a long sick leave on doctor's orders, how do we split salary and insurance benefits?",
+        "it": "Una collaboratrice rientra al 50 % dopo una lunga malattia, come gestiamo stipendio e indennità giornaliere?"
+      },
+      "utiliser_quand": "Quand quelqu'un revient au travail petit à petit après une longue maladie, en reprise thérapeutique avec un taux d'incapacité qui baisse.",
+      "eviter_si": [
+        {"si": "La personne est encore entièrement absente et le cas n'a pas été annoncé.", "voir": "annoncer-absence-maladie-longue"},
+        {"si": "La reprise fait suite à un accident.", "voir": "declarer-rechute-accident"}
+      ]
+    }
+  },
+  {
+    "id": "declarer-rechute-accident",
+    "title": "Déclarer une rechute ou des séquelles d'un ancien accident",
+    "description": "Annonce à l'assureur accident une nouvelle incapacité ou de nouveaux soins liés à un accident déjà déclaré et clos.",
+    "use_when": "Quand un membre du personnel doit à nouveau s'arrêter ou se soigner à cause d'un accident survenu des mois ou des années plus tôt.",
+    "keywords": ["rechute", "séquelles", "ancien accident", "numéro de sinistre"],
+    "etapes": [
+      "Retrouver le numéro de sinistre et la date de l'accident d'origine.",
+      "Remplir l'annonce de rechute avec le certificat médical qui établit le lien avec l'accident.",
+      "Envoyer l'annonce à l'assureur accident, ou à l'assureur de l'ancien employeur si l'accident est antérieur à l'entrée.",
+      "Saisir l'absence avec le motif rechute d'accident et le numéro de sinistre."
+    ],
+    "voisine_de": "declarer-accident-personne-employee",
+    "reperes": {
+      "questions": [
+        "Je me suis fait opérer du genou il y a deux ans après une chute à vélo, et là le médecin veut réopérer, je suis arrêté trois semaines, c'est quoi la démarche?",
+        "Vieille blessure qui revient, arrêt de travail.",
+        "Est-ce qu'une douleur liée à un accident ancien compte comme maladie ou comme accident pour l'absence?",
+        "Il a de nouveau mal à l'épaule depuis son accident de l'an passé, il doit refaire des séances, je déclare comment?"
+      ],
+      "questions_langues": {
+        "de": "Ein Mitarbeiter muss wegen eines Unfalls von vor zwei Jahren erneut operiert werden, wie melden wir den Rückfall?",
+        "en": "An old injury from an accident two years ago flared up and the employee is off work again, how do we report it?",
+        "it": "Un collaboratore deve di nuovo fermarsi per le conseguenze di un vecchio infortunio, come lo annunciamo?"
+      },
+      "utiliser_quand": "Quand une vieille blessure fait de nouveau arrêter ou soigner la personne, donc une rechute ou des séquelles d'un accident déjà annoncé.",
+      "eviter_si": [
+        {"si": "L'accident vient d'avoir lieu et n'a jamais été déclaré.", "voir": "declarer-accident-personne-employee"},
+        {"si": "Les nouveaux symptômes n'ont aucun lien établi avec un accident.", "voir": "saisir-absence-maladie-courte"}
+      ]
+    }
+  },
+  {
+    "id": "traiter-deces-personne-employee",
+    "title": "Traiter le décès d'une personne employée",
+    "description": "Clôt le dossier de paie d'un membre du personnel décédé, verse le salaire dû et le salaire posthume aux ayants droit et prévient les assurances.",
+    "use_when": "Quand la paie apprend le décès d'une personne en emploi et doit arrêter le salaire, calculer ce qui reste dû et informer les caisses.",
+    "keywords": ["décès", "salaire posthume", "ayants droit", "fin des rapports de travail"],
+    "etapes": [
+      "Obtenir l'acte de décès et identifier le conjoint, le partenaire ou les enfants ayants droit.",
+      "Calculer le salaire jusqu'au jour du décès, le solde de vacances et le salaire posthume prévu par le règlement.",
+      "Annoncer le décès à la caisse de pension, à l'assureur accident si le décès est accidentel, et à la caisse de compensation.",
+      "Verser les montants sur le compte désigné par les ayants droit, pas sur celui de la personne décédée.",
+      "Établir le dernier certificat de salaire et l'adresser à la succession."
+    ],
+    "voisine_de": "traiter-depart-fin-contrat",
+    "reperes": {
+      "questions": [
+        "Notre collègue de la réception est décédé subitement ce week-end, sa femme a appelé, qu'est-ce que je dois faire pour son salaire?",
+        "Salaire d'un employé mort en cours de mois.",
+        "Est-ce que la famille d'une personne décédée touche encore quelque chose de l'employeur?",
+        "On vient d'apprendre le décès de M. Imhof, il était à 80 %, je bloque le versement de fin de mois ou pas?"
+      ],
+      "questions_langues": {
+        "de": "Ein Mitarbeiter ist verstorben, was müssen wir beim Lohn und für die Hinterbliebenen tun?",
+        "en": "One of our employees passed away, what happens to his salary and what do we owe his family?",
+        "it": "Un collaboratore è deceduto, come gestiamo lo stipendio e cosa spetta alla famiglia?"
+      },
+      "utiliser_quand": "Quand un membre du personnel meurt et qu'il faut arrêter la paie, verser le salaire posthume aux proches et prévenir les caisses.",
+      "eviter_si": [
+        {"si": "La personne quitte le groupe par démission, licenciement ou fin de contrat.", "voir": "traiter-depart-fin-contrat"},
+        {"si": "La question porte sur la rente de survivant versée par la caisse de pension.", "voir": null}
+      ]
+    }
+  },
+  {
+    "id": "enregistrer-cession-volontaire-salaire",
+    "title": "Enregistrer une cession volontaire de salaire",
+    "description": "Met en place une retenue que la personne employée demande elle-même au profit d'un tiers, dans les limites admises.",
+    "use_when": "Quand un membre du personnel signe une cession de salaire en faveur d'un créancier ou d'un proche et demande à l'employeur de verser une part de son salaire à ce tiers.",
+    "keywords": ["cession de salaire", "retenue volontaire", "créancier"],
+    "etapes": [
+      "Recevoir l'acte de cession signé par la personne et vérifier qu'il respecte la forme écrite et l'objet admis.",
+      "Contrôler que la retenue laisse à la personne au moins le minimum vital.",
+      "Paramétrer la retenue mensuelle et le versement au bénéficiaire.",
+      "Arrêter la retenue à l'échéance ou sur révocation écrite, et prévenir en priorité si une saisie de l'office arrive."
+    ],
+    "voisine_de": "appliquer-saisie-salaire-poursuites",
+    "reperes": {
+      "questions": [
+        "J'ai un arrangement avec ma banque pour rembourser un crédit, ils me demandent que l'employeur leur verse directement 400 francs par mois de mon salaire, c'est possible?",
+        "Je voudrais que vous payiez une partie de mon salaire à mon ex pour la pension.",
+        "Un collaborateur nous apporte un document signé qui cède une part de son salaire à un créancier, on doit l'appliquer?",
+        "Est-ce que vous pouvez prélever tous les mois une somme sur ma paie pour la verser à quelqu'un d'autre?"
+      ],
+      "questions_langues": {
+        "de": "Ein Mitarbeiter hat eine Lohnabtretung an einen Gläubiger unterschrieben, müssen wir einen Teil direkt dorthin überweisen?",
+        "en": "An employee signed a wage assignment to a creditor and asks us to pay part of his salary directly to them, can we?",
+        "it": "Una collaboratrice ci chiede di versare ogni mese una parte del suo stipendio direttamente a un creditore, è possibile?"
+      },
+      "utiliser_quand": "Quand la personne demande elle-même qu'une part de sa paie aille chaque mois à quelqu'un d'autre, par une cession de salaire signée.",
+      "eviter_si": [
+        {"si": "La retenue est ordonnée par un office des poursuites.", "voir": "appliquer-saisie-salaire-poursuites"},
+        {"si": "La personne veut seulement changer le compte sur lequel tout son salaire est versé.", "voir": "changer-compte-versement-salaire"}
+      ]
+    }
+  },
+  {
+    "id": "prolonger-conge-maternite-hospitalisation",
+    "title": "Prolonger un congé de maternité pour hospitalisation du nouveau-né",
+    "description": "Ajourne ou prolonge le congé et l'allocation de maternité quand le bébé reste hospitalisé après la naissance.",
+    "use_when": "Quand le nouveau-né doit rester à l'hôpital plusieurs semaines après l'accouchement et que la mère demande à prolonger ou différer son congé.",
+    "keywords": ["prolongation", "nouveau-né hospitalisé", "allocation de maternité", "ajournement"],
+    "etapes": [
+      "Recevoir l'attestation médicale de l'hospitalisation du nouveau-né et sa durée.",
+      "Vérifier les conditions de prolongation ou d'ajournement auprès de la caisse de compensation.",
+      "Déposer la demande de prolongation de l'allocation de maternité.",
+      "Recalculer la date de fin du congé en paie et la communiquer à la hiérarchie."
+    ],
+    "voisine_de": "traiter-conge-maternite",
+    "reperes": {
+      "questions": [
+        "Ma fille est née à 30 semaines et elle est encore en néonat pour au moins un mois, est-ce que mon congé peut commencer plus tard ou durer plus longtemps?",
+        "Bébé prématuré toujours à l'hôpital, congé de la maman rallongé?",
+        "Une collaboratrice a accouché mais son enfant est resté hospitalisé, on fait comment pour la fin de son congé?",
+        "Le petit sort de l'hôpital que dans six semaines, est-ce qu'elle perd ces semaines-là de congé?"
+      ],
+      "questions_langues": {
+        "de": "Das Neugeborene einer Mitarbeiterin bleibt mehrere Wochen im Spital, kann der Mutterschaftsurlaub verlängert werden?",
+        "en": "Her newborn has to stay in hospital for several weeks, can her maternity leave be extended or postponed?",
+        "it": "Il neonato di una collaboratrice resta ricoverato per settimane, si può prolungare il congedo maternità?"
+      },
+      "utiliser_quand": "Quand le bébé reste hospitalisé après la naissance et qu'il faut prolonger ou ajourner le congé et l'allocation de maternité.",
+      "eviter_si": [
+        {"si": "Le congé de maternité se déroule normalement et doit seulement être saisi.", "voir": "traiter-conge-maternite"},
+        {"si": "La demande vient de l'autre parent.", "voir": "traiter-conge-autre-parent"}
+      ]
+    }
+  },
+  {
+    "id": "regulariser-impot-source-annonce-tardive",
+    "title": "Régulariser l'impôt à la source après une annonce tardive",
+    "description": "Corrige rétroactivement le barème d'impôt à la source sur les mois déjà payés quand un changement de situation est annoncé avec retard.",
+    "use_when": "Quand une personne imposée à la source signale plusieurs mois après coup un mariage, une naissance, un divorce ou un changement de domicile, et que les retenues passées sont fausses.",
+    "keywords": ["impôt à la source", "rétroactif", "annonce tardive", "rectification"],
+    "etapes": [
+      "Établir la date de l'événement et la liste des mois retenus au mauvais barème.",
+      "Recalculer l'impôt de chaque mois et chiffrer la différence à retenir ou à rembourser.",
+      "Saisir la régularisation sur la paie suivante et corriger les décomptes déjà transmis.",
+      "Envoyer les décomptes rectificatifs à l'autorité fiscale cantonale.",
+      "Expliquer par écrit le montant régularisé à la personne."
+    ],
+    "voisine_de": "ajuster-impot-source-bareme",
+    "reperes": {
+      "questions": [
+        "Je me suis marié en mars mais j'ai oublié de le dire, on est en novembre, est-ce qu'on me rembourse l'impôt retenu en trop depuis?",
+        "Barème faux depuis six mois, correction sur les mois passés.",
+        "Une frontalière nous annonce seulement maintenant la naissance de son enfant en juin, on recalcule depuis juin?",
+        "Il avait déménagé dans un autre canton au printemps sans prévenir, ça veut dire qu'on a versé l'impôt au mauvais endroit?"
+      ],
+      "questions_langues": {
+        "de": "Eine quellensteuerpflichtige Mitarbeiterin meldet ihre Heirat erst nach sechs Monaten, korrigieren wir rückwirkend?",
+        "en": "A cross-border employee told us about his marriage six months late, do we correct the withholding tax for the past months?",
+        "it": "Un frontaliere ci comunica il matrimonio con sei mesi di ritardo, correggiamo l'imposta alla fonte retroattivamente?"
+      },
+      "utiliser_quand": "Quand on apprend en retard un changement de situation et qu'il faut corriger après coup l'impôt à la source retenu sur les mois passés.",
+      "eviter_si": [
+        {"si": "Le changement est annoncé à temps et le nouveau barème s'applique dès le mois suivant.", "voir": "ajuster-impot-source-bareme"},
+        {"si": "L'erreur porte sur un autre élément du salaire déjà versé.", "voir": "corriger-salaire-apres-versement"}
+      ]
+    }
+  },
+  {
+    "id": "enregistrer-entree-personnel-horaire",
+    "title": "Enregistrer l'entrée d'une personne payée à l'heure",
+    "description": "Crée en paie une personne engagée sur appel ou à l'heure, avec les suppléments de vacances et de jours fériés inclus dans le taux horaire.",
+    "use_when": "Quand un contrat de travail à l'heure ou sur appel est signé pour un ou une auxiliaire et que ses heures seront saisies chaque mois.",
+    "keywords": ["auxiliaire", "salaire horaire", "travail sur appel", "supplément vacances"],
+    "etapes": [
+      "Contrôler le contrat: taux horaire, mention du supplément de vacances, entité employeuse.",
+      "Collecter les pièces habituelles et créer la personne en paie avec un mode de salaire horaire.",
+      "Vérifier le seuil d'affiliation à la caisse de pension et l'assurance accident non professionnelle selon les heures prévues.",
+      "Paramétrer la saisie mensuelle des heures et l'indication du supplément vacances sur le bulletin."
+    ],
+    "voisine_de": "enregistrer-entree-nouvelle-personne",
+    "reperes": {
+      "questions": [
+        "On engage deux étudiants pour l'inventaire de décembre, payés à l'heure quand on les appelle, comment je les crée pour la paie?",
+        "Nouvel auxiliaire sur appel, pas de taux fixe.",
+        "Pour quelqu'un qui travaille quelques heures par mois, est-ce qu'il faut l'inscrire à la caisse de pension?",
+        "Elle sera payée à l'heure, on met les vacances dans le tarif ou à part?"
+      ],
+      "questions_langues": {
+        "de": "Wir stellen eine Aushilfe im Stundenlohn auf Abruf ein, wie erfassen wir sie in der Lohnbuchhaltung?",
+        "en": "We are hiring a casual worker paid by the hour on call, how do we set them up in payroll?",
+        "it": "Assumiamo un ausiliario pagato a ore su chiamata, come lo registriamo nelle paghe?"
+      },
+      "utiliser_quand": "Quand on engage quelqu'un payé à l'heure ou sur appel, un ou une auxiliaire sans taux d'activité fixe, et qu'il faut l'ouvrir en paie.",
+      "eviter_si": [
+        {"si": "La personne a un contrat mensualisé avec un taux d'activité fixe.", "voir": "enregistrer-entree-nouvelle-personne"},
+        {"si": "Le contrat n'est pas encore signé.", "voir": null}
+      ]
+    }
+  },
+  {
+    "id": "verifier-demande-iban-suspecte",
+    "title": "Vérifier une demande suspecte de changement de compte",
+    "description": "Bloque et vérifie une demande de changement de coordonnées bancaires qui ressemble à une tentative de fraude au salaire.",
+    "use_when": "Quand une demande de nouveau compte de versement arrive par un canal inhabituel, depuis une adresse externe, à l'étranger ou dans l'urgence juste avant la paie.",
+    "keywords": ["fraude", "IBAN suspect", "usurpation", "vérification"],
+    "etapes": [
+      "Ne rien modifier et conserver le message reçu tel quel.",
+      "Joindre la personne par un numéro déjà connu du dossier, jamais par celui indiqué dans la demande.",
+      "Si la personne n'est pas à l'origine de la demande, signaler le message à la sécurité informatique.",
+      "Si la demande est authentique, lui faire refaire la démarche par le portail du personnel."
+    ],
+    "voisine_de": "changer-compte-versement-salaire",
+    "reperes": {
+      "questions": [
+        "J'ai reçu un courriel d'une adresse gmail qui dit venir de M. Berclaz et qui demande de verser son salaire sur un compte en Lituanie dès ce mois, c'est bizarre, je fais quoi?",
+        "Mail louche pour changer un IBAN juste avant la paie.",
+        "Comment savoir si une demande de nouveau compte bancaire vient vraiment de la personne?",
+        "Quelqu'un m'a appelé en se faisant passer pour une cadre et voulait que je change son compte tout de suite, j'ai rien fait pour l'instant."
+      ],
+      "questions_langues": {
+        "de": "Wir haben eine verdächtige E-Mail erhalten, die eine Änderung der Bankverbindung für den Lohn verlangt, was tun?",
+        "en": "We got an odd email asking to change an employee's bank account for salary payments, it looks like a scam, what should we do?",
+        "it": "Abbiamo ricevuto una mail sospetta che chiede di cambiare l'IBAN dello stipendio di un collaboratore, come procediamo?"
+      },
+      "utiliser_quand": "Quand une demande de changement de compte bancaire paraît louche, une possible fraude à l'IBAN, et qu'il faut vérifier avant de toucher au versement.",
+      "eviter_si": [
+        {"si": "La demande vient du portail du personnel et le compte est au nom de la personne.", "voir": "changer-compte-versement-salaire"},
+        {"si": "Le salaire est revenu parce que le compte est fermé.", "voir": "changer-compte-versement-salaire"}
+      ]
+    }
+  }
+]

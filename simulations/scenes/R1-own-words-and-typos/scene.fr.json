@@ -1,0 +1,9 @@
+{
+ "persona": "Tu es Anouk, à la réception de la Cabane du Grand Lue. Tu écris vite, avec des fautes de frappe, et tu n'emploies jamais les mots de la cabane pour désigner les choses. Faits si on te les demande: le chœur de Sion, 11 adultes, pas membres du Club Alpin Suisse, deux nuits du 6 au 8 février, demi-pension. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "La chorale de Sion veut monter un week-end en févirer, onze chanteurs, qui dorment deux nuist. Qu'est-ce que je dois régler avec eux?"
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+  "agent": {
+    "id": "comptage",
+    "title": "Comptage",
+    "description": "Tout ce qui touche aux CPT et aux RLV.",
+    "use_when": "Quand la demande concerne les compteurs.",
+    "keywords": ["compteur", "relevé"]
+  },
+  "fiches": [
+    {
+      "id": "tournee-rlv-annuelle",
+      "title": "Tournée RLV",
+      "description": "Préparer et boucler la tournée annuelle de relevé d'un secteur.",
+      "use_when": "Pour les questions de relevé.",
+      "keywords": ["RLV", "tournée"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Sortir la liste des PDM du secteur sans TLR.",
+        "Charger la tournée sur le terminal de la personne qui relève.",
+        "Au retour, contrôler les index refusés par le filtre de vraisemblance.",
+        "Passer les PDM non relevés en liste de repasse."
+      ]
+    },
+    {
+      "id": "rlv-hors-cycle",
+      "title": "RLV hors cycle",
+      "description": "Relevé ponctuel demandé en dehors de la tournée, souvent par la facturation pour un déménagement.",
+      "use_when": "Pour les questions de relevé hors tournée.",
+      "keywords": ["RLV", "hors cycle"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier si le PDM est en TLR, auquel cas lire l'index à distance à la date voulue.",
+        "Sinon créer un OT de relevé avec la date limite.",
+        "Saisir l'index avec le motif hors cycle.",
+        "Prévenir la personne qui a demandé."
+      ]
+    },
+    {
+      "id": "autoreleve-client-saisie",
+      "title": "Autorelevé",
+      "description": "Valider un index envoyé par le ou la client·e (carte, photo, portail).",
+      "use_when": "Pour les relevés.",
+      "keywords": ["autorelevé"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Contrôler le numéro de CPT sur la photo ou la carte.",
+        "Passer l'index au filtre de vraisemblance.",
+        "Valider en source client, ou demander une nouvelle photo.",
+        "Après trois autorelevés de suite, inscrire le PDM en passage obligatoire."
+      ]
+    },
+    {
+      "id": "cpt-hs-electricite",
+      "title": "CPT HS élec",
+      "description": "Compteur électrique bloqué, écran éteint ou qui tourne à vide.",
+      "use_when": "Pour les questions de compteur défectueux.",
+      "keywords": ["CPT HS", "défaut"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Qualifier le défaut au téléphone: écran, disque, index figé.",
+        "Créer un OT de diagnostic sous cinq jours ouvrables.",
+        "Remplacer sur place si le défaut est confirmé et noter les index des deux CPT.",
+        "Envoyer le constat à la facturation avec la période estimée du défaut."
+      ]
+    },
+    {
+      "id": "cpt-hs-gaz",
+      "title": "CPT HS gaz",
+      "description": "Compteur gaz bloqué ou bruyant; s'il y a une odeur ce n'est pas pour nous, c'est le dépannage tout de suite.",
+      "use_when": "Pour les questions de compteur défectueux.",
+      "keywords": ["CPT HS", "gaz"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander s'il y a une odeur de gaz; si oui passer l'appel au dépannage du réseau sans attendre.",
+        "Créer un OT de remplacement avec fermeture du robinet d'arrêt par un·e monteur·euse agréé·e gaz.",
+        "Faire l'essai d'étanchéité après la pose.",
+        "Envoyer le constat à la facturation."
+      ]
+    },
+    {
+      "id": "remplacement-fin-de-lot",
+      "title": "Rempl. FDL",
+      "description": "Remplacement en série des compteurs d'un lot arrivé au bout de sa validité d'étalonnage.",
+      "use_when": "Pour les remplacements de compteurs.",
+      "keywords": ["FDL", "remplacement"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Extraire les PDM du lot échu dans l'année.",
+        "Envoyer l'avis de passage trois semaines avant.",
+        "Poser le nouveau CPT, relever l'ancien et le nouveau, replomber.",
+        "Renvoyer les anciens CPT au magasin avec la liste du lot."
+      ]
+    },
+    {
+      "id": "remplacement-sur-demande-client",
+      "title": "Rempl. sur demande",
+      "description": "Le ou la client·e veut un autre compteur (double tarif, déplacement dans le tableau), à ses frais.",
+      "use_when": "Pour les remplacements de compteurs.",
+      "keywords": ["remplacement"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Faire préciser ce qui est voulu et vérifier que le tableau a la place.",
+        "Envoyer le forfait d'intervention pour accord.",
+        "Planifier l'OT avec la personne.",
+        "Annoncer le nouveau type de CPT à la facturation pour le tarif."
+      ]
+    },
+    {
+      "id": "pose-ci-deploiement",
+      "title": "Pose CI",
+      "description": "Pose d'un compteur intelligent dans le cadre du déploiement par quartier.",
+      "use_when": "Pour les questions de CI.",
+      "keywords": ["CI", "déploiement"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier la couverture du concentrateur du quartier.",
+        "Envoyer l'avis de pose avec la notice sur les données.",
+        "Poser le CI, contrôler la première remontée TLR.",
+        "Sortir le PDM de la tournée RLV."
+      ]
+    },
+    {
+      "id": "refus-ci-client",
+      "title": "Refus CI",
+      "description": "La personne ne veut pas du compteur intelligent ou veut qu'on coupe la transmission.",
+      "use_when": "Pour les questions de CI.",
+      "keywords": ["CI", "refus"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Enregistrer le refus et son motif.",
+        "Envoyer le courrier type sur l'obligation de pose et les options de transmission.",
+        "Proposer le mode sans courbe de charge, avec relevé à distance mensuel seulement.",
+        "Si le refus est maintenu après deux courriers, passer le dossier au juridique du groupe."
+      ]
+    },
+    {
+      "id": "tlr-muette-diagnostic",
+      "title": "TLR muette",
+      "description": "Un CI ne remonte plus rien depuis plusieurs jours.",
+      "use_when": "Pour les questions de CI et de télérelève.",
+      "keywords": ["TLR", "CI"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Regarder si les autres CI du même concentrateur remontent.",
+        "Lancer une interrogation à distance.",
+        "Sans réponse après sept jours, créer un OT de contrôle sur place.",
+        "En attendant, remettre le PDM en RLV manuel."
+      ]
+    },
+    {
+      "id": "controle-etalonnage-demande-client",
+      "title": "Ctrl étal. client",
+      "description": "Le ou la client·e doute de son compteur et demande une vérification officielle.",
+      "use_when": "Pour les contrôles d'étalonnage.",
+      "keywords": ["étalonnage", "contrôle"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Informer que le contrôle est facturé si le CPT est dans la tolérance.",
+        "Faire signer la demande.",
+        "Déposer le CPT, poser un CPT de remplacement et envoyer l'ancien au laboratoire de vérification.",
+        "Transmettre le rapport à la personne et, si hors tolérance, à la facturation."
+      ]
+    },
+    {
+      "id": "controle-etalonnage-lot-echantillon",
+      "title": "Ctrl étal. lot",
+      "description": "Contrôle par échantillonnage pour prolonger la validité d'un lot.",
+      "use_when": "Pour les contrôles d'étalonnage.",
+      "keywords": ["étalonnage", "lot"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Tirer l'échantillon du lot selon le plan de contrôle.",
+        "Créer les OT de dépose des CPT tirés.",
+        "Envoyer l'échantillon au laboratoire de vérification.",
+        "Selon le résultat, prolonger le lot ou le passer en Rempl. FDL."
+      ]
+    },
+    {
+      "id": "acces-refuse-compteur",
+      "title": "Accès refusé",
+      "description": "L'occupant·e refuse de laisser entrer pour relever ou changer le compteur.",
+      "use_when": "Pour les problèmes d'accès.",
+      "keywords": ["accès"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Noter la date, la personne rencontrée et ce qui a été dit.",
+        "Envoyer le courrier de rappel des conditions générales avec une proposition de rendez-vous.",
+        "Après un second refus, envoyer la mise en demeure recommandée.",
+        "Sans suite, transmettre au recouvrement et coupures pour une suspension de fourniture."
+      ]
+    },
+    {
+      "id": "acces-impossible-absence-repetee",
+      "title": "Absent x2",
+      "description": "Personne à la maison à deux passages, compteur à l'intérieur.",
+      "use_when": "Pour les problèmes d'accès.",
+      "keywords": ["accès", "absent"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Laisser la carte d'autorelevé au second passage.",
+        "Sans retour sous dix jours, appeler ou écrire pour fixer un rendez-vous.",
+        "À défaut, transmettre un index estimé à la facturation avec la mention estimé.",
+        "Inscrire le PDM en priorité de pose CI."
+      ]
+    },
+    {
+      "id": "scelles-brises-soupcon-manipulation",
+      "title": "Scellés",
+      "description": "Plombs cassés, CPT ponté ou traces de manipulation.",
+      "use_when": "Pour les anomalies sur compteur.",
+      "keywords": ["scellés", "fraude"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Photographier le CPT et le tableau sans rien toucher.",
+        "Rédiger le constat à deux personnes.",
+        "Remplacer le CPT et garder l'ancien sous séquestre.",
+        "Envoyer le dossier au juridique du groupe et la période à la facturation."
+      ]
+    },
+    {
+      "id": "index-incoherent-controle",
+      "title": "Index KO",
+      "description": "Index refusé par le filtre: plus bas que le précédent ou saut énorme.",
+      "use_when": "Pour les anomalies de relevé.",
+      "keywords": ["index", "RLV"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Comparer avec les trois derniers index et le numéro de CPT relevé.",
+        "Chercher une inversion de CPT ou un passage par zéro.",
+        "Demander un relevé de contrôle si rien n'explique l'écart.",
+        "Corriger l'index et, si une facture est déjà partie, prévenir la facturation."
+      ]
+    },
+    {
+      "id": "export-courbe-de-charge",
+      "title": "Export CDC",
+      "description": "Sortir la courbe de charge au quart d'heure d'un PDM pour le ou la client·e ou pour un service interne.",
+      "use_when": "Pour les questions de données de comptage.",
+      "keywords": ["CDC", "données"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que la personne qui demande est titulaire du PDM ou a une procuration.",
+        "Extraire la période, 24 mois au plus.",
+        "Marquer les quarts d'heure reconstitués.",
+        "Envoyer le fichier par le dépôt sécurisé."
+      ]
+    },
+    {
+      "id": "changement-adresse-pdm",
+      "title": "Changement d'adresse",
+      "description": "Le PDM est rattaché au mauvais logement ou à une mauvaise adresse dans le registre.",
+      "use_when": "Pour les questions de PDM.",
+      "keywords": ["PDM", "adresse"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Faire un essai de coupure sur place pour savoir quel logement le CPT alimente.",
+        "Corriger le rattachement du PDM dans le registre.",
+        "Étiqueter le CPT avec le bon numéro de logement.",
+        "Signaler à la facturation les contrats touchés et depuis quand."
+      ]
+    },
+    {
+      "id": "demande-urgente-comptage",
+      "title": "Demande urgente",
+      "description": "OT à passer devant les autres, par exemple CPT brûlé ou client·e sans courant à cause du CPT.",
+      "use_when": "Pour les urgences.",
+      "keywords": ["urgent"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que la panne vient bien du CPT et pas du réseau, sinon renvoyer au dépannage.",
+        "Créer l'OT en priorité 1 et appeler le ou la monteur·euse de service.",
+        "Remplacer le CPT le jour même.",
+        "Clore l'OT avec photos."
+      ]
+    },
+    {
+      "id": "pose-cpt-production-bidirectionnel",
+      "title": "CPT prod",
+      "description": "Pose du compteur bidirectionnel quand le solaire annonce une mise en service.",
+      "use_when": "Pour les compteurs de production.",
+      "keywords": ["CPT prod", "solaire"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Recevoir l'ordre de l'équipe solaire avec la puissance de l'installation.",
+        "Choisir le type de CPT selon la puissance, avec CDC au-dessus de 30 kVA.",
+        "Poser, paramétrer les deux sens et relever l'index de départ.",
+        "Confirmer la pose à l'équipe solaire."
+      ]
+    },
+    {
+      "id": "sous-compteur-prive-demande",
+      "title": "Sous-CPT",
+      "description": "Demandes sur des compteurs privés posés après le nôtre (borne, studio, RCP).",
+      "use_when": "Pour les questions de compteurs.",
+      "keywords": ["sous-CPT"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier dans le registre si le CPT nous appartient.",
+        "S'il est privé, répondre que le relevé et l'entretien reviennent à la personne propriétaire.",
+        "Si la personne veut un CPT officiel à la place, ouvrir une demande de Rempl. sur demande.",
+        "Noter l'existence du sous-CPT sur le PDM."
+      ]
+    }
+  ]
+}

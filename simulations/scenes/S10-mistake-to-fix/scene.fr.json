@@ -1,0 +1,9 @@
+{
+ "persona": "Tu es Marc, tu tiens le Garage du Lac. Hier, un client a écrit 'fix slow nail puncture in rear wheel' et l'assistant n'a pas choisi la procédure des pneus. Tu veux que ce soit corrigé pour que ça ne se reproduise pas, et tu veux que le cas du dépanneur reste à part (une voiture qui ne peut plus rouler, c'est un remorquage). Tu ne dis oui qu'après avoir vu exactement ce qui va changer. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Un client a demandé 'fix slow nail puncture in rear wheel' et l'assistant a raté book-tyre-swap. Note ce retour, ajoute un test de non-régression avec, juste à côté, un cas de dépanneuse, et corrige."
+  }
+ ]
+}

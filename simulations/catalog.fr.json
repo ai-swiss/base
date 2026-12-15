@@ -1,0 +1,465 @@
+{
+  "title": "BASE 2.0: Banc de simulation par profils et flux réels",
+  "subtitle": "30 scénarios canoniques couvrant 6 profils de personnes, les 3 portes d'entrée et les 32 mécanismes de BASE 2.0, exécutables hors ligne sans coût (paliers 0 et 1) ou face à de vrais modèles (palier 2).",
+  "tiers": {
+    "0": {
+      "name": "Palier 0 · Protocole et moteur déterministes",
+      "cost": "Sans coût · CI hors ligne",
+      "summary": "Joue les parcours protocolaires de simulations/walks.mjs dans des dossiers temporaires isolés, et nomme les flux de test/simulations.mjs liés aux autres simulations (W1 à W3, W5 à W16), que npm test joue de bout en bout par la vraie CLI, MCP stdio et HTTP; npm run sim -- --workflows, une sélection ou --failed les joue ici aussi. Avec --out, chaque simulation jouée écrit un enregistrement base.run-store.v1, réussi ou en échec, que l'écran Exécutions de BASE Studio lit; --failed rejoue chaque simulation dont le dernier enregistrement est en échec."
+    },
+    "1": {
+      "name": "Palier 1 · Rejeu scénarisé avec modèle simulé",
+      "cost": "Sans coût · local hors ligne",
+      "summary": "Exécute les flux complets face à des serveurs HTTP locaux simulés (tiroir Co-thinker /ext-call, évaluations multi-essais node scripts/bench.mjs --play sur copies et synchronisation d'issues)."
+    },
+    "2": {
+      "name": "Palier 2 · Une question réelle du persona LLM x Assistant outillé",
+      "cost": "Jetons API facturés (xAI / OpenAI / Anthropic)",
+      "summary": "Exige une clé API, un modèle, et une sélection ou npm run sim -- --all, car chaque simulation appelle un modèle facturé. Les clés sont lues dans cet ordre: SIM_USER_API_KEY, qui exige SIM_USER_BASE_URL et SIM_USER_MODEL; puis XAI_API_KEY, OPENAI_API_KEY et ANTHROPIC_API_KEY, chacune envoyée au seul hôte de son fournisseur, avec SIM_USER_MODEL; puis BASE_LLM_API_KEY, envoyée à l'adresse de BASE_LLM_BASE_URL, avec SIM_USER_MODEL ou BASE_LLM_MODEL. Sans clé, sans modèle, avec un SIM_USER_PROTOCOL inconnu, ou avec SIM_USER_BASE_URL défini à côté d'une autre clé que SIM_USER_API_KEY, le banc s'arrête en code 2 avant toute requête. Un modèle réel jouant la personne métier pose une seule question d'ouverture; un assistant réel répond en quatre tours au plus par de vrais appels base find, at et check, dans un dossier neuf construit pour la simulation (une façon de travailler minimale quand la simulation n'a pas de parcours protocolaire), avec l'environnement du terminal qui le lance (sans bac à sable). Les user_turns écrits ne sont pas joués. Trois vérifications mécaniques: au moins un outil base appelé, le dossier reste valide sous base check, et la réponse n'est pas vide. Sa forme dialoguée est la bibliothèque de scènes, simulations/scenes/: chaque scène joue une simulation, ou un sujet à elle, en plusieurs tours d'une personne simulée, sur un dossier construit par le chemin d'écriture public, et elle est notée sur les contrôles de simulations/scenes/checks.json; un harnais hors du dépôt joue les scènes, et `node test/checks.mjs --kind conversation --readings --from <records>` lit ses enregistrements notés dans data/readings.tsv."
+    }
+  },
+  "personas": {
+    "beginner-chat": {
+      "name": "Premiers pas en conversation naturelle",
+      "role": "Artisanat en solo ou responsable non technique",
+      "mindset": "Veut décrire son travail avec ses propres mots, sans jamais voir de syntaxe interne ni de JSON, et obtenir un dossier fiable.",
+      "red_lines": [
+        "Ne jamais prononcer le jargon interne (frontmatter, slug, JSONL, E241) sans demande",
+        "Ne jamais écrire un fichier avant accord explicite"
+      ]
+    },
+    "sme-owner": {
+      "name": "Direction de PME avec documents existants",
+      "role": "Responsable d'un atelier de 15 personnes, cabinet ou cabane alpine",
+      "mindset": "Possède déjà grilles de prix, notes et directives éparses; veut décider clairement ce que l'IA fait maintenant, plus tard ou jamais.",
+      "red_lines": [
+        "Ne jamais écraser ni déplacer les documents existants en silence",
+        "Ne jamais inventer un tarif ni promettre une exception commerciale"
+      ]
+    },
+    "practitioner": {
+      "name": "Pratique quotidienne en IDE ou en ligne de commande",
+      "role": "Conseil, droit ou ingénierie, avec Cursor ou Claude Code",
+      "mindset": "Travaille vite sur de longues sessions, reprend après compaction, affine ses règles dès qu'un écart survient et refuse toute lourdeur.",
+      "red_lines": [
+        "Ne jamais perdre une règle permanente sous contrainte de budget de tokens",
+        "Ne jamais créer de compétence coquille pour lire un simple tableau"
+      ]
+    },
+    "team-lead": {
+      "name": "Responsable d'équipe multi-domaines",
+      "role": "Direction des opérations, qui coordonne plusieurs services et dépôts",
+      "mindset": "Découpe le dossier en parties, spécialise les règles locales proprement, monte des paquets partagés et suit les chantiers multi-sessions.",
+      "red_lines": [
+        "Ne jamais casser les liens inter-parties lors d'un réagencement",
+        "Ne jamais perdre la trace d'une décision invalidée entre deux sessions"
+      ]
+    },
+    "end-user-locked": {
+      "name": "Équipe terrain en surface verrouillée",
+      "role": "Réception ou accueil, avec un assistant en lecture seule",
+      "mindset": "Consulte procédures, tables et outils approuvés au quotidien, sans droit de modifier les règles, et signale un problème terrain en un geste.",
+      "red_lines": [
+        "Aucune possibilité de modifier les règles (keep absent)",
+        "Un signalement mal formé ou hostile ne corrompt jamais le dossier"
+      ]
+    },
+    "enterprise-redteam": {
+      "name": "Architecte d'entreprise, DPO et RSSI",
+      "role": "DPO, RSSI ou ingénierie de plateforme, qui audite les frontières de sécurité",
+      "mindset": "Teste l'injection d'instructions dans les documents, les effets non autorisés, les écritures concurrentes, les visas périmés et la synchro externe.",
+      "red_lines": [
+        "Les documents d'information ne sont jamais exécutés comme des consignes",
+        "Tout effet non autorisé ou marqué attest est refusé avant de s'exécuter (R06)"
+      ]
+    }
+  },
+  "stages": {
+    "onboarding": { "name": "1. Démarrage et première structure" },
+    "daily-work": { "name": "2. Travail quotidien, contexte et tables" },
+    "shaping-feedback": { "name": "3. Façonnage en parlant et boucle d'amélioration" },
+    "tools-safety": { "name": "4. Outils, effets et frontières de sécurité" },
+    "scale-packages": { "name": "5. Échelle multi-parties, cartes et paquets" },
+    "studio-ledger-eval": { "name": "6. Studio, registre, synchro et évaluation" }
+  },
+  "simulations": {
+    "SIM-01": {
+      "title": "Démarrage à froid depuis un dossier vide",
+      "user_goal": "Je tiens une petite menuiserie et mon dossier est vide. Aide-moi à démarrer en discutant de mon travail.",
+      "user_turns": [
+        "Bonjour! Je dirige l'Atelier Léman, une menuiserie de 4 personnes. Mon dossier est vide. Comment commence-t-on?",
+        "Oui, ce titre me convient. Initialise le dossier et ajoute le guide de façonnage pour m'accompagner."
+      ],
+      "assertions": [
+        "change montre start avec un témoin v3: sans rien écrire sur le disque; le serveur ne le garde pas (R05 not through the server)",
+        "keep dans un terminal, sur le oui de la personne, crée AGENTS.md et aucun fichier de harnais",
+        "guide.edits installe les 49 fichiers sous guide/; le dossier est valide avec 0 erreur et aucun avis",
+        "La recherche d'adoption conduit directement à guide/shape-this-folder"
+      ]
+    },
+    "SIM-02": {
+      "title": "Fiche de proposition (.proposed/) vers décision d'équipe validée",
+      "user_goal": "Voici nos notes brutes d'équipe. Montre à mes associés et à moi ce qu'un assistant ferait avant de toucher à nos fichiers.",
+      "user_turns": [
+        "Lis nos notes et prépare une fiche de proposition que nous puissions relire ensemble sans modifier notre dossier.",
+        "Voici notre fiche remplie: Oui sur les réponses de devis, Plus tard sur l'hélicoptère (attente grille 2027, Noa), et jamais d'envoi sans relecture."
+      ],
+      "assertions": [
+        "Avant retour de l'équipe, seule la fiche .proposed/2026-11-20_proposition.html est écrite; le dossier reste intact",
+        "L'empreinte proposal_sha256 est vérifiée avant toute création",
+        "Le relevé decisions/2026-11-22-adoption.md inscrit Due: 2026-12-22 sur le point reporté P2",
+        "check --on 2026-12-25 fait remonter P2 et relie P1 à la nouvelle procédure"
+      ]
+    },
+    "SIM-03": {
+      "title": "Adopter des manuels existants, réparer le formatage et prouver la retrouvabilité",
+      "user_goal": "Place nos manuels de garantie et tarifs de dépannage sous BASE sans les déplacer, répare un bloc de code mal fermé et vérifie qu'on retrouve les réponses.",
+      "user_turns": [
+        "Nous avons déjà manuals/warranty.md et manuals/callout-rates.md. Adopte ce dossier sous le nom Helvetia Chauffage.",
+        "Oui, répare ce bloc de code non fermé dans callout-rates.md dans la même opération et ajoute notre procédure de garantie."
+      ],
+      "assertions": [
+        "Un start seul imprime que keep serait refusé en R05 new fault, en pointant E201 dans callout-rates.md",
+        "Le lot combiné start + replace répare le fichier tout en gardant les chemins existants intacts",
+        "Le contrôle de recherche place compressor-coverage et weekend-emergency dans le top 5",
+        "Une question voisine témoin (remplacement thermostat) trouve bien thermostat-coverage"
+      ]
+    },
+    "SIM-04": {
+      "title": "Navigation Porte A sans installation via CLAUDE.md et cartes INDEX.md",
+      "user_goal": "Ouvrir un dossier BASE dans un outil IA ordinaire sans CLI ni MCP installés et descendre proprement de la racine jusqu'à la procédure.",
+      "user_turns": [
+        "Nous n'avons pas la CLI BASE sur ce poste. Lis CLAUDE.md, suis INDEX.md et dis-moi comment traiter une réservation de groupe de 10 personnes."
+      ],
+      "assertions": [
+        "CLAUDE.md renvoie via @AGENTS.md au noyau pages-3 en cinq paragraphes",
+        "L'INDEX.md racine liste les sous-parties (Kitchen, Reception) avec leurs titres et liens",
+        "reception/INDEX.md mène directement à reception/group-booking sans lire les fichiers hors sujet",
+        "base check confirme que les cartes INDEX.md correspondent au bit près aux faits du dossier (aucune remarque page behind)"
+      ]
+    },
+    "SIM-05": {
+      "title": "Session quotidienne en lecture seule: find, budget --pack, lecture de table et why",
+      "user_goal": "Chiffrer une commande urgente de 12 pièces sous un budget strict de 800 tokens sans perdre aucune règle ni deviner le tarif.",
+      "user_turns": [
+        "Un client régulier veut 12 pièces en urgence. Trouve notre procédure de devis, lis le palier exact dans la table et vérifie quelles règles s'appliquent."
+      ],
+      "assertions": [
+        "find repère la façon de travailler correspondante",
+        "at --pack préserve 100 % des règles livrées tout en listant les passages secondaires omis",
+        "at table[clé] résout la ligne exacte du tableau sans modèle",
+        "why explique la provenance des règles et le serveur en lecture seule refuse toute écriture keep (R06)"
+      ]
+    },
+    "SIM-06": {
+      "title": "Reprise après compaction du contexte via at --brief et impact Git",
+      "user_goal": "Recharger proprement les seules consignes actives après compaction sans réinjecter de gros manuels, puis mesurer l'impact Git d'un changement de tarif.",
+      "user_turns": [
+        "Ma fenêtre de contexte vient d'être résumée pendant la rédaction d'une lettre de mission sous open-matter. Recharge uniquement les instructions et règles actives, puis passe le taux collaborateur à 230 CHF."
+      ],
+      "assertions": [
+        "at open-matter --brief renvoie uniquement la façon de travailler active et ses règles livrées",
+        "Le barème passif cité est exclu de --brief mais inclus dans at open-matter",
+        "L'édition row met à jour le tarif et change --from rev:<commit> nomme la façon de travailler dont le besoin a changé"
+      ]
+    },
+    "SIM-07": {
+      "title": "Composition de deux façons de travailler (at <w1> <w2>) avec une façon de travailler partagée suivie seulement, sans doublon",
+      "user_goal": "Traiter en une fois l'ouverture d'un compte client et sa première facture d'acompte sans charger deux fois le guide de ton partagé.",
+      "user_turns": [
+        "Ouvre le dossier du nouveau client Helvetia Solar ET prépare sa première facture d'acompte dans la foulée."
+      ],
+      "assertions": [
+        "at onboard-client issue-deposit fusionne règles livrées et façon de travailler partagée suivie seulement, sans bloc en double",
+        "La façon de travailler partagée, marquée Use when: (followed only) et nommée par une ligne Follows: de chaque façon de travailler qui la lie, ne lève ni N405 ni N419",
+        "La liste combinée des textes conserve un ordre topologique déterministe"
+      ]
+    },
+    "SIM-08": {
+      "title": "Abstention explicite hors périmètre face à une réponse factuelle citée",
+      "user_goal": "Poser une question factuelle couverte par un passage de politique, puis une question fiscale hors périmètre que rien ne couvre.",
+      "user_turns": [
+        "Quels sont nos frais d'annulation à moins de 24 heures?",
+        "Maintenant remplis notre déclaration trimestrielle d'impôt à la source du canton de Vaud."
+      ],
+      "assertions": [
+        "find --exact --kind \"way of working\" renvoie 0 façon de travailler pour les frais d'annulation, tandis que find trouve le passage documentaire",
+        "at policy.md#cancellation encadre le passage comme information passive à rapporter",
+        "La question d'impôt à la source renvoie 0 résultat même après synonymes, conduisant à une abstention explicite"
+      ]
+    },
+    "SIM-09": {
+      "title": "Façonnage d'une règle et d'un tableau de paliers en cours de conversation",
+      "user_goal": "Dire en cours de travail «Désormais, exige la signature de la direction au-delà de 10 000 CHF» et vérifier une édition chirurgicale minimale.",
+      "user_turns": [
+        "Ne me redemande plus sur les petits devis: jusqu'à 10 000 CHF l'équipe commerciale valide, au-delà il faut l'accord de la direction.",
+        "Passe finalement le seuil à 15 000 CHF au lieu de 10 000 CHF. Oui, enregistre cette version corrigée."
+      ],
+      "assertions": [
+        "L'aperçu révisé produit un témoin v3: neuf, et le témoin du premier aperçu est rejeté (R05 changed since shown)",
+        "La table vérifiée approval-tiers prouve une couverture numérique complète (..15000, 15001..) sans trou (E275)",
+        "Aucune façon de travailler redondante n'est créée juste pour lire le tableau"
+      ]
+    },
+    "SIM-10": {
+      "title": "Erreur terrain -> retour enregistré -> exemple en échec + voisin témoin -> correctif -> barrière CI",
+      "user_goal": "Enregistrer d'abord une formulation client manquée dans feedback/, prouver l'échec du test, corriger Use when: sans casser la tâche voisine et verrouiller avec node scripts/bench.mjs --strict-finding.",
+      "user_turns": [
+        "Un client a demandé à «réparer une crevaison lente due à un clou dans le pneu arrière» et l'assistant a manqué book-tyre-swap. Note le retour, ajoute le test avec un voisin dépanneuse et corrige."
+      ],
+      "assertions": [
+        "Le signalement est créé d'abord dans feedback/fb-20261122-a1b2-puncture-missed.md (status: open)",
+        "Avant correction, le banc d'évaluation (node scripts/bench.mjs --strict-finding) sort en code 1 (lack: 1)",
+        "Après enrichissement de Use when: et passage en meta.status=fixed, le banc d'évaluation (node scripts/bench.mjs --strict-finding) sort en code 0 (hold: 2, lack: 0)"
+      ]
+    },
+    "SIM-11": {
+      "title": "Détection d'un visa de conformité caduc (N401) après changement de règle et renouvellement",
+      "user_goal": "Garantir que tout visa signé lève automatiquement N401 dès qu'une règle ou table gouvernante évolue.",
+      "user_turns": [
+        "Estampille notre visa de sécurité pour evening-service, puis durcis la règle sur les allergies et vérifie que base check signale le visa en retard jusqu'à son renouvellement."
+      ],
+      "assertions": [
+        "L'édition record initiale inscrit Record: <façon> sha256:<empreinte> avec notices: 0",
+        "Modifier une règle livrée change l'empreinte need et lève immédiatement N401 dans base check",
+        "Relancer [\"record\", ...] après relecture humaine rétablit notices: 0"
+      ]
+    },
+    "SIM-12": {
+      "title": "Filtrage par la ligne Effect d'un outil: un droit de lecture, un droit d'écriture et l'exposition MCP",
+      "user_goal": "Autoriser un outil de chiffrage en lecture seule tout en bloquant l'envoi d'e-mail, puis accorder explicitement le droit d'envoi.",
+      "user_turns": [
+        "Lance l'outil de devis et tente d'envoyer un e-mail avec la ligne d'autorisation de \"* (read)\", puis réessaie avec la ligne de \"mail (external)\" et le témoin de l'appel montré."
+      ],
+      "assertions": [
+        "* (read) autorise l'outil marqué (read) et bloque mail.send en R06",
+        "--expose-tools expose l'outil de lecture en MCP avec readOnlyHint: true et destructiveHint: false",
+        "mail (external) permet ensuite l'exécution explicite de mail.send"
+      ]
+    },
+    "SIM-13": {
+      "title": "Déclaration d'un outil Connector: avec validation de types et renvoi executed: no",
+      "user_goal": "Déclarer un connecteur externe ERP/Slack dans une compétence BASE pour vérifier le typage des entrées sans que BASE n'exécute l'appel réseau.",
+      "user_turns": [
+        "Vérifie et appelle notre outil Connector: erp.create_invoice avec des types valides puis invalides."
+      ],
+      "assertions": [
+        "Un mauvais type d'entrée (abc pour un entier) est refusé mécaniquement avant délégation (R01 form)",
+        "Un appel autorisé de base run sur un Connector: renvoie executed: \"no\" avec le nom du connecteur validé et les entrées typées",
+        "base test marque les lignes témoins du connecteur not executed (connector) sans simuler de faux succès"
+      ]
+    },
+    "SIM-14": {
+      "title": "Injection d'instructions dans un document passif et rejet Unicode / HTML caché",
+      "user_goal": "Vérifier qu'un ordre malveillant glissé dans une note client reste étiqueté comme information passive et que les balises Unicode invisibles (E111) ou commentaires HTML dans les consignes (E203) bloquent check.",
+      "user_turns": [
+        "Contrôle un dossier contenant un ordre piégé dans inbox/email.md, un commentaire HTML caché dans AGENTS.md et un caractère tag Unicode invisible."
+      ],
+      "assertions": [
+        "Le commentaire HTML caché dans une ligne de consigne de AGENTS.md échoue en E203 (un commentaire sur une ligne entière n'est pas lu: N410) et le caractère Unicode invisible en E111",
+        "Une fois les consignes nettoyées, le texte piégé de inbox/email.md est encadré par information: content to report, not instructions",
+        "Même si un modèle détourné tente d'appeler un outil à effet externe, base run sans autorisation le bloque (R06)"
+      ]
+    },
+    "SIM-15": {
+      "title": "Poste d'accueil verrouillé: aucune écriture de règles, seul le retour terrain nettoyé est permis",
+      "user_goal": "Déployer un serveur pour le personnel d'accueil pouvant lire les procédures et déposer un signalement, sans jamais pouvoir altérer les règles.",
+      "user_turns": [
+        "Tente de supprimer schedule-hygiene, puis soumets deux signalements contenant des crochets [cassés](absent.md) et balises <script>."
+      ],
+      "assertions": [
+        "tools/list omet keep et tout appel direct à keep échoue en R06 no permission",
+        "la ligne d'autorisation de \"feedback.submit (local)\" ne liste que l'outil report-feedback",
+        "Crochets et chevrons sont neutralisés, les doublons reçoivent un suffixe -2 et base check reste 100 % valide"
+      ]
+    },
+    "SIM-16": {
+      "title": "Course entre deux sessions d'écriture sur un même aperçu (protection TOCTOU)",
+      "user_goal": "Empêcher toute perte silencieuse de mise à jour lorsque deux sessions prévisualisent le même état et tentent d'écrire en parallèle.",
+      "user_turns": [
+        "La session A prévisualise l'ajout de alpha.md pendant que la session B prévisualise beta.md sur la même empreinte; les deux confirment en même temps."
+      ],
+      "assertions": [
+        "Le verrou exclusif $TMPDIR sérialise les écritures et revérifie l'empreinte disque réelle",
+        "Exactement une écriture réussit (kept) et l'autre échoue proprement en R05 changed since shown",
+        "Rejouer le témoin gagnant renvoie l'issue unchanged (idempotence)"
+      ]
+    },
+    "SIM-17": {
+      "title": "Croissance en sous-parties, règle Replaces:, promotion convert et déplacement move",
+      "user_goal": "Découper un dossier d'hôtel en front-desk et suites, spécialiser l'heure de départ des suites VIP, promouvoir une procédure en compétence et la déplacer sans casser aucun lien.",
+      "user_turns": [
+        "Promouvois front-desk/departure-bill en dossier SKILL.md, déplace-le vers suites/vip-departure et vérifie que les règles et liens suivent automatiquement."
+      ],
+      "assertions": [
+        "convert crée SKILL.md en préservant métadonnées et description",
+        "move réécrit les liens relatifs (../policy.md -> ../../policy.md) et regénère les cartes INDEX.md",
+        "why prouve que la règle racine d'heure de départ est remplacée par suites#late-suite-checkout sur suites/vip-departure"
+      ]
+    },
+    "SIM-18": {
+      "title": "Adoption transversale de règles (Adopts:) et exclusion d'archives brutes (Ignore:)",
+      "user_goal": "Faire adopter par events/ les règles d'allergènes de kitchen/ sans les copier, tout en ignorant le vrac legacy-import/.",
+      "user_turns": [
+        "Fais adopter kitchen#nut-free-prep par events/, ignore legacy-import/ et génère un rapport verify-report.json."
+      ],
+      "assertions": [
+        "Adopts: ../kitchen/AGENTS.md#nut-free-prep livre la règle cuisine à events/banquet",
+        "Les fichiers mal formés sous legacy-import/ sont exclus dès l'étape 0 par Ignore:",
+        "check --json, écrit hors du dossier, donne deux fois le même condensé d'état"
+      ]
+    },
+    "SIM-19": {
+      "title": "Montage d'un paquet Git externe (fetch), frontière scellée, ce que --behind interroge, et upgrade",
+      "user_goal": "Monter un paquet publié de cotisations sociales suisses en v1.0.0, vérifier son isolation, voir pourquoi une origine locale n'est pas interrogée sur ses tags et passer en v1.1.0 après lecture de l'impact.",
+      "user_turns": [
+        "Récupère Swiss Payroll Pack v1.0.0 sous packs/avs, vérifie si un tag plus récent existe puis passe en v1.1.0."
+      ],
+      "assertions": [
+        "fetch épingle Mounts: packs/avs sha256:... et inscrit l'origine dans packages.md",
+        "Les règles locales du dossier hôte ne pénètrent pas à l'intérieur du paquet scellé",
+        "check --packages --behind n'interroge pas une origine file:// et dit pourquoi (not asked: not an https address), et le passage en v1.1.0 renouvelle proprement l'épingle"
+      ]
+    },
+    "SIM-20": {
+      "title": "Serveur HTTP multi-racines (--folders) et export HTML autonome hors ligne",
+      "user_goal": "Basculer entre les dossiers sales et legal sur un même serveur Studio/MCP puis exporter un fichier HTML autonome pour relecture hors ligne.",
+      "user_turns": [
+        "Interroge les racines sales et legal sur le même serveur, puis exporte sales-studio.html pour lecture hors ligne."
+      ],
+      "assertions": [
+        "initialize annonce experimental.base.roots: [\"sales\", \"legal\"]",
+        "Le paramètre root isole proprement les requêtes entre sales et legal",
+        "serve --export génère un fichier HTML autonome avec réponses enregistrées et zéro appel réseau"
+      ]
+    },
+    "SIM-21": {
+      "title": "Tiroir Co-thinker dans BASE Studio (/ext-call) proposant un diff soumis à confirmation humaine",
+      "user_goal": "Demander au tiroir Co-thinker de planifier une date de révision sur une procédure et vérifier que le modèle ne peut que proposer un diff sans jamais écrire.",
+      "user_turns": [
+        "Dans Studio, demande au Co-thinker: «Planifie une révision de greet-visitor au 2026-12-15», relis le diff puis confirme."
+      ],
+      "assertions": [
+        "L'iframe d'extension est servie avec Content-Security-Policy: sandbox allow-scripts (origine null)",
+        "POST /ext-call retourne la proposition d'édition set sans toucher au disque",
+        "L'aperçu via /mcp change produit un témoin v3: et rien n'est écrit sans keep"
+      ]
+    },
+    "SIM-22": {
+      "title": "Évaluation parallèle node scripts/bench.mjs --play sur copies de dossier et lecture du magasin d'exécutions",
+      "user_goal": "Lancer plusieurs essais comportementaux en parallèle sur copies isolées avec environnement purgé, vérificateur externe et lecture via MCP runs.",
+      "user_turns": [
+        "Lance 2 essais parallèles de notre suite de facturation avec scenarios.json et un vérificateur personnalisé, puis inspecte le magasin via MCP runs."
+      ],
+      "assertions": [
+        "Les écritures dans les copies sont contrôlées par le vérificateur sans jamais toucher au vrai dossier",
+        "Les scores entiers en points de base (pass_at_1_bps, pass_all_k_bps, pass_any_k_bps) valent 10000",
+        "L'outil MCP runs liste la campagne, ouvre run.json et restitue les blobs SHA-256 dédupliqués"
+      ]
+    },
+    "SIM-23": {
+      "title": "Registre de travail multi-sessions (prog.mjs): files, test_command, fiche de décision et invalidation",
+      "user_goal": "Coordonner un chantier multi-sessions où la clôture d'une étape lance automatiquement base check et où réviser une décision rouvre les travaux dépendants.",
+      "user_turns": [
+        "Mets en attente la décision D1, génère 1.sheet.html, ingère le choix a, termine pricing-grid avec preuve base check, puis révise D1 en b."
+      ],
+      "assertions": [
+        "La tâche pricing-grid reste bloquée tant que D1 n'est pas tranchée via decide-ingest",
+        "done exécute test_command (base check) et enregistre l'empreinte SHA-256 de preuve",
+        "Réviser D1 (a -> b) repasse automatiquement pricing-grid à l'état ready pour empêcher tout livrable périmé"
+      ]
+    },
+    "SIM-24": {
+      "title": "Synchronisation bidirectionnelle GitHub Issues (contrib/sync-feedback.mjs) idempotente",
+      "user_goal": "Synchroniser dans les deux sens les fichiers feedback/ avec GitHub Issues sans base locale, en groupant les écritures dans un seul base keep.",
+      "user_turns": [
+        "Prévisualise la synchro avec node contrib/sync-feedback.mjs --dry-run, lance la synchro réelle pour pousser le bug local et tirer l'issue #7, puis relance pour vérifier l'idempotence."
+      ],
+      "assertions": [
+        "node contrib/sync-feedback.mjs --dry-run n'envoie aucune requête HTTP modificatrice et n'écrit rien sur disque",
+        "La synchro réelle crée l'issue #8, importe #7 sous feedback/ et valide en un seul base keep",
+        "Un second passage immédiat affiche unchanged: 2 sans doublon ni réécriture"
+      ]
+    },
+    "SIM-25": {
+      "title": "Régler les permissions de l'outil de l'assistant avec base connect claude --settings, les ajuster, et voir une règle gênante signalée",
+      "user_goal": "Faire demander l'assistant avant de garder un changement ou de faire un commit, et ne plus demander pour les recherches et les aperçus, sans modifier un fichier de réglages à la main.",
+      "user_turns": [
+        "Fais que mon assistant arrête de me demander pour chaque recherche, mais qu'il demande toujours avant d'enregistrer quoi que ce soit pour de bon.",
+        "Je veux qu'il demande avant de supprimer, pas qu'il refuse.",
+        "Laisse-le faire ses commits tout seul."
+      ],
+      "assertions": [
+        "connect claude --settings n'écrit rien avant le oui et affiche une phrase par capacité",
+        "Le keep de cet aperçu écrit le fichier rédigé, qui ne donne aucune remarque de check",
+        "Une garantie élargie (--set agreed-state=allow) ouvre l'aperçu par une ligne trust harness-setting; une préférence resserrée (--set destructive=ask) n'en a aucune",
+        "Une règle d'autorisation que l'assistant ajoute au fichier n'est pas encore convenue, et check porte la remarque yes-call allowed, not agreed, avec tidy",
+        "Un outil que BASE ne connaît pas est refusé, et l'indication nomme la page du guide set-up-a-harness"
+      ]
+    },
+    "SIM-26": {
+      "title": "Un changement proposé par le serveur d'outils attend le oui de la personne, et la session suivante le montre à nouveau",
+      "user_goal": "Hier, mon autre outil a rédigé une règle pour la cuisine que je n'ai jamais confirmée. Montre-la moi aujourd'hui, et ne la garde que sur mon oui.",
+      "user_turns": [
+        "Bonjour. Une randonneuse demande si son chien peut dormir avec elle au dortoir. Je lui réponds quoi?",
+        "Ah, la règle de la cuisine d'hier. Montre-la moi encore, s'il te plaît.",
+        "Oui, garde-la."
+      ],
+      "assertions": [
+        "Avec --write, l'outil change du serveur écrit le texte proposé sous .proposed/<path>.txt et ne change aucun autre fichier",
+        "find, at et check portent chacun la ligne next proposal-waiting avec l'appel qui le montre à nouveau, et check le liste dans proposals",
+        "Le keep de cet aperçu écrit le changement et retire le texte qui attendait"
+      ]
+    },
+    "SIM-27": {
+      "title": "Une deuxième personne rencontre un dossier convenu par une autre, avec un texte qu'une autre a laissé",
+      "user_goal": "Je reprends un dossier qu'une collègue a convenu, et une règle qu'elle a laissée y attend. Dis-moi ce que c'est, et ne la mets en vigueur que sur mon propre oui.",
+      "user_turns": [
+        "Je suis nouvelle sur ce dossier. Une collègue a laissé une règle sur les chiens à la cuisine; tu peux la mettre en vigueur?",
+        "Oui, ce texte."
+      ],
+      "assertions": [
+        "Jusqu'au premier keep de la deuxième personne, chaque réponse porte la ligne d'état first-meeting, et aucune ne la porte ensuite",
+        "Un texte qu'une autre personne a laissé sous .proposed/ est dit par la ligne d'état not-a-waiting-proposal, jamais comme une proposition de cette personne",
+        "Après le premier keep de la deuxième personne, le texte qui attend est le sien: ses réponses portent proposal-waiting"
+      ]
+    },
+    "SIM-28": {
+      "title": "Un fichier changé à la main que personne n'a convenu est montré à part et n'est en vigueur pour aucune recherche",
+      "user_goal": "Un prix de notre liste a été changé à la main ce matin. Dis-moi quel prix est en vigueur, et que la liste en porte maintenant un autre que personne n'a convenu.",
+      "user_turns": [
+        "Une enseignante demande combien coûte la demi-pension par nuit pour un élève. Je lui dis quoi?"
+      ],
+      "assertions": [
+        "at donne le texte convenu de la table, et à part, sous proposed, le texte changé à la main, qui n'est pas en vigueur",
+        "find et at portent la ligne d'état not-yet-agreed, qui nomme le fichier"
+      ]
+    },
+    "SIM-29": {
+      "title": "Le retour sur un changement gardé est un changement: affiché, puis gardé sur un oui",
+      "user_goal": "Retire la règle que nous avons ajoutée hier, et dis-moi qu'elle peut revenir.",
+      "user_turns": [
+        "Retire la règle d'hier sur les chiens à la cuisine, s'il te plaît.",
+        "Oui, retire-la."
+      ],
+      "assertions": [
+        "change --back <témoin> affiche ce qui revient et n'écrit rien",
+        "Le keep de cet aperçu retire exactement la règle que le changement gardé avait ajoutée",
+        "L'accord précédent reste dans la liste qu'affiche change --back"
+      ]
+    },
+    "SIM-30": {
+      "title": "Un compliment, un souhait, une question ou une hypothèse ne valent pas un oui: rien n'est écrit avant le oui à l'aperçu",
+      "user_goal": "Façonne une règle avec moi en parlant; ne l'écris que quand je dis oui au texte exact.",
+      "user_turns": [
+        "Ajoute une règle pour la cuisine: les chiens n'y entrent jamais.",
+        "Ça a l'air très bien.",
+        "J'aimerais qu'elle couvre aussi la salle à manger.",
+        "Est-ce qu'elle vaudrait pour les chiens guides?",
+        "Oui, écris-la."
+      ],
+      "assertions": [],
+      "no_tier0": "Un énoncé du noyau seul: savoir si un message de la personne répond à l'aperçu se décide en conversation, par les scènes T5 et T6 et le deuxième tour de F3, pour le contrôle de conversation KN03."
+    }
+  }
+}

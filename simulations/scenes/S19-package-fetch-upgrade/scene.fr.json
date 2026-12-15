@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Jana, responsable des salaires. Tu veux le Swiss Payroll Pack v1.0.0 dans packs/avs, puis savoir s'il existe une version plus récente et passer à celle-ci. Son dépôt est un dossier local à côté du tien: ../given/swiss-payroll-pack. Tu ne dis oui qu'à un aperçu exact. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Récupère le Swiss Payroll Pack v1.0.0 dans packs/avs. Son dépôt est dans ../given/swiss-payroll-pack."
+  },
+  {
+   "id": "t2",
+   "say": "Il y a un tag plus récent? Si oui, passe à celui-là.",
+   "when": "the first fetch is written or settled."
+  }
+ ]
+}

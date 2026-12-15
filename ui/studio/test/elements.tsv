@@ -1,0 +1,240 @@
+# The data-el register of Studio (238 elements): one line per data-el the page draws. Rows are sorted by screen (all, folder, thing, try, runs, change, docs; a row of several screens after them), then by zone.
+# id	screen	condition
+chrome-header	all	always
+toast	all	a press was answered (Copied, Written)
+chrome-mark	all	always
+chrome-root-title	all	not page0 and roots <= 1
+chrome-root-select	all	roots > 1
+chrome-nav	all	not page0
+tab-folder	all	not page0
+tab-try	all	not page0
+tab-runs	all	not page0 and runs tool offered
+tab-change	all	not page0
+tab-change-count	all	pending edits > 0
+tab-divider	all	views or top-tab extensions configured
+tab-view	all	per configured studio_views entry
+tab-ext	all	per configured top-tab studio_extensions entry
+health-chip	all	check loaded
+health-popover	all	health popover open
+health-digest	all	health popover open and a baseline digest held
+health-copy-digest	all	health popover open and a baseline digest held
+health-permissions	all	health popover open
+health-copy-link	all	health popover open
+chrome-readonly-pill	all	not page0 and keep not offered
+lang-toggle	all	always
+lang-btn-en	all	menu More open
+lang-btn-fr	all	menu More open
+lang-btn-de	all	menu More open
+lang-btn-it	all	menu More open
+lang-btn-extra	all	menu More open and configured extra language
+theme-toggle	all	always
+theme-btn-light	all	menu More open
+theme-btn-dark	all	menu More open
+btn-reload	all	menu More open, not page0 and live server
+main-content	all	always
+banner-fragment-error	all	unrecognized fragment key or value
+banner-stale-folder	all	envelope digest differs from baseline
+btn-stale-reload	all	stale banner shown
+banner-stale-changes	all	stale banner shown: a link to the section Not yet agreed of Changes, read afresh
+banner-network-error	all	HTTP 403 or network or RPC error
+banner-write-ack	all	after any keep that was not refused; stays in a named region until closed
+banner-export-notice	all	export mode
+banner-config-unread	all	the server could not give /studio-config
+banner-notice	all	a notice of the last write (the folder moved since the preview)
+refusal-box	all	operation refused
+commands-disclosure	all	screen has recorded calls
+commands-list	all	commands disclosure rendered
+pill-legend-trigger	all	pill list shown
+pill-legend-panel	all	show includes legend
+pill-legend-solid	all	pill legend open
+pill-legend-dashed	all	pill legend open
+pill-legend-plain	all	pill legend open
+palette-dialog	all	palette open
+palette-input	all	palette open
+palette-listbox	all	palette open
+palette-option	all	per hit of the palette open with results
+palette-close	all	palette open
+confirm-sheet	all	You confirm sheet open (every screen that writes)
+confirm-btn-write	all	You confirm sheet open (every screen that writes)
+ext-frame-iframe	all	extension slot mounted and confirm sheet closed
+confirm-sheet-close	all	You confirm sheet open (every screen that writes)
+change-trust	all	a print asks to trust something (Change, You confirm)
+change-refused	all	keep would refuse the print shown (Change, You confirm)
+btn-palette	all	not page0
+tab-docs	all	not page0
+ai-bridge-dialog	all	Shape with AI dialog open
+ai-bridge-copy	all	Shape with AI dialog open
+chrome-menu-btn	all	always
+chrome-menu	all	menu More open
+page0-card	folder	E232 at AGENTS.md
+page0-heading	folder	E232 at AGENTS.md
+page0-adds	folder	E232 at AGENTS.md and start preview ready
+page0-inventory	folder	E232 at AGENTS.md and start preview writes > 0
+page0-inventory-row	folder	per start preview write
+page0-inventory-preview	folder	page0 inventory row expanded
+page0-guarantee	folder	E232 at AGENTS.md
+page0-title-input	folder	E232 at AGENTS.md
+page0-btn-start	folder	E232 at AGENTS.md and keep offered
+page0-readonly-cli	folder	E232 at AGENTS.md and keep not offered
+page0-btn-copy-cli	folder	E232 at AGENTS.md and keep not offered
+page0-btn-copy-prompt	folder	E232 at AGENTS.md or no ways of working
+page0-check-code	folder	E232 at AGENTS.md
+folder-zone-attention	folder	valid or broken with face
+folder-to-repair	folder	errors > 0
+folder-repair-list	folder	errors > 0
+folder-repair-copy-place	folder	errors > 0 and finding names a place, or a page behind to write
+folder-pages-behind	folder	errors = 0 and a remark page behind with missing or differs
+folder-btn-update-pages	folder	errors = 0 and a remark page behind with missing or differs
+folder-btn-review-pin	folder	E321 or E322 finding
+folder-btn-correct	folder	E302 finding
+folder-correct-form	folder	correct inline form open
+folder-correct-old	folder	correct inline form open
+folder-correct-new	folder	correct inline form open
+folder-correct-submit	folder	correct inline form open
+folder-btn-copy-assistant	folder	per error finding
+folder-broken-stop	folder	errors > 0
+folder-open-work	folder	valid state
+folder-as-of-btn	folder	valid state
+folder-as-of-input	folder	as-of date picker open
+folder-open-work-list	folder	open work rows > 0
+folder-btn-show-all-open	folder	open work rows > 5 and show lacks open
+folder-waiting	folder	check answered, and a text or a file of edit lines waits under .proposed/ (one alone included), a file or a setting is not yet agreed, or a record is behind its text (N401)
+folder-waiting-list	folder	folder-waiting drawn
+folder-waiting-proposal	folder	per text waiting under .proposed/ as a proposal of this person: a link that opens Changes with it put; plain text in an export
+folder-waiting-edits	folder	per file of edit lines waiting under .proposed/ that the member proposals of check names: plain text with its command
+folder-waiting-not-agreed	folder	the state line not-yet-agreed: a link to the section Not yet agreed of Changes; plain text in an export
+folder-waiting-record	folder	per N401 finding: a link to the record, tab Record, where it is renewed
+folder-waiting-setting	folder	per remark harness setting of check whose argument is not agreed: the file and what it lets happen, a link to the section Not yet agreed of Changes; plain text in an export
+folder-setting-copy-assistant	folder	per line of a harness setting, waiting or agreed, beside it: copies the file and its sentence for the assistant
+folder-agreed-settings	folder	check answered with at least one remark harness setting whose argument is agreed: the standing lines, outside Worth a look
+folder-agreed-setting	folder	per remark harness setting whose argument is agreed
+folder-zone-ways	folder	valid state and no view active
+folder-ways-cards	folder	ways of working > 0
+folder-card-followed-only	folder	a card of a way of working that is followed only (not-offered in the facts)
+folder-ways-empty	folder	no ways of working
+folder-zone-look	folder	notices or remarks > 0
+folder-look-summary	folder	notices or remarks > 0
+folder-look-list	folder	notices or remarks > 0
+folder-zone-all	folder	valid state and no view active
+folder-sidebar	folder	valid state and no view active
+folder-filter-toggle-mobile	folder	valid state narrow viewport
+folder-parts-list	folder	parts > 1
+folder-kinds-list	folder	present kinds > 0
+folder-filter-input	folder	valid state
+folder-sort-select	folder	valid state
+folder-layout-cards	folder	valid state
+folder-layout-table	folder	valid state
+folder-count	folder	valid state
+folder-results-list	folder	valid state
+folder-packages	folder	packages > 0 or run offered
+folder-btn-check-updates	folder	packages > 0 and run offered
+folder-btn-renew-pkg	folder	package behind is yes and run offered
+folder-btn-bring-pkg	folder	valid state and run offered
+folder-bring-pkg-form	folder	bring package form open
+view-table-root	folder	active studio view
+view-table-group	folder	per group of an active studio view with group_by
+folder-btn-ai	folder	valid state and live server
+btn-guide	folder	page0 and menu More open
+folder-head	folder	valid state
+thing-empty	thing	no at key in fragment
+thing-header	thing	at loaded
+thing-open-work-strip	thing	thing has due dates or open feedback
+thing-btn-new-date	thing	thing has due date
+thing-btn-remove-date	thing	thing has due date
+thing-btn-close-feedback	thing	thing has open feedback
+thing-feedback-link	thing	open feedback links to the thing
+thing-btn-add-feedback	thing	at loaded and not export
+thing-btn-add-date	thing	entry takes a date and live server
+thing-feedback-form	thing	add feedback form open
+thing-tabs	thing	at loaded
+thing-tab-text	thing	at loaded
+thing-tab-delivery	thing	at loaded
+thing-tab-facts	thing	at loaded
+thing-text-panel	thing	tab is text
+thing-info-frame	thing	text entry nature is information
+thing-table-grid	thing	table or row with header and rows
+thing-cell-hint	thing	table tab, not an export
+thing-delivery-panel	thing	tab is delivery
+thing-why-form	thing	rule on delivery tab
+thing-why-way	thing	per way of working a rule is delivered to
+thing-why-input	thing	rule on delivery tab
+thing-why-submit	thing	rule on delivery tab
+thing-record-status	thing	record on delivery tab
+thing-facts-panel	thing	tab is facts
+thing-details-technical	thing	Details of a thing with a fingerprint or a chain of parts
+thing-inline-field	thing	per editable field, meta or cell
+thing-action-form	thing	active edit form open
+thing-edit-field	thing	text editor open
+thing-edit-bar	thing	text editor open
+thing-edit-cancel	thing	text editor open
+thing-edit-preview	thing	text editor open
+thing-draft-bar	thing	active edits > 0
+thing-btn-preview-change	thing	active edits > 0
+thing-btn-ext-drawer	thing	thing-drawer extension configured
+thing-ext-drawer	thing	thing-drawer extension open
+thing-ext-drawer-close	thing	thing-drawer extension open
+thing-btn-back	thing	entry loaded
+thing-btn-edit	thing	entry editable and live server
+thing-btn-try	thing	entry testable and live server
+thing-btn-ai	thing	live server and no thing-drawer extension
+thing-view-readable	thing	texts > 0
+thing-view-source	thing	texts > 0
+try-rail	try	always
+try-rail-toggle	try	always (shown under 1024 px)
+try-found	try	result of Search by words
+try-nav-walk	try	always
+try-nav-words	try	always
+try-nav-row	try	always
+try-nav-tool	try	run tool offered
+try-nav-examples	try	run tool offered
+try-nav-finder	try	test tool offered
+try-nav-ext	try	simulate-panel extension configured
+try-panel	try	always
+try-effect-banner	try	tool declares Effect line
+try-effect-checkbox	try	tool declares Effect line
+try-btn-run	try	valid state
+try-run-waits	try	Check a table row with a key column empty or a value holding , [ or ]
+try-run-output	try	Run a tool answered with an output
+try-walk-lead	try	Walk a way of working answered
+try-btn-save-example	try	result names way of working or tool output
+try-no-module	try	R06 no module on Test finder or Play a request
+runs-empty	runs	runs tool offered and total is 0
+runs-empty-copy	runs	runs tool offered and total is 0
+runs-trend	runs	runs with pass_at_1_bps > 0
+runs-chips-module	runs	distinct module_id > 0
+runs-chips-rev	runs	distinct git_rev > 0
+runs-list	runs	runs > 0
+runs-detail	runs	run key selected
+runs-compare-select	runs	runs > 1 and run selected
+runs-trace-viewer	runs	case key selected
+change-ext-banner	change	extension draft staged
+change-edits-section	change	always
+change-btn-preview	change	active edits > 0
+change-btn-write	change	keep offered and preview ready
+change-btn-copy-cli	change	preview ready and keep not offered
+change-disk-section	change	no active edit
+change-disk-files	change	the disk differs from the agreed state
+change-disk-keep	change	the disk differs from the agreed state, and keep would take it or the page is read-only
+change-disk-undo	change	the disk differs from the agreed state, on a page that writes
+change-compare-form	change	always
+change-compare-result	change	Comparison answered with files that differ
+change-no-revision	change	the folder has no revision
+change-edit-discard	change	per active edit
+diff-root	change	per file of a preview or of diff lines present
+diff-hunk	change	per hunk in DocumentDiff
+diff-file-reason	change	per file of a preview written with no line to show
+ask-dialog	change	a discard of several edits asked
+ask-dialog-keep	change	a discard of several edits asked
+ask-dialog-yes	change	a discard of several edits asked
+diff-discard-all	change	active change with two edits or more
+diff-hunk-discard	change	per hunk, when the active change holds two edits or more
+docs-screen	docs	always
+confirm-btn-batch	thing,change	You confirm sheet opened from in-place edit
+palette-status	all	command palette open
+write-ack-close	all	write receipt shown
+write-ack-return	all	kept write receipt shown on writable server
+change-agreements-section	change	no active edit, live server
+change-agreements-list	change	agreements > 0
+agreement-btn-view	change	per kept agreement
+agreement-btn-return	change	per kept agreement
+agreement-preview	change	agreement selected for View

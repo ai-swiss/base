@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mechanisms.schema.json",
+  "title": "BASE catalog of mechanisms (docs/mechanisms.json), schema_version 1.0",
+  "description": "The shape of docs/mechanisms.json. scripts/build-catalogs.mjs validates the catalog against it before it builds the portal; the links between entries (a pillar, a level, a nature or a door that a mechanism names) are checked there too.",
+  "type": "object",
+  "required": ["$schema", "schema_version", "title", "subtitle", "format_version", "primitives", "doors", "roles", "natures", "guarantee_levels", "pillars", "mechanisms"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "const": "mechanisms.schema.json" },
+    "schema_version": { "const": "1.0" },
+    "title": { "$ref": "#/$defs/text" },
+    "subtitle": { "$ref": "#/$defs/text" },
+    "format_version": { "$ref": "#/$defs/text" },
+    "primitives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "name": { "type": "string", "pattern": "^\\d+\\. \\S" },
+          "summary": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "doors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/text" },
+          "label": { "$ref": "#/$defs/text" },
+          "summary": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "roles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "badge", "summary", "prompt", "docs", "mechanisms"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "title": { "$ref": "#/$defs/text" },
+          "badge": { "$ref": "#/$defs/text" },
+          "summary": { "$ref": "#/$defs/text" },
+          "prompt": { "$ref": "#/$defs/text" },
+          "docs": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" } },
+          "mechanisms": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/slug" } }
+        }
+      }
+    },
+    "natures": { "$ref": "#/$defs/outlined" },
+    "guarantee_levels": { "$ref": "#/$defs/outlined" },
+    "pillars": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "order", "name", "short_name", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "order": { "type": "integer" },
+          "name": { "$ref": "#/$defs/text" },
+          "short_name": { "$ref": "#/$defs/text" },
+          "summary": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "mechanisms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "pillar", "name", "tagline", "doors", "nature", "guarantee_level", "what", "why", "user_says", "base_does", "guarantee", "limit", "example_title", "example_code"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "pillar": { "$ref": "#/$defs/slug" },
+          "name": { "$ref": "#/$defs/text" },
+          "tagline": { "$ref": "#/$defs/text" },
+          "doors": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" } },
+          "nature": { "$ref": "#/$defs/text" },
+          "guarantee_level": { "$ref": "#/$defs/text" },
+          "what": { "$ref": "#/$defs/text" },
+          "why": { "$ref": "#/$defs/text" },
+          "user_says": { "$ref": "#/$defs/text" },
+          "base_does": { "$ref": "#/$defs/text" },
+          "guarantee": { "$ref": "#/$defs/text" },
+          "limit": { "$ref": "#/$defs/text" },
+          "example_title": { "$ref": "#/$defs/text" },
+          "example_code": { "$ref": "#/$defs/text" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "outlined": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "outline", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/text" },
+          "outline": { "enum": ["solid", "dashed", "plain"] },
+          "summary": { "$ref": "#/$defs/text" }
+        }
+      }
+    }
+  }
+}

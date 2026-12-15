@@ -1,0 +1,19 @@
+# BASE format, edition 2.0: the fixed text of a page (specs/format.md, 3.9). Reviewed by: not yet reviewed.
+row	en	fr	fr-reviewed	de	de-reviewed	it	it-reviewed
+note	This page is a list and not the work itself. Before you act, open the way of working that fits and follow its steps. If no line here fits the task, go up one page and look in another part.	Cette page est une liste. Avant d'agir, ouvre la façon de travailler qui convient et suis ses étapes. Si aucune ligne ne convient à la tâche, remonte d'une page et cherche dans une autre partie.	not reviewed	Diese Seite ist eine Liste und nicht die Arbeit selbst. Öffne vor dem Handeln die passende Arbeitsweise und folge ihren Schritten. Passt keine Zeile zur Aufgabe, geh eine Seite nach oben und suche in einem anderen Teil.	not reviewed	Questa pagina è un elenco e non il lavoro stesso. Prima di agire, apri il modo di lavorare adatto e segui i suoi passi. Se nessuna riga corrisponde al compito, risali di una pagina e cerca in un'altra parte.	not reviewed
+parts	## Parts	## Parties	not reviewed	## Teile	not reviewed	## Parti	not reviewed
+ways	## Ways of working	## Façons de travailler	not reviewed	## Arbeitsweisen	not reviewed	## Modi di lavorare	not reviewed
+followed	## Followed only	## Suivies seulement	not reviewed	## Nur befolgt	not reviewed	## Solo seguiti	not reviewed
+rules	## Rules delivered here	## Règles en vigueur ici	not reviewed	## Hier geltende Regeln	not reviewed	## Regole in vigore qui	not reviewed
+delivered	Delivered here	En vigueur ici	not reviewed	Gilt hier	not reviewed	In vigore qui	not reviewed
+every	to every way of working	pour chaque façon de travailler	not reviewed	für jede Arbeitsweise	not reviewed	per ogni modo di lavorare	not reviewed
+only	only to: 	seulement pour: 	not reviewed	nur für: 	not reviewed	solo per: 	not reviewed
+also	 Also: 	 Aussi: 	not reviewed	 Auch: 	not reviewed	 Anche: 	not reviewed
+count-rules	rules	règles	not reviewed	Regeln	not reviewed	regole	not reviewed
+count-need	need	empreinte	not reviewed	Bedarf	not reviewed	fabbisogno	not reviewed
+count-text	text	texte	not reviewed	Text	not reviewed	testo	not reviewed
+incomplete	## Incomplete	## Incomplet	not reviewed	## Unvollständig	not reviewed	## Incompleto	not reviewed
+incomplete-note	Part of this folder could not be read. The lists below may lack lines. Read the `AGENTS.md` of this part.	Une partie de ce dossier n'a pas pu être lue. Des lignes peuvent manquer dans les listes ci-dessous. Lis le fichier `AGENTS.md` de cette partie.	not reviewed	Ein Teil dieses Ordners konnte nicht gelesen werden. In den Listen unten können Zeilen fehlen. Lies die `AGENTS.md` dieses Teils.	not reviewed	Una parte di questa cartella non è stata letta. Negli elenchi qui sotto possono mancare righe. Leggi il file `AGENTS.md` di questa parte.	not reviewed
+set-aside	- set aside: 	- mis à l'écart: 	not reviewed	- beiseitegelegt: 	not reviewed	- messo da parte: 	not reviewed
+incomplete-line	- incomplete: 	- lecture incomplète: 	not reviewed	- unvollständig: 	not reviewed	- lettura incompleta: 	not reviewed
+incomplete-mark	(incomplete)	(lecture incomplète)	not reviewed	(unvollständig)	not reviewed	(lettura incompleta)	not reviewed

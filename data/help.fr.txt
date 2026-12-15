@@ -1,0 +1,50 @@
+# source sha256:7cdb1634a66b2b086c94b340c46d861b998910c9b9538caaa6eaa0941b2b23b1 help.en.txt
+base: lire, vérifier et changer un dossier BASE.
+
+Usage: base [-C <folder>] [--state <reference>] [--json] [--lang <tag>] [--config <file>] <word> ...
+       base [<word>] --help
+       base --version
+
+Lire
+  facts [<relation>...]
+  at <address>... [--body | --brief] [--pack <budget_tokens>]
+  find [<word-or-prefix*>...] [--exact] [--part <part>] [--kind <kind>] [--meta <key>=<value>...] [--limit <n>] [--finder <name>]
+  why <rule> [<way of working>]
+  check [--on <date>] [--pin sha256:<digest>] [--packages] [--behind]
+
+Agir
+  change [--put <path>[=<file>]...] [--edit <path> --old <text> --new <text>...] [--only <path>...] [--pages] [--back <witness>] [--from <state>] [--to <state>] [--edits <file>]
+  keep <witness> [the arguments of its change]
+  undo [<witness>] [--only <path>...] [--list] [--drop <date>] [--expect <drop witness>]
+  start <title> [pages-3]
+  connect <harness> [--settings] [--set <capability>=<level>...]
+  run <tool> [<value>...] [--expect <run witness>] [--env <name>...] [--allowances <file>]
+  test [<address>] [--request <text>] [--finding <cmd>] [--allowances <file>] [--finder <name>]
+  allow [<tool or grant>] [--expect <digest>] [--list] [--drop <subject>] [--allowances <file>]
+
+Autres
+  serve [--http <port or address:port or socket>] [--write] [--write-mode <read|write>] [--run] [--allowances <file>] [--expose-tools] [--runs <runs-dir>] [--folders <name=path>...] [--pin <digest>] [--audit <file>] [--audit-words] [--subject-header <name>] [--export <file>]
+  data [<name> | guide | <page> | guide <page>]
+  version
+  help [<name>]
+
+Une référence est disk, dir:<folder>, rev:<revision> ou facts:<file>.
+Une adresse est ce que find affiche. <table>[<value>,...] nomme la ligne d'une table qui répond à ces valeurs, une par colonne clé: at affiche ce que cette ligne décide.
+find cherche chaque mot dans les titres, les valeurs when, les textes et les lignes d'exemple de chaque chose; --exact garde les choses qui contiennent tous les mots. Mets entre guillemets un préfixe qui finit par *, comme 'cancel*': sinon le shell le développe.
+check --on <date> liste aussi les lignes échues à cette date ou avant; check ne lit aucune horloge.
+check --packages liste les paquets montés et n'ouvre aucune connexion; check --behind interroge leurs origines, sur les seuls hôtes de behind_hosts dans la configuration.
+Une option écrite avec ... se donne une fois par valeur: --meta a=1 --meta b=2.
+Une autorisation est un seul mot entre guillemets, "<capability prefix> (<level>)", où <level> vaut none, read, local ou external; sans les parenthèses, il vaut read. Exemple: base allow "mail.send (external)". base allow affiche ce qu'il autoriserait et n'écrit la ligne qu'avec --expect et l'empreinte qu'il a affichée, après le oui de la personne.
+test --finding prend sa <cmd> comme un seul mot entre guillemets, coupé en mots comme un shell les coupe: les guillemets gardent une espace dans un mot, et rien n'est développé. Exemple: --finding "node '/opt/my tools/finder.mjs'".
+change affiche ce qu'un changement ferait et n'écrit rien; keep, avec le témoin qu'il a affiché et les mêmes arguments, une fois que la personne a dit oui à cet aperçu, l'écrit. Le témoin couvre chaque fichier que l'aperçu lit: keep avec le témoin de l'aperçu que la personne a vu, jamais celui d'un aperçu affiché après son oui; si le dossier a bougé depuis, keep est refusé et le nouvel aperçu demande un nouveau oui. Un aperçu que ta propre session arrête avant qu'il s'exécute n'a rien écrit et n'attend la permission de personne: lis base data reading-a-print avant de répondre.
+change --edits prend un fichier de modifications, un tableau JSON par ligne, ou - pour l'entrée standard; les modifications sont listées dans base data guide/grammar-card.md
+run prend les valeurs d'un outil par leur nom, <name>=<value>; une valeur sans son nom sert un outil qui a une seule entrée. Aucun outil ne s'exécute sans code convenu et sans autorisation de la personne (base allow); un outil qui agit hors du dossier et n'est pas idempotent s'exécute avec --expect et le témoin de l'appel montré; un appel refusé affiche l'outil et ce que serait le oui de la personne, et n'exécute rien.
+Un nouveau dossier commence par le changement ["start","<title>"].
+Lis les pages du guide à la demande, sans les installer dans ton dossier: base data guide les liste, et base data <page> en lit une par son chemin ou par son seul nom, comme le fait base data reading-a-print; l'index est base data guide/AGENTS.md
+Changement facultatif du guide entier (pour le monter dans un dépôt): base data guide.edits
+Les noms des champs d'une liste: ajoute --json.
+serve sans --http sert sur l'entrée et la sortie standard; --runs et --subject-header demandent --http, --allowances demande --run, --audit-words demande --audit, et --pin se tient sans --folders. serve --export <file> écrit Studio en un seul fichier avec des réponses enregistrées et ne prend aucune autre option de serve.
+--help, ou -h, après n'importe quel mot affiche l'usage de ce mot, comme base help <word>, et n'exécute rien.
+--version, ou -V, affiche une ligne, base et la version publiée, et n'exécute rien; base version affiche ce que le programme dit de lui-même.
+Codes de sortie: 0 répondu; 1 le dossier n'est pas comme il devrait; 2 l'appel est refusé; 3 pas répondu. Une ligne qui commence par refused: dit pourquoi, quel que soit le code.
+Ce que fait chaque opération: base data operations.tsv

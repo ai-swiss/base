@@ -1,0 +1,24 @@
+{
+ "n": 352,
+ "accord_complet": 330,
+ "taux_accord_complet": 0.9375,
+ "meme_issue": 344,
+ "kappa_issue": 0.962,
+ "plusieurs_tours": 80,
+ "meme_mode_actif": 76,
+ "desaccords": 22,
+ "matrice_issues_A_B": {
+  "route | route": 206,
+  "hors_perimetre | hors_perimetre": 57,
+  "question | question": 18,
+  "continuer | continuer": 30,
+  "changer | changer": 33,
+  "hors_perimetre | route": 1,
+  "question | route": 1,
+  "changer | hors_perimetre": 1,
+  "route | question": 4,
+  "continuer | hors_perimetre": 1
+ },
+ "retires": 4,
+ "cas_definitifs": 348
+}

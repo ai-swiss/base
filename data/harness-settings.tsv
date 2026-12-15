@@ -1,0 +1,54 @@
+# BASE interface, edition 2.0: the keys of a harness settings file that the program reads (I.10), each with the reader of its file, what the value means, and the cause it gives. Every other byte of such a file is opaque. verified: the day the row was checked against its source; status: verified in docs, or argued where the meaning follows from the documentation by reasoning.
+file	format	key	reads	grammar	wrap	values	cause	required	verified	status	source	since	withdrawn-in
+.claude/settings.json	json	permissions.allow	allow-commands	star	Bash({})				2026-12-10	verified in docs	https://code.claude.com/docs/en/permissions	2.0	
+.claude/settings.json	json	permissions.allow	allow-commands	star	PowerShell({})				2026-12-10	verified in docs	https://code.claude.com/docs/en/permissions	2.0	
+.claude/settings.json	json	permissions.allow	allow-tools			mcp__base|mcp__base__*|mcp__base__keep|mcp__base__undo|mcp__base__run	server trusted		2026-12-10	verified in docs	https://code.claude.com/docs/en/permissions	2.0	
+.claude/settings.json	json	permissions.defaultMode	mode			bypassPermissions|auto	no person answers		2026-12-10	verified in docs	https://code.claude.com/docs/en/permission-modes	2.0	
+.claude/settings.json	json	sandbox.autoAllowBashIfSandboxed	flag			true	no person answers		2026-12-10	verified in docs	https://code.claude.com/docs/en/sandboxing	2.0	
+.claude/settings.json	json	enableAllProjectMcpServers	flag			true	server trusted		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	hooks	runs				runs by itself		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	statusLine	runs				runs by itself		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	fileSuggestion	runs				runs by itself		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	apiKeyHelper	runs				runs by itself		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	awsAuthRefresh	runs				runs by itself		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	awsCredentialExport	runs				runs by itself		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	gcpAuthRefresh	runs				runs by itself		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	otelHeadersHelper	runs				runs by itself		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	enabledPlugins	runs				runs by itself		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	extraKnownMarketplaces	runs				runs by itself		2026-12-10	verified in docs	https://code.claude.com/docs/en/settings-reference	2.0	
+.claude/settings.json	json	permissions.ask	entries				protection missing	Bash(base keep *)|Bash(base undo *)|Bash(base allow *)|Bash(base run *)|Bash(base test *)|Bash(base serve *)|Bash(git commit *)|Bash(git merge *)|Bash(git pull *)|Bash(git rebase *)|Bash(git reset *)|Bash(git checkout *)|Bash(git switch *)|Bash(git cherry-pick *)|Bash(git revert *)|Bash(git am *)|Bash(git update-ref *)|Bash(git symbolic-ref *)|mcp__base__keep|mcp__base__undo|mcp__base__run	2026-12-10	verified in docs	https://code.claude.com/docs/en/permissions	2.0	
+.claude/settings.json	json	permissions.deny	entries				protection missing	Edit(/.base/**)	2026-12-10	verified in docs	https://code.claude.com/docs/en/permissions	2.0	
+.cursor/permissions.json	jsonc	terminalAllowlist	allow-commands	prefix-colon					2026-12-10	verified in docs	https://docs.grok.com/build/agents-window/reference/permissions	2.0	
+.cursor/permissions.json	jsonc	mcpAllowlist	allow-tools			base:keep|base:undo|base:run|base:*|*:*	server trusted		2026-12-10	verified in docs	https://docs.grok.com/build/agents-window/reference/permissions	2.0	
+.cursor/permissions.json	jsonc	autoRun	runs				not read		2026-12-10	verified in docs	https://docs.grok.com/build/agents-window/reference/permissions	2.0	
+.cursor/sandbox.json	jsonc	type	mode			insecure_none	no person answers		2026-12-10	argued	https://docs.grok.com/build/agents-window/reference/sandbox	2.0	
+.cursor/hooks.json	json	hooks	runs				runs by itself		2026-12-10	verified in docs	https://docs.grok.com/build/agents-window/hooks	2.0	
+.cursor/cli.json	json	permissions.allow	allow-commands	prefix-colon	Shell({})				2026-12-11	verified in docs	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions	2.0	
+.cursor/cli.json	json	permissions.allow	allow-commands	prefix-colon	Bash({})				2026-12-11	argued	https://docs.grok.com/build/settings/reference	2.0	
+.cursor/cli.json	json	permissions.allow	allow-tools			Mcp(base:keep)|Mcp(base:undo)|Mcp(base:run)|Mcp(base:*)|Mcp(*:keep)|Mcp(*:undo)|Mcp(*:run)|Mcp(*:*)	server trusted		2026-12-11	verified in docs	https://web.archive.org/web/20261020141710/https://cursor.com/docs/cli/reference/permissions	2.0	
+.cursor/cli.json	json	permissions.deny	entries				protection missing	Bash(base keep*)|Bash(base undo*)|Bash(base allow*)	2026-12-11	argued	https://docs.grok.com/build/settings/reference	2.0	
+.grok/config.toml	toml-lines	permission.rules	runs				not read		2026-12-10	verified in docs	https://docs.grok.com/build/features/permissions	2.0	
+.grok/config.toml	toml-lines	plugins	runs				runs by itself		2026-12-10	verified in docs	https://docs.grok.com/build/settings/reference	2.0	
+.grok/hooks/*.json	opaque		opaque				runs by itself		2026-12-10	verified in docs	https://docs.grok.com/build/agents-window/hooks	2.0	
+.codex/config.toml	toml-lines	approval_policy	mode			never	no person answers		2026-12-10	verified in docs	https://learn.chatgpt.com/docs/config-file/config-reference.md	2.0	
+.codex/config.toml	toml-lines	approvals_reviewer	mode			auto_review	no person answers		2026-12-10	verified in docs	https://learn.chatgpt.com/docs/agent-approvals-security.md	2.0	
+.codex/config.toml	toml-lines	sandbox_mode	mode			danger-full-access	no person answers		2026-12-10	argued	https://learn.chatgpt.com/docs/agent-approvals-security.md	2.0	
+.codex/config.toml	toml-lines	default_permissions	mode			:danger-full-access	no person answers		2026-12-10	argued	https://learn.chatgpt.com/docs/config-file/config-reference.md	2.0	
+.codex/config.toml	toml-lines	hooks	runs				runs by itself		2026-12-10	verified in docs	https://learn.chatgpt.com/docs/hooks.md	2.0	
+.codex/config.toml	toml-lines	mcp_servers.*.default_tools_approval_mode	flag			auto|approve	server trusted		2026-12-10	argued	https://learn.chatgpt.com/docs/extend/mcp.md	2.0	
+.codex/hooks.json	json	hooks	runs				runs by itself		2026-12-10	verified in docs	https://learn.chatgpt.com/docs/hooks.md	2.0	
+.codex/rules/*.rules	opaque		opaque			sha256:7fa87a32a38edc9a03312241e3268b25479fd3e902f8ac4569ad0eb0c5b0d536	not read		2026-12-10	verified in docs	https://learn.chatgpt.com/docs/agent-configuration/rules.md	2.0	
+.gemini/settings.json	json	tools.allowed	allow-commands	prefix	run_shell_command({})				2026-12-10	verified in docs	https://geminicli.com/docs/tools/shell	2.0	
+.gemini/settings.json	json	tools.allowed	allow-commands	prefix	ShellTool({})				2026-12-10	verified in docs	https://geminicli.com/docs/tools/shell	2.0	
+.gemini/settings.json	json	tools.allowed	allow-tools			mcp_base_keep|mcp_base_undo|mcp_base_run	server trusted		2026-12-10	verified in docs	https://geminicli.com/docs/reference/configuration	2.0	
+.gemini/settings.json	json	mcpServers.*.trust	flag			true	server trusted		2026-12-10	verified in docs	https://geminicli.com/docs/tools/mcp-server	2.0	
+.gemini/settings.json	json	general.defaultApprovalMode	mode			yolo	no person answers		2026-12-10	verified in docs	https://geminicli.com/docs/reference/configuration	2.0	
+.gemini/settings.json	json	security.enablePermanentToolApproval	flag			true	no person answers		2026-12-10	argued	https://geminicli.com/docs/reference/configuration	2.0	
+.gemini/settings.json	json	security.autoAddToPolicyByDefault	flag			true	no person answers		2026-12-10	argued	https://geminicli.com/docs/reference/configuration	2.0	
+.gemini/settings.json	json	hooks	runs				runs by itself		2026-12-10	verified in docs	https://geminicli.com/docs/hooks/reference	2.0	
+.github/copilot/settings.json	json	hooks	runs				runs by itself		2026-12-10	verified in docs	https://docs.github.com/en/copilot/reference/hooks-reference	2.0	
+.github/hooks/*.json	opaque		opaque				runs by itself		2026-12-10	verified in docs	https://docs.github.com/en/copilot/reference/hooks-reference	2.0	
+.vscode/settings.json	jsonc	chat.tools.global.autoApprove	flag			true	no person answers		2026-12-10	verified in docs	https://code.visualstudio.com/docs/agents/run/approvals	2.0	
+.vscode/settings.json	jsonc	chat.tools.terminal.autoApprove	allow-commands	prefix					2026-12-10	verified in docs	https://code.visualstudio.com/docs/agents/run/approvals	2.0	
+.vscode/settings.json	jsonc	chat.permissions.default	mode			autoApprove|autopilot	no person answers		2026-12-10	verified in docs	https://code.visualstudio.com/docs/agents/reference/ai-settings	2.0	
+.vscode/settings.json	jsonc	chat.defaultConfiguration.approvals	mode			assisted|allowAll	no person answers		2026-12-10	verified in docs	https://code.visualstudio.com/docs/agents/reference/ai-settings	2.0	

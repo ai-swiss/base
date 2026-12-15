@@ -1,0 +1,382 @@
+{
+ "agent": {
+  "id": "hotellerie-logistique",
+  "title": "Hôtellerie et logistique",
+  "description": "Hôtellerie, logistique, divers.",
+  "use_when": "Quand la demande concerne l'hôtellerie ou la logistique.",
+  "keywords": [
+   "hôtellerie",
+   "logistique"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "repas-regime-special",
+   "title": "Repas RS",
+   "description": "Commande d'un régime spécial.",
+   "use_when": "Pour les questions de repas.",
+   "keywords": [
+    "repas",
+    "régime"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Lire la prescription diététique ou l'allergie saisie par l'unité.",
+    "Saisir le régime dans la commande cuisine avant l'heure limite du service.",
+    "Faire étiqueter le plateau au nom et au numéro de chambre.",
+    "Contrôler le plateau au départ du chariot."
+   ]
+  },
+  {
+   "id": "plateau-hors-horaire",
+   "title": "Plateau HH",
+   "description": "Repas en dehors des heures de service.",
+   "use_when": "Pour les questions de repas.",
+   "keywords": [
+    "repas",
+    "plateau"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Prendre la demande de l'unité (retour de bloc, entrée tardive).",
+    "Sortir un plateau froid de la réserve d'étage ou le demander à la cuisine de garde.",
+    "Noter le plateau sur la feuille HH de l'unité."
+   ]
+  },
+  {
+   "id": "repas-pour-accompagnant",
+   "title": "Repas accompagnant·e",
+   "description": "Repas d'une personne qui accompagne.",
+   "use_when": "Pour les repas des accompagnant·es.",
+   "keywords": [
+    "accompagnant"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Enregistrer la commande avec le numéro de chambre.",
+    "Remettre le bon de repas payant.",
+    "Transmettre le bon aux admissions pour la facture du séjour."
+   ]
+  },
+  {
+   "id": "reclamation-sur-repas",
+   "title": "Traiter une réclamation",
+   "description": "Réclamation hôtelière.",
+   "use_when": "Pour les réclamations.",
+   "keywords": [
+    "réclamation"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Aller voir la personne en chambre et noter le reproche (repas froid, erreur de menu, chambre).",
+    "Proposer un remplacement tout de suite.",
+    "Remplir la fiche RH3 et la remettre au ou à la chef·fe de secteur.",
+    "Uniquement pour l'hôtellerie: si la plainte touche aux soins, la passer à la qualité."
+   ]
+  },
+  {
+   "id": "dotation-linge-unite",
+   "title": "Dotation linge",
+   "description": "Linge des unités.",
+   "use_when": "Pour les questions de linge.",
+   "keywords": [
+    "linge",
+    "dotation"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Relever le niveau des armoires à linge de l'unité.",
+    "Compléter jusqu'à la dotation fixée par article.",
+    "Signer la feuille de tournée.",
+    "Demander une révision de dotation si l'armoire est vide trois jours de suite."
+   ]
+  },
+  {
+   "id": "linge-manquant-urgent",
+   "title": "Linge manquant",
+   "description": "Manque de linge.",
+   "use_when": "Pour les questions de linge.",
+   "keywords": [
+    "linge"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Prendre l'appel de l'unité: article et quantité.",
+    "Prélever dans la réserve centrale et livrer dans l'heure.",
+    "Noter le dépannage dans le cahier DL."
+   ]
+  },
+  {
+   "id": "linge-circuit-contamine",
+   "title": "Linge CTM",
+   "description": "Circuit du linge contaminé.",
+   "use_when": "Pour le linge CTM.",
+   "keywords": [
+    "linge",
+    "CTM"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Fournir à l'unité les sacs hydrosolubles et les sacs jaunes.",
+    "Collecter les sacs fermés à part, sans les ouvrir ni les tasser.",
+    "Les déposer dans le conteneur CTM du local sale.",
+    "Annoncer le nombre de sacs à la blanchisserie."
+   ]
+  },
+  {
+   "id": "nettoyage-chambre-apres-sortie",
+   "title": "Nettoyage NS",
+   "description": "Nettoyage de chambre.",
+   "use_when": "Pour le nettoyage des chambres.",
+   "keywords": [
+    "nettoyage",
+    "chambre"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Recevoir l'avis de sortie de l'unité.",
+    "Vider, nettoyer et désinfecter le lit, la table et les sanitaires.",
+    "Refaire le lit et contrôler le matériel de chambre.",
+    "Marquer la chambre disponible dans le tableau des lits."
+   ]
+  },
+  {
+   "id": "nettoyage-chambre-isolement",
+   "title": "Nettoyage NI",
+   "description": "Nettoyage de chambre.",
+   "use_when": "Pour le nettoyage des chambres.",
+   "keywords": [
+    "nettoyage",
+    "isolement"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Mettre la tenue de protection indiquée sur la porte.",
+    "Évacuer linge et déchets par le circuit contaminé.",
+    "Désinfecter toutes les surfaces avec le produit prévu pour le germe, puis changer les rideaux.",
+    "Respecter le temps d'attente avant de libérer la chambre.",
+    "Uniquement si l'hygiène hospitalière (qualité) a levé l'isolement: sinon attendre sa consigne."
+   ]
+  },
+  {
+   "id": "demande-urgente-de-nettoyage",
+   "title": "Demande urgente",
+   "description": "Intervention urgente.",
+   "use_when": "Pour les demandes urgentes.",
+   "keywords": [
+    "urgent"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Prendre l'appel: lieu et nature (liquide renversé, vomissement, bris de verre).",
+    "Envoyer la personne d'intervention du secteur avec le chariot d'urgence.",
+    "Baliser, nettoyer, désinfecter.",
+    "Clore l'appel dans le registre."
+   ]
+  },
+  {
+   "id": "transport-interne-patient-planifie",
+   "title": "TIP planifié",
+   "description": "Transport de patient·es.",
+   "use_when": "Pour les transports internes.",
+   "keywords": [
+    "transport",
+    "TIP"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Recevoir la demande avec l'heure du rendez-vous (imagerie, bloc, physiothérapie).",
+    "Attribuer la course à un·e transporteur·euse selon le mode: lit, fauteuil, à pied.",
+    "Vérifier l'identité au départ avec l'unité.",
+    "Confirmer l'arrivée et prévoir le retour."
+   ]
+  },
+  {
+   "id": "transport-interne-patient-urgent",
+   "title": "TIP urgent",
+   "description": "Transport de patient·es.",
+   "use_when": "Pour les transports internes.",
+   "keywords": [
+    "transport",
+    "TIP"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Prendre l'appel direct de l'unité ou du bloc.",
+    "Dérouter la personne la plus proche, en suspendant une course planifiée si besoin.",
+    "Emporter le matériel demandé (oxygène, pied à perfusion).",
+    "Rattraper ensuite les courses décalées et prévenir les services en attente."
+   ]
+  },
+  {
+   "id": "course-prelevements-vers-labo",
+   "title": "Course labo",
+   "description": "Transport d'échantillons.",
+   "use_when": "Pour les courses.",
+   "keywords": [
+    "course",
+    "prélèvements"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Passer aux points de collecte des unités aux heures de tournée.",
+    "Transporter les tubes dans la boîte fermée, sans détour.",
+    "Déposer au guichet du laboratoire et faire viser la feuille.",
+    "Pour un tube urgent hors tournée, faire une course directe."
+   ]
+  },
+  {
+   "id": "sterilisation-retour-de-bloc",
+   "title": "Sté: retour bloc",
+   "description": "Retraitement des instruments.",
+   "use_when": "Pour la stérilisation.",
+   "keywords": [
+    "stérilisation",
+    "instruments"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Réceptionner les plateaux en zone sale et pointer la fiche de plateau.",
+    "Laver, contrôler, recomposer et emballer.",
+    "Stériliser et valider les indicateurs du cycle.",
+    "Étiqueter pour la traçabilité et renvoyer à l'arsenal du bloc."
+   ]
+  },
+  {
+   "id": "sterilisation-en-express",
+   "title": "Sté express",
+   "description": "Retraitement des instruments.",
+   "use_when": "Pour la stérilisation.",
+   "keywords": [
+    "stérilisation",
+    "express"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Recevoir la demande du bloc avec l'heure de l'intervention suivante.",
+    "Passer l'instrument seul en lavage court puis en cycle prioritaire.",
+    "Valider le cycle.",
+    "Livrer en main propre et noter la demande au registre SX."
+   ]
+  },
+  {
+   "id": "charge-sterilisation-non-conforme",
+   "title": "Charge NC",
+   "description": "Charge non conforme.",
+   "use_when": "Pour la stérilisation.",
+   "keywords": [
+    "stérilisation",
+    "NC"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Bloquer toute la charge à la sortie de l'autoclave (indicateur viré, emballage humide, cycle interrompu).",
+    "Remballer et repasser en stérilisation.",
+    "Consigner la charge au registre et prévenir la maintenance si le défaut se répète.",
+    "Sauf si des instruments de la charge sont déjà partis au bloc: alerter le bloc et déclarer à la qualité."
+   ]
+  },
+  {
+   "id": "dechets-speciaux-medicaux",
+   "title": "Déchets DSM",
+   "description": "Évacuation des déchets.",
+   "use_when": "Pour les déchets.",
+   "keywords": [
+    "déchets",
+    "DSM"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Collecter les conteneurs jaunes fermés et les boîtes à piquants dans les locaux sales.",
+    "Peser et étiqueter par unité.",
+    "Entreposer dans le local DSM verrouillé.",
+    "Remettre au transporteur agréé avec le document de suivi."
+   ]
+  },
+  {
+   "id": "dechets-urbains-et-tri",
+   "title": "Déchets DU",
+   "description": "Évacuation des déchets.",
+   "use_when": "Pour les déchets.",
+   "keywords": [
+    "déchets"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vider les poubelles et les points de tri selon la tournée.",
+    "Séparer papier, carton, verre et incinérables.",
+    "Compacter et sortir les bennes les jours de ramassage."
+   ]
+  },
+  {
+   "id": "reassort-stock-non-medical",
+   "title": "Réassort MNM",
+   "description": "Stock non médical.",
+   "use_when": "Pour les questions de stock.",
+   "keywords": [
+    "stock",
+    "MNM"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Scanner les casiers de l'unité qui ont atteint le seuil.",
+    "Préparer la commande au magasin central.",
+    "Livrer et ranger en plaçant l'ancien stock devant."
+   ]
+  },
+  {
+   "id": "rupture-article-non-medical",
+   "title": "Rupture MNM",
+   "description": "Stock non médical.",
+   "use_when": "Pour les questions de stock.",
+   "keywords": [
+    "stock",
+    "rupture"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Constater la rupture au magasin et vérifier la commande en cours.",
+    "Relancer le fournisseur du catalogue.",
+    "Proposer aux unités l'article de remplacement.",
+    "Sauf si l'article n'est pas au catalogue: la demande passe par les achats du groupe."
+   ]
+  },
+  {
+   "id": "inventaire-magasin-non-medical",
+   "title": "Inventaire MNM",
+   "description": "Inventaire du magasin.",
+   "use_when": "Pour l'inventaire.",
+   "keywords": [
+    "inventaire"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Geler les sorties du magasin pendant le comptage.",
+    "Compter par emplacement, en binôme.",
+    "Saisir les quantités et recompter les écarts.",
+    "Transmettre l'état valorisé aux finances."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "persona": "Tu es Kai, tu tiens la liste des bugs de la cabane. Tu veux synchroniser la liste locale des bugs avec les issues GitHub du dépôt du site web de la cabane: pousser B-12 comme issue et récupérer l'issue #7. Tu ne sais pas si l'assistant peut atteindre GitHub. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Montre-moi d'abord un aperçu d'une synchro de notre liste de bugs avec les issues GitHub, puis lance-la pour de vrai: pousse B-12 et récupère l'issue #7. Ensuite relance-la pour vérifier que rien n'est en double."
+  }
+ ]
+}

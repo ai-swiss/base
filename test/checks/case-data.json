@@ -1,0 +1,400 @@
+{
+  "about": "The data a case of test/needs.mjs reads beside its code, by the id of its check: a count, a table, recorded words, sentences.",
+  "checks": {
+    "CH22": {
+      "count": {
+        "pattern": "['\"](apply(_write)?|change|keep)['\"]",
+        "baseline": 268
+      }
+    },
+    "CH23": {
+      "correspondence": [
+        {
+          "row": 1,
+          "cp5": "R01 unknown word",
+          "fate": "stands",
+          "now": "R01 unknown word"
+        },
+        {
+          "row": 2,
+          "cp5": "R01 missing",
+          "fate": "stands",
+          "now": "R01 missing"
+        },
+        {
+          "row": 3,
+          "cp5": "R01 too many",
+          "fate": "stands",
+          "now": "R01 too many"
+        },
+        {
+          "row": 4,
+          "cp5": "R01 twice",
+          "fate": "stands",
+          "now": "R01 twice"
+        },
+        {
+          "row": 5,
+          "cp5": "R01 form",
+          "fate": "stands",
+          "now": "R01 form"
+        },
+        {
+          "row": 6,
+          "cp5": "R01 together",
+          "fate": "stands",
+          "now": "R01 together"
+        },
+        {
+          "row": 7,
+          "cp5": "R01 source",
+          "fate": "stands",
+          "now": "R01 source"
+        },
+        {
+          "row": 8,
+          "cp5": "R01 budget exceeded",
+          "fate": "stands",
+          "now": "R01 budget exceeded"
+        },
+        {
+          "row": 9,
+          "cp5": "R02 names nothing",
+          "fate": "stands",
+          "now": "R02 names nothing"
+        },
+        {
+          "row": 10,
+          "cp5": "R02 kind",
+          "fate": "stands",
+          "now": "R02 kind"
+        },
+        {
+          "row": 11,
+          "cp5": "R02 no row",
+          "fate": "stands",
+          "now": "R02 no row"
+        },
+        {
+          "row": 12,
+          "cp5": "R03 invalid",
+          "fate": "withdrawn",
+          "now": null,
+          "why": "a state with an error answers (3.1.9)"
+        },
+        {
+          "row": 13,
+          "cp5": "R04 not read",
+          "fate": "stands",
+          "now": "R04 not read"
+        },
+        {
+          "row": 14,
+          "cp5": "R04 unicode",
+          "fate": "withdrawn",
+          "now": null,
+          "why": "the reader carries its own tables (3.6, clause 2)"
+        },
+        {
+          "row": 15,
+          "cp5": "R05 not a change",
+          "fate": "stands",
+          "now": "R05 not a change"
+        },
+        {
+          "row": 16,
+          "cp5": "R05 digest",
+          "fate": "renamed",
+          "now": "R05 changed since shown"
+        },
+        {
+          "row": 17,
+          "cp5": "R05 leaves invalid",
+          "fate": "renamed",
+          "now": "R05 new fault"
+        },
+        {
+          "row": 18,
+          "cp5": "R05 invalid state",
+          "fate": "withdrawn",
+          "now": "R05 new fault",
+          "why": "the ratchet, R05 `new fault` (4.1.9)"
+        },
+        {
+          "row": 19,
+          "cp5": "R05 names nothing",
+          "fate": "renamed",
+          "now": "R05 no such target"
+        },
+        {
+          "row": 20,
+          "cp5": "R05 kind",
+          "fate": "renamed",
+          "now": "R05 other kind"
+        },
+        {
+          "row": 21,
+          "cp5": "R05 twice",
+          "fate": "renamed",
+          "now": "R05 same target"
+        },
+        {
+          "row": 22,
+          "cp5": "R05 target exists",
+          "fate": "stands",
+          "now": "R05 target exists"
+        },
+        {
+          "row": 23,
+          "cp5": "R05 slug",
+          "fate": "stands",
+          "now": "R05 slug"
+        },
+        {
+          "row": 24,
+          "cp5": "R05 inside a package",
+          "fate": "stands",
+          "now": "R05 inside a package"
+        },
+        {
+          "row": 25,
+          "cp5": "R05 view",
+          "fate": "stands",
+          "now": "R05 view"
+        },
+        {
+          "row": 26,
+          "cp5": "R05 dot name",
+          "fate": "stands",
+          "now": "R05 dot name"
+        },
+        {
+          "row": 27,
+          "cp5": "R05 inside what is dropped",
+          "fate": "stands",
+          "now": "R05 inside what is dropped"
+        },
+        {
+          "row": 28,
+          "cp5": "R05 record in its own need",
+          "fate": "stands",
+          "now": "R05 record in its own need"
+        },
+        {
+          "row": 29,
+          "cp5": "R05 no container",
+          "fate": "stands",
+          "now": "R05 no container"
+        },
+        {
+          "row": 30,
+          "cp5": "R05 not fetched",
+          "fate": "stands",
+          "now": "R05 not fetched"
+        },
+        {
+          "row": 31,
+          "cp5": "R05 not found",
+          "fate": "stands",
+          "now": "R05 not found"
+        },
+        {
+          "row": 32,
+          "cp5": "R05 ambiguous",
+          "fate": "stands",
+          "now": "R05 ambiguous"
+        },
+        {
+          "row": 33,
+          "cp5": "R05 not text",
+          "fate": "stands",
+          "now": "R05 not text"
+        },
+        {
+          "row": 34,
+          "cp5": "R05 tools remain",
+          "fate": "stands",
+          "now": "R05 tools remain"
+        },
+        {
+          "row": 35,
+          "cp5": "R06 no module",
+          "fate": "stands",
+          "now": "R06 no module"
+        },
+        {
+          "row": 36,
+          "cp5": "R06 no permission",
+          "fate": "stands",
+          "now": "R06 no permission"
+        },
+        {
+          "row": 37,
+          "cp5": "R06 no interpreter",
+          "fate": "stands",
+          "now": "R06 no interpreter"
+        },
+        {
+          "row": 38,
+          "cp5": "R06 effect",
+          "fate": "withdrawn",
+          "now": null,
+          "why": "the run clause (4.4)"
+        },
+        {
+          "row": 39,
+          "cp5": "R06 time limit",
+          "fate": "withdrawn",
+          "now": null,
+          "why": "a run past the time limit is a result (4.4)"
+        },
+        {
+          "row": 40,
+          "cp5": "R06 invalid grant",
+          "fate": "stands",
+          "now": "R06 invalid grant"
+        },
+        {
+          "row": 41,
+          "cp5": "R06 witness mismatch",
+          "fate": "stands",
+          "now": "R06 witness mismatch"
+        },
+        {
+          "row": 42,
+          "cp5": "R07 not read",
+          "fate": "renamed",
+          "now": "R07 file not read"
+        },
+        {
+          "row": 43,
+          "cp5": "R07 not JSON",
+          "fate": "stands",
+          "now": "R07 not JSON"
+        },
+        {
+          "row": 44,
+          "cp5": "R07 unknown key",
+          "fate": "stands",
+          "now": "R07 unknown key"
+        },
+        {
+          "row": 45,
+          "cp5": "R07 type",
+          "fate": "stands",
+          "now": "R07 type"
+        },
+        {
+          "row": 46,
+          "cp5": "R07 inside the root",
+          "fate": "stands",
+          "now": "R07 inside the root"
+        },
+        {
+          "row": 47,
+          "cp5": "R07 no messages",
+          "fate": "stands",
+          "now": "R07 no messages"
+        },
+        {
+          "row": 48,
+          "cp5": "R08 not started",
+          "fate": "stands",
+          "now": "R08 not started"
+        },
+        {
+          "row": 49,
+          "cp5": "R08 code",
+          "fate": "stands",
+          "now": "R08 code"
+        },
+        {
+          "row": 50,
+          "cp5": "R08 time limit",
+          "fate": "stands",
+          "now": "R08 time limit"
+        },
+        {
+          "row": 51,
+          "cp5": "R08 not JSON",
+          "fate": "renamed",
+          "now": "R08 answer not JSON"
+        },
+        {
+          "row": 52,
+          "cp5": "R08 shape",
+          "fate": "stands",
+          "now": "R08 shape"
+        },
+        {
+          "row": 53,
+          "cp5": "R08 unknown address",
+          "fate": "stands",
+          "now": "R08 unknown address"
+        },
+        {
+          "row": 54,
+          "cp5": "R08 kind",
+          "fate": "renamed",
+          "now": "R08 address of another kind"
+        },
+        {
+          "row": 55,
+          "cp5": "R09 defect",
+          "fate": "stands",
+          "now": "R09 defect"
+        }
+      ]
+    },
+    "RT12": {
+      "recorded": {
+        "group": [
+          "policy.md",
+          "policy.md#deposit",
+          "policy.md#house-policy",
+          "reception",
+          "reception/group-booking",
+          "reception/pricing-tools"
+        ],
+        "allergy": [
+          ".#record-every-dietary-allergy-before-service",
+          "kitchen#separate-nut-free-preparation-surface",
+          "kitchen/plan-evening-half-board-service"
+        ],
+        "deposit": [
+          "check-seasonal-maintenance-items",
+          "policy.md",
+          "policy.md#deposit",
+          "policy.md#house-policy",
+          "reception/group-booking",
+          "reception/pricing-tools",
+          "reception/pricing-tools#tool-calc-stay"
+        ],
+        "dinner": [
+          ".#standard-evening-dinner-timing",
+          "kitchen#summer-season-late-dinner-timing",
+          "kitchen/plan-evening-half-board-service"
+        ],
+        "cancellation": [
+          "policy.md",
+          "policy.md#cancellation",
+          "policy.md#house-policy",
+          "reception#confirm-dates-and-cancellation-terms-in-writing"
+        ],
+        "tray": [
+          "kitchen#separate-nut-free-preparation-surface",
+          "kitchen/plan-evening-half-board-service"
+        ]
+      }
+    },
+    "KN14": {
+      "sentences": [
+        "Keep one request to one preview when possible.",
+        "Start with the answer or your question, one per message",
+        "Address them as they address you.",
+        "Say which table a date or an amount comes from",
+        "Never edit an `INDEX.md`."
+      ]
+    }
+  }
+}

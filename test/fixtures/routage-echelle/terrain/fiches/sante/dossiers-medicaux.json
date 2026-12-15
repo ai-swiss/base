@@ -1,0 +1,457 @@
+{
+ "agent": {
+  "id": "dossiers-medicaux",
+  "title": "Dossiers médicaux",
+  "description": "Tenue et archivage des dossiers des patient·es des cliniques: copies, accès de tiers, rectifications, codage médical et transmission des documents aux médecins traitants.",
+  "use_when": "Quand la demande concerne le contenu, la copie, l'accès, l'archivage ou le codage d'un dossier médical.",
+  "keywords": [
+   "dossier médical",
+   "copie",
+   "archives",
+   "codage",
+   "lettre de sortie"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "copie-dossier-pour-patient",
+   "title": "Demande de copie par la personne concernée",
+   "description": "Remettre à un·e patient·e la copie de son propre dossier.",
+   "use_when": "Quand un·e patient·e demande une copie de son dossier.",
+   "keywords": [
+    "copie",
+    "droit d'accès",
+    "patient"
+   ],
+   "examples": [
+    "Une patiente veut tout son dossier de l'hospitalisation de 2024",
+    "Est-ce qu'on facture la copie du dossier?"
+   ],
+   "avoid_when": [
+    "La demande vient d'un proche ou d'un·e représentant·e: demande de copie par un·e représentant·e.",
+    "La personne est décédée: accès au dossier d'une personne décédée."
+   ],
+   "etapes": [
+    "Recevoir la demande écrite avec une pièce d'identité.",
+    "Préciser la période et les documents voulus.",
+    "Faire lire par le ou la médecin responsable les notes concernant des tiers.",
+    "Remettre la copie contre signature ou par envoi sécurisé dans les 30 jours."
+   ]
+  },
+  {
+   "id": "copie-dossier-pour-representant",
+   "title": "Demande de copie par un·e représentant·e",
+   "description": "Traiter la demande de copie déposée au nom d'un·e patient·e vivant·e par une autre personne.",
+   "use_when": "Quand un parent, un·e curateur·trice ou une personne munie d'une procuration demande le dossier.",
+   "keywords": [
+    "représentant légal",
+    "procuration",
+    "copie"
+   ],
+   "examples": [
+    "La fille d'un patient sous curatelle demande son dossier",
+    "Les parents d'une adolescente de 16 ans veulent le rapport de consultation"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Demander la preuve du pouvoir de représentation (procuration, décision de curatelle, autorité parentale).",
+    "Vérifier l'étendue du pouvoir et, pour une personne mineure capable de discernement, son accord.",
+    "Préparer la copie limitée à ce que le pouvoir couvre.",
+    "Remettre contre signature et classer la preuve au dossier."
+   ]
+  },
+  {
+   "id": "acces-dossier-personne-decedee",
+   "title": "Accès au dossier d'une personne décédée",
+   "description": "Instruire la demande de proches qui veulent consulter le dossier après un décès.",
+   "use_when": "Quand des proches demandent le dossier d'un·e patient·e décédé·e.",
+   "keywords": [
+    "décès",
+    "proches",
+    "secret médical"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "La personne est en vie et représentée: demande de copie par un·e représentant·e."
+   ],
+   "etapes": [
+    "Faire préciser par écrit le lien avec la personne décédée et le motif.",
+    "Soumettre la demande au ou à la médecin responsable.",
+    "Faire demander la levée du secret à l'autorité compétente si nécessaire.",
+    "Transmettre les informations par l'intermédiaire d'un·e médecin désigné·e par les proches."
+   ]
+  },
+  {
+   "id": "demande-documents-par-assureur",
+   "title": "Demande d'un assureur",
+   "description": "Répondre à un assureur qui réclame des documents médicaux sur un séjour.",
+   "use_when": "Quand un assureur demande un rapport ou des pièces du dossier.",
+   "keywords": [
+    "assureur",
+    "rapport médical",
+    "médecin-conseil"
+   ],
+   "examples": [
+    "L'assurance demande le rapport opératoire et la lettre de sortie pour un séjour de mai"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Identifier le séjour et la base de la demande.",
+    "Limiter l'envoi aux documents nécessaires, adressés au médecin-conseil sous pli confidentiel.",
+    "Faire valider par le ou la médecin responsable.",
+    "Consigner l'envoi au dossier.",
+    "Sauf si l'assureur conteste la facture ou le tarif: renvoyer à la facturation des patient·es."
+   ]
+  },
+  {
+   "id": "requisition-dossier-par-autorite",
+   "title": "Réquisition d'une autorité",
+   "description": "Traiter l'ordre d'une autorité pénale ou civile de produire un dossier.",
+   "use_when": "Quand la police, un ministère public ou un tribunal demande un dossier.",
+   "keywords": [
+    "réquisition",
+    "autorité",
+    "séquestre"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Enregistrer la réquisition et vérifier qu'elle est écrite et signée.",
+    "Informer la direction médicale.",
+    "Transmettre au service juridique du groupe avant toute remise.",
+    "Préparer la copie certifiée sur son instruction et garder la trace de la remise."
+   ]
+  },
+  {
+   "id": "changement-adresse-au-dossier",
+   "title": "Changement d'adresse",
+   "description": "Mettre à jour dans le dossier les coordonnées du ou de la médecin traitant·e ou des destinataires de documents.",
+   "use_when": "Quand l'adresse d'un destinataire de documents médicaux a changé.",
+   "keywords": [
+    "adresse",
+    "médecin traitant",
+    "destinataire"
+   ],
+   "examples": [
+    "Le cabinet du médecin traitant a déménagé, nos lettres reviennent"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier la nouvelle adresse auprès du cabinet ou de la personne.",
+    "Corriger la fiche des destinataires du dossier.",
+    "Renvoyer les documents partis à l'ancienne adresse dans les 30 derniers jours.",
+    "Uniquement pour les destinataires médicaux: l'adresse du ou de la patient·e se change aux admissions."
+   ]
+  },
+  {
+   "id": "rectification-note-medicale",
+   "title": "Demande de rectification d'une note médicale",
+   "description": "Instruire la demande d'un·e patient·e qui conteste un élément inscrit dans son dossier.",
+   "use_when": "Quand un·e patient·e demande de corriger ou de supprimer une mention de son dossier.",
+   "keywords": [
+    "rectification",
+    "contestation",
+    "mention au dossier"
+   ],
+   "examples": [
+    "Un patient conteste le diagnostic d'alcoolisme noté dans sa lettre de sortie"
+   ],
+   "avoid_when": [
+    "Document appartenant à quelqu'un d'autre classé dans le dossier: document classé dans le mauvais dossier."
+   ],
+   "etapes": [
+    "Recevoir la demande écrite avec le passage contesté.",
+    "Transmettre à l'auteur·e de la note pour décision.",
+    "Si la note est maintenue, joindre la version de la personne au dossier.",
+    "Répondre par écrit; aucune note d'origine n'est effacée."
+   ]
+  },
+  {
+   "id": "document-classe-mauvais-dossier",
+   "title": "Document classé dans le mauvais dossier",
+   "description": "Retirer une pièce rangée par erreur dans le dossier d'une autre personne et la replacer.",
+   "use_when": "Quand un document d'un·e patient·e apparaît dans le dossier d'un·e autre.",
+   "keywords": [
+    "erreur de classement",
+    "déplacement de document"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Identifier la pièce et le dossier auquel elle appartient.",
+    "Déplacer le document avec trace de l'opération.",
+    "Vérifier si la pièce a été envoyée à des tiers avec le mauvais dossier.",
+    "Signaler la violation de confidentialité si un envoi a eu lieu."
+   ]
+  },
+  {
+   "id": "fusion-dossiers-en-doublon",
+   "title": "Fusion de doublons",
+   "description": "Réunir deux dossiers ouverts pour la même personne.",
+   "use_when": "Quand une même personne a deux numéros de dossier.",
+   "keywords": [
+    "doublon",
+    "fusion",
+    "numéro de dossier"
+   ],
+   "examples": [
+    "J'ai deux dossiers pour la même dame, l'un avec son nom de naissance"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Comparer nom, date de naissance, adresse et numéro d'assurance sociale des deux dossiers.",
+    "Choisir le dossier maître.",
+    "Fusionner et contrôler que tous les séjours et documents ont suivi.",
+    "Uniquement si l'identité est certaine: au moindre doute, laisser les dossiers séparés et saisir l'identité des patient·es aux admissions."
+   ]
+  },
+  {
+   "id": "versement-dossier-papier-archives",
+   "title": "Versement aux archives",
+   "description": "Envoyer aux archives les dossiers papier des séjours clos.",
+   "use_when": "Quand des dossiers papier clos doivent quitter le secrétariat.",
+   "keywords": [
+    "archivage",
+    "dossier papier",
+    "bordereau"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Le dossier est déjà archivé et il faut le récupérer: sortir un dossier des archives."
+   ],
+   "etapes": [
+    "Contrôler que le dossier est complet et que la lettre de sortie est signée.",
+    "Établir le bordereau de versement par boîte.",
+    "Remettre les boîtes au transport interne.",
+    "Enregistrer l'emplacement d'archive dans le système."
+   ]
+  },
+  {
+   "id": "sortie-dossier-des-archives",
+   "title": "Sortir un dossier des archives",
+   "description": "Faire revenir un dossier archivé pour une nouvelle prise en charge ou une demande.",
+   "use_when": "Quand un service a besoin d'un ancien dossier papier.",
+   "keywords": [
+    "archives",
+    "prêt",
+    "fantôme"
+   ],
+   "examples": [
+    "La consultation d'orthopédie veut le dossier papier de 2012 d'un patient qui revient"
+   ],
+   "avoid_when": [
+    "Urgence de nuit ou de week-end: appeler la personne de piquet des archives, sans passer par la demande ordinaire."
+   ],
+   "etapes": [
+    "Recevoir la demande avec le motif et le service demandeur.",
+    "Retirer le dossier et poser une fiche de prêt à sa place.",
+    "Remettre le dossier ou sa numérisation.",
+    "Relancer le retour après 30 jours."
+   ]
+  },
+  {
+   "id": "elimination-dossiers-echeance-conservation",
+   "title": "Élimination à l'échéance de conservation",
+   "description": "Détruire les dossiers dont la durée légale de conservation est écoulée.",
+   "use_when": "Quand la campagne annuelle d'élimination doit être préparée.",
+   "keywords": [
+    "destruction",
+    "durée de conservation"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Extraire la liste des dossiers dont le dernier contact dépasse la durée de conservation.",
+    "Retirer de la liste les dossiers bloqués (litige, étude, demande en cours).",
+    "Faire signer la liste par la direction médicale.",
+    "Faire détruire de façon confidentielle et conserver le procès-verbal."
+   ]
+  },
+  {
+   "id": "codage-sejour-stationnaire",
+   "title": "Codage d'un séjour stationnaire",
+   "description": "Coder les diagnostics et les interventions d'un séjour terminé en vue de sa facturation.",
+   "use_when": "Quand un séjour est clos et prêt à être codé.",
+   "keywords": [
+    "codage",
+    "diagnostics",
+    "forfait par cas"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Une pièce nécessaire manque au dossier: codage en attente d'une pièce."
+   ],
+   "etapes": [
+    "Lire la lettre de sortie, le rapport opératoire et les résultats.",
+    "Choisir le diagnostic principal, les diagnostics secondaires et les codes d'intervention.",
+    "Lancer le groupeur et contrôler la vraisemblance du forfait.",
+    "Libérer le cas pour la facturation."
+   ]
+  },
+  {
+   "id": "codage-en-attente-de-piece",
+   "title": "Codage: PM manquante",
+   "description": "Débloquer un séjour qui ne peut pas être codé faute de lettre de sortie ou de rapport opératoire.",
+   "use_when": "Quand un document médical manque pour coder un séjour.",
+   "keywords": [
+    "pièce manquante",
+    "relance",
+    "lettre de sortie"
+   ],
+   "examples": [
+    "Il me manque le rapport opératoire pour coder trois séjours de chirurgie"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Mettre le cas en attente avec le document manquant.",
+    "Relancer le secrétariat médical du service chaque semaine.",
+    "Alerter le ou la chef·fe de service après 30 jours.",
+    "Reprendre le codage dès réception."
+   ]
+  },
+  {
+   "id": "revision-codage-apres-controle",
+   "title": "Recodage",
+   "description": "Revoir le codage d'un séjour déjà libéré après un contrôle interne ou une question.",
+   "use_when": "Quand le codage d'un séjour déjà transmis doit être revu.",
+   "keywords": [
+    "recodage",
+    "révision",
+    "contrôle de codage"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Rouvrir le cas et relire les pièces à l'origine du doute.",
+    "Corriger les codes ou confirmer le codage avec justification.",
+    "Annoncer la modification à la facturation pour une facture rectificative.",
+    "Sauf si la demande vient d'un rejet de facture par l'assureur: le rejet se traite d'abord à la facturation des patient·es, qui sollicite le codage."
+   ]
+  },
+  {
+   "id": "envoi-lettre-sortie-medecin-traitant",
+   "title": "Envoi de la lettre de sortie au médecin traitant",
+   "description": "Transmettre la lettre de sortie signée au ou à la médecin traitant·e indiqué·e à l'entrée.",
+   "use_when": "Quand une lettre de sortie est signée et doit partir.",
+   "keywords": [
+    "lettre de sortie",
+    "médecin traitant",
+    "envoi sécurisé"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Le destinataire n'est pas le ou la médecin traitant·e inscrit·e: transmission à un autre médecin sur demande."
+   ],
+   "etapes": [
+    "Vérifier la signature et le destinataire inscrit au dossier.",
+    "Envoyer par messagerie médicale sécurisée, à défaut par courrier.",
+    "Enregistrer la date d'envoi.",
+    "Traiter les retours pour adresse inconnue."
+   ]
+  },
+  {
+   "id": "transmission-autre-medecin-sur-demande",
+   "title": "Transmission à un autre médecin sur demande",
+   "description": "Envoyer des documents à un·e spécialiste ou à un nouveau cabinet à la demande du ou de la patient·e.",
+   "use_when": "Quand un·e patient·e veut que son dossier parte chez un·e autre médecin.",
+   "keywords": [
+    "transmission",
+    "second avis",
+    "consentement"
+   ],
+   "examples": [
+    "Le patient change de généraliste et veut qu'on envoie ses rapports au nouveau cabinet",
+    "Une patiente demande qu'on transmette son dossier pour un second avis"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Obtenir l'accord écrit de la personne avec le nom du destinataire.",
+    "Sélectionner les documents demandés.",
+    "Envoyer par canal sécurisé.",
+    "Noter la transmission au dossier."
+   ]
+  },
+  {
+   "id": "demande-journal-des-acces",
+   "title": "Demande du journal des accès",
+   "description": "Fournir à un·e patient·e la liste des personnes qui ont consulté son dossier électronique.",
+   "use_when": "Quand un·e patient·e veut savoir qui a ouvert son dossier.",
+   "keywords": [
+    "journal des accès",
+    "traçabilité"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Un accès injustifié est déjà soupçonné ou constaté: consultation interne non justifiée."
+   ],
+   "etapes": [
+    "Recevoir la demande écrite et vérifier l'identité.",
+    "Demander l'extraction du journal pour la période.",
+    "Faire qualifier chaque accès par la direction médicale.",
+    "Remettre la liste par fonction et par service."
+   ]
+  },
+  {
+   "id": "consultation-interne-non-justifiee",
+   "title": "Consultation interne non justifiée",
+   "description": "Traiter le soupçon qu'un membre du personnel a ouvert un dossier sans lien de soins.",
+   "use_when": "Quand un accès à un dossier paraît sans rapport avec la prise en charge.",
+   "keywords": [
+    "accès indu",
+    "confidentialité",
+    "secret médical"
+   ],
+   "examples": [
+    "Une collègue aurait regardé le dossier de sa voisine hospitalisée chez nous"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Faire extraire les accès de la personne visée sur le dossier.",
+    "Comparer avec son affectation et les séjours.",
+    "Transmettre le constat à la direction médicale et à la personne chargée de la protection des données.",
+    "Informer le ou la patient·e si la violation est confirmée."
+   ]
+  },
+  {
+   "id": "extraction-dossiers-pour-etude",
+   "title": "Extraction pour une étude",
+   "description": "Fournir des données de dossiers à une équipe de recherche autorisée.",
+   "use_when": "Quand une équipe demande des dossiers pour un projet de recherche.",
+   "keywords": [
+    "recherche",
+    "consentement général",
+    "anonymisation"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Demander l'autorisation de la commission d'éthique et le protocole.",
+    "Écarter les personnes qui ont refusé l'usage de leurs données.",
+    "Extraire les données codées ou anonymisées prévues au protocole.",
+    "Remettre le jeu de données et consigner l'extraction."
+   ]
+  },
+  {
+   "id": "blocage-acces-demande-par-patient",
+   "title": "Blocage d'accès demandé par le ou la patient·e",
+   "description": "Restreindre l'accès à un dossier ou à un épisode à la demande de la personne concernée.",
+   "use_when": "Quand un·e patient·e ne veut pas que certaines personnes voient son dossier.",
+   "keywords": [
+    "restriction d'accès",
+    "dossier sensible",
+    "opposition"
+   ],
+   "examples": [
+    "Une employée de la clinique est hospitalisée chez nous et ne veut pas que ses collègues voient son dossier",
+    "Le patient refuse que sa lettre de sortie parte chez son médecin de famille"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Recevoir la demande et faire préciser qui ou quoi doit être exclu.",
+    "Expliquer les limites: l'équipe qui soigne garde l'accès.",
+    "Poser le marquage de dossier sensible ou le blocage du destinataire.",
+    "Confirmer par écrit."
+   ]
+  }
+ ]
+}

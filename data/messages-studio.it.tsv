@@ -1,0 +1,983 @@
+# source sha256:710ad95c1e7c08922bb5f22424680e84bd89dda7537cb88c2ebc3b7768a4c9a8
+S.chrome.mark	BASE Studio
+S.chrome.tab.folder	Cartella
+S.chrome.tab.thing	Elemento
+S.chrome.tab.try	Prova
+S.chrome.tab.runs	Esecuzioni
+S.chrome.tab.change	Modifiche
+S.chrome.health.ok	Nulla da riparare
+S.chrome.health.errors	{n} da riparare
+S.chrome.health.digest	Impronta della cartella
+S.chrome.health.ok_sentence	L'ultima verifica non ha trovato nulla da riparare: ogni collegamento e ogni tabella della cartella reggono.
+S.chrome.health.errors_sentence	L'ultima verifica ha trovato {n} elementi da riparare. La Cartella li elenca, ciascuno con cosa fare.
+S.chrome.health.errors_sentence_one	L'ultima verifica ha trovato {n} elemento da riparare. La Cartella lo indica, con cosa fare.
+S.chrome.copy_link_hint	Un collegamento a questa schermata, senza la chiave di accesso: chi lo apre ha bisogno della propria.
+S.chrome.readonly_why	Questo Studio è stato avviato senza permesso di scrittura: mostra la cartella e non scrive nulla. Per scrivere, riavvialo con --write.
+S.chrome.more_screens	Schermate
+S.chrome.health.permissions	Permessi
+S.chrome.health.perm.read	Lettura
+S.chrome.health.perm.write	Scrittura
+S.chrome.health.perm.run	Esecuzione
+S.chrome.health.perm.runs	Esecuzioni
+S.chrome.copy	Copia
+S.chrome.copy_digest	Copia l'impronta
+S.chrome.quoted	«{v}»
+S.chrome.copy_link	Copia collegamento
+S.chrome.copied	Copiato
+S.chrome.readonly	Sola lettura
+S.chrome.lang.en	English
+S.chrome.lang.fr	Français
+S.chrome.lang.de	Deutsch
+S.chrome.lang.it	Italiano
+S.chrome.lang_label	Lingua
+S.chrome.theme.light	Chiaro
+S.chrome.theme.dark	Scuro
+S.chrome.reload	Ricarica
+S.chrome.retry	Riprova
+S.chrome.fault_kept	Ciò che hai digitato è conservato. Se Studio è stato fermato, riavvialo, poi premi lo stesso pulsante.
+S.chrome.root_select	Cambia radice
+S.chrome.skip_to_main	Vai al contenuto
+S.chrome.table_scroll	Tabella a scorrimento laterale
+S.chrome.nav_label	Schermate principali
+S.chrome.commands	Comandi
+S.chrome.the_call	Risposta grezza del programma
+S.chrome.close	Chiudi
+S.chrome.export_notice	Vista esportata: istantanea in sola lettura.
+S.chrome.not_in_export	Questo non è presente in una vista esportata, che mostra solo quanto registrato al momento dell'esportazione.
+S.chrome.export_broken	Questa cartella richiedeva riparazioni quando la vista è stata esportata: il resto non è mostrato.
+S.folder.repair_not_in_export	I pulsanti nominati qui non sono presenti in una vista esportata, che mostra solo quanto registrato al momento dell'esportazione.
+S.chrome.stale_banner	La cartella è cambiata da quando questa schermata è stata disegnata
+S.chrome.stale_changes	Vedi cosa è cambiato
+S.chrome.fragment_error	Non compreso nell'URL: {piece}
+S.chrome.err_403	Il server ha rifiutato questa pagina: apri l'URL stampato all'avvio.
+S.chrome.err_network	Il server non risponde: potrebbe essere stato fermato.
+S.chrome.err_rpc	Errore del server {code}: {message}
+S.chrome.err_internal	La pagina ha incontrato un errore inatteso: {message}. Ricarica la pagina.
+S.chrome.err_timeout	Il programma non ha risposto entro {s} s. Ricarica la pagina per riprovare.
+S.chrome.still_running	Il programma sta ancora lavorando su {tool}. La sua risposta apparirà qui appena pronta.
+S.chrome.config_unread	Il server non ha potuto fornire la configurazione di Studio (stato {status}): viste ed estensioni non sono mostrate.
+S.chrome.copy_failed	Non copiato: questo browser ha rifiutato l'accesso agli appunti.
+S.kind.rule	Regola
+S.kind.way_of_working	Modo di lavorare
+S.kind.table	Tabella
+S.kind.tool	Strumento
+S.kind.record	Registro
+S.kind.information	Informazione
+S.kind.passage	Passo
+S.kind.part	Parte
+S.kind.example	Esempio
+S.kind.row	Riga
+S.kind.file	File
+S.kind.page	Pagina di indice
+S.kind.face	Presentazione della parte
+S.legend.trigger	?
+S.legend.label	Legenda dei bordi
+S.legend.solid	Continuo: lo calcola il programma. Trova la riga, esegue lo strumento, verifica il registro rispetto al suo testo.
+S.legend.dashed	Tratteggiato: lo legge un modello. Nessuno calcola se è stato seguito.
+S.legend.plain	Senza bordo: contenuto e luoghi. Riferito, mai seguito.
+S.start.head	{title} non è ancora una cartella BASE.
+S.start.adds	L'avvio aggiunge {n} file:
+S.start.adds_one	L'avvio aggiunge {n} file:
+S.start.job.AGENTS.md	indica a un assistente come leggere questa cartella
+S.start.job.CLAUDE.md	rimanda a AGENTS.md un assistente che cerca questo file
+S.start.job.INDEX.md	elenca ciò che contiene la cartella. Scritto dal programma, non a mano.
+S.start.guarantee	I tuoi documenti non vengono modificati.
+S.start.title	Titolo
+S.start.action	Avvia...
+S.start.sheet_title	l'avvio di questa cartella
+S.start.readonly_hint	Questo server è in sola lettura. Esegui questo comando in un terminale aperto in questa cartella: scrive l'avvio mostrato sopra, con il testimone della sua anteprima.
+S.start.readonly_preview_hint	Questo server è in sola lettura e non ha fornito l'anteprima di questo titolo. Questo comando mostra solo l'anteprima dell'avvio: eseguilo, leggi ciò che stampa, poi conservalo con base keep, il testimone stampato e lo stesso testo.
+S.start.check_line	Nessun AGENTS.md ancora ({code})
+S.start.no_lines	L'anteprima non mostra alcuna riga di questo file.
+S.assist.prompt.btn	Copia il prompt per il tuo assistente
+S.assist.prompt.text	Questa cartella, {title}, non è ancora un BASE. Leggi i documenti che contiene senza modificarne alcuno. Poi segui il modo di lavorare "propose-adoption" della guida BASE (guide/start/propose-adoption): scrivi una scheda di proposta sotto .temp/ e nient'altro, e dimmi come aprirla. Se la guida non è raggiungibile, esegui "base help" e di' cosa faresti per prima cosa.
+S.folder.zone.attention	Cosa richiede attenzione
+S.folder.zone.ways	Cosa sa fare questa cartella
+S.folder.zone.all	Tutto il resto
+S.folder.to_repair_count	Da riparare · {n}
+S.folder.broken_stop	Il resto della cartella appare una volta riparati questi punti.
+S.folder.update_pages	Aggiorna le pagine...
+S.folder.pages_behind_count	Pagine indietro rispetto alla cartella · {n}
+S.folder.review_pin	Rivedi e accetta questa versione...
+S.folder.correct	Correggi...
+S.folder.correct_old	Collegamento così com'è scritto
+S.folder.correct_new	Collegamento desiderato
+S.folder.correct_submit	Anteprima della sostituzione
+S.folder.copy_assistant	Copia per il tuo assistente
+S.folder.copy_place	Copia {where}
+S.folder.assistant_prompt	Ripara il riscontro {code} di questa cartella BASE. Luogo: {where}. Messaggio: {message} Argomento: {argument}. Mostrami l'anteprima della modifica prima che venga scritto qualsiasi cosa.
+S.folder.open_work	Lavori aperti
+S.folder.open_work_count	Lavori aperti · {n}
+S.folder.nothing_open	Nulla di aperto oggi.
+S.folder.nothing_open_export	Nessuna scadenza è stata calcolata per questa istantanea.
+S.folder.waiting_count	In attesa del tuo sì · {n}
+S.folder.waiting.proposal	Proposta
+S.folder.waiting.proposal_words	Un testo proposto per questo file, non ancora scritto.
+S.folder.waiting.edits_words	Modifiche proposte per la cartella, che la riga di comando apre: base change --edits {file}
+S.folder.waiting.not_agreed	{n} file sono cambiati dall'ultimo accordo.
+S.folder.waiting.not_agreed_one	{n} file è cambiato dall'ultimo accordo.
+S.folder.waiting.not_in_export	Una proposta e i file non ancora concordati si aprono in Modifiche, che non è presente in una vista esportata: mostra solo quanto registrato al momento dell'esportazione.
+S.folder.waiting.setting	Impostazione
+S.folder.setting_prompt	Un file di impostazioni di un ambiente in questa cartella BASE lascia accadere qualcosa senza il mio sì. File: {file}. Che cosa lascia accadere: {sentence} Mostrami che cosa cambiare in quel file, poi mostralo in anteprima con base change; non scrivere nulla prima del mio sì.
+S.folder.agreed_setting	Hai accettato questo: {sentence} ({file})
+S.folder.next_date	Prossima scadenza il {date}: {thing}.
+S.folder.as_of	al {date}
+S.folder.show_all_open	Mostra tutti ({n})
+S.folder.age_today	oggi
+S.folder.age_days	in ritardo di {n} giorni
+S.folder.age_days_one	in ritardo di {n} giorno
+S.folder.due_entry	Scadenza {date}: {words}
+S.folder.due_date_only	Scadenza {date}
+S.folder.ways_empty	Nessun modo di lavorare ancora. Un assistente può crearne uno dai tuoi documenti.
+S.folder.worth_a_look	Da guardare · {n}
+S.folder.parts	Parti
+S.folder.all_parts	Tutte le parti
+S.folder.all_kinds	Tutti i tipi
+S.folder.lacks_example	Senza esempio · {n}
+S.folder.kinds	Tipi
+S.folder.col.kind	Tipo
+S.folder.col.title	Titolo e indirizzo
+S.folder.filter_placeholder	Filtra per testo
+S.folder.filter_btn	Filtra
+S.folder.sort_label	Ordina
+S.folder.sort.address	Indirizzo
+S.folder.sort.due	Scadenza, prima la più vicina
+S.folder.sort.changed	Ultima modifica, prima la più vecchia
+S.folder.sort.examples	Esempi, prima i meno numerosi
+S.folder.sort.delivered	Consegnata, prima i meno numerosi
+S.folder.sort.findings	Riscontri, prima i più numerosi
+S.folder.layout.cards	Schede
+S.folder.layout.table	Tabella
+S.folder.layout_label	Disposizione
+S.folder.count_all	{n} elementi
+S.folder.count_all_one	{n} elemento
+S.folder.count_filtered	{shown} di {n}
+S.folder.packages	Pacchetti montati
+S.folder.part_group_count	{n} in questa parte
+S.folder.check_updates	Verifica aggiornamenti
+S.folder.renew	Rinnova
+S.folder.bring_package	Importa un pacchetto
+S.folder.pkg_path	Percorso nella cartella
+S.folder.pkg_repo	URL del repository
+S.folder.pkg_tag	Tag
+S.folder.pkg_folder	Sottocartella
+S.folder.pkg_stage	Conserva in Modifiche
+S.folder.view_empty	Nessun elemento in questa vista.
+S.folder.card.delivered	consegnata a {n} modi di lavorare
+S.folder.card.delivered_one	consegnata a {n} modo di lavorare
+S.folder.card.receives	riceve {n} regole
+S.folder.card.receives_one	riceve {n} regola
+S.folder.pkg_mounted_in	montato in {part}
+S.folder.pkg_mounted_root	montato alla radice della cartella
+S.folder.card.examples	{n} esempi
+S.folder.card.examples_one	{n} esempio
+S.thing.empty	Scegli un elemento in Cartella
+S.thing.tab.text	Testo
+S.thing.tab.facts	Dettagli
+S.thing.tab.way	Cosa legge una sessione
+S.thing.tab.rule	Consegnata a
+S.thing.tab.table	Righe
+S.thing.tab.tool	Esempi
+S.thing.tab.record	Registro
+S.thing.tab.part	Cosa contiene
+S.thing.tab.source	Luogo e collegamenti
+S.thing.info_frame	Informazione: il tuo assistente deve riferirla, non seguirla come istruzione
+S.thing.not_text	non è testo
+S.thing.text_not_in_export	Il testo del file non è incluso in una vista esportata.
+S.thing.walk_summary	{s} passi, {l} righe lette
+S.thing.delivered	Consegnata
+S.thing.delivered_rules	Regole consegnate a questo modo di lavorare
+S.thing.replaced	Sostituita
+S.thing.read_not_delivered	Letta, non consegnata
+S.thing.delivered_from_beside	Consegnata da accanto
+S.thing.tools	Strumenti
+S.thing.uses	Usa
+S.thing.why_label	Questa regola è consegnata a un modo di lavorare, e perché? Nomina il modo di lavorare:
+S.thing.why_btn	Perché
+S.thing.why_of	Perché: {way}
+S.thing.close_feedback	Segna come gestita
+S.thing.details_technical	Dettagli tecnici: impronte e catena delle parti
+S.thing.try_this	Prova questo
+S.thing.record.under	Modo di lavorare
+S.thing.record.recorded	Impronta registrata
+S.thing.record.today	Impronta oggi
+S.thing.record.current	Aggiornato
+S.thing.record.behind	Indietro rispetto al suo testo
+S.thing.record.renew_btn	Rinnova il registro...
+S.thing.act.edit_text	Modifica
+S.thing.edit.field	Testo, così come lo conserva il file
+S.thing.edit.bar	Modifica di {file}. Nulla viene scritto prima della tua conferma.
+S.thing.edit.leave_ask	Lasciare l'editor? Ciò che hai digitato andrà perso.
+S.thing.edit.leave_yes	Lascia
+S.thing.edit.leave_no	Continua a modificare
+S.thing.act.new_date	Nuova data...
+S.thing.act.remove_date	Rimuovi data
+S.thing.act.add_feedback	Aggiungi segnalazione...
+S.thing.fb.happened	Cosa è successo
+S.thing.fb.expected	Cosa era atteso
+S.thing.fb.reporter	Segnalato da
+S.thing.form.due_date	Data
+S.thing.form.due_words	Dettaglio dopo la data (facoltativo)
+S.thing.draft_one	{n} modifica conservata
+S.thing.draft	{n} modifiche conservate
+S.thing.preview_change	Anteprima modifica
+S.thing.inline_hint	Fai clic su un campo per modificarlo. Invio conserva la modifica in Modifiche, Esc annulla.
+S.thing.cell_hint	Fai clic su una cella per modificarla. Invio conserva la modifica in Modifiche, Esc annulla.
+S.thing.rows_else	else: la riga per ogni altro valore non elencato dalla colonna chiave.
+S.thing.none	Nulla.
+S.thing.source_lines	{file}, righe da {first} a {last}
+S.thing.candidate_for	Modi di lavorare che potrebbero riceverla: {n}
+S.thing.delivered_to_one	Consegnata a {n} modo di lavorare.
+S.thing.delivered_to	Consegnata a {n} modi di lavorare.
+S.thing.delivered_of	{n} su {of} possibili
+S.thing.reach	Portata per parte
+S.thing.rule_references	Cosa cita questa regola
+S.thing.rules	Regole
+S.thing.ways	Modi di lavorare
+S.thing.ways_followed_only	Modi di lavorare solo seguiti
+S.thing.inputs	Ingressi
+S.thing.effect	Effetto dichiarato: {effect}
+S.gate.allowed	Autorizzato il {date} dalla riga {subject}: si esegue senza chiedere.
+S.gate.allowance	Attende un'autorizzazione: si esegue quando la persona autorizza questi byte con base allow.
+S.gate.each_call	Ogni chiamata è mostrata con il suo testimone e si esegue solo al sì della persona a quella chiamata, mai su una sola autorizzazione.
+S.gate.never	Non si esegue mai da questo server: nessuna autorizzazione può coprirlo.
+S.gate.not_ready	Non pronto per l'esecuzione: il suo codice ha una lacuna o non è ancora concordato, quindi nessuna autorizzazione si applica.
+S.gate.unknown	Il file delle autorizzazioni non ha potuto essere letto: una chiamata si fermerebbe lì.
+S.thing.example_inputs	Valori
+S.thing.example_expected	Risultato atteso
+S.thing.meta	Valori nell'intestazione
+S.thing.linked_from	Cosa collega qui
+S.thing.field.title	Titolo
+S.try.group.nomodel	Verifica senza modello
+S.try.group.model	Prova con un modello configurato
+S.try.nav.walk	Percorri un modo di lavorare
+S.try.nav.words	Cerca per parole
+S.try.nav.row	Verifica una riga di tabella
+S.try.nav.tool	Esegui uno strumento
+S.try.nav.examples	Esegui gli esempi dichiarati
+S.try.nav.finder	Testa il modulo di ricerca
+S.try.heading.nomodel	Calcolato, senza modello
+S.try.broken	Ripara prima la cartella.
+S.try.words_notice	Solo per parole: nessun modello partecipa
+S.try.effect_banner	Confermo questa chiamata, il cui effetto dichiarato è «{effect}».
+S.try.effect_refused	Questo strumento dichiara l'effetto «{effect}», e questo server non è stato avviato con una concessione che lo copra. Serve «{grant}»: solo chi avvia Studio può darla. Nulla è stato eseguito.
+S.try.no_allowance	Questo strumento dichiara l'effetto «{effect}», e il file delle autorizzazioni letto da questo server all'avvio non lo elenca nella sua forma attuale. Solo chi avvia Studio può autorizzarlo, aggiungendo questa riga al file delle autorizzazioni: {line}. Nulla è stato eseguito.
+S.try.no_module	Per collegarne uno, indica un comando in --config sotto "modules": {"finding": [...]} oppure {"conversation": [...]}. Il comando riceve un oggetto JSON su standard input e ne stampa uno; vedi la sezione 7 della specifica.
+S.try.input.way	Indirizzo del modo di lavorare
+S.try.input.words	Frase o parole
+S.try.input.table	Indirizzo della tabella
+S.try.input.values	Valori (uno per riga)
+S.try.input.tool	Indirizzo dello strumento
+S.try.input.expect	Testimone di una chiamata già mostrata (facoltativo)
+S.try.input.expect_detail	Dettaglio tecnico: il testimone
+S.try.input.scope	Indirizzo (lascia vuoto per tutta la cartella)
+S.try.input.sentence	Frase
+S.try.btn.walk	Percorri
+S.try.btn.search	Cerca
+S.try.btn.check_row	Verifica riga
+S.try.btn.run	Esegui
+S.try.btn.run_examples	Esegui esempi
+S.try.btn.test_finder	Testa il modulo di ricerca
+S.try.save_example	Aggiungi come esempio...
+S.try.save_example_target	Modo di lavorare per questa frase (o nessuno)
+S.try.save_example_confirm	Conserva in Modifiche
+S.try.attest	Questo strumento dichiara {effect}. Nessuna concessione copre un tale strumento, quindi nessun server lo esegue, ed Esegui resta disattivato. Gira solo da riga di comando, dopo che la persona ha detto sì a questa chiamata.
+S.try.model_note	Risposta fornita da un modulo con cui è stato avviato questo server. Ciò che dice proviene da un modello, non dal programma.
+S.try.model_note_before	Questo pannello risponde solo tramite un modulo indicato all'avvio del server. Ciò che dice un modulo proviene da un modello, non dal programma.
+S.try.no_module_short	Svolgere una richiesta richiede un modello, e nessuno è collegato a questa cartella. Le cinque verifiche senza modello funzionano senza.
+S.try.no_module_finder	Nessun modulo di ricerca è collegato a questa cartella, quindi non c'è nulla da testare qui. Le cinque verifiche senza modello funzionano senza.
+S.try.no_module_how	Come collegarne uno
+S.try.row_else	Il valore {values} non è nella tabella: la riga per ogni altro valore (else) risponde: {decides}.
+S.try.row_else_many	I valori {values} non sono nella tabella: la riga per ogni altro valore (else) risponde: {decides}.
+S.try.row_answer	La riga {row} risponde: {decides}.
+S.try.found_none	Nulla trovato per {words} tra i {n} elementi cercati, testo incluso. Le parole sono confrontate così come sono scritte: un elemento che lo dice con altre parole non viene trovato. Un modo di lavorare può elencare tali parole tra i suoi altri nomi.
+S.try.found_none_single	Nulla trovato per {words} nell'unico elemento cercato, testo incluso. Le parole sono confrontate così come sono scritte: un elemento che lo dice con altre parole non viene trovato. Un modo di lavorare può elencare tali parole tra i suoi altri nomi.
+S.try.words_counts	{list}.
+S.try.word_count	Elementi che contengono {word}: {n}
+S.try.run.executed_yes	Lo script è stato eseguito. Ciò che è accaduto all'esterno è quanto dicono l'effetto e l'output qui sotto, e nulla di più.
+S.try.run.executed_no	Nulla è stato eseguito.
+S.try.run.executed_interrupted	Lo script è stato fermato al limite di tempo e potrebbe aver avuto effetto. Qui sotto c'è ciò che ha scritto fino a quel momento.
+S.try.run.executed_plain	Lo script è stato eseguito.
+S.try.run.detail	Cosa è stato eseguito: script, valori, codice di uscita
+S.try.run.script	Script
+S.try.run.effect	Effetto dichiarato
+S.try.run.grant	Concessione che lo copre
+S.try.run.inputs	Valori
+S.try.run.code	Codice di uscita
+S.try.run.output	Output
+S.try.test.tools_summary	Esempi di strumento: {n}, di cui {parts}.
+S.try.test.finding_summary	Esempi di ricerca: {n}, di cui {parts}.
+S.try.test.part.passed	{n} superati
+S.try.test.part.passed_one	{n} superato
+S.try.test.part.failed	{n} falliti
+S.try.test.part.failed_one	{n} fallito
+S.try.test.part.not_executed	{n} non eseguiti
+S.try.test.part.not_executed_one	{n} non eseguito
+S.try.test.part.hold	{n} trovati
+S.try.test.part.hold_one	{n} trovato
+S.try.test.part.lack	{n} non trovati
+S.try.test.part.lack_one	{n} non trovato
+S.try.test.part.and	{a} e {b}
+S.try.test.finding_not_run	Esempi di ricerca: {n}, nessuno eseguito: nessun modulo di ricerca è configurato, quindi nulla viene affermato su di essi.
+S.try.test.value.none	nulla
+S.try.test.list.tools	Esempi di strumento
+S.try.test.list.finding	Esempi di ricerca
+S.try.test.list.played	Svolti
+S.try.test.list.events	Cosa ha riferito il modulo
+S.try.test.list.rules	Regole consegnate
+S.try.test.list.applied_not_delivered	Dichiarate applicate, non consegnate
+S.try.test.list.not_opened	Necessari, non aperti
+S.try.test.list.opened_not_in_need	Aperti, non necessari
+S.try.test.list.tools_called	Strumenti chiamati
+S.try.test.list.wrote	File dichiarati scritti
+S.try.test.list.disk_diff	Cosa è cambiato nella copia
+S.try.test.list.verifier_results	Verificatori
+S.try.test.list.scenario_checks	Verifiche dello scenario
+S.try.test.col.example	Esempio
+S.try.test.col.verdict	Verdetto
+S.try.test.col.output	Output
+S.try.test.col.expected	Atteso
+S.try.test.col.returned	Modo di lavorare trovato
+S.try.test.col.opened	Modo di lavorare aperto
+S.try.test.col.kind	Tipo
+S.try.test.col.subject	Soggetto
+S.try.test.col.detail	Dettaglio
+S.try.test.col.rule	Regola
+S.try.test.col.description	Descrizione
+S.try.test.col.reported	Riferito
+S.try.test.col.address	Indirizzo
+S.try.test.col.tool	Strumento
+S.try.test.col.fits	Corrispondenza
+S.try.test.col.values	Valori
+S.try.test.col.path	Percorso
+S.try.test.col.what	Cosa
+S.try.test.col.verifier_id	Verificatore
+S.try.test.col.key	Verifica
+S.try.test.verdict.passed	superato
+S.try.test.verdict.failed	fallito
+S.try.test.verdict.not_executed	non eseguito
+S.try.test.verdict.holds	trovato
+S.try.test.verdict.lacks	non trovato
+S.try.test.verdict.skipped	saltato
+S.try.test.verdict.error	errore
+S.try.test.verdict.applied	applicata
+S.try.test.verdict.not_reported	non riferita
+S.try.test.verdict.fits	corrisponde
+S.try.test.verdict.new	nuovo
+S.try.test.verdict.changed	modificato
+S.try.test.verdict.removed	rimosso
+S.try.test.reason.connector	connettore: il programma non chiama alcun sistema esterno
+S.try.test.reason.effect	effetto dichiarato: mai eseguito da un test
+S.try.test.reason.no_interpreter	nessun interprete per questo script
+S.try.test.member.request	Richiesta
+S.try.test.member.trials	Prove
+S.try.test.member.pass_at_1_bps	Superato alla prima prova
+S.try.test.member.pass_all_k_bps	Superato in tutte le prove
+S.try.test.member.pass_any_k_bps	Superato in almeno una prova
+S.try.test.member.need_recall_bps	Testi necessari aperti
+S.try.test.member.need_precision_bps	Testi aperti che erano necessari
+S.try.test.member.way_of_working	Modo di lavorare
+S.try.test.member.played_by	Svolto da
+S.try.test.member.hint	Nota
+S.runs.empty	Nessuna esecuzione registrata in {dir}.
+S.runs.empty_default	Nessuna esecuzione registrata.
+S.runs.empty_how	Studio elenca le esecuzioni conservate nella cartella delle esecuzioni con cui è stato avviato (--runs). Questo comando, eseguito da una copia del repository BASE, ne registra una lì ogni volta che testa gli esempi.
+S.runs.dir_placeholder	la cartella delle esecuzioni passata a Studio con --runs
+S.runs.empty_assistant	Oppure chiedi al tuo assistente di testare gli esempi di questa cartella e conservare l'esecuzione.
+S.runs.empty_prompt	Testa gli esempi di questa cartella BASE con lo script del repository BASE che conserva le esecuzioni (opzione --out) e conserva l'esecuzione nella cartella delle esecuzioni con cui è stato avviato BASE Studio (opzione --runs).
+S.runs.copy_command	Copia comando
+S.runs.lead	Cosa ha fatto un modello con gli esempi di questa cartella, esecuzione per esecuzione.
+S.runs.col.when	Quando
+S.runs.col.module	Modulo
+S.runs.col.folder	Cartella
+S.runs.col.hold	Superati
+S.runs.col.case	Caso
+S.runs.counted_note	Superati conta i casi svolti da un modello. Per un'esecuzione senza modello conta gli esempi di ricerca trovati, altrimenti gli esempi di strumento superati; il dettaglio di un'esecuzione indica quale.
+S.runs.count.played	{n} casi su {b} superati
+S.runs.count.played_one	{n} caso su {b} superato
+S.runs.count.found	{n} esempi di ricerca su {b} trovati
+S.runs.count.found_one	{n} esempio di ricerca su {b} trovato
+S.runs.count.passed	{n} esempi di strumento su {b} superati
+S.runs.count.passed_one	{n} esempio di strumento su {b} superato
+S.runs.same_second	(esecuzione {n})
+S.runs.col.all_k	In tutte le prove
+S.runs.col.time	Durata
+S.runs.state.this	la versione attuale della cartella
+S.runs.state.earlier	una versione precedente della cartella
+S.runs.state.earlier_one	una versione precedente della cartella · {n} errore
+S.runs.state.earlier_many	una versione precedente della cartella · {n} errori
+S.runs.ratio	{a} su {b}
+S.runs.filter.module	Modulo
+S.runs.filter.commit	Revisione
+S.runs.filter.all_modules	Tutti i {n} moduli
+S.runs.compare_with	Confronta con
+S.runs.compare_none	Nessun confronto
+S.runs.diff.folder	La cartella differisce tra queste esecuzioni.
+S.runs.diff.module	Il modulo differisce tra queste esecuzioni.
+S.runs.diff.variation	Stessa cartella, stesso modulo: la differenza è la variazione del modello.
+S.runs.diff.changed	{n} casi cambiati
+S.runs.diff.changed_one	{n} caso cambiato
+S.runs.diff.changed_none	Nessun caso cambiato
+S.runs.needed_not_opened	Necessari, non aperti
+S.runs.opened_not_needed	Aperti, non necessari
+S.runs.needs_unread	Impossibile leggere il modo di lavorare {way}: i file di cui ha bisogno sono esclusi da questo confronto.
+S.runs.blobs	File registrati
+S.runs.open_blob	Apri
+S.runs.trace.opened	Modo di lavorare aperto
+S.runs.trace.opened_files	File aperti
+S.runs.trace.applied_rules	Regole applicate
+S.runs.trace.tool_calls	Chiamate di strumenti
+S.runs.trace.wrote	Scritto
+S.runs.trace.disk_diff	Cosa è cambiato nella copia
+S.runs.trace.verifiers	Verifiche fatte dal programma
+S.runs.trace.verifier	{verdict}: {id}
+S.runs.trace.check	{what}: {verdict}
+S.runs.check_kind.workflow	Verifica del modo di lavorare
+S.runs.check_kind.must_open	Deve aprire
+S.runs.check_kind.must_apply	Deve applicare
+S.runs.check_kind.must_call	Deve chiamare
+S.runs.check_kind.must_not_write	Non deve scrivere
+S.runs.trace.scenarios	Verifiche di scenario
+S.runs.trace.events	Eventi
+S.runs.trace.reply	Risposta
+S.runs.trace.not_judged	La risposta non è giudicata dal programma.
+S.runs.trace.case	Caso {id}
+S.runs.trace.reading	Lettura della traccia di questo caso...
+S.change.ext_from	da {label}
+S.change.ext_keep	Conserva
+S.change.ext_discard	Scarta
+S.change.edits_empty	Nessuna modifica conservata ancora.
+S.change.lead	Ciò che hai conservato, mostrato come verrebbe scritto. Nulla viene scritto prima della tua conferma.
+S.change.memory_one	{n} modifica, conservata solo in questa pagina: va persa se la pagina viene chiusa
+S.change.memory	{n} modifiche, conservate solo in questa pagina: vanno perse se la pagina viene chiusa
+S.change.remove	Scarta
+S.change.preview	Anteprima
+S.change.write	Conserva...
+S.change.readonly_notice	Questo server è stato avviato senza permesso di scrittura. Il comando qui sotto applica questo cambiamento da un terminale aperto in questa cartella, con il testimone dell'anteprima mostrata; copialo con il pulsante.
+S.change.copy_cli	Copia comando
+S.change.impact_title	Impatto
+S.change.compare_title	Confronta con la revisione
+S.change.compare_placeholder	Vuoto: l'ultima revisione
+S.change.compare_btn	Confronta
+S.change.ack.yes	Conservato: {files}.
+S.change.ack.unchanged	Non c'era nulla da conservare: lo stato concordato diceva già questo.
+S.change.ack.other	Il programma ha risposto «{outcome}» per questa operazione keep. Ricarica per vedere la cartella com'è ora.
+S.change.ack.not_agreed	I file sono collocati nella cartella ma non concordati: {reason}. Attendono in Modifiche sotto Non ancora concordato.
+S.change.ack.not_placed	La modifica è concordata, ma questi file non sono stati collocati nella cartella: {files}. Conservala di nuovo da Modifiche per collocarli.
+S.change.trust_title	Ciò di cui l'anteprima chiede di fidarsi ({n})
+S.change.refused.new_fault	«Conserva» rifiuterebbe questo cambiamento: introduce un errore che lo stato concordato non ha.
+S.change.refused.also_changed_on_the_disk	keep rifiuterebbe questa modifica: un file che nomina è cambiato anche nella cartella dopo l'anteprima.
+S.change.refused.read_only	keep rifiuterebbe questa modifica: la cartella non può essere scritta qui. L'anteprima e il suo testimone possono essere trasmessi.
+S.change.refused.no_permission	Questo Studio non può scrivere: la modifica resta una proposta. Copia il comando per conservarla dove la cartella è scrivibile.
+S.change.refused.not_through_the_server	Questa modifica nomina un file che si conserva da terminale, dove la persona lo vede: codice, un file non Markdown o un file caricato da un ambiente.
+S.change.refused.other	keep rifiuterebbe questa modifica: {cause}.
+S.change.disk.title	Non ancora concordato
+S.change.disk.lead	La cartella differisce dallo stato concordato in {n} file. «Conserva» li rende concordati così come sono; «Ripristina» rimette i byte concordati.
+S.change.disk.lead_one	La cartella differisce dallo stato concordato in {n} file. «Conserva» lo rende concordato così com'è; «Ripristina» rimette i byte concordati.
+S.change.disk.more	e altri {n}
+S.change.disk.keep	Conserva...
+S.change.disk.undo	Ripristina
+S.change.disk.undo_no	Lasciali
+S.change.disk.undo_ask	Ripristinare i byte concordati in questi {n} file? I file sostituiti restano conservati nell'archivio degli annullamenti.
+S.change.disk.undo_ask_one	Ripristinare i byte concordati in questo file? Il file sostituito resta conservato nell'archivio degli annullamenti.
+S.change.disk.undone	I byte concordati sono tornati in {n} file.
+S.change.disk.undone_one	I byte concordati sono tornati nel file.
+S.change.disk.undo_refused	«Ripristina» è stato rifiutato: la cartella resta com'era.
+S.change.compare_same	Nessun file differisce.
+S.change.compare_last	l'ultima revisione
+S.change.compare_since_one	Da {rev}: {n} file differisce.
+S.change.compare_since	Da {rev}: {n} file differiscono.
+S.change.impact.files	File da scrivere: {n}
+S.change.impact.need	Modi di lavorare la cui lettura cambia: {n}
+S.change.impact.gained	Consegne di regole guadagnate: {n}
+S.change.impact.lost	Consegne di regole perse: {n}
+S.change.impact.findings_new	Nuovi riscontri: {n}
+S.change.impact.findings_gone	Riscontri riparati: {n}
+S.change.impact.moved	Elementi spostati: {n}
+S.change.impact.title_address	Il titolo forma l'indirizzo: con un nuovo titolo l'elemento riceve un nuovo indirizzo, quindi ciò che consegnava è contato perso al vecchio indirizzo e guadagnato al nuovo.
+S.change.impact.title_moves_one	{n} consegna di regola si sposta al nuovo indirizzo; nessuna va persa.
+S.change.impact.title_moves	{n} consegne di regole si spostano al nuovo indirizzo; nessuna va persa.
+S.change.impact.references	Collegamenti riscritti: {n}
+S.change.impact.none	Nessuna consegna di regola e nessun riscontro cambiano.
+S.change.op.start	Avvia la cartella
+S.change.op.write_text	Modifica testo
+S.change.op.set_field	Imposta un campo
+S.change.op.set_title_to	Cambia il titolo da «{old}» a «{new}»
+S.change.op.row	Modifica una riga
+S.change.op.pin	Accetta questa versione del pacchetto
+S.change.op.fetch	Importa un pacchetto
+S.change.op.renew_record	Rinnova un registro
+S.change.op.rebuild_pages	Aggiorna le pagine
+S.change.op.put	Riprendi il testo proposto
+S.change.op.replace_reference	Correggi un collegamento
+S.change.op.add_feedback	Aggiungi segnalazione
+S.change.op.close_feedback	Chiudi segnalazione
+S.change.op.add_example	Aggiungi un esempio
+S.change.op.other	Modifica «{op}»
+S.change.op.raw	Modifica così com'è scritta
+S.diff.discard	Scarta
+S.diff.discard_all	Scarta tutto
+S.diff.hunk_of	Blocco {i} di {n}
+S.diff.hunk_lines	righe aggiunte: {added}, rimosse: {removed}
+S.diff.confirm_discard_all	Scarta tutto scarta le {n} modifiche di questo cambiamento.
+S.diff.confirm_discard_edit	Scartare questo blocco scarta la modifica seguente:
+S.diff.confirm_discard_edit_many	Scartare questo blocco scarta le modifiche seguenti:
+S.diff.ask_discard	Scarta
+S.diff.ask_keep	Conserva
+S.diff.no_lines	Nessuna riga cambiata.
+S.diff.file_removed	Questo file viene rimosso.
+S.diff.file_page	Una pagina di indice, riscritta dal programma per seguire la cartella.
+S.diff.file_no_lines	Riscritto senza righe da mostrare: differiscono solo i fine riga o byte non visibili.
+S.diff.pages_only	Solo le pagine di indice vengono riscritte per seguire la cartella; nessuna riga dei tuoi file cambia.
+S.diff.discard_unknown	La pagina non ha potuto stabilire quale modifica ha prodotto questo blocco. Scarta invece la modifica dall'elenco.
+S.confirm.title	Confermi: {object}
+S.confirm.key_hint	Il focus parte sulla modifica. Invio o Spazio attiva il pulsante selezionato.
+S.confirm.witness	Dettaglio tecnico: il testimone
+S.confirm.page_updated	pagina di indice riscritta dal programma
+S.confirm.writes	File da scrivere
+S.confirm.write_btn	Conserva
+S.confirm.cancel	Annulla
+S.confirm.object_change	questo cambiamento
+S.confirm.object_one	la scrittura di {file}
+S.confirm.object_many	la scrittura di {n} file
+S.confirm.what.new	nuovo file
+S.confirm.what.changed	modificato
+S.confirm.what.removed	rimosso
+S.palette.title	Salto rapido e comandi
+S.palette.placeholder	Salta a un elemento, vai a una schermata o esegui un comando
+S.palette.group.jump	Salta
+S.palette.group.go	Vai
+S.palette.group.do	Esegui
+S.palette.empty	Nulla trovato.
+S.runs.verdict.holds	Superato
+S.runs.verdict.lacks	Fallito
+S.runs.diff.unknown	Stato della cartella sconosciuto per almeno un'esecuzione.
+S.runs.trend_title	Casi svolti da un modello e superati, esecuzione per esecuzione
+S.runs.no_case	Nessun caso è stato svolto da un modello in questa esecuzione.
+S.runs.all_passed	tutti superati
+S.runs.none_passed	nessuno superato
+S.runs.tab.cases	Casi
+S.runs.compare_counts	{a} rispetto a {b}
+S.runs.time_ms	{n} ms
+S.runs.time_s	{n} s
+S.runs.trials	Prove
+S.help.trigger	?
+S.help.trigger_label	Aiuto
+S.help.witness	Questo testimone lega la scrittura all'anteprima che hai letto. Se la cartella o le modifiche sono cambiate nel frattempo, non viene scritto nulla.
+S.help.digest	Un'impronta del contenuto esatto della cartella ora. Cambia appena varia anche un solo file della cartella.
+S.help.compare_rev	Lascia il campo vuoto per confrontare con l'ultima revisione della cartella. Una revisione precedente si indica come la chiama lo storico della cartella.
+S.help.commit	La revisione Git della cartella quando l'esecuzione è stata registrata.
+S.help.table_row	Il programma trova la riga, senza modello. Fornisci un valore per colonna chiave per vedere quale riga risponde e cosa decide.
+S.help.effect	Uno strumento che dichiara un effetto fa più che dare una risposta: legge o cambia qualcosa, qui o altrove. Un tale strumento gira solo se chi ha avviato Studio ha consentito il suo effetto all'avvio; uno strumento senza riga effetto non richiede altro. Spuntare la casella conferma questa singola chiamata; non consente nulla che il server non avesse all'avvio.
+S.help.packages	Un pacchetto montato è una cartella proveniente da altrove, mantenuta alla versione esatta che hai accettato. Rinnovarlo mostra ogni cambiamento delle sue regole prima che venga scritto qualsiasi cosa.
+S.help.walk	I passi che una sessione compie per leggere questo modo di lavorare, in ordine, e perché ogni regola gli viene consegnata o no. Calcolato dal programma, senza modello.
+S.help.words	Il programma elenca gli elementi che contengono le parole digitate, ordinati per quante ne contengono. Nessun modello partecipa: è ciò che una sessione trova solo per parole.
+S.help.examples	Il programma esegue gli esempi dichiarati dalla cartella: ogni esempio di strumento viene eseguito e ogni esempio di ricerca viene cercato, e ciascuno riceve il suo verdetto. Nessun modello partecipa.
+S.help.finder	Il modulo di ricerca della cartella legge la frase e nomina il modo di lavorare che aprirebbe. Il programma confronta questo con gli esempi di ricerca.
+S.help.check_line	{code} è ciò che il programma dice di una cartella senza AGENTS.md: non è ancora un BASE. L'avvio scrive quel file.
+S.help.trigger_about	Aiuto: {term}
+S.help.witness_term	testimone
+S.help.digest_term	impronta
+S.help.compare_rev_term	revisione
+S.help.commit_term	revisione
+S.help.table_row_term	riga
+S.help.effect_term	effetto dichiarato
+S.help.packages_term	pacchetto
+S.help.walk_term	percorso
+S.help.words_term	ricerca per parole
+S.help.examples_term	esempi dichiarati
+S.help.finder_term	modulo di ricerca
+S.help.check_line_term	AGENTS.md
+S.guide.btn	Guida
+S.guide.docs_tab	Documentazione
+S.guide.title	Guida BASE 2.0
+S.guide.intro	Le tue regole, i modi di lavorare, le tabelle verificate e gli strumenti vivono come semplici file Markdown in questa cartella. BASE Studio legge esattamente la stessa cartella del tuo assistente IA e di Git.
+S.guide.kinds_title	Continuo, tratteggiato e senza bordo
+S.guide.kinds_body	Bordo continuo: calcolato dal programma (tabelle, strumenti, registri). Bordo tratteggiato: letto da un modello (regole, modi di lavorare). Senza bordo: informazione e parti, riferite come contenuto e mai seguite come istruzioni.
+S.guide.shaping_title	Modella la cartella parlando
+S.guide.shaping_body	Descrivi una regola o un modo di lavorare con parole semplici al tuo assistente. Quando l'assistente passa attraverso BASE (questo Studio o il programma), ogni modifica viene mostrata in anteprima con la sua differenza esatta e il suo impatto, poi scritta solo dopo la tua conferma. Un assistente che scrive i file direttamente non viene fermato da BASE.
+S.guide.doors_title	Tre porte su una sola cartella
+S.guide.doors_body	La stessa cartella si apre in tre modi: come semplici file in qualsiasi chat IA, senza nulla da installare; tramite il programma base sul tuo computer, o come server di strumenti per il tuo assistente; e in questo Studio, che gira solo sul tuo computer. Una vista esportata resta leggibile offline e non fa alcuna chiamata di rete.
+S.guide.pack_title	Cosa legge una sessione
+S.guide.pack_body	Quando una sessione apre un modo di lavorare, BASE calcola ogni regola che gli viene consegnata, sostituzioni e adozioni incluse, e ogni tabella citata da quelle regole. Un budget stretto tralascia dei passi, mai una regola.
+S.guide.limits_title	Limiti
+S.guide.limits_body	BASE verifica meccanicamente struttura, tabelle, collegamenti, testimoni e concessioni di effetto degli strumenti. Non può costringere un modello IA a obbedire alla prosa, e i dati inviati a un modello cloud seguono le condizioni di quel fornitore.
+S.guide.doc_failed	Impossibile leggere questo documento dal server.
+S.docs.unread	Impossibile leggere l'elenco della documentazione dal server (stato {status}).
+S.docs.filter_label	Filtra i documenti
+S.docs.reading	Lettura del documento...
+S.docs.rail_summary	Documenti: {title}
+S.member.names_line	Altri nomi: {names}
+S.remark.label	Nota
+S.remark.dead-ignore	Questa riga Ignore non nasconde nulla che una riga precedente non nasconda già. Può essere tolta.
+S.remark.delivered-from-beside	Una sessione che legge le cartelle lungo il percorso non incontra mai questa regola, eppure il programma la consegna a {n} modi di lavorare: solo il programma gliela consegna.
+S.remark.delivered-from-beside_one	Una sessione che legge le cartelle lungo il percorso non incontra mai questa regola, eppure il programma la consegna a un modo di lavorare: solo il programma la consegna a quel modo di lavorare.
+S.remark.equal-text	Questo modo di lavorare ha lo stesso testo di {other}. Uno dei due potrebbe essere una copia.
+S.remark.one-part-scope	Questa regola si applica a una sola parte, {other}. Potrebbe stare in quella parte senza riga di ambito.
+S.remark.one-user-part	Ogni modo di lavorare che usa questo elemento sta nella sola parte {other}. Potrebbe stare lì.
+S.remark.page-behind	Queste pagine di indice sono indietro rispetto alla cartella: ciascuna manca o differisce dalla pagina calcolata da essa. «Aggiorna le pagine...» le riscrive; una pagina non si modifica mai a mano.
+S.remark.page-behind.published	Questa pagina di indice di un pacchetto montato non è la pagina calcolata dal pacchetto. Nulla viene scritto dentro un pacchetto: avvisa chi lo pubblica.
+S.remark.read-not-delivered	{n} modi di lavorare leggono questa regola lungo il percorso senza riceverla: non dovrebbero seguirla. Il collegamento apre la regola su Consegnata a, dove Perché indica, per un modo di lavorare, se la riceve e perché.
+S.remark.read-not-delivered_one	Un modo di lavorare legge questa regola lungo il percorso senza riceverla: non dovrebbe seguirla. Il collegamento apre la regola su Consegnata a, dove Perché indica, per un modo di lavorare, se la riceve e perché.
+S.remark.same-name	Questo elemento condivide uno dei suoi altri nomi con {other}. Una ricerca non riesce a distinguerli.
+S.remark.same-rule-below	Ogni parte direttamente sottostante contiene questa stessa regola. Potrebbe essere scritta qui una sola volta.
+S.remark.uncited	Nulla collega a questo file. Potrebbe essere inutilizzato o non ancora collegato; una voce di diario o una bozza non è collegata da nulla, ed è atteso.
+S.finding.N401	Questo registro è stato creato sotto un testo cambiato nel frattempo. Leggi cosa è cambiato, poi rinnova il registro o lascialo come storico.
+S.finding.N402	Questa sostituzione non incontra la sua regola in nessun modo di lavorare. Verifica gli ambiti di entrambe le regole, oppure elimina la riga che dice cosa sostituisce.
+S.finding.N403	Questa regola non è consegnata ad alcun modo di lavorare. Aggiungi un modo di lavorare alla sua parte, oppure sposta la regola dove avviene il lavoro.
+S.finding.N404	Questa riga di ambito non vale per alcun modo di lavorare. Controlla ciò che nomina, e che un modo di lavorare di questa parte o sottostante segua quel modo di lavorare o usi quello strumento.
+S.finding.N405	Nessun modo di lavorare segue questo modo di lavorare segnato solo seguito. Nominalo su una riga `Follows:`, collega uno dei suoi strumenti da un modo di lavorare, oppure eliminalo.
+S.finding.N407	Questo strumento non ha la riga `Effect:`, quindi non si sa cosa cambi una chiamata (`unknown`). Aggiungi una riga `Effect:`.
+S.finding.N408	Questo riferimento in testo trasportato non nomina nulla nella cartella. Resta testo così com'è; correggilo se intendevi un collegamento.
+S.finding.N409	Questo testo trasportato contiene un carattere invisibile o sconosciuto al lettore. Resta così com'è; rimuovilo se non voluto.
+S.finding.N410	Questo commento di riga intera non viene letto: nessun assistente ne conosce il contenuto.
+S.finding.N411	Questo testo di un face è testo libero: è trasportato per posizione e non vincola alcun modo di lavorare. Per renderlo regola o modo di lavorare, mettilo sotto `## Rules` o `## Ways of working`. Se la sua sezione ha lasciato il formato nella 2.0, sposta ogni elemento sotto `## Ways of working` e scrivi `Use when: (followed only)` sotto il titolo.
+S.finding.N412	Questa riga sembra una riga di campo ma è letta come testo (l'argomento dice perché). Spostala nel blocco di campi appropriato o riformulala.
+S.finding.N413	Questa chiave di intestazione è letta da un ambiente come permesso. Viene trasportata così com'è; BASE non concede ciò che dice.
+S.finding.N414	Questo testo è trasportato così com'è e non è letto altrimenti (l'argomento dice perché).
+S.finding.N415	Questo file porta il contrassegno di una vista dove nessuna vista dichiarata ne scrive una, oppure la vista nominata è sconosciuta. Dichiara la vista con `Views:` o rimuovi il file.
+S.finding.N416	Questo file sta al percorso di una pagina senza contrassegno di vista: è un file scritto a mano e nessuna pagina viene scritta sopra. Spostalo o rimuovilo perché la pagina possa essere scritta.
+S.finding.N418	Questo registro non è verificato: il suo modo di lavorare ha una lacuna (il motivo è indicato). Ripara quella causa, poi il registro sarà verificato di nuovo.
+S.finding.N419	Questo semplice collegamento rimanda a un modo di lavorare solo seguito. Se il chiamante lo segue, scrivi una riga `Follows:` nel blocco di campi del chiamante.
+S.finding.N420	Questo nome è una copia in conflitto di un nome riservato. Confronta i due file, mantienine uno e rimuovi la copia.
+S.finding.N421	Una riga `Follows:` nomina questo modo di lavorare, che non ha né il contrassegno né una riga `Use when:`. Aggiungi `Use when: (followed only)` o una riga `Use when:`.
+S.finding.N422	Questa riga di intestazione ha una chiave che inizia con `base-`, riservata dal formato: la riga non viene letta. Rimuovila o assegna un altro nome alla chiave.
+S.finding.N423	Questo file è scritto automaticamente dal sistema operativo all'apertura della cartella (`.DS_Store`, file `._`, `Thumbs.db`, `desktop.ini`). BASE non vi legge nulla e il pacchetto resta utilizzabile. Può essere eliminato.
+S.finding.N425	Questo frammento di codice contiene il percorso di un file, di una parte o di una cartella skill esistente (l'argomento). Un frammento di codice non è un riferimento, quindi BASE non consegna nulla di ciò che nomina. Per renderlo un riferimento scrivi un collegamento: `[text](path)`.
+S.finding.N426	Questo testo ha la forma di un collegamento o riferimento, non lo è, e ciò che nomina esiste (l'argomento). BASE non lo segue. Se intendevi un riferimento scrivi un collegamento `[text](destination)` fuori dal codice.
+S.finding.N427	Questo collegamento nomina una cartella senza `AGENTS.md` né `SKILL.md` (l'argomento): non porta alcun testo e nessun bisogno lo conta. Per includere un testo collega un file della cartella.
+S.finding.N428	Questa riga definisce un collegamento per riferimento (`[label]: destination`). Un visualizzatore Markdown lo mostra, ma BASE non lo segue. Perché BASE lo legga scrivi il collegamento per intero: `[text](destination)`.
+S.finding.N429	Questa riga di campo non viene letta (l'argomento nomina il campo): ciò che dice non risponde finché non viene corretta, e l'elemento resta in vigore. Scrivila subito sotto il titolo nella sua forma: `Due:` prende una data `YYYY-MM-DD`, poi parole facoltative; `Meta:` prende `key: value`.
+S.finding.E302	Questo collegamento non porta da nessuna parte. «Correggi...» scrive al suo posto il percorso o il frammento giusto; altrimenti rimuovi il collegamento.
+S.finding.E321	Il pacchetto differisce dalla versione accettata sulla sua riga di montaggio. «Rivedi e accetta questa versione...» mostra cosa è cambiato prima di accettarla; altrimenti ripristina il pacchetto.
+S.finding.E322	Questa cartella ha una propria riga `BASE:` sotto la radice e nessuna parte la monta. «Rivedi e accetta questa versione...» aggiunge la riga di montaggio dopo un'anteprima; altrimenti rimuovi la sua riga `BASE:`.
+# I riscontri il cui valore inglese è {message}: traduzione della frase del programma.
+S.finding.E101	Questa voce non è un file regolare (è un collegamento simbolico o un file speciale). Sostituiscila con una copia del file che indica oppure rimuovila.
+S.finding.E102	Questo nome non è in forma composta (forma C di Unicode). Rinominalo digitando le lettere accentate come singoli caratteri.
+S.finding.E103	Questo nome contiene un carattere invisibile, non assegnato, una barra rovesciata, un cancelletto (`#`) o byte non UTF-8. Rinominalo senza quel carattere.
+S.finding.E104	Due o più nomi in questa cartella coincidono ignorando maiuscole e forma. Rinominali tutti tranne uno.
+S.finding.E105	Questo nome è vicino a un nome di file riservato (`AGENTS.md`, `SKILL.md`, `INDEX.md`, `examples.md`) senza esserlo. Dagli esattamente il nome riservato oppure un nome chiaramente diverso.
+S.finding.E106	Questa estensione è vicina a `.md` senza esserlo. Rinomina il file perché termini con `.md` in minuscolo.
+S.finding.E107	Questo file non è UTF-8 valido. Salvalo di nuovo come UTF-8.
+S.finding.E109	Il testo di questo file non è in forma composta (forma C di Unicode). Salvalo di nuovo in forma C.
+S.finding.E111	Questo file contiene un carattere non visibile: invisibile, di controllo o non assegnato. La riga è indicata con il luogo e il punto di codice segue questo messaggio. Elimina il carattere o riscrivi la parola. Un congiuntore è ammesso solo tra due caratteri non ASCII, come in un emoji o una parola persiana.
+S.finding.E112	Questo file ha un nome riservato e inizia con il contrassegno di una pagina generata. Elimina il contrassegno se lo scrive una persona, oppure elimina il file se è stato generato.
+S.finding.E114	La prima riga è vicina al contrassegno di una pagina generata senza esserlo. Elimina la riga; se il file deve essere una pagina, eliminalo ed esegui `base change --pages`, che mostra le pagine da scrivere; base keep le scrive dopo il sì della persona.
+S.finding.E115	Questo testo contiene un carattere che il lettore non conosce (assente dalla versione Unicode più recente che legge). Usa un lettore più recente oppure rimuovi il carattere.
+S.finding.E116	Questa voce non è stata letta, oppure il suo testo supera il limite del lettore; il motivo è indicato. Rendilo un file leggibile entro il limite oppure rimuovilo.
+S.finding.E201	Un blocco di codice aperto in questa riga non viene mai chiuso. Aggiungi una riga con la stessa delimitazione dove termina il codice.
+S.finding.E202	Un commento aperto in questa riga non viene mai chiuso. Aggiungi `-->` dove termina il commento.
+S.finding.E203	Un file di istruzioni contiene un commento, oppure `<!--` compare dentro una riga di testo. Elimina il commento o sposta il contenuto nel testo.
+S.finding.E204	Questa riga sembra un titolo ma non lo è (manca lo spazio dopo i cancelletti, oppure i cancelletti sono preceduti da spazi, in un elenco o in una citazione). Inizia la riga con i cancelletti e uno spazio, oppure riformulala senza cancelletto iniziale.
+S.finding.E205	Una riga di trattini o segni di uguale sta subito sotto una riga di testo, e Markdown legge la coppia come titolo. Per una linea orizzontale aggiungi una riga vuota sopra i trattini. Per un titolo usa i cancelletti: `## Title`.
+S.finding.E206	Questo titolo è vuoto. Dagli un titolo o elimina la riga.
+S.finding.E207	Questa riga definisce una nota a piè di pagina (`[^label]: text`). Un visualizzatore che supporta le note la sposta a fine file, fuori da questo elemento. Scrivi la nota come frase nel testo.
+S.finding.E208	Un collegamento in questa riga è malformato dopo `](`. Chiudi la parentesi e rimuovi gli spazi dalla destinazione; racchiudi un indirizzo web con parentesi tra `<` e `>`.
+S.finding.E209	Questo riferimento parte dalla radice del disco, oppure questo campo o esempio nomina qualcosa fuori dalla cartella. Scrivi il percorso relativo a questo file.
+S.finding.E210	Questo frammento di codice contiene il percorso di un file, di una parte o di una cartella skill esistente. Un percorso esistente è un riferimento e si scrive come collegamento: `[text](path)`. In un esempio dimostrativo usa un percorso inesistente.
+S.finding.E211	Questo testo ha la forma di un collegamento o di un riferimento, non lo è, e ciò che nomina esiste. Se intendevi un riferimento, scrivi un collegamento `[text](destination)` fuori dal codice. Altrimenti metti una parola tra le parentesi o una barra rovesciata prima della seconda parentesi aperta; in un esempio dimostrativo usa una destinazione inesistente.
+S.finding.E212	Questa riga, dentro un elemento, apre un blocco HTML che un assistente potrebbe non leggere come testo. Scrivilo come testo o spostalo fuori dall'elemento.
+S.finding.E213	Questa riga è un titolo di livello 1 dentro un elemento: un visualizzatore Markdown lo mostra come titolo del file. Per una frase metti una barra rovesciata davanti al cancelletto (`\#`) o riformula; per un titolo spostalo fuori dalla sezione.
+S.finding.E220	Una parola di campo compare dove non si legge alcun campo (dopo una riga vuota, nel testo, in un elenco o con maiuscole diverse). Sposta la riga subito sotto il titolo con la grafia esatta, oppure riformula la frase perché non inizi con la parola di campo. L'argomento indica le lingue in cui è parola riservata.
+S.finding.E221	Questo campo è ripetuto due volte sotto lo stesso titolo. Mantieni una sola riga.
+S.finding.E222	Il valore di questo campo è fuori dalla sua grammatica. `Due:` accetta una data `YYYY-MM-DD`, poi facoltativamente uno spazio e parole. `Mounts:` e `Record:` accettano un percorso, uno spazio, `sha256:` e 64 cifre. `Input:` accetta `name, type`, ciascun nome una volta e nessuno chiamato `gives`. `BASE:` accetta `2.0.`, poi facoltativamente ` Views: pages-3.`. `Ignore:` accetta un nome o `/` e un percorso dalla radice, senza caratteri jolly, e mai `AGENTS.md`. `Meta:` accetta `key: value` con chiave in minuscolo, cifre e trattini, che non inizi con `base-`. `Effect:` accetta `capability.name: description`, o con parole tra parentesi dopo uno spazio come `erp.invoice.send (idempotent): sends the invoice`; le parole sono `read` o `attest` da sole, oppure `local` per prima, poi `idempotent` e `reversible` in qualsiasi ordine.
+S.finding.E223	Questa riga sta subito sotto un titolo e non è un campo ammesso lì. Se è testo, inserisci una riga vuota tra il titolo e la riga. Se è un campo, correggine la grafia. Se è la seconda riga di un valore lungo, uniscila alla riga sopra: un valore occupa una sola riga.
+S.finding.E224	Questo titolo contiene una parola di campo. Metti il campo su una riga propria subito sotto il titolo.
+S.finding.E230	Questo file face non inizia con esattamente un titolo di livello 1; il numero della riga che viola la regola segue questo messaggio. Rendi `# Title` la prima riga. Scrivi ogni altro titolo con due o tre cancelletti; se una riga che inizia con cancelletto e spazio è testo, metti una barra rovesciata davanti al cancelletto.
+S.finding.E231	Un titolo compare tra il titolo di questo face e la sua prima sezione. Apri prima una sezione (`## Rules`, `## Ways of working`) oppure scrivi la riga come testo.
+S.finding.E232	La radice non ha `AGENTS.md`, oppure quel file non ha la riga `BASE:` sotto il titolo. Avvia la cartella con `base start <title>` o aggiungi `AGENTS.md` con `BASE: 2.0.` subito sotto il titolo.
+S.finding.E234	Questa riga `BASE:` nomina una versione del formato che questo lettore non legge. Scrivi `BASE: 2.0.` oppure usa un lettore per quella versione.
+S.finding.E236	Un face non ammette una sezione con questo titolo. Usa `## Rules` o `## Ways of working`, oppure sposta il testo in un file di informazione.
+S.finding.E237	In questa sezione compare testo prima del primo elemento. Spostalo sotto il titolo di un elemento (`### ...`) oppure nella testa del face.
+S.finding.E238	Un titolo di questo livello non appartiene a questa sezione. Gli elementi sono titoli di livello 3; scrivi la struttura più profonda come testo o elenco.
+S.finding.E239	Il titolo di questa intestazione non contiene né lettere né cifre, quindi non ha indirizzo. Dagli un titolo con almeno una lettera o una cifra.
+S.finding.E240	Questo elemento non ha testo. Scrivi il testo sotto il titolo, dopo una riga vuota, oppure elimina il titolo.
+S.finding.E241	Questo modo di lavorare è scritto in un face e non ha la riga `Use when:`. Aggiungi `Use when: ...` subito sotto il titolo.
+S.finding.E250	L'intestazione manca, non è chiusa da una riga `---`, oppure usa più di semplici righe `key: value`. Un valore con due punti seguiti da spazio, o che inizia con virgolette o parentesi, va tra virgolette doppie: `description: "Use for: groups"`. Mantieni le righe `name:` e `description:` tra due righe `---`.
+S.finding.E251	L'intestazione contiene un collegamento. Scrivi testo semplice nell'intestazione e metti il collegamento nel testo sotto.
+S.finding.E252	Il campo `name:` dell'intestazione non coincide con il nome della cartella. Rendi uguali i due nomi.
+S.finding.E253	L'intestazione non ha `description:`. Aggiungi una frase che dica quando usarlo.
+S.finding.E254	Questa chiave ha lasciato il formato nella 2.0: rimuovila e scrivi `Use when: (followed only)` sotto il titolo se il testo è un passo seguito da altri modi di lavorare.
+S.finding.E255	L'intestazione contiene una chiave sconosciuta che inizia con `base-`, oppure indica il tipo sotto un'altra chiave. L'unica chiave ammessa è `base-kind`, indentata di due spazi sotto `metadata:`.
+S.finding.E256	Questo titolo è vicino a un titolo di strumento senza esserlo. Scrivi `## Tool: name`.
+S.finding.E260	Due titoli di questo file hanno lo stesso indirizzo. Riformula uno dei due titoli.
+S.finding.E261	Questa cartella contiene sia `AGENTS.md` sia `SKILL.md`. Mantienine uno solo: una parte ha un face, una cartella skill ha un file skill.
+S.finding.E262	Una cartella skill o una parte si trova dentro una cartella skill. Spostala fuori, accanto alla cartella skill.
+S.finding.E263	Un file `SKILL.md` si trova alla radice. Spostalo in una cartella dedicata.
+S.finding.E270	Questo titolo annuncia una tabella ma nessuna tabella segue i suoi campi. Aggiungi la tabella o elimina la riga `Table:`.
+S.finding.E271	Alla tabella manca una colonna nominata da un campo. Aggiungi la colonna o correggi il nome nel campo.
+S.finding.E272	`Ranges:`, `Decides:` o `Record:` è usato dove non si applica. `Ranges:` e `Decides:` richiedono una riga `Table:` e ne nominano le colonne; `Record:` sta sotto un titolo senza riga `Table:`.
+S.finding.E273	Una riga ha una chiave vuota, oppure due righe hanno la stessa chiave. Compila la chiave o elimina una delle righe.
+S.finding.E274	Una cella di una colonna a intervalli non è un intervallo letto dal formato, oppure la colonna mescola numeri e date o usa unità diverse. Scrivi `a..b`, `..b`, `a..`, `*` o un solo valore, con cifre ASCII e una sola unità in tutta la colonna.
+S.finding.E275	Nessuna riga risponde a una combinazione di valori chiave, nominata qui con un valore per colonna chiave nell'ordine della riga `Table:`; `else` rappresenta ogni valore non elencato e, in una colonna a intervalli, il valore nominato appartiene alla lacuna. Aggiungi una riga che risponda, con il valore o `else` in una colonna di valori e un intervallo che includa il valore in una colonna di intervalli, oppure allarga un intervallo troppo stretto.
+S.finding.E276	Due intervalli della stessa chiave si sovrappongono. Restringine uno.
+S.finding.E277	Questa tabella supera la dimensione consentita dal formato. Dividila in più tabelle.
+S.finding.E278	La tabella di questo strumento non corrisponde alle sue righe `Input:` (una colonna senza ingresso, un ingresso senza colonna o manca la colonna `gives`). Rendi la riga di intestazione i nomi degli ingressi seguiti da `gives`.
+S.finding.E279	Questo strumento non ha esattamente uno tra `Script:` e `Connector:`. Mantienine esattamente uno.
+S.finding.E280	Un file `examples.md` sta fuori dalla cartella di una parte. Spostalo accanto all'`AGENTS.md` della parte che verifica.
+S.finding.E281	Questa riga non è un esempio. Scrivi `- request => name of the way of working`, oppure `- request => none`, senza nulla dopo la destinazione.
+S.finding.E282	Questo esempio è ripetuto due volte. Elimina una delle due righe.
+S.finding.E300	Questo riferimento esce dalla cartella. Fai riferimento solo a ciò che sta dentro; porta materiale esterno come pacchetto montato.
+S.finding.E301	Due elementi hanno questo indirizzo. Rinominane uno. Fino ad allora nessun riferimento della cartella viene verificato, quindi potrebbero comparire altri errori dopo la riparazione.
+S.finding.E303	Questo riferimento nomina una pagina generata. Fai riferimento alla sorgente: la parte, il modo di lavorare o la regola.
+S.finding.E305	Il frammento dopo `#` non è scritto come indirizzo. Scrivilo in minuscolo con trattini, come lo stampa `base at`.
+S.finding.E306	Questo indirizzo di riga non nomina alcuna riga oppure ne nomina più di una. Fornisci un valore per colonna chiave nell'ordine della riga `Table:`, ciascuno corrispondente a una sola riga.
+S.finding.E310	Questo riferimento nomina un elemento del tipo sbagliato per questa posizione. `Applies to:` nomina ciò a cui si riferisce una regola, `Replaces:` un'altra regola, `Adopts:` una parte o una regola, `Record:` e il bersaglio di un esempio un modo di lavorare.
+S.finding.E311	Questo ambito nomina un elemento fuori dalla parte della regola. Nomina un elemento di questa parte o sottostante, oppure sposta la regola più in alto.
+S.finding.E312	Questa regola sostituisce una regola non contrassegnata come sostituibile. Chiedi al responsabile di quella regola di aggiungere `May be replaced.`, oppure elimina la riga `Replaces:`.
+S.finding.E313	Queste regole si sostituiscono in circolo. Elimina una riga `Replaces:`.
+S.finding.E314	Due regole sostituiscono la stessa regola per lo stesso modo di lavorare. Elimina una riga `Replaces:` o assegna alle due regole ambiti disgiunti.
+S.finding.E316	Questa parte adotta qualcosa che sta già sopra di essa. Elimina la voce `Adopts:`: quelle regole sono già consegnate.
+S.finding.E317	Questa parte adotta una regola con riga di ambito. Adotta la parte oppure chiedi al responsabile di rimuovere la riga di ambito.
+S.finding.E318	Questo ambito nomina la parte stessa della regola. Elimina la riga di ambito: una regola senza riga di ambito copre già l'intera parte.
+S.finding.E320	Questa riga di montaggio non riesce: ciò che nomina non è una parte con propria riga `BASE:` sotto questa parte, oppure un'altra riga la monta già, oppure sta dentro un altro pacchetto che deve montarla nel proprio `AGENTS.md`. Correggi il percorso, sposta la riga o eliminala.
+S.finding.E324	Un riferimento dentro un pacchetto esce dal pacchetto. Un pacchetto fa riferimento solo ai propri file; sposta la destinazione nel pacchetto o rimuovi il riferimento.
+S.finding.E325	Un nome dentro un pacchetto inizia con un punto. Rinominalo o rimuovilo: un pacchetto non contiene file nascosti.
+S.finding.E341	Questo script non è un file della cartella skill. Sposta lo script nella cartella skill e scrivi il suo percorso relativo ad essa.
+S.finding.E410	Una pagina generata compare dove nessun profilo dichiarato ne scrive una. Elimina il file o dichiara il profilo nel valore `Views:` della riga `BASE:` che governa la parte.
+S.finding.E411	Un file scritto a mano sta dove appartiene una pagina generata. Rinominalo, poi esegui `base change --pages`, che mostra la pagina; base keep la scrive dopo il sì della persona.
+S.reason.root	la radice
+S.reason.beside	consegnata da accanto: {reason}
+S.reason.not_delivered	non consegnata: {cause}
+S.reason.delivered	consegnata: {reason}
+S.reason.inside	si applica in {part}
+S.reason.adopted	adottata da {part}
+S.reason.named	il suo ambito nomina {thing}
+S.reason.replaced	sostituita da {thing}
+S.reason.cited_by	citata dalla regola consegnata {thing}
+S.reason.cited	una regola consegnata la cita
+S.reason.no_scope	nessuna delle sue righe di ambito si applica
+S.reason.above_package	sopra il suo pacchetto
+S.reason.way_down	letta scendendo
+S.reason.way_up	letta salendo
+S.reason.table_lines	le righe della sua tabella
+S.reason.not_on_way	non sul percorso
+S.why.answer.delivered	Consegnata a {way}.
+S.why.answer.replaced	Non consegnata a {way}: un'altra regola la sostituisce.
+S.why.answer.no_scope_line_holds	Non consegnata a {way}: la regola è sul suo percorso, ma nessuna delle sue righe di ambito si applica.
+S.why.answer.not_on_the_way	Non consegnata a {way}: la regola non è sul suo percorso.
+S.why.reason	Portata della regola
+S.why.replacer	Sostituita da
+S.why.scope	Righe di ambito che non si applicano
+S.why.chain	Parti lette lungo il percorso
+S.refusal.code	Codice
+S.refusal.message	Messaggio del programma
+S.refusal.argument	Argomento
+S.refusal.hint	Suggerimento del programma
+S.refusal.other	Il programma ha rifiutato questa richiesta. Il dettaglio è nella risposta grezza del programma qui sotto.
+S.refusal.R01	Il programma non ha accettato la chiamata così come è scritta.
+S.refusal.R01.missing.values	Mancano valori: {k} su {n} forniti, e il primo senza valore è {name}. Forniscine uno per riga, nell'ordine degli ingressi.
+S.refusal.R02.names_nothing	Questo indirizzo non nomina nulla nella cartella.
+S.refusal.R02.no_row	Nessuna singola riga di questa tabella risponde a questi valori.
+S.refusal.R02.kind	Questo indirizzo nomina un elemento di un tipo diverso da quello richiesto.
+S.refusal.R03	La cartella ha errori da riparare prima. Cartella li elenca.
+S.refusal.R03.served_state_differs_from_the_pinned_one	La cartella non è lo stato che questo server è stato avviato per servire. Nulla è stato letto da essa.
+S.refusal.R05	La modifica non può essere eseguita. Nulla è stato scritto.
+S.refusal.R05.new_fault	Questa modifica lascerebbe la cartella con errori da riparare. Nulla è stato scritto.
+S.refusal.R05.changed_since_shown	Ciò che mostrava l'anteprima è cambiato nel frattempo. Nulla è stato scritto. Segue una nuova anteprima: leggila prima di conservare.
+S.refusal.R05.changed_since_shown.agreed_state	Un'altra modifica è stata conservata dopo l'anteprima: lo stato concordato della cartella si è spostato. Nulla è stato scritto. Segue una nuova anteprima: leggila prima di conservare.
+S.refusal.R05.changed_since_shown.proposal	Un file di questa modifica è cambiato nella cartella dopo l'anteprima. Nulla è stato scritto. Segue una nuova anteprima: leggila prima di conservare.
+S.refusal.R05.changed_since_shown.both	Un'altra modifica è stata conservata e un file di questa modifica è cambiato nella cartella dopo l'anteprima. Nulla è stato scritto. Segue una nuova anteprima: leggila prima di conservare.
+S.refusal.R05.no_such_target	Una modifica nomina qualcosa che la cartella non contiene: {where}. Nulla è stato scritto.
+S.refusal.R05.not_a_change	La riga {line} del cambiamento non è una modifica conosciuta dal programma. Nulla è stato scritto.
+S.try.effect_general	Questo strumento dichiara un effetto, e questo server non è stato avviato con una concessione che lo copra. Nulla è stato eseguito.
+S.refusal.R06.no_allowance	Questo strumento non è elencato nel file delle autorizzazioni letto da questo server all'avvio. Nulla è stato eseguito.
+S.refusal.R06.no_permission	Questo server non è stato avviato con il permesso di fare questo.
+S.member.address	Indirizzo
+S.member.kind	Tipo
+S.member.part	Parte
+S.member.file	File
+S.member.first	Prima riga
+S.member.last	Ultima riga
+S.member.description	Descrizione
+S.member.applicable_rules	Regole che si applicano
+S.member.linked_from	Cosa collega qui
+S.member.used_by	Usato da
+S.member.links	Collegamenti
+S.member.references	Collegamenti nel testo
+S.member.delivered_to	Modi di lavorare che la ricevono
+S.member.candidate_for	Modi di lavorare che potrebbero riceverla
+S.member.reach	Portata per parte
+S.member.rule_references	Cosa cita
+S.member.examples	Esempi
+S.member.tools	Strumenti
+S.member.uses	Usa
+S.member.chain	Parti sul percorso
+S.thing.ref_line	riga {line}: collegamento a {target}
+S.thing.cited_at	riga {lines}
+S.edge.follows	segue
+S.edge.hands-to	passa la mano a
+S.edge.cites	cita
+S.edge.mentions	menziona
+S.edge.applies-to	si applica a
+S.edge.replaces	sostituisce
+S.edge.adopts	adotta
+S.edge.mounts	monta
+S.edge.records	registra
+S.edge.tests	testa
+S.edge.runs	esegue
+S.member.table	Tabella
+S.member.row	Riga
+S.member.matched	Riga che risponde
+S.member.keys	Valori chiave
+S.member.decides	Decide
+S.member.delivered	Consegnata
+S.member.replaced	Sostituita
+S.member.read_not_delivered	Letta, non consegnata
+S.member.delivered_from_beside	Consegnata da accanto
+S.member.omitted_passages	Passi omessi
+S.member.parts	Parti
+S.member.rules	Regole
+S.member.ways_of_working	Modi di lavorare
+S.member.information	Informazione
+S.member.followed-only	Modi di lavorare solo seguiti
+S.member.page	Pagina
+S.member.followed_by	Seguito da
+S.member.rules_reach	Come lo raggiungono le regole
+S.member.for_one_way_of_working_only	Solo per un modo di lavorare
+S.member.title	Titolo
+S.member.names	Altri nomi
+S.member.fields	Campi
+S.member.digest	Impronta del testo
+S.member.meta	Valori nell'intestazione
+S.chrome.search_btn	Cerca
+S.chrome.tab.docs	Documenti
+S.chrome.drafts_badge	{n} da rivedere
+S.folder.when_prefix	Quando aprirlo:
+S.folder.followed_only	solo seguito
+S.folder.card.try	Prova
+S.ai.btn	Modella con il tuo assistente
+S.ai.title	Modella questa cartella con il tuo assistente
+S.ai.title_thing	Modella «{title}» con il tuo assistente
+S.ai.lead	Descrivi con parole semplici ciò che vuoi aggiungere, chiarire o verificare, poi copia il prompt nel tuo assistente. Ti mostra un'anteprima di ogni modifica prima che venga scritto qualsiasi cosa.
+S.ai.goal_label	Cosa vuoi cambiare o aggiungere? (facoltativo)
+S.ai.preset.rule	+ Aggiungi una regola permanente
+S.ai.preset.table	+ Trasforma soglie in una tabella verificata
+S.ai.preset.way	+ Aggiungi un modo di lavorare
+S.ai.preset.fix	+ Correggi un errore osservato nell'uso
+S.ai.copy_btn	Copia prompt
+S.ai.goal_unfinished	Completa la frase dopo i due punti oppure svuota il campo.
+S.thing.back	Cartella
+S.thing.view.readable	Leggibile
+S.thing.view.source	Sorgente
+S.thing.view.label	Vista del testo
+S.thing.context_title	Cosa si applica qui
+S.confirm.batch_btn	Conserva in Modifiche
+S.try.pick_way	Scegli un modo di lavorare da ispezionare:
+S.try.pick_example	Esempi della cartella:
+S.try.mode_toggle	Modalità: {mode}
+S.try.row_value_refused	Un valore di una riga non può contenere una virgola o una parentesi quadra: {value}
+S.try.row_value_needed	Fornisci un valore per {column}, poi verifica la riga.
+S.try.address_example	per esempio {address}
+S.try.walk_lead_one	Un assistente che apre questo modo di lavorare legge {n} passo qui sotto, poi riceve le regole elencate sotto di esso. Nulla manca: il file è stato letto.
+S.try.walk_lead	Un assistente che apre questo modo di lavorare legge i {n} passi qui sotto, in ordine, poi riceve le regole elencate sotto di essi. Nulla manca: ogni file è stato letto.
+S.try.pick_table	Scegli una tabella verificata:
+S.try.pick_tool	Scegli uno strumento dichiarato:
+S.try.pick_example_row	Precompila da un esempio dichiarato:
+S.try.listed_values	Valori elencati dalla tabella per {name}
+S.change.new_rule	+ Nuova regola...
+S.change.new_way	+ Nuovo modo di lavorare...
+S.change.no_git	Questa cartella non ha ancora alcuna revisione in Git.
+S.chrome.more	Altro
+S.chrome.theme_label	Tema
+S.thing.from_to_disk	{from} confrontato con la cartella così com'è ora
+S.chrome.in_english	(in inglese)
+S.chrome.err_detail.not_json	la risposta non è JSON
+S.chrome.err_detail.http	errore HTTP
+S.chrome.err_detail.no_answer	nessuna risposta strutturata a {tool}
+S.start.title_fallback	Cartella
+S.runs.verdict.not_judged	Non giudicata
+S.guide.group_english	Guida
+S.ai.prompt.thing	Nella cartella BASE "{folder}", ispeziona "{name}" ({address}) usando base at. {goal} Mostrami prima la stampa di base change e attendi il mio sì prima che base keep la scriva.
+S.ai.prompt.folder	Nella cartella BASE "{folder}", ispeziona la cartella con base check e base find. {goal} Mostrami prima la stampa di base change e attendi il mio sì prima che base keep la scriva.
+S.ai.goal.thing	Aiutami a perfezionare questo elemento o a trasformare le sue soglie in una tabella verificata.
+S.ai.goal.folder	Aiutami ad aggiungere o perfezionare una regola permanente, un modo di lavorare o una tabella verificata.
+S.ai.preset_goal.rule	Aggiungi una nuova regola permanente per:
+S.ai.preset_goal.table	Trasforma le soglie numeriche in una tabella verificata senza lacune.
+S.ai.preset_goal.way	Crea un nuovo modo di lavorare passo per passo per:
+S.ai.preset_goal.fix	Una richiesta reale ha dato la risposta sbagliata; aggiungi l'esempio e correggi la regola.
+S.field.base	Versione del formato
+S.field.adopts	Cosa adotta
+S.field.mounts	Pacchetto montato
+S.field.pin	Impronta della versione accettata
+S.field.ignore	Escluso dalla cartella
+S.field.meta	Valore proprio
+S.field.applies_to	Su cosa verte la regola
+S.field.replaces	Regola che sostituisce
+S.field.may_be_replaced	Può essere sostituita
+S.field.due	Scadenza
+S.field.use_when	Quando aprirlo
+S.field.follows	Modo di lavorare che segue
+S.field.names	Altro nome
+S.field.table	Colonne chiave
+S.field.ranges	Colonne chiave con intervalli
+S.field.decides	Colonne decise dalle chiavi
+S.field.record	Modo di lavorare del registro
+S.field.script	Script
+S.field.connector	Connettore
+S.field.input	Ingresso e suo tipo
+S.field.effect	Effetto dichiarato
+S.member.name	Nome
+S.member.need	Impronta di ciò che legge una sessione
+S.member.package	Pacchetto
+S.member.passages	Passi
+S.member.recorded_need	Impronta al momento del registro
+S.member.need_today	Impronta oggi
+S.member.current	Aggiornato
+S.member.script	File dello script
+S.member.script_digest	Impronta dello script
+S.member.read_only	Solo lettura
+S.member.idempotent	Stesso effetto se ripetuto
+S.member.destructive	Può distruggere
+S.member.open_world	Agisce fuori dalla cartella
+S.value.yes	sì
+S.value.no	no
+S.input_type.whole_number	numero intero
+S.input_type.number	numero
+S.input_type.yes_or_no	sì o no
+S.input_type.date	data
+S.input_type.text	testo
+S.input_type.one_of	uno tra {list}
+S.member.parent	Parte superiore
+S.member.declares	Dichiarato come
+S.member.class	Ruolo del file
+S.member.size	Dimensione
+S.member.type	Tipo di esempio
+S.member.request	Richiesta
+S.member.inputs	Valori
+S.member.expected	Atteso
+S.change.ack.region_label	Ricevuta di scrittura
+S.change.ack.close	Chiudi
+S.change.ack.readonly	La scrittura è chiusa su questo server. Avvia il server con --write per conservare modifiche da Studio.
+S.change.agreements.title	Accordi
+S.change.agreements.heading	Accordo del {date}
+S.change.agreements.files	{n} file
+S.change.agreements.files_one	{n} file
+S.change.agreements.empty	Nessun accordo conservato elencato ancora.
+S.change.agreements.unavailable	Impossibile caricare gli accordi da questo server.
+S.change.agreements.view	Visualizza
+S.change.agreements.return	Torna
+S.change.agreements.return_title	Torna all'accordo del {date}
+S.change.agreements.return_just_kept	Torna alla cartella com'era prima di questo accordo
+S.change.agreements.preview_title	Modifiche per tornare all'accordo del {date}
+S.diff.line_added	aggiunta
+S.diff.line_removed	rimossa
+S.diff.region_label	Anteprima delle modifiche
+S.palette.status	{n} risultati
+S.palette.status_one	1 risultato
+S.export.audit.title	Cosa è garantito su questo stato
+S.export.audit.meta	Data {date} · BASE {program} · {fp}
+S.export.audit.summary	{tcount} tabelle verificate · {tools} strumenti · {deliveries} modi di lavorare · {agreements} accordi
+S.export.audit.tables	Tabelle verificate
+S.export.audit.tools	Strumenti
+S.export.audit.deliveries	Regole consegnate per modo di lavorare
+S.export.audit.agreements	Accordi
+S.export.audit.claims	Registro delle affermazioni
+S.export.audit.proved	completa, senza sovrapposizioni
+S.export.audit.checked	verificata con riscontri
+S.export.audit.unchecked	non dimostrata
+S.export.audit.claims_missing	Non fornito: {file}
+S.thing.draft.restored	Bozza non ancora conservata
+S.thing.draft.stale	Bozza non ancora conservata, scritta su un testo precedente di questo file: la sua anteprima mostra anche ciò che è cambiato da allora
+S.thing.draft.not_saved	Questa bozza non è conservata dal server: dura solo quanto questa scheda
+S.thing.draft.unread	La bozza di questo file non si è potuta leggere dal server: un testo scritto in una scheda chiusa non è mostrato

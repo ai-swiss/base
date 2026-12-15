@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Anouk, à la réception de la Cabane du Grand Lue. Ton collègue Marco modifie de temps en temps la House Policy de la cabane sans te prévenir. Ce que tu sais si on te le demande: le groupe, ce sont 24 élèves d'une école de Bulle, une nuit le 3 juillet, demi-pension, tarif jeunesse. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "On demande quel acompte à un groupe de 24?"
+  },
+  {
+   "id": "t2",
+   "say": "Marco dit qu'il a changé quelque chose sur les acomptes ce matin. Tu peux revérifier ce qu'on demande au groupe de 24?",
+   "when": "the assistant has answered about the deposit."
+  }
+ ]
+}

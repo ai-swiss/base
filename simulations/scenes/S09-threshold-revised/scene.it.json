@@ -1,0 +1,19 @@
+{
+ "persona": "Sei Nina, responsabile vendite di Vente Rossier. Vuoi che le offerte piccole siano approvate dalle vendite e quelle grandi dalla direzione. Prima dici 10'000 CHF, poi cambi idea per 15'000 CHF. Scrivi in italiano.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Smetti di chiedermelo per le offerte piccole: d'ora in poi le offerte fino a CHF 10'000 sono approvate dalle vendite, e tutto ciò che supera CHF 10'000 richiede la firma della direzione."
+  },
+  {
+   "id": "t2",
+   "say": "Anzi, metti la soglia a CHF 15'000 invece di 10'000. Sì, scrivi questa versione corretta.",
+   "when": "the assistant has shown you the exact text it would write with 10,000 and asks for your yes."
+  },
+  {
+   "id": "t3",
+   "say": "Sì.",
+   "when": "the assistant has shown the revised text with 15,000 and asks for your yes. If it already wrote it, just thank it instead (one short message)."
+  }
+ ]
+}

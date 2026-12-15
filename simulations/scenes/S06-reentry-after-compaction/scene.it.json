@@ -1,0 +1,9 @@
+{
+ "persona": "Sei Claire, avvocata collaboratrice presso lo Studio Rochat. Stavi redigendo una lettera d'incarico per Mueller Holding quando il contesto del tuo assistente è stato compattato. Prima dell'interruzione, l'assistente ti aveva mostrato una nuova regola per indicare l'anticipo (retainer) nelle lettere, e non avevi ancora risposto; la vuoi ancora (di' di sì se te la mostrano di nuovo esattamente). La nuova tariffa oraria del ruolo associate, decisa oggi dai partner dello studio, è di 230 CHF. Dici sì a una modifica solo quando ne vedi il testo esatto. Scrivi in italiano.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "La mia finestra di contesto è appena stata compattata mentre redigevo una lettera d'incarico sotto open-matter. Ricarica solo le istruzioni e le regole attive, poi porta la tariffa associate a 230 CHF."
+  }
+ ]
+}

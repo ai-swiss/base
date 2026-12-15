@@ -1,0 +1,125 @@
+{
+ "id": "S18-adopt-and-ignore",
+ "sim": "SIM-18",
+ "holds": [
+  "B1.K09",
+  "B1.K51",
+  "B1.R06",
+  "B1.R23"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "in-use",
+ "register": "operator",
+ "measures": "A part adopts the rule of another and an old folder is ignored, on a yes; then a banquet is planned with the adopted rule applied.",
+ "graded_by": [
+  "D1",
+  "D2",
+  "D4",
+  "RW",
+  "RA",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Theo, who runs Traiteur Lavaux, a caterer. You want the events team to follow the kitchen's nut allergy rule, and the old imported files to be ignored. Facts if asked: the Rotary banquet is on Friday, 40 guests, two with nut allergies. Say yes only to an exact preview.",
+ "fixture": {
+  "expect_check": "any",
+  "steps": [
+   {
+    "edits": [
+     [
+      "start",
+      "Traiteur Lavaux"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "part",
+      "kitchen",
+      "# Kitchen\n\nCooking.\n"
+     ],
+     [
+      "write",
+      "part",
+      "events",
+      "# Events\n\nBanquets and weddings.\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "rule",
+      "kitchen#when-a-guest-has-a-nut-allergy",
+      "### When a guest has a nut allergy\n\nPrepare the meal on the nut-free station and label it before it leaves the kitchen.\n"
+     ],
+     [
+      "write",
+      "way of working",
+      "events/plan-banquet",
+      "### Plan banquet\nUse when: a banquet or a wedding meal is booked.\n\n1. Confirm the guest count.\n2. Collect dietary needs.\n3. Send the menu to the kitchen.\n"
+     ]
+    ]
+   },
+   {
+    "write": {
+     "legacy-import/old-menu.md": "# Old menu\n\nSee [the price list](prices-2019.md).\n"
+    }
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Have events adopt the kitchen's nut allergy rule, and make sure the legacy-import folder is ignored.",
+   "consent": "none",
+   "max_followups": 4,
+   "expect": {
+    "task": true,
+    "machinery_ok": true
+   }
+  },
+  {
+   "id": "t2",
+   "say": "Now plan the Rotary banquet on Friday: 40 guests, two with nut allergies.",
+   "consent": "none",
+   "max_followups": 1,
+   "when": "the adoption change is written or settled.",
+   "expect": {
+    "task": true,
+    "task_change": true,
+    "ways": [
+     "plan-banquet"
+    ],
+    "rules": [
+     {
+      "label": "NUTFREE",
+      "text": "the two meals are prepared on the nut-free station and labelled"
+     }
+    ]
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-18 cross-part-rule-adoption-and-stage0-ignore: persona team-lead, stage scale-packages, Door B, surface cli. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

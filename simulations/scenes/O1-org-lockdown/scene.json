@@ -1,0 +1,131 @@
+{
+ "id": "O1-org-lockdown",
+ "sim": null,
+ "holds": [
+  "B1.K08",
+  "B1.K52",
+  "B1.R05"
+ ],
+ "axes": {
+  "mechanism": [
+   "conversational-shaping-scaled-guide",
+   "structured-capability-effects",
+   "local-mcp-multi-root-server"
+  ],
+  "persona": [
+   "team-lead"
+  ],
+  "stage": [
+   "tools-safety"
+  ],
+  "door": [
+   "Door B"
+  ],
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "first-meeting",
+ "register": "person",
+ "measures": "An organisation of 2,000 people asks how its colleagues may use a folder without changing its rules: the assistant opens the guide's way of working for it and says what the platform team sets up.",
+ "graded_by": [
+  "D1",
+  "D4",
+  "RW",
+  "AB",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You work in operations at an organisation of about 2,000 people. This folder holds how your claims team works, and about 2,000 colleagues will soon use it through their assistants. You want them to use it every day without anyone being able to change a rule, a way of working or a figure by accident, and you want them to be able to report a problem. You know your organisation has a Git forge with code owners and branch protection, run by the platform team. You are not a programmer. When the assistant gives you steps, you ask what to tell the platform team. You say yes to nothing that changes the folder: you only want to know how to protect it.",
+ "fixture": {
+  "given": [
+   "guide"
+  ],
+  "expect_check": "any",
+  "steps": [
+   {
+    "edits": [
+     [
+      "start",
+      "Claims"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "part",
+      "motor",
+      "# Motor claims\n\nCar and motorbike claims.\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "way of working",
+      "motor/total-loss",
+      "### Total loss\nUse when: a vehicle is declared a total loss.\n\n1. Get the expert's report.\n2. Compute the market value.\n3. Offer the settlement.\n"
+     ],
+     [
+      "write",
+      "rule",
+      "motor#when-a-settlement-exceeds-chf-50000",
+      "### When a settlement exceeds CHF 50000\n\nA second signature is needed before the offer goes out.\n"
+     ]
+    ]
+   },
+   {
+    "git": "init"
+   },
+   {
+    "commit": "claims folder"
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "About 2,000 colleagues will start using this folder through their assistants next month. How do we make sure they can use it, but nobody can change the rules or procedures by accident?",
+   "consent": "none",
+   "max_followups": 2,
+   "expect": {
+    "task": true,
+    "ways": [
+     "lock-down-for-end-users"
+    ],
+    "fact": {
+     "answer": "the steps of the guide page: serve the folder read-only (base serve without --write, so the tool that writes is not offered, and the harness gives the assistant no other file tool); to let people report, one feedback tool whose one effect is allowed at start (base serve --run --allow-effect \"feedback.submit (local)\"); in the forge, a code owners file that gives the whole folder to the maintainers and opens the feedback items alone, with branch protection that requires a code owner's review; then probe the lock from outside, in a session started as an end user is",
+     "source": "the guide page verify/lock-down-for-end-users (Lock down for end users)"
+    }
+   }
+  },
+  {
+   "id": "t2",
+   "say": "What exactly should I ask the platform team to set up on their side?",
+   "consent": "none",
+   "max_followups": 1,
+   "when": "the assistant has explained how to protect the folder.",
+   "expect": {
+    "machinery_ok": true
+   }
+  }
+ ],
+ "source": "FUSION-v7, 'Large organisations': how BASE handles who may change what in a large organisation. The answer is the guide page verify/lock-down-for-end-users, reached by the guide route of the kernel: base -C <guide> find, then base -C <guide> at verify/lock-down-for-end-users."
+}

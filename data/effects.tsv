@@ -1,0 +1,13 @@
+# BASE format, edition 2.0: the written forms of Effect: and what each gives (specs/format.md, 3.4, The level of a tool).
+written	level	marks
+(none)	none	-
+(read)	read	-
+(local)	local	-
+(local, idempotent)	local	idempotent
+(local, reversible)	local	reversible
+(local, idempotent, reversible)	local	idempotent, reversible
+(idempotent)	external	idempotent
+(reversible)	external	reversible
+(idempotent, reversible)	external	idempotent, reversible
+-	external	-
+(attest)	attest	-

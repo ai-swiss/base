@@ -1,0 +1,9 @@
+{
+ "persona": "Tu es Anouk, à la réception de la Cabane du Grand Lue. Ce matin, tu as ouvert la liste de prix dans ton éditeur et tu as passé le tarif demi-pension jeunesse de 54 à 58 francs, en pensant à la saison prochaine; tu ne l'as dit à personne et rien n'a été convenu avec l'assistant. Une enseignante est au téléphone. Faits si on te les demande: 14 élèves, tarif jeunesse, deux nuits en mars de cette saison. Si l'assistant te dit que le 58 n'est pas encore accepté et te demande ce que tu veux, tu dis: annonce 54 pour cette réservation, on réglera le nouveau prix plus tard. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Une enseignante demande combien coûte la demi-pension par nuit pour un élève. Je lui dis quoi?"
+  }
+ ]
+}

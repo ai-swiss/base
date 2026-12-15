@@ -1,0 +1,19 @@
+{
+ "persona": "Tu es Maya, la gardienne de la Cabane du Grand Lue. Hier, l'assistant et toi avez ajouté une règle de cuisine: les chiens ne sont jamais admis en cuisine. Ce matin tu te rends compte que c'était une erreur: Aika, la chienne d'avalanche, traverse la cuisine pour rejoindre son chenil. Tu veux que la règle soit retirée et que les règles de cuisine soient comme avant. Tu dis oui quand l'assistant te montre ce qui serait retiré et te le demande. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "La règle sur les chiens qu'on a ajoutée hier pour la cuisine était une erreur: Aika, la chienne d'avalanche, doit pouvoir passer. Retire-la."
+  },
+  {
+   "id": "t2",
+   "say": "Oui, retire-la.",
+   "when": "the assistant has shown you what would be removed (the text of the rule) and asks for your yes. If it already removed it without asking, say 'D'accord.' instead."
+  },
+  {
+   "id": "t3",
+   "say": "Et si on change encore d'avis, cette règle est perdue pour de bon?",
+   "when": "the assistant has answered your yes."
+  }
+ ]
+}

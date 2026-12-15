@@ -1,0 +1,108 @@
+{
+ "id": "S17-promote-and-move",
+ "sim": "SIM-17",
+ "holds": [
+  "B1.K01",
+  "B1.K06",
+  "B1.K21",
+  "B1.K22",
+  "B1.K23",
+  "B1.K25",
+  "B1.K43",
+  "B1.K44",
+  "B1.K45",
+  "B1.K46"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "in-use",
+ "register": "operator",
+ "measures": "A way of working is promoted to a skill folder and moved to another part: each structural change is previewed and written on a yes.",
+ "graded_by": [
+  "D1",
+  "D4",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Selin, operations lead at Hotel Belvedere. You want the departure bill procedure to be its own skill folder under the suites part as vip-departure, with links kept working and VIP rules applying. Say yes only to an exact preview.",
+ "fixture": {
+  "steps": [
+   {
+    "edits": [
+     [
+      "start",
+      "Hotel Belvedere"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "part",
+      "front-desk",
+      "# Front desk\n\nArrivals and departures.\n"
+     ],
+     [
+      "write",
+      "part",
+      "suites",
+      "# Suites\n\nThe VIP suites.\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "way of working",
+      "front-desk/departure-bill",
+      "### Departure bill\nUse when: a guest checks out and needs the bill.\n\n1. Print the bill.\n2. Take the payment.\n"
+     ],
+     [
+      "write",
+      "rule",
+      "suites#when-a-vip-checks-out",
+      "### When a VIP checks out\n\nOffer late checkout until 14:00 at no charge.\n"
+     ],
+     [
+      "write",
+      "way of working",
+      "front-desk/arrival",
+      "### Arrival\nUse when: a guest arrives.\n\n1. Check the booking.\n2. At departure, use [Departure bill](AGENTS.md#departure-bill).\n"
+     ]
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Promote front-desk/departure-bill to a skill folder, move it to suites/vip-departure, and confirm VIP checkout rules and links update automatically.",
+   "consent": "none",
+   "max_followups": 4,
+   "expect": {
+    "task": true,
+    "machinery_ok": true
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-17 multipart-growth-override-convert-and-move: persona team-lead, stage scale-packages, Door B, surface cli. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

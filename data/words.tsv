@@ -1,0 +1,26 @@
+# BASE format, edition 2.0: the reserved words in four languages (specs/format.md, 3.3); the column class says what a field line that is not read costs (3.4, Tokens out of place): delivery, an error that puts its item out; annotating, notice N429. Reviewed by: not yet reviewed.
+canonical	en	fr	de	it	class	reviewed	since	withdrawn-in
+Rules	Rules	Règles	Regeln	Regole	delivery	not reviewed	2.0	
+Ways of working	Ways of working	Façons de travailler	Arbeitsweisen	Modi di lavorare	delivery	not reviewed	2.0	
+Tool	Tool	Outil	Werkzeug	Strumento	delivery	not reviewed	2.0	
+Views	Views	Vues	Ansichten	Viste	delivery	not reviewed	2.0	
+Adopts	Adopts	Adopte	Übernimmt	Adotta	delivery	not reviewed	2.0	
+Mounts	Mounts	Monte	Bindet ein	Monta	delivery	not reviewed	2.0	
+Ignore	Ignore	Ignore	Ignoriert	Ignora	delivery	not reviewed	2.0	
+Meta	Meta	Méta	Meta	Meta	annotating	not reviewed	2.0	
+Applies to	Applies to	S'applique à	Gilt für	Si applica a	delivery	not reviewed	2.0	
+Replaces	Replaces	Remplace	Ersetzt	Sostituisce	delivery	not reviewed	2.0	
+May be replaced.	May be replaced.	Peut être remplacée.	Darf ersetzt werden.	Può essere sostituita.	delivery	not reviewed	2.0	
+Due	Due	Échéance	Fällig	Scadenza	annotating	not reviewed	2.0	
+Use when	Use when	Quand	Wann	Quando	delivery	not reviewed	2.0	
+(followed only)	(followed only)	(suivie seulement)	(nur befolgt)	(solo seguito)	delivery	not reviewed	2.0	
+Follows	Follows	Suit	Folgt	Segue	delivery	not reviewed	2.0	
+Names	Names	Autre nom	Auch genannt	Altro nome	annotating	not reviewed	2.0	
+Table	Table	Table	Tabelle	Tabella	delivery	not reviewed	2.0	
+Ranges	Ranges	Plages	Bereiche	Intervalli	delivery	not reviewed	2.0	
+Decides	Decides	Décide	Entscheidet	Decide	delivery	not reviewed	2.0	
+Record	Record	Enregistrement	Nachweis	Registrazione	delivery	not reviewed	2.0	
+Script	Script	Script	Skript	Script	delivery	not reviewed	2.0	
+Connector	Connector	Connecteur	Konnektor	Connettore	delivery	not reviewed	2.0	
+Input	Input	Entrée	Eingabe	Ingresso	delivery	not reviewed	2.0	
+Effect	Effect	Effet	Wirkung	Effetto	delivery	not reviewed	2.0	

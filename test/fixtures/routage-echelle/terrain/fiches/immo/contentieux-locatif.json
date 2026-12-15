@@ -1,0 +1,439 @@
+{
+ "agent": {
+  "id": "contentieux-locatif",
+  "title": "Contentieux locatif",
+  "description": "Recouvrement des loyers impayés, de la première relance à l'expulsion, pour les immeubles gérés par Arvelin Immobilier.",
+  "use_when": "Quand la demande concerne un loyer impayé, une mise en demeure, une résiliation pour défaut de paiement, une conciliation ou une expulsion.",
+  "keywords": [
+   "impayé",
+   "mise en demeure",
+   "poursuite",
+   "expulsion"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "rappel-loyer-premier-retard",
+   "title": "Premier rappel de loyer",
+   "description": "Relance d'un ou une locataire dont le loyer du mois n'est pas arrivé, sans antécédent.",
+   "use_when": "Quand un loyer manque au 10 du mois et que c'est le premier retard.",
+   "keywords": [
+    "rappel",
+    "loyer",
+    "retard"
+   ],
+   "examples": [
+    "Le loyer de mars du 3 pièces rue des Saules n'est pas arrivé, c'est la première fois."
+   ],
+   "avoid_when": [
+    "Si c'est le troisième retard en douze mois: rappel pour retards répétés."
+   ],
+   "etapes": [
+    "Vérifier l'absence de paiement sur le compte de l'immeuble",
+    "Envoyer le rappel simple sans frais",
+    "Noter l'échéance de contrôle à 10 jours"
+   ]
+  },
+  {
+   "id": "rappel-loyer-retards-repetes",
+   "title": "Rappel pour retards répétés",
+   "description": "Rappel avec frais et avertissement quand les retards se répètent.",
+   "use_when": "Quand un ou une locataire paie en retard pour la troisième fois en douze mois.",
+   "keywords": [
+    "rappel",
+    "retards",
+    "frais"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Sortir l'historique des paiements sur douze mois",
+    "Envoyer le rappel avec frais et l'avertissement écrit",
+    "Proposer un ordre permanent ou un prélèvement",
+    "Informer le ou la propriétaire"
+   ]
+  },
+  {
+   "id": "comminatoire-bail-logement",
+   "title": "Comminatoire logement",
+   "description": "Mise en demeure avec menace de résiliation pour un bail d'habitation.",
+   "use_when": "Quand le rappel est resté sans effet sur un logement.",
+   "keywords": [
+    "mise en demeure",
+    "comminatoire",
+    "logement"
+   ],
+   "examples": [
+    "Prépare la comminatoire pour l'appartement 12, deux loyers ouverts."
+   ],
+   "avoid_when": [
+    "Pour un bail commercial: comminatoire commerciale."
+   ],
+   "etapes": [
+    "Arrêter le montant dû, loyers et acomptes de charges",
+    "Rédiger la mise en demeure avec le délai de 30 jours",
+    "Envoyer en recommandé à chaque titulaire du bail et, s'il y a lieu, au conjoint ou à la conjointe sous pli séparé",
+    "Agender l'échéance du délai"
+   ]
+  },
+  {
+   "id": "comminatoire-bail-commercial",
+   "title": "Comminatoire commerciale",
+   "description": "Mise en demeure avec menace de résiliation pour un local commercial.",
+   "use_when": "Quand le rappel est resté sans effet sur un bail commercial.",
+   "keywords": [
+    "mise en demeure",
+    "bail commercial"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Pour un logement: comminatoire logement."
+   ],
+   "etapes": [
+    "Arrêter le montant dû, TVA comprise si le bail y est soumis",
+    "Vérifier les garanties: caution, garantie bancaire",
+    "Envoyer la mise en demeure en recommandé à la société et aux garant·es",
+    "Agender l'échéance du délai"
+   ]
+  },
+  {
+   "id": "resiliation-defaut-paiement",
+   "title": "Résiliation pour défaut de paiement",
+   "description": "Résiliation du bail après une comminatoire restée impayée, uniquement pour ce motif (les autres résiliations relèvent de la location).",
+   "use_when": "Quand le délai de la mise en demeure est échu sans paiement complet.",
+   "keywords": [
+    "résiliation",
+    "défaut de paiement"
+   ],
+   "examples": [
+    "Le délai comminatoire est passé hier, rien reçu. On résilie?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Contrôler qu'aucun paiement n'est arrivé jusqu'au dernier jour du délai",
+    "Remplir la formule officielle de résiliation",
+    "Envoyer en recommandé à chaque titulaire, sous plis séparés",
+    "Annoncer la date de restitution à l'équipe des états des lieux"
+   ]
+  },
+  {
+   "id": "plan-paiement-avant-resiliation",
+   "title": "Plan de paiement avant résiliation",
+   "description": "Échelonnement de l'arriéré pendant que le bail court encore.",
+   "use_when": "Quand un ou une locataire en retard demande à payer en plusieurs fois et que le bail n'est pas résilié.",
+   "keywords": [
+    "plan de paiement",
+    "arriéré"
+   ],
+   "examples": [
+    "La locataire du 4e propose 300 francs par mois pour rattraper deux loyers."
+   ],
+   "avoid_when": [
+    "Si le bail est déjà résilié: convention après résiliation."
+   ],
+   "etapes": [
+    "Vérifier que l'arriéré ne dépasse pas trois loyers",
+    "Fixer des mensualités sur six mois au plus, en plus du loyer courant",
+    "Faire signer le plan avec la clause de déchéance",
+    "Suivre chaque échéance"
+   ]
+  },
+  {
+   "id": "convention-apres-resiliation",
+   "title": "Convention après résiliation",
+   "description": "Accord de remboursement signé après la résiliation, avec ou sans maintien dans les lieux.",
+   "use_when": "Quand le bail est résilié et que le ou la locataire veut régler sa dette.",
+   "keywords": [
+    "convention",
+    "remboursement"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Si le bail court encore: plan de paiement avant résiliation."
+   ],
+   "etapes": [
+    "Demander l'accord écrit du ou de la propriétaire",
+    "Rédiger la convention: dette reconnue, mensualités, sort du logement",
+    "Préciser que la résiliation reste valable sauf accord contraire",
+    "Suspendre ou poursuivre la procédure selon la convention"
+   ]
+  },
+  {
+   "id": "requisition-de-poursuite",
+   "title": "Réquisition de poursuite",
+   "description": "Dépôt d'une poursuite pour loyers et charges impayés.",
+   "use_when": "Quand la dette reste ouverte après mise en demeure.",
+   "keywords": [
+    "poursuite",
+    "office"
+   ],
+   "examples": [
+    "Lance la poursuite contre l'ancien locataire du studio, 4 200 francs."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Établir le décompte de la créance avec intérêts",
+    "Remplir la réquisition auprès de l'office du domicile",
+    "Avancer les frais et les imputer au dossier",
+    "Agender le retour du commandement de payer"
+   ]
+  },
+  {
+   "id": "mainlevee-d-opposition",
+   "title": "Mainlevée d'opposition",
+   "description": "Demande de mainlevée quand le commandement de payer est frappé d'opposition.",
+   "use_when": "Quand le ou la débiteur·trice a fait opposition.",
+   "keywords": [
+    "mainlevée",
+    "opposition"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Réunir le bail signé et le décompte",
+    "Rédiger la requête de mainlevée provisoire",
+    "Déposer au tribunal et payer l'avance de frais",
+    "Requérir la continuation de la poursuite après décision"
+   ]
+  },
+  {
+   "id": "conciliation-preparation-audience",
+   "title": "Préparer une audience de conciliation",
+   "description": "Dossier et mandat de négociation avant une séance devant l'autorité de conciliation.",
+   "use_when": "Quand une citation en conciliation est reçue pour un dossier d'impayé.",
+   "keywords": [
+    "conciliation",
+    "audience"
+   ],
+   "examples": [
+    "On est convoqués le 14 à la conciliation pour le dossier Vernaz, prépare le dossier."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Enregistrer la date et désigner qui représente la gérance",
+    "Rassembler bail, décomptes, courriers et preuves d'envoi",
+    "Obtenir du ou de la propriétaire la marge de négociation",
+    "Rédiger une note d'audience d'une page"
+   ]
+  },
+  {
+   "id": "conciliation-suites-audience",
+   "title": "Suites de conciliation",
+   "description": "Traitement de l'issue de l'audience: accord, proposition de jugement ou autorisation de procéder.",
+   "use_when": "Quand l'audience a eu lieu et qu'il faut agir sur son résultat.",
+   "keywords": [
+    "conciliation",
+    "accord",
+    "autorisation de procéder"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Avant l'audience: préparer une audience de conciliation."
+   ],
+   "etapes": [
+    "Classer le procès-verbal d'audience",
+    "En cas d'accord, agender les échéances convenues",
+    "En cas d'échec, noter le délai pour saisir le tribunal",
+    "Rendre compte au ou à la propriétaire"
+   ]
+  },
+  {
+   "id": "requete-en-expulsion",
+   "title": "Requête en expulsion",
+   "description": "Demande au tribunal d'ordonner l'évacuation après une résiliation restée sans départ.",
+   "use_when": "Quand le bail est résilié et que les lieux ne sont pas restitués à la date fixée.",
+   "keywords": [
+    "expulsion",
+    "évacuation",
+    "requête"
+   ],
+   "examples": [
+    "Le locataire devait rendre les clés le 31, il est toujours là."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Constater la non-restitution avec l'équipe des états des lieux",
+    "Rédiger la requête avec le bail, la comminatoire et la résiliation",
+    "Déposer la requête et payer l'avance de frais",
+    "Informer le ou la propriétaire du calendrier probable"
+   ]
+  },
+  {
+   "id": "execution-forcee-evacuation",
+   "title": "Exécution forcée",
+   "description": "Organisation de l'évacuation avec l'huissier ou l'huissière une fois le jugement exécutoire.",
+   "use_when": "Quand un jugement d'expulsion est exécutoire et que le ou la locataire reste.",
+   "keywords": [
+    "exécution",
+    "huissier",
+    "évacuation"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Sans jugement exécutoire: requête en expulsion."
+   ],
+   "etapes": [
+    "Requérir l'exécution auprès de l'autorité compétente",
+    "Réserver serrurerie, déménagement et garde-meubles",
+    "Prévenir le service social de la commune",
+    "Assister à l'évacuation et faire dresser l'inventaire"
+   ]
+  },
+  {
+   "id": "appel-garantie-loyer",
+   "title": "Appel à la garantie de loyer",
+   "description": "Libération de la garantie en faveur du bailleur pour couvrir un impayé.",
+   "use_when": "Quand un bail est terminé avec un solde dû et qu'une garantie existe.",
+   "keywords": [
+    "garantie de loyer",
+    "libération"
+   ],
+   "examples": [
+    "Il reste 1 800 francs de loyers, on peut se servir sur la garantie?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Arrêter le solde dû après le décompte de sortie",
+    "Demander l'accord écrit du ou de la locataire",
+    "À défaut, joindre le commandement de payer non frappé d'opposition ou le jugement",
+    "Adresser la demande à l'établissement dépositaire"
+   ]
+  },
+  {
+   "id": "impaye-decompte-charges",
+   "title": "Impayé sur décompte de charges",
+   "description": "Recouvrement d'un solde de décompte de chauffage ou de frais accessoires resté impayé, sauf si le décompte est contesté (charges et loyers).",
+   "use_when": "Quand un solde de décompte n'est pas payé 30 jours après son envoi.",
+   "keywords": [
+    "décompte",
+    "charges",
+    "solde"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier qu'aucune contestation n'est ouverte",
+    "Envoyer le rappel du solde",
+    "Mettre en demeure sans menace de résiliation si le décompte a plus d'un an",
+    "Passer en poursuite à défaut de paiement"
+   ]
+  },
+  {
+   "id": "locataire-parti-sans-adresse",
+   "title": "Parti sans laisser d'adresse",
+   "description": "Recherche d'un ou une ancien·ne locataire débiteur·trice dont l'adresse est inconnue.",
+   "use_when": "Quand le courrier revient et qu'une dette reste ouverte.",
+   "keywords": [
+    "recherche d'adresse",
+    "débiteur"
+   ],
+   "examples": [
+    "Le recommandé pour l'ancien locataire du 2B est revenu, destinataire introuvable."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Demander l'adresse au contrôle des habitants de la dernière commune",
+    "Interroger les garant·es et la personne de contact du bail",
+    "Mettre à jour le dossier ou noter l'échec de la recherche",
+    "Décider avec le ou la propriétaire de poursuivre ou de suspendre"
+   ]
+  },
+  {
+   "id": "suivi-adb-recu",
+   "title": "Suivi ADB",
+   "description": "Gestion d'un acte de défaut de biens reçu après une poursuite infructueuse.",
+   "use_when": "Quand un acte de défaut de biens arrive.",
+   "keywords": [
+    "ADB",
+    "acte de défaut de biens"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Enregistrer l'acte et sa date de prescription",
+    "Informer la comptabilité des propriétaires pour la perte sur loyer",
+    "Agender un contrôle de solvabilité tous les deux ans",
+    "Relancer la poursuite si la situation change"
+   ]
+  },
+  {
+   "id": "indemnite-occupation-illicite",
+   "title": "Indemnité pour occupation illicite",
+   "description": "Facturation de l'occupation entre la fin du bail et le départ effectif.",
+   "use_when": "Quand une personne reste dans les lieux après la fin du bail.",
+   "keywords": [
+    "occupation illicite",
+    "indemnité"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Fixer la période d'occupation sans titre",
+    "Facturer chaque mois une indemnité égale au loyer, sans reconduire le bail",
+    "Mentionner sur chaque courrier que l'encaissement ne vaut pas nouveau bail",
+    "Ajouter les montants au décompte de la créance"
+   ]
+  },
+  {
+   "id": "impaye-place-parc",
+   "title": "Impayé place de parc",
+   "description": "Recouvrement et résiliation pour une place de parc ou un dépôt loué séparément.",
+   "use_when": "Quand le loyer d'une place de parc ou d'un dépôt indépendant du logement est impayé.",
+   "keywords": [
+    "place de parc",
+    "dépôt",
+    "impayé"
+   ],
+   "examples": [
+    "La place 17 du parking n'est plus payée depuis janvier."
+   ],
+   "avoid_when": [
+    "Si la place figure dans le bail du logement: comminatoire logement."
+   ],
+   "etapes": [
+    "Vérifier que la place fait l'objet d'un bail séparé",
+    "Mettre en demeure avec le délai court applicable",
+    "Résilier et demander la libération de la place",
+    "Signaler à la conciergerie si un véhicule reste"
+   ]
+  },
+  {
+   "id": "prise-en-charge-service-social",
+   "title": "PEC service social",
+   "description": "Coordination avec un service social qui paie ou garantit le loyer.",
+   "use_when": "Quand un service social intervient dans un dossier d'impayé.",
+   "keywords": [
+    "service social",
+    "garantie de paiement"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Obtenir l'accord du ou de la locataire pour échanger avec le service",
+    "Demander la décision de prise en charge par écrit",
+    "Suspendre la procédure pendant le délai annoncé",
+    "Reprendre la procédure si le paiement n'arrive pas"
+   ]
+  },
+  {
+   "id": "traiter-une-reclamation",
+   "title": "Traiter une réclamation",
+   "description": "Réponse à un ou une locataire qui conteste un rappel, des frais ou une poursuite.",
+   "use_when": "Quand une personne conteste une démarche de recouvrement.",
+   "keywords": [
+    "réclamation",
+    "frais de rappel"
+   ],
+   "examples": [
+    "Un locataire dit qu'il a payé et qu'on l'a poursuivi à tort."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Demander la preuve de paiement",
+    "Rechercher le versement sur les comptes, y compris mal référencé",
+    "Annuler frais et poursuite si l'erreur vient de la gérance",
+    "Répondre par écrit dans les dix jours"
+   ]
+  }
+ ]
+}

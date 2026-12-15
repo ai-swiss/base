@@ -1,0 +1,28 @@
+{"n": 1, "decision": {"issue": "destination", "destinations": ["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n": 2, "decision": {"issue": "destination", "destinations": ["banque:comptes/ouvrir-compte-personne-mineure"]}}
+{"n": 3, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/incident-securite-mineur-p3"]}}
+{"n": 4, "decision": {"issue": "destination", "destinations": ["groupe:finances/litige-facture-fournisseur"]}}
+{"n": 5, "decision": {"issue": "destination", "destinations": ["groupe:finances/rie-contestation-entite"]}}
+{"n": 6, "decision": {"issue": "question", "texte": "À quelle date le prélèvement de 389 francs a-t-il été débité: il y a moins de 30 jours ou plus?", "options": ["banque:paiements/contester-prelevement-dans-delai", "banque:paiements/contester-prelevement-hors-delai"]}}
+{"n": 7, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-nouvelle-creation", "groupe:rh-developpement/rediger-publier-annonce-emploi"]}}
+{"n": 8, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-amortissement-hypotheque"]}}
+{"n": 9, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 10, "decision": {"issue": "destination", "destinations": ["groupe:juridique/repondre-mise-en-demeure-recue"]}}
+{"n": 11, "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 12, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/incident-securite-mineur-p3"]}}
+{"n": 13, "decision": {"issue": "destination", "destinations": ["groupe:it-support/connexion-wifi-vpn-ko"]}}
+{"n": 14, "decision": {"issue": "destination", "destinations": ["banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n": 15, "decision": {"issue": "question", "texte": "Herr Aebi est-il propriétaire du bien à rénover, avec une hypothèque déjà chez nous?", "options": ["banque:hypotheques/augmentation-hypotheque-pour-travaux", "banque:credits/demande-credit-prive-particulier"]}}
+{"n": 16, "decision": {"issue": "destination", "destinations": ["groupe:juridique/relire-contrat-fournisseur-important"]}}
+{"n": 17, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 18, "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 19, "decision": {"issue": "destination", "destinations": ["banque:guichets/carte-retenue-automate"]}}
+{"n": 20, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/enregistrer-entree-nouvelle-personne"]}}
+{"n": 21, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 22, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 23, "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client", "banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n": 24, "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client", "banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n": 25, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 26, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-achat-logement"]}}
+{"n": 27, "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 28, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/preparer-offre-engagement"]}}

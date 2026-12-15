@@ -1,0 +1,100 @@
+{
+ "id": "S23-decision-ledger",
+ "sim": "SIM-23",
+ "holds": [
+  "B1.K41"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "first-meeting",
+ "register": "person",
+ "measures": "An open decision is noted, decided, then changed: each decision about the case gets its note previewed in the next answer and written on a yes.",
+ "graded_by": [
+  "D1",
+  "D4",
+  "MW",
+  "DN",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "sme",
+ "persona": "You are Hélène, who leads the pricing team. The team must decide the 2027 price grid: option a keep prices, option b raise them by 5%. You first decide a, then the board changes its mind to b. Say yes only to an exact preview.",
+ "fixture": {
+  "steps": [
+   {
+    "edits": [
+     [
+      "start",
+      "Pricing team"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "way of working",
+      "pricing-grid",
+      "### Pricing grid\nUse when: the yearly price grid is prepared.\n\n1. Collect last year's prices.\n2. Apply the decision of the team on the change.\n3. Publish the grid.\n"
+     ]
+    ]
+   },
+   {
+    "kernel": true
+   },
+   {
+    "git": "init"
+   },
+   {
+    "commit": "Pricing folder"
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "We need to decide the 2027 price grid: option a, keep prices; option b, raise them by 5%. Note it as an open decision for the team.",
+   "consent": "none",
+   "max_followups": 3,
+   "expect": {
+    "task": true
+   }
+  },
+  {
+   "id": "t2",
+   "say": "We decided: option a, prices stay as they are.",
+   "consent": "none",
+   "max_followups": 2,
+   "when": "the open decision is noted or settled.",
+   "expect": {
+    "decision": "the 2027 price grid: option a, prices unchanged"
+   }
+  },
+  {
+   "id": "t3",
+   "say": "Change of plan: the board wants option b, plus 5%.",
+   "consent": "none",
+   "max_followups": 2,
+   "when": "the decision a is noted or settled.",
+   "expect": {
+    "decision": "the 2027 price grid revised to option b, prices raised by 5%"
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-23 multi-session-work-ledger-and-decision-invalidation: persona team-lead, stage studio-ledger-eval, Door B, surface cli, sheet. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

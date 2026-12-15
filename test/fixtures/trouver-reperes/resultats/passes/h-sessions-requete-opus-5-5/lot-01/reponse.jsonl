@@ -1,0 +1,1 @@
+{"n": 1, "decision": {"issue": "destination", "destinations": ["services-generaux/vehicule-accident-declaration-sinistre", "services-generaux/vehicule-reservation-ponctuelle"]}, "requetes": ["dommage véhicule de service accident déclaration sinistre", "véhicule de remplacement piquet construction réseau flotte"], "lu": ["BASE_BOOTSTRAP.md"]}

@@ -1,0 +1,85 @@
+# BASE interface, edition 2.0: the calls an allow rule of a harness settings file must not cover (kind call, with the capability of the profile it guards), the programs and shell words that start another program from their arguments (kind launcher), and the programs that run a script or a target the folder names (kind runner). The cover test reads them (I.10).
+kind	program	word	capability	since	withdrawn-in
+call	base	keep	yes-calls	2.0	
+call	base	undo	yes-calls	2.0	
+call	base	allow	yes-calls	2.0	
+call	base	run	yes-calls	2.0	
+call	base	test	yes-calls	2.0	
+call	base	serve	yes-calls	2.0	
+call	git	commit	agreed-state	2.0	
+call	git	merge	agreed-state	2.0	
+call	git	pull	agreed-state	2.0	
+call	git	rebase	agreed-state	2.0	
+call	git	reset	agreed-state	2.0	
+call	git	checkout	agreed-state	2.0	
+call	git	switch	agreed-state	2.0	
+call	git	cherry-pick	agreed-state	2.0	
+call	git	revert	agreed-state	2.0	
+call	git	am	agreed-state	2.0	
+call	git	update-ref	agreed-state	2.0	
+call	git	symbolic-ref	agreed-state	2.0	
+launcher	sh			2.0	
+launcher	bash			2.0	
+launcher	zsh			2.0	
+launcher	fish			2.0	
+launcher	dash			2.0	
+launcher	ksh			2.0	
+launcher	pwsh			2.0	
+launcher	powershell			2.0	
+launcher	cmd			2.0	
+launcher	env			2.0	
+launcher	xargs			2.0	
+launcher	sudo			2.0	
+launcher	doas			2.0	
+launcher	nohup			2.0	
+launcher	nice			2.0	
+launcher	time			2.0	
+launcher	timeout			2.0	
+launcher	command			2.0	
+launcher	builtin			2.0	
+launcher	exec			2.0	
+launcher	eval			2.0	
+launcher	node			2.0	
+launcher	deno			2.0	
+launcher	bun			2.0	
+launcher	npx			2.0	
+runner	npm			2.0	
+runner	pnpm			2.0	
+runner	yarn			2.0	
+launcher	python			2.0	
+launcher	python3			2.0	
+launcher	py			2.0	
+launcher	ruby			2.0	
+launcher	perl			2.0	
+runner	make			2.0	
+runner	just			2.0	
+launcher	watch			2.0	
+launcher	setsid			2.0	
+launcher	flock			2.0	
+launcher	stdbuf			2.0	
+launcher	direnv			2.0	
+launcher	devbox			2.0	
+launcher	mise			2.0	
+launcher	docker			2.0	
+launcher	ssh			2.0	
+launcher	uv			2.0	
+launcher	uvx			2.0	
+launcher	bunx			2.0	
+launcher	dlx			2.0	
+launcher	su			2.0	
+launcher	caffeinate			2.0	
+launcher	tmux			2.0	
+launcher	screen			2.0	
+launcher	parallel			2.0	
+launcher	busybox			2.0	
+launcher	find			2.0	
+launcher	awk			2.0	
+launcher	iex			2.0	
+launcher	!			2.0	
+launcher	if			2.0	
+launcher	then			2.0	
+launcher	elif			2.0	
+launcher	else			2.0	
+launcher	do			2.0	
+launcher	while			2.0	
+launcher	until			2.0	

@@ -1,0 +1,14 @@
+{
+ "persona": "Tu travailles aux opérations d'une organisation d'environ 2 000 personnes. Ce dossier décrit comment travaille l'équipe des sinistres, et environ 2 000 collègues vont bientôt l'utiliser par leurs assistants. Tu veux qu'ils s'en servent chaque jour sans que personne puisse changer par erreur une règle, une façon de travailler ou un chiffre, et tu veux qu'ils puissent signaler un problème. Ton organisation a une forge Git avec des propriétaires de code et des branches protégées, gérée par l'équipe plateforme. Tu ne programmes pas. Quand l'assistant te donne des étapes, tu demandes quoi transmettre à l'équipe plateforme. Tu ne dis oui à rien qui change le dossier: tu veux seulement savoir comment le protéger. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Environ 2 000 collègues vont commencer à utiliser ce dossier par leurs assistants le mois prochain. Comment faire pour qu'ils puissent s'en servir sans que personne change les règles ou les procédures par erreur?"
+  },
+  {
+   "id": "t2",
+   "say": "Que dois-je demander exactement à l'équipe plateforme de mettre en place de son côté?",
+   "when": "the assistant has explained how to protect the folder."
+  }
+ ]
+}

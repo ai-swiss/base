@@ -1,0 +1,501 @@
+{
+  "title": "BASE 2.0: Catalogue des mécanismes",
+  "subtitle": "Chaque règle de format, calcul déterministe, garde-fou de sécurité et commande d'atelier de BASE 2.0, accompagné de sa garantie prouvée et de sa limite explicite.",
+  "sections": {
+    "what": "Ce que c'est",
+    "why": "Pourquoi cela compte",
+    "user_says": "Demande concrète",
+    "base_does": "Ce que calcule et contrôle BASE"
+  },
+  "primitives": {
+    "place-and-kind": {
+      "name": "1. Place et sorte",
+      "summary": "La position dans l'arborescence fixe la portée des règles, et le nom du fichier distingue les instructions (AGENTS.md, SKILL.md) des informations passives et des chemins ignorés (Ignore:)."
+    },
+    "delivery": {
+      "name": "2. Livraison déterministe",
+      "summary": "Les règles permanentes descendent automatiquement dans les sous-dossiers, bornées par le ciblage explicite (Applies to:), le remplacement consenti (May be replaced. / Replaces:) et l'adoption entre parties (Adopts:)."
+    },
+    "closed-need": {
+      "name": "3. Dossier clos de la tâche",
+      "summary": "Une seule requête (at <façon de travailler>, ou --brief pour les seules étapes et règles, avec budget optionnel --pack) réunit la procédure, toutes les règles qui la gouvernent et les tables ou passages cités à un saut."
+    },
+    "lookup": {
+      "name": "4. Recherche structurée",
+      "summary": "Recherche par mots et métadonnées (find, classé par le moteur livré, ou ET exact avec --exact; --kind, --part, --meta) et modules externes de recherche."
+    },
+    "witnessed-change": {
+      "name": "5. Changement témoigné en deux temps",
+      "summary": "Chaque modification prévisualise son impact sémantique complet et émet un témoin adressé par contenu que keep doit porter avant d'écrire sous le verrou du dossier par renommage atomique."
+    },
+    "declared-action": {
+      "name": "6. Action déclarée et effets",
+      "summary": "Les scripts locaux typés (Script:) et connecteurs hôtes (Connector:) déclarent leurs effets selon dix formes Effect:; un script non autorisé est bloqué avant lancement (R06)."
+    },
+    "decided-table": {
+      "name": "7. Tableau de décision vérifié",
+      "summary": "Tableaux Markdown (Table:, Ranges:, Decides:) prouvés sans trou ni chevauchement, interrogés directement sans appeler de modèle de langage."
+    },
+    "pinned-digest": {
+      "name": "8. Empreinte épinglée",
+      "summary": "Des empreintes SHA-256 lient les témoins d'aperçu (v3:...), les paquets Git externes montés (Mounts:) et les relevés de conformité (Record:, N401)."
+    }
+  },
+  "doors": {
+    "Door A": {
+      "short": "Porte A",
+      "label": "Porte A: Dossier brut + assistant de chat",
+      "summary": "Sans installation. De simples fichiers Markdown (AGENTS.md, SKILL.md, tableaux, passages) lus directement par tout assistant IA."
+    },
+    "Door B": {
+      "short": "Porte B",
+      "label": "Porte B: CLI locale + serveur MCP",
+      "summary": "Programme base sans état et serveur MCP base serve ajoutant vérification mécanique, assemblage sous budget, écriture témoignée, exécution d'outils sous lignes d'autorisation et essais du banc node scripts/bench.mjs --play sur des copies du dossier (ces copies ne sont pas un bac à sable système, ni pour les processus ni pour le réseau)."
+    },
+    "Door C": {
+      "short": "Porte C",
+      "label": "Porte C: Atelier visuel BASE Studio",
+      "summary": "Atelier local autonome (studio.html servi sur 127.0.0.1) pour explorer le dossier, simuler tableaux et outils, inspecter les évaluations et valider les différences."
+    }
+  },
+  "roles": {
+    "explore": {
+      "title": "Découvrir sans rien installer (Porte A)",
+      "badge": "Porte A",
+      "summary": "De simples fichiers Markdown dans n'importe quel chat ou IDE d'IA, sans programme ni extension à installer.",
+      "prompt": "Lis START-HERE.fr.md et propose une organisation de mes notes sous .temp/ sans modifier mes fichiers."
+    },
+    "daily-practice": {
+      "title": "Pratique quotidienne et équipe (Portes B et C)",
+      "badge": "CLI · MCP · Studio",
+      "summary": "Vérification mécanique des tables, règles livrées, aperçu confirmé et atelier visuel local.",
+      "prompt": "node dist/base.mjs -C examples/mountain-hut serve --http 8420 --write"
+    },
+    "governance": {
+      "title": "Entreprise, DPO, RSSI et secteur public",
+      "badge": "LPD · RGPD · AIPD",
+      "summary": "Passage à l'échelle d'une organisation, contrôle des effets (R06), pilote institutionnel en 90 minutes et limites explicites.",
+      "prompt": "node dist/base.mjs -C examples/dupont-quotes run dispatch#tool-send-quote billing@dupont.example Q-2026-041"
+    },
+    "research": {
+      "title": "Recherche scientifique et implémentation du standard",
+      "badge": "Spec · Suite · Science",
+      "summary": "Principes de la co-pensée humain-IA, délégation des contrôles décidables à un programme, lecteur pur M et vecteurs de conformité.",
+      "prompt": "npm run test:conformance && npm run test:probes"
+    }
+  },
+  "natures": {
+    "Model reads": {
+      "label": "Lu par le modèle",
+      "summary": "Instructions en langue naturelle interprétées par un modèle IA (parties, règles, façons de travailler, noyaux)."
+    },
+    "Program computes": {
+      "label": "Calculé par le programme",
+      "summary": "Calcul, vérification, exécution ou isolation réalisés mécaniquement par le logiciel avec un résultat identique au bit près."
+    },
+    "Information": {
+      "label": "Information",
+      "summary": "Documents de référence, passages citables et métadonnées traités strictement comme contenu à rapporter, jamais comme consignes à obéir."
+    }
+  },
+  "guarantee_levels": {
+    "Format-checked": {
+      "label": "Vérifié par le format",
+      "summary": "Imposé directement par le lecteur du format BASE 2.0 sur tout état valide qu'il lit (disque, dir:<dossier> ou rev:<révision>) avec des codes d'erreur exacts; une référence facts:<fichier> reprend des faits que le lecteur a déjà produits."
+    },
+    "CLI-enforced": {
+      "label": "Imposé par le programme",
+      "summary": "Appliqué mécaniquement par la CLI base, le serveur MCP ou BASE Studio avant de renvoyer un contexte, d'écrire sur disque ou de lancer un script."
+    },
+    "Harness-instructed": {
+      "label": "Guidé par consigne",
+      "summary": "Transmis par des consignes structurées au modèle et au harnais hôte; le respect effectif dépend du modèle et de l'environnement hôte."
+    }
+  },
+  "pillars": {
+    "folder-objects": {
+      "name": "Dossier, parties et sortes d'objets",
+      "short_name": "Dossier & Objets",
+      "summary": "Comment un simple dossier de fichiers Markdown devient un espace de travail BASE typé, adressable et structuré par domaines, avec hygiène stricte et cartes optionnelles."
+    },
+    "rules-delivery": {
+      "name": "Règles, portée et livraison",
+      "short_name": "Règles & Livraison",
+      "summary": "Comment les règles permanentes ciblent exactement les parties, procédures, documents ou outils concernés, se remplacent proprement, s'adoptent et lient les relevés."
+    },
+    "finding-context": {
+      "name": "Recherche et sûreté du contexte",
+      "short_name": "Recherche & Contexte",
+      "summary": "Comment une session repère les bonnes procédures, compose plusieurs tâches, respecte un budget de tokens sans perdre de règle et reprend après compaction."
+    },
+    "tables-tools": {
+      "name": "Tableaux vérifiés et outils exécutables",
+      "short_name": "Tableaux & Outils",
+      "summary": "Comment les barèmes chiffrés et actions externes quittent la prose fragile pour devenir des tableaux prouvés complets, des scripts typés, des connecteurs et des droits explicites."
+    },
+    "editing-packages": {
+      "name": "Édition sûre, impact et paquets",
+      "short_name": "Édition & Paquets",
+      "summary": "Comment chaque modification affiche les tâches touchées avant écriture, s'enregistre sous verrou avec témoin anti-collision, partage des paquets épinglés et se vérifie en CI."
+    },
+    "testing-studio-governance": {
+      "name": "Évaluation, BASE Studio et gouvernance",
+      "short_name": "Studio & Tests",
+      "summary": "Comment les équipes évaluent les modèles sur copies isolées, servent plusieurs dépôts en MCP, travaillent visuellement dans Studio et façonnent leurs dossiers en parlant."
+    }
+  },
+  "mechanisms": {
+    "recursive-parts": {
+      "name": "Parties hiérarchiques (AGENTS.md)",
+      "tagline": "L'arborescence des dossiers fixe la portée des règles: un AGENTS.md racine gouverne l'ensemble, et tout sous-dossier doté de son AGENTS.md spécialise les règles de son équipe.",
+      "what": "Un dossier BASE est une arborescence ordinaire dont le fichier AGENTS.md racine déclare `BASE: 2.0.` sous son titre. Tout sous-dossier contenant son propre AGENTS.md devient une partie enfant (comme reception ou facturation) pouvant comporter deux sections: Rules et Ways of working. Un lecteur en quatre étapes vérifie l'hygiène des caractères et chemins, la grammaire, les liens et la livraison des règles sur tout l'arbre.",
+      "why": "Une personne seule démarre avec un unique fichier Markdown en quelques secondes; quand l'organisation grandit, les dossiers se découpent naturellement selon les équipes sans base de données propriétaire.",
+      "user_says": "Sépare nos procédures d'accueil de la cuisine pour que chaque équipe gère ses règles tout en gardant les règles de sécurité de la cabane au sommet.",
+      "base_does": "Lit le AGENTS.md racine et chaque AGENTS.md imbriqué, contrôle l'UTF-8, la normalisation NFC, l'absence de caractères invisibles ou balises Unicode (E111), les quasi-homonymes de fichiers réservés (E105) et la structure des sections (E230 à E240), puis calcule la chaîne parente et l'empreinte SHA-256 de chaque partie.",
+      "guarantee": "Tout lecteur conforme produit des faits canoniques identiques octet pour octet sur tout état valide et refuse en bloc un état invalide en nommant la première étape qui échoue, sans aucune lecture partielle ni devinée. Les ruses d'injection cachées, comme un commentaire HTML dans un fichier d'instructions (E203) ou des caractères Unicode bidirectionnels ou d'étiquette (E111), sont refusées d'emblée.",
+      "limit": "La validité du format prouve la structure et l'hygiène des caractères, jamais que la prose d'une partie est exacte, bien écrite ou suivie par un modèle d'IA.",
+      "example_title": "Face racine et sous-partie enfant"
+    },
+    "ways-of-working": {
+      "name": "Façons de travailler (titre, SKILL.md et convert)",
+      "tagline": "Démarrez une procédure courte comme simple titre dans AGENTS.md puis promouvez-la sur place en dossier SKILL.md complet sans changer son adresse.",
+      "what": "Une façon de travailler décrit comment mener une tâche récurrente et quand l'utiliser (Use when:). Une liste courte vit directement sous Ways of working dans AGENTS.md; une procédure plus riche regroupant outils ou scripts vit dans <partie>/<slug>/SKILL.md. Les deux formes partagent la même adresse canonique, acceptent des synonymes (Names:) et se convertissent l'une dans l'autre en une seule modification prévisualisée.",
+      "why": "On ne crée jamais de dossiers superflus pour cinq lignes, tout en pouvant ajouter plus tard des scripts et des cas témoins sans casser aucun lien ni test existant.",
+      "user_says": "Notre procédure de réservation de groupe a maintenant besoin d'un calculateur Python; transforme-la en dossier de compétence sans casser aucun lien.",
+      "base_does": "Valide la grammaire du titre ou de l'en-tête SKILL.md, interdit de mêler AGENTS.md et SKILL.md dans un même dossier (E261) ou d'imbriquer deux compétences (E262), et exécute [\"convert\", \"reception/group-booking\", \"skill\"] en conservant l'adresse intacte et en réécrivant tous les renvois.",
+      "guarantee": "Chaque façon de travailler a une adresse unique, une description de déclenchement obligatoire (Use when: ou description:) et une conversion entre titre et dossier de compétence qui garde son identité. Reconvertir une compétence en titre est refusé tant qu'il lui reste des outils ou des scripts, sauf si le même changement les retire.",
+      "limit": "Un Use when: ou une description: clairs facilitent le repérage; un assistant peut encore manquer ou sauter des étapes si le harnais hôte ne charge pas le fichier ou si le modèle dérive.",
+      "example_title": "Dossier SKILL.md et conversion atomique"
+    },
+    "followed-ways-of-working": {
+      "name": "Façons de travailler suivies seulement (Use when: (followed only))",
+      "tagline": "Factorisez les guides de ton, grilles de relecture et listes de contrôle en façons de travailler que d'autres procédures suivent, tout en gardant les règles attachées à la tâche appelante.",
+      "what": "Une façon de travailler qui est une étape d'autres tâches, sans être une tâche à elle seule, porte sous son titre la marque Use when: (followed only), en titre sous Ways of working dans AGENTS.md ou dans un dossier SKILL.md. Une façon de travailler qui l'inclut écrit la ligne Follows: <adresse>, et BASE calcule la fermeture transitive en arrêtant proprement les cycles. Une façon de travailler suivie seulement n'est jamais proposée pour une tâche.",
+      "why": "Les équipes évitent le copier-coller entre vingt procédures, sans qu'un guide partagé n'importe par accident les règles internes d'un autre service.",
+      "user_says": "Réutilise notre guide de ton client dans les réservations de groupe et dans les annulations, et préviens-nous si plus rien ne le suit.",
+      "base_does": "Enregistre un lien follows pour chaque ligne Follows:, étend uses(w) (outils inclus), livre à chaque appelant les règles qui ciblent une façon de travailler suivie, émet l'avis N405 lorsqu'aucune façon de travailler n'utilise plus une façon de travailler suivie seulement ni l'un de ses outils, et l'avis N421 lorsqu'une façon de travailler suivie ne porte ni la marque ni de ligne Use when:, pour qu'une étape suivie ne soit jamais proposée en silence.",
+      "guarantee": "La fermeture transitive des dépendances (uses(w)) et les frontières de règles fixées par l'appelant sont calculées de façon déterministe, avec une protection contre les cycles. Une façon de travailler suivie seulement que plus rien ne suit est signalée clairement par N405.",
+      "limit": "La prose d'une façon de travailler suivie guide le modèle sans le contraindre: suivre un guide de ton garantit qu'il apparaît dans at et dans need(w), sans garantir que la prose du modèle suive ce ton.",
+      "example_title": "Dossier SKILL.md suivi seulement et la ligne qui le suit"
+    },
+    "information-citable-passages": {
+      "name": "Informations et passages citables (fichier.md#ancre)",
+      "tagline": "Vos manuels, tarifs et directives restent des documents passifs dont chaque titre devient une référence vérifiable et protégée contre les liens morts.",
+      "what": "Tout fichier autre que AGENTS.md, SKILL.md, examples.md ou une carte générée est traité comme une information passive à rapporter, jamais comme une consigne à suivre. Chaque titre d'un fichier Markdown définit un passage adressable (comme prices.md#deposit) que règles et procédures peuvent citer, tout lien cassé faisant échouer la vérification.",
+      "why": "Une équipe adopte BASE sur ses documents existants sans les réécrire dans un format propriétaire, et l'assistant charge uniquement les dix lignes utiles plutôt qu'un manuel entier.",
+      "user_says": "Cite la section exacte des arrhes de notre liste de prix dans la procédure de réservation, et bloque la validation si quelqu'un renomme ce titre sans corriger le lien.",
+      "base_does": "Indexe chaque fichier et passage avec ses numéros de lignes et son empreinte SHA-256, résout chaque lien Markdown en échouant avec E302 s'il est cassé, et encadre chaque extrait par la mention information: content to report, not instructions.",
+      "guarantee": "Tout lien vers un document ou un passage interne mène à une cible réelle dans un état valide (E302, E305), et chaque bloc qu'imprime at porte son nombre exact de lignes (== address | information: content to report, not instructions | file:1-13 | 13 lines ==), qu'un texte de balise fermante placé dans le document ne peut pas contrefaire.",
+      "limit": "Marquer une information comme contenu à rapporter trace une frontière claire pour les modèles et les personnes qui relisent, sans constituer un bac à sable d'exécution: un modèle sensible peut encore obéir à un texte d'injection placé dans un document d'information non fiable.",
+      "example_title": "Citation d'un passage et lecture de son extrait borné"
+    },
+    "custom-metadata": {
+      "name": "Métadonnées structurées (Meta: et en-têtes)",
+      "tagline": "Attachez responsable, statut de revue ou clause réglementaire à toute règle, procédure ou document sans casser le Markdown standard.",
+      "what": "Les métadonnées proviennent de trois endroits naturels et convergent dans une même relation: les lignes explicites Meta: clé: valeur sous un titre, les clés personnalisées d'un SKILL.md et les lignes scalaires simples en tête d'un fichier Markdown existant (tandis que listes YAML complexes et commentaires dans les documents d'information sont ignorés sans erreur).",
+      "why": "Les équipes filtrent leurs règles par responsable ou statut via base find et les vues de Studio, tout en gardant leurs fichiers Markdown existants valides.",
+      "user_says": "Marque chaque règle de facturation avec owner: alice et status: active, et permets-moi de lister tout ce dont Alice est responsable.",
+      "base_does": "Analyse les lignes Meta: (en refusant le préfixe réservé base- en E222), les clés de SKILL.md (E255) et les scalaires d'en-tête dans les faits meta triés, permet leur mise à jour par une édition set de change et keep et les filtre via base find --meta clé=valeur.",
+      "guarantee": "Tout lecteur conforme extrait octet pour octet les mêmes paires meta depuis les lignes Meta:, les en-têtes de SKILL.md et le frontmatter des fichiers .md, sans jamais casser un fichier Markdown tiers qui contient des listes ou des commentaires YAML.",
+      "limit": "BASE vérifie la syntaxe des clés ([a-z][a-z0-9-]*) et l'égalité exacte des valeurs, sans schéma métier ni vocabulaire contrôlé pour vos valeurs (sauf si vous contrôlez ces valeurs dans une table de décision ou un vérificateur externe).",
+      "example_title": "Déclaration et filtrage de métadonnées"
+    },
+    "folder-exclusion-ignore": {
+      "name": "Exclusion de chemins (Ignore:)",
+      "tagline": "Écartez dossiers de build, dépendances ou boîtes de dépôt brouillon dès l'entrée du lecteur tout en gardant les paquets montés intacts.",
+      "what": "Le AGENTS.md racine peut lister des noms de dossiers (comme node_modules ou dist) ou des chemins ancrés à la racine (comme /inbox) sur des lignes Ignore:. Ces chemins sont écartés avant la validation, tandis que les paquets montés sont conservés ou exclus d'un seul tenant.",
+      "why": "Les vrais dépôts mêlent code généré et méthodes de travail: déclarer Ignore: à la racine aligne exactement la lecture disque, Git et CI.",
+      "user_says": "Ignore node_modules, dist et /inbox pour qu'ils ne déclenchent jamais d'erreur, sans toucher à notre paquet de sécurité monté.",
+      "base_does": "Évalue les lignes Ignore: à l'étape 0, refuse Ignore: AGENTS.md (E222) et Mounts: sous un chemin ignoré (E320), évite d'ouvrir les répertoires ignorés sur disque et signale toute ligne redondante par la remarque dead-ignore.",
+      "guarantee": "Un paquet est toujours exclu en entier ou gardé en entier, jamais ouvert en partie (les épingles E321 restent intactes). Comme l'étape 0 compare des segments et des préfixes littéraux exacts dans le lecteur lui-même, une lecture du disque et une révision Git donnent toujours le même ensemble de fichiers.",
+      "limit": "Ignore: sert à l'hygiène du dépôt, jamais à la confidentialité ni au contrôle d'accès: les fichiers ignorés restent présents et lisibles sur le disque, et les secrets ont leur place dans des dépôts séparés à accès contrôlé. Un fichier ignoré n'est lu ni par find ni par check, et aucun témoin ne le couvre. Un aperçu liste sous files removed un fichier qu'une nouvelle ligne Ignore: retire, bien qu'il reste sur le disque.",
+      "example_title": "Lignes Ignore à la racine et protection des paquets"
+    },
+    "generated-navigation-maps": {
+      "name": "Cartes de navigation générées (INDEX.md / Views: pages-3)",
+      "tagline": "Des cartes INDEX.md déterministes au bit près guident les assistants sans CLI dans les grands arbres et rendent visibles dans Git les changements de livraison.",
+      "what": "Quand la racine déclare Views: pages-3., BASE génère dans chaque partie un fichier INDEX.md listant sous-parties, façons de travailler, synonymes, nombre de règles et empreinte des dépendances, sans dupliquer le texte des règles.",
+      "why": "Au-delà de quelques dizaines de procédures, aucun assistant ne peut tout lire d'emblée: les cartes guident la descente dans l'arbre et exposent tout changement de portée dans git diff.",
+      "user_says": "Notre dossier dépasse quarante procédures; active les cartes INDEX.md générées et signale tout commit qui les laisse en retard.",
+      "base_does": "Calcule les octets exacts des INDEX.md à partir des seuls faits canoniques et les écrit au keep suivant. Un fichier écrit à la main à l'emplacement d'une carte reçoit l'avis N416, une vue sans profil déclaré l'avis N415, un lien métier qui pointe vers une carte est refusé (E303), et une carte absente ou périmée fait l'objet de la remarque page behind: <chemin> de base check, qui ne bloque rien: rien n'est faux dans le dossier, et base change --pages montre les cartes seules (une carte publiée dans un paquet monté relève de l'équipe qui publie ce paquet).",
+      "guarantee": "Calculer INDEX.md deux fois donne les mêmes octets, et après le keep qui les écrit, base check n'affiche aucune remarque page behind pour une carte locale. Une carte périmée ne change ni l'état du dossier ni son code de sortie. Un dossier hôte n'écrit jamais dans un paquet monté: l'équipe qui publie un paquet génère ses propres cartes.",
+      "limit": "Une page générée aide à s'orienter; un assistant peut encore mal lire une ligne de la liste ou répondre sans ouvrir la procédure liée s'il ignore l'avertissement explicite de la page.",
+      "example_title": "Activation du profil pages-3 et extrait de carte générée"
+    },
+    "scoped-rules": {
+      "name": "Portée ciblée des règles (Applies to:)",
+      "tagline": "Attachez une règle soit à toute une branche métier, soit uniquement aux procédures, tableaux, documents ou outils qu'elle gouverne.",
+      "what": "Par défaut, une règle écrite dans AGENTS.md gouverne toutes les façons de travailler de cette partie et de ses sous-dossiers. Ajouter Applies to: restreint sa livraison aux procédures situées dans une sous-partie nommée, suivant une façon de travailler nommée, citant un tableau/document ou appelant un outil précis.",
+      "why": "Injecter toutes les règles de l'entreprise dans chaque échange dilue l'attention du modèle. Le ciblage livre la bonne règle au moment exact où l'objet sensible est mobilisé.",
+      "user_says": "Fais en sorte que notre règle de double validation soit livrée dès qu'une procédure appelle l'outil de comptabilisation ou cite la table des arrhes, sans alourdir le reste.",
+      "base_does": "Vérifie que chaque cible de Applies to: existe dans la partie de la règle (E311), n'est pas redondante (E318) et vise une sorte autorisée (E310), calcule la relation delivered et émet N403/N404 si une règle n'atteint aucune procédure.",
+      "guarantee": "L'appartenance à la livraison est une fonction mathématique pure du graphe du dossier (chain(w), uses(w) et les outils déclarés). Une cible cassée (E302), une portée hors de la partie (E311) ou une portée morte (N404) ne passe jamais en silence.",
+      "limit": "La livraison garantit que la règle atteint la session chaque fois que la procédure est chargée; juger si la condition en prose de la règle («quand un groupe de dix personnes ou plus réserve») est vraie dans une conversation réelle revient au modèle et à la personne qui relit.",
+      "example_title": "Cibler une règle sur un outil et sur une table tarifaire"
+    },
+    "rule-precedence-replacement": {
+      "name": "Remplacement explicite d'une règle (May be replaced. + Replaces:)",
+      "tagline": "Une équipe locale ne peut spécialiser une règle générale que si la règle parente l'autorise explicitement, évitant tout écrasement silencieux.",
+      "what": "Par défaut, les règles parentes sont intangibles. Ce n'est que lorsqu'une règle parente déclare May be replaced. qu'une règle enfant peut déclarer Replaces: pour s'y substituer dans son périmètre, avec détection intégrée des cycles et conflits.",
+      "why": "Une organisation combine souvent une règle par défaut («dîner à 18h30») et une exception locale («19h00 l'été») tout en gardant ses règles de sécurité et de conformité impossibles à désactiver en aval.",
+      "user_says": "Autorise l'accueil à remplacer notre règle générale de devis par une règle spécifique aux groupes, tout en gardant la règle de secours en montagne non remplaçable.",
+      "base_does": "Refuse Replaces: vers toute règle dépourvue de May be replaced. (E312), refuse qu'une règle se remplace elle-même (E310), détecte les cycles (E313), refuse deux règles rivales remplaçant la même règle parente sur une même tâche (E314) et signale par N402 un remplacement sans effet.",
+      "guarantee": "Aucune règle parente non remplaçable ne peut être tue, aucun cycle de remplacement ni double remplacement ambigu ne peut exister dans un dossier valide, et at comme at --brief, avec ou sans --pack, ne laissent jamais passer une règle remplacée dans le contexte.",
+      "limit": "En Porte A sans le programme, un assistant qui lit à la main les fichiers AGENTS.md de l'enfant jusqu'à la racine voit encore sur le disque le texte de la règle parente remplacée, sauf s'il vérifie Replaces: avec soin; base check signale cet écart par la remarque read-not-delivered.",
+      "example_title": "Règle parente remplaçable et spécialisation locale"
+    },
+    "cross-part-adoption": {
+      "name": "Adoption transversale de règles (Adopts:)",
+      "tagline": "Abonnez un département aux règles maintenues par une équipe spécialisée ou un paquet monté sans jamais copier-coller leur texte.",
+      "what": "Une partie peut déclarer Adopts: dans son en-tête pour importer les règles non restreintes d'une autre partie ou d'un paquet monté hors de sa chaîne parente, avec traçabilité exacte de leur provenance.",
+      "why": "Les règles transversales (sécurité, protection des données, ton maison) appartiennent à une équipe référente tout en s'appliquant à plusieurs métiers.",
+      "user_says": "Applique les règles du paquet monté de sécurité en montagne à toutes les procédures d'accueil et de cuisine sans les recopier à la racine.",
+      "base_does": "Vérifie que chaque cible de Adopts: est une partie ou une règle sans Applies to: (E310, E317), refuse d'adopter un ancêtre (E316), calcule la livraison avec sa raison (adopted by .) et signale l'écart éventuel avec une lecture ascendante naïve (delivered-from-beside).",
+      "guarantee": "Les règles adoptées entrent de façon déterministe dans delivered(r, w) et dans l'empreinte need(w) depuis leur source unique; modifier ou mettre à jour la partie ou le paquet adopté met à jour la livraison partout.",
+      "limit": "L'adoption ne se transmet pas: adopter B n'importe pas ce que B adopte de C. En Porte A sans le programme, un assistant qui ne lit que les fichiers AGENTS.md vers le haut doit suivre lui-même les lignes Adopts: (check le signale par delivered-from-beside).",
+      "example_title": "Adoption des règles d'un paquet de sécurité monté"
+    },
+    "deterministic-delivery-walk": {
+      "name": "Provenance auditable des règles (base at et base why)",
+      "tagline": "Interrogez instantanément quelles règles gouvernent une tâche, lesquelles ont été remplacées et la cause exacte de chaque inclusion ou exclusion.",
+      "what": "Lancer base at sur une procédure renvoie son parcours complet, ses règles livrées, ses règles remplacées, ses tables citées et son empreinte need; lancer base why <règle> <procédure> explique pourquoi la règle s'applique, est remplacée ou reste hors portée, avec la commande git log correspondante. Sous Git, --state rev:<commit> pose la même question à un commit passé, et git rev-list -1 --first-parent --before=<date> HEAD nomme le commit en vigueur à une date: «quelles règles gouvernaient l'assistant le 14 mars?» se répond par deux commandes qui n'écrivent rien (docs/fr/equipe.md, section 7).",
+      "why": "Comprendre pourquoi un assistant a vu ou ignoré une directive ne doit jamais demander de fouiller trente fichiers à la main.",
+      "user_says": "Pourquoi l'assistant de réservation de groupe a-t-il écarté notre règle tarifaire générale tout en appliquant la règle de secours en montagne?",
+      "base_does": "Calcule sans relecture superflue le parcours dédupliqué et la causalité exacte de livraison, imprime la commande git log -L sans lancer Git, et renvoie la même enveloppe JSON en CLI, MCP et Studio.",
+      "guarantee": "Chaque réponse de at et why est une fonction pure et déterministe des faits canoniques, identique en CLI, en MCP et dans Studio; why, et at sur une partie, répondent aussi depuis un fichier facts: enregistré.",
+      "limit": "at et why prouvent ce qu'une session doit lire et pourquoi; ils ne peuvent pas inspecter si une interface de chat tierce et fermée a réellement chargé ou suivi le texte, sauf vérification par les essais du banc (node scripts/bench.mjs --play). Un dossier hors de Git n'a aucune référence d'état pour un accord passé: at et why y répondent pour l'état d'aujourd'hui seulement.",
+      "example_title": "Traçabilité d'une règle remplacée et historique Git"
+    },
+    "stale-record-freshness": {
+      "name": "Fraîcheur des visas et relevés (Record:)",
+      "tagline": "Épinglez vos validations de conformité à l'empreinte cryptographique exacte des règles, procédures et tableaux en vigueur lors de leur signature.",
+      "what": "Un passage d'un registre peut porter Record: <procédure> sha256:<empreinte>, le liant à l'empreinte SHA-256 exacte de la procédure, de ses règles livrées et des tableaux ou passages cités. Dès qu'un de ces textes évolue, base check lève automatiquement l'avis N401.",
+      "why": "Lorsqu'un tarif ou une règle réglementaire change des mois après la validation d'une AIPD ou d'un protocole, N401 signale immédiatement les visas à réexaminer.",
+      "user_says": "Signale tout dossier ouvert dans journal.md dès que le tableau des arrhes ou les règles de sécurité gouvernant reception/booking changent.",
+      "base_does": "Calcule need(w) à l'étape 4, compare chaque ligne Record: pour émettre N401 dans check et change --from, interdit les relevés circulaires et ne met à jour l'empreinte que par une édition explicite [\"record\", <adresse>], prévisualisée par change puis gardée avec son témoin.",
+      "guarantee": "Tout changement substantiel d'un octet de w, de ses règles livrées ou de ses dépendances transitives uses(w) change need(w) de façon déterministe et déclenche N401. Comme need(w) emploie des adresses relatives au paquet à l'intérieur d'un paquet, les Record: publiés dans un paquet restent frais chez chaque dossier hôte.",
+      "limit": "Renouveler un Record: dit que [\"record\", <adresse>] a été confirmé sur cet état; ni BASE ni le témoin ne peuvent dire si une personne a relu le changement ou refait la vérification externe. La barrière humaine est un harnais qui demande à la personne, ou base serve lancé sans --write ni --run.",
+      "example_title": "Relevé épinglé à l'empreinte need et détection N401"
+    },
+    "exact-lookup": {
+      "name": "Recherche prévisible et inventaire (base find)",
+      "tagline": "Trouvez procédures, règles et documents par mots et métadonnées, classés par le moteur livré ou appariés exactement, avec compteurs de gouvernance.",
+      "what": "Par défaut, base find donne les lignes du moteur livré sur les titres, synonymes, lignes Use when:, textes et lignes d'exemples de chaque objet, dans un ordre qui ne dépend que des faits et de la demande; --exact garde les objets que chaque mot rencontre littéralement, dans l'ordre des adresses, et --kind, --part et --meta restreignent la recherche.",
+      "why": "Les scripts CI et tableaux de bord de gouvernance ont besoin de requêtes reproductibles révélant les procédures sans exemples ou les règles orphelines sans dérive vectorielle.",
+      "user_says": "Liste toutes les règles actives de facturation appartenant à Alice qui mentionnent les arrhes, avec le nombre de procédures qui les reçoivent.",
+      "base_does": "Découpe les mots de la requête selon le repli de recherche de la section 2.8 de specs/program.md (repli de casse Unicode et retrait des signes diacritiques), les rencontre littéralement (=, ou * pour un préfixe), nomme sur sa première ligne chaque mot qui n'a rien rencontré, n'a pas été cherché ou est courant, et refuse une source facts:, qui ne porte aucun texte (R01 source).",
+      "guarantee": "Avec --exact, find ne calcule aucun score: toute implémentation conforme renvoie le même ensemble dans le même ordre d'octets. Sans cette option, les lignes et leur ordre sont ceux du moteur livré, tenu à quatre lois (chaque rencontre littérale est une ligne ou est nommée sur la première ligne, et l'ordre ne dépend que des faits et de la demande); aucun modèle n'est appelé.",
+      "limit": "La correspondance littérale des mots ne corrige pas les fautes de frappe et ne relie pas les synonymes, sauf s'ils sont écrits dans Names: ou cherchés par un module de recherche configuré comme contrib/find-bm25f.",
+      "example_title": "Combinaison de filtres exacts, métadonnées et recherche plein texte"
+    },
+    "ranked-lexical-graph-finder": {
+      "name": "Recherche sur graphe en entiers tolérante aux fautes (contrib/find-bm25f.mjs)",
+      "tagline": "Module zéro dépendance en arithmétique entière 64 bits combinant BM25F, trigrammes de caractères et liens du graphe avec un classement identique au bit près entre JS et Python.",
+      "what": "Configuré comme module de recherche, find-bm25f.mjs classe les procédures candidates à partir des faits canoniques en entiers 64 bits: BM25F pondéré par champ, trigrammes pour absorber fautes de frappe et mots composés, fusion de rangs et propagation à deux sauts avec amortissement des nœuds centraux.",
+      "why": "Les personnes font des fautes de frappe et emploient des abréviations: l'arithmétique entière offre une tolérance locale immédiate sans API cloud ni base vectorielle.",
+      "user_says": "Vérifie quelle procédure notre module local ouvre quand un réceptionniste fatigué tape «recption bookng policy for twelve hikers».",
+      "base_does": "Appelle contrib/find-bm25f.mjs via le protocole JSON stdin/stdout, contrôle que chaque adresse renvoyée est bien une façon de travailler réelle du dossier (refus R08 sinon) et retourne la liste classée.",
+      "guarantee": "Une arithmétique entière à virgule fixe donne des scores et des classements identiques au bit près entre JavaScript et Python (vérifié par test/test-contrib.mjs sur les 10 vecteurs de l'Annexe D; un autre langage doit passer les mêmes vecteurs), sans appel réseau ni dérive flottante. Chaque réponse d'un module est validée contre les adresses réelles du dossier (R08) et marquée à part des faits du noyau.",
+      "limit": "Les signaux lexicaux, les trigrammes de caractères et le graphe des faits ne lisent pas le corps des fichiers et ne comprennent pas une reformulation sans radical ni caractère commun; une équipe qui a besoin de plongements sémantiques peut brancher son propre module finding par le même protocole JSON.",
+      "example_title": "Configuration et test de contrib/find-bm25f.mjs"
+    },
+    "multi-way-composition": {
+      "name": "Composition inter-équipes de tâches (base at <w1> <w2>)",
+      "tagline": "Assemblez deux procédures ou plus en un seul appel pour une demande transversale, en dédupliquant les règles communes et en signalant les remplacements divergents.",
+      "what": "Passer plusieurs adresses de façons de travailler à base at calcule l'union exacte de leurs étapes, règles livrées, façons de travailler suivies et tables citées (chaque texte partagé n'étant émis qu'une fois) et signale dans divergent_replacements si deux services remplacent différemment une même règle parente.",
+      "why": "Les vraies demandes traversent plusieurs métiers (réserver un séjour de groupe tout en émettant une facture entreprise avec TVA) sans devoir chaîner des bots rigides.",
+      "user_says": "Le club de marche réserve douze lits et demande une facture entreprise détaillée; charge ensemble réservation et facturation TVA et signale tout conflit de règles.",
+      "base_does": "Unit et déduplique les ensembles delivered, uses, tools et texts des procédures demandées à partir des faits canoniques et contrôle toute divergence de Replaces: sur une même règle parente.",
+      "guarantee": "Aucune règle ni aucun texte cité en double entre procédures composées, un conflit signalé exactement dès que deux procédures appliquent des remplacements différents à la même règle parente, et la sortie de at sur une seule adresse reste inchangée.",
+      "limit": "BASE détecte les divergences formelles de Replaces: entre deux règles. Il ne peut pas détecter une contradiction sémantique écrite dans deux règles en prose indépendantes qui ne partagent aucune relation Replaces:.",
+      "example_title": "Assemblage de deux procédures transversales en un appel"
+    },
+    "rule-safe-context-packing": {
+      "name": "Budget de tokens sûr pour les règles (base at --pack)",
+      "tagline": "Assemblez le contexte dans une fenêtre de tokens serrée en verrouillant d'abord 100 % des règles applicables et en refusant l'appel dès qu'une règle n'y tient pas, sans rien omettre en silence.",
+      "what": "Sous un budget de tokens (--pack), BASE réserve d'abord la place intégrale de la procédure et de toutes ses règles livrées sans troncature, remplit l'espace restant par priorité stricte (tables de décision, puis passages cités et façons de travailler suivies, puis documents larges) et liste les coordonnées exactes des passages écartés.",
+      "why": "Une troncature naïve coupe les règles de conformité quand le contexte déborde; --pack garantit qu'une contrainte budgétaire n'efface jamais une règle en silence.",
+      "user_says": "Notre modèle local dispose de 1 500 tokens d'instructions; assemble reception/booking en gardant toutes ses règles et la table des arrhes, et indique quelles annexes ont été omises.",
+      "base_does": "Calcule ceil(octets_utf8 / 4) par bloc, refuse avec R01 budget exceeded et le plancher exact si les instructions obligatoires dépassent le budget, sinon remplit par paliers et renseigne omitted_passages.",
+      "guarantee": "Zéro troncature silencieuse de règle, zéro fuite de règle remplacée, zéro écart de tokenizer d'une machine à l'autre et des coordonnées exactes pour chaque passage de référence omis.",
+      "limit": "ceil(utf8_bytes / 4) est une approximation déterministe, distincte du compte exact de tokens BPE d'une famille de modèles: un harnais garde donc une petite marge de sécurité quand il appelle --pack.",
+      "example_title": "Assemblage sous budget et refus explicite sous le plancher"
+    },
+    "post-compaction-reentry": {
+      "name": "Reprise propre après compaction du contexte (at --brief)",
+      "tagline": "Restaurez mot pour mot les étapes de la procédure et ses règles permanentes en un seul appel lorsqu'une longue session résume son historique.",
+      "what": "Quand un harnais résume une longue conversation, base at <procédure> recharge depuis le disque la procédure, ses règles livrées et les tables citées à un saut; --brief ne recharge que les étapes et les règles lorsque l'espace est compté.",
+      "why": "Les résumés automatiques de conversation paraphrasent et déforment souvent les seuils chiffrés et étapes obligatoires.",
+      "user_says": "La conversation vient d'être résumée en pleine réservation; recharge les instructions exactes, les règles et la table des arrhes de reception/booking avant d'écrire la confirmation.",
+      "base_does": "Relit l'état courant sur disque (ou révision Git) et renvoie les textes faisant foi sous en-têtes bornés (par défaut avec les façons de travailler suivies et les tables à un saut, ou étapes et règles seules sous --brief).",
+      "guarantee": "Restitue depuis les fichiers le texte exact et à jour de la procédure et des règles livrées, sans passer par un souvenir résumé; --brief n'imprime jamais une table ou un passage cité et ne dit rien d'omis (omitted_passages vaut null avec --pack et manque sans), puisque walk liste le reste.",
+      "limit": "La reprise après compaction suppose que le harnais hôte ou le modèle remarque la compaction et suive l'instruction de reprise du noyau (sauf si le harnais réagit lui-même aux événements de compaction). at n'atteint les tables et passages cités qu'à un seul saut. Si tout était enregistré par un commit avant la pause, git status -sb et git diff -D HEAD ne montrent rien: le fil vient alors du journal ou de la personne. Si rien n'était enregistré avant la pause, git diff -D HEAD montre les changements antérieurs de l'assistant mêlés à ceux de toute autre personne, sans nommer d'auteur: qui a écrit une ligne se lit dans la ligne elle-même, dans le journal ou auprès de la personne. La reprise est un appel at, qui demande l'adresse de la façon de travailler: après une pause, find la donne. La façon de travailler à laquelle une étape passe la main, avec ses outils, est une adresse de plus dans cet appel; un fichier d'information en cours est un appel de plus.",
+      "example_title": "Rechargement exact après compaction du contexte"
+    },
+    "factual-lookup-honest-abstention": {
+      "name": "Noyaux opérationnels et abstention explicite",
+      "tagline": "Un noyau par langue, avec sa variante pour un dossier qui déclare des pages, enseigne à l'assistant à ouvrir les fichiers avant de répondre, séparer données et ordres, prévisualiser et s'abstenir quand rien ne couvre.",
+      "what": "Livré comme donnée figée de la version en douze fichiers dans quatre langues (français, anglais, allemand et italien, chacun en variantes standard, pages et serveur), le noyau de cinq paragraphes fixe le protocole commun lu par l'assistant: repérer et ouvrir la procédure applicable, citer les passages exacts, traiter l'information comme donnée passive, prévisualiser avant d'écrire et dire clairement quand rien dans le dossier ne couvre la demande.",
+      "why": "Sans protocole sobre et borné en nombre de mots, un assistant improvise des règles maison ou modifie des fichiers sans accord.",
+      "user_says": "Quelle est notre règle sur les animaux au local d'hiver? Si rien dans le dossier n'en parle, dis-le simplement sans inventer.",
+      "base_does": "Écrit kernel.<langue>.md lors de base start dans la langue de l'appel (ou kernel.pages.<langue>.md avec pages-3) et transmet le noyau serveur après la ligne des noms de dossiers dans le membre MCP instructions. base version liste les douze fichiers du noyau avec leurs empreintes SHA-256 et leurs verdicts.",
+      "guarantee": "Les fichiers du noyau sont des données figées de la version, dont les empreintes SHA-256, le nombre de mots et le verdict sont des lignes de kernels.tsv, imprimées par base version; chaque variante à pages est son noyau avec les phrases des pages, et scripts/extract-data.mjs refuse, en le nommant, un noyau au-dessus de son budget de mots ou une variante qui s'écarte de son noyau. Aucun noyau ne nomme un harnais ou un produit.",
+      "limit": "Le noyau est une consigne en langue naturelle lue par un modèle, sans contrainte de moteur: seuls les outils déterministes (base at, base keep avec le témoin d'un aperçu, base check) peuvent vérifier ou imposer ce qu'un modèle a fait. Aucun fichier de noyau livré ne porte le verdict measured: data/kernels.tsv marque trial (simple signal, sans règle de décision) les noyaux joués et not measured les autres.",
+      "example_title": "Liste des fichiers du noyau et de leur statut de mesure"
+    },
+    "exhaustive-decision-tables": {
+      "name": "Tableaux de décision vérifiés (Table:, Ranges:, Decides:)",
+      "tagline": "Transformez les barèmes fragiles en tableaux Markdown prouvés sans cas manquant ni chevauchement, interrogeables sans aucun modèle.",
+      "what": "Tout tableau Markdown annoté par Table:, Ranges: optionnel (entiers, décimaux exacts en base 10, unités homogènes comme %, kg ou CHF, ou dates ISO) et Decides: est vérifié mathématiquement pour sa couverture complète et l'exclusion mutuelle de ses lignes, produisant un contre-exemple minimal sur tout trou (E275) ou chevauchement (E276), et répond directement aux requêtes comme prices.md#deposit[standard,12].",
+      "why": "Les grilles tarifaires et seuils d'approbation rédigés en prose cachent des angles morts («que vaut exactement 10 nuits ou 2,5 kg?»). Une table vérifiée allie lisibilité métier et preuve formelle.",
+      "user_says": "Vérifie que notre table d'arrhes n'a ni trou ni chevauchement, et donne-moi l'arrhe exacte pour un club de 12 personnes.",
+      "base_does": "Contrôle les colonnes (E271), la syntaxe et l'homogénéité d'unité (E273, E274), puis prouve complétude et disjonction par mise à l'échelle entière en base 10 sans flottants; imprime le contre-exemple minimal canonique en cas d'erreur (E275, E276) et résout toute lecture de ligne via le même lecteur.",
+      "guarantee": "Toute table de décision valide répond par une ligne et une seule à chaque combinaison possible de ses entrées clés, à l'échelle et dans l'unité de chaque colonne. Tout lecteur conforme imprime le même contre-exemple minimal, manquant ou en recouvrement, et base at choisit toujours la ligne que le lecteur choisit.",
+      "limit": "Les plages portent sur l'échelle décimale écrite de la colonne (pas de notation scientifique ni d'unités mêlées dans une colonne, E274), les tables dépassant 100 000 combinaisons témoins doivent être scindées (E277), et la justesse métier du montant décidé relève de l'auteur humain.",
+      "example_title": "Contrôle d'un tableau avec contre-exemples E275 et E276"
+    },
+    "executable-script-tools": {
+      "name": "Outils scripts locaux typés (Script:, Input:, gives)",
+      "tagline": "Associez de petits scripts déterministes avec entrées typées et table d'exemples auto-testée directement à côté d'une procédure.",
+      "what": "Une section ## Tool: <nom> dans SKILL.md relie un script local Python, Node ou shell à des déclarations Input: typées et à une table d'exemples témoins (colonne gives). BASE valide chaque argument avant lancement, applique un délai maximal, renvoie la sortie UTF-8 exacte lors de run et vérifie automatiquement les exemples purs lors de base test.",
+      "why": "Un modèle de langage ne devrait jamais calculer de tête une facture, un arrondi de TVA ou un décalage de dates.",
+      "user_says": "Lance le calculateur de devis de groupe pour 12 randonneurs sur 2 nuits, et vérifie que tous les exemples déclarés dans SKILL.md passent.",
+      "base_does": "Vérifie le nombre et le type des entrées avant de créer un processus, applique la limite de temps (une exécution qui la dépasse se termine par executed: interrupted et le code de sortie 1), retourne la sortie standard brute dans base run et compare la sortie normalisée à chaque cellule gives pendant base test.",
+      "guarantee": "Aucune entrée mal typée n'atteint le script, aucun script ne peut vivre hors du dossier de sa compétence (E341), les interprètes et la limite de temps viennent des valeurs intégrées au programme ou de la configuration de la personne qui le lance, jamais des fichiers du dossier, et base test sort en code 1 dès qu'un exemple d'outil pur s'écarte de sa cellule gives.",
+      "limit": "Par défaut, base run lance un script avec les droits et l'environnement du compte système local; un confinement système (conteneur, enveloppe restreinte) se configure en enveloppant la commande de l'interprète dans --config.",
+      "example_title": "Outil script déclaré avec entrées typées et cas témoin"
+    },
+    "external-connector-tools": {
+      "name": "Connecteurs hôtes validés (Connector:)",
+      "tagline": "Déclarez vos outils externes (calendrier, CRM, ERP) pour que BASE vérifie le typage des entrées et livre les règles associées sans détenir de secrets ni ouvrir de réseau.",
+      "what": "Au lieu d'un script local, une section d'outil peut déclarer Connector: <nom> avec ses lignes Input: typées et sa ligne Effect:. Appeler base run valide le nombre et le type des arguments, calcule un témoin r3: et renvoie un descripteur d'appel non exécuté (executed: no) que le harnais ou la passerelle d'entreprise exécute avec ses propres droits.",
+      "why": "Les jetons OAuth et accès ERP appartiennent à la passerelle hôte, pas à un dossier Markdown. Connector: apporte le typage et le ciblage des règles sans dispersion de secrets.",
+      "user_says": "Prépare un appel validé de réservation via le connecteur hut-calendar de notre harnais en vérifiant les dates avant exécution.",
+      "base_does": "Vérifie que l'outil déclare Connector: sans Script: (E279), livre les règles ciblant cet outil, contrôle chaque argument (R01 form sinon), renvoie connector, effect, inputs, witness et, une fois l'appel montré, executed: no (code 0), et marque ses exemples not executed (connector) dans base test.",
+      "guarantee": "BASE valide de façon déterministe le nombre et le type de chaque entrée, attache les règles applicables à la procédure, n'ouvre jamais de connexion réseau et ne manipule aucun identifiant de connecteur.",
+      "limit": "L'authentification, la limitation de débit, la confirmation par la personne et l'exécution du connecteur relèvent entièrement du harnais hôte et du service externe. BASE ne bloque pas un Connector: en R06 et ne l'exécute pas.",
+      "example_title": "Déclaration d'un connecteur et descripteur validé"
+    },
+    "structured-capability-effects": {
+      "name": "Treillis de permissions d'effets (Effect:, base allow)",
+      "tagline": "Classez les effets externes selon dix formes canoniques pour autoriser les lectures sûres tout en bloquant écritures non accordées et attestations réservées à l'humain.",
+      "what": "Tout outil touchant l'extérieur déclare Effect: <capacité> [(modificateurs)]: <description>, distinguant lecture (read), effet local (local), écriture idempotente, réversible, irréversible et attestation humaine (attest). Sans mention, un effet est traité par prudence comme une écriture externe irréversible; tout script non couvert par une autorisation est bloqué avant lancement avec R06.",
+      "why": "Un bouton binaire «activer les outils» oblige à tout bloquer ou tout risquer; le treillis d'effets impose le moindre privilège et produit les annotations de sécurité MCP correspondantes.",
+      "user_says": "Autorise notre serveur MCP à lire les fiches clients dans erp et à envoyer des factures idempotentes sous erp.invoice, tout en bloquant paiements irréversibles et validations attest.",
+      "base_does": "Contrôle la grammaire Effect: (E222), refuse une autorisation de niveau attest ou unknown, un suffixe joker ou un * au-dessus de read (R06 invalid grant), ne lance un outil que si une ligne d'autorisation garde l'empreinte de son code (sinon R06 no allowance, en nommant l'outil), demande le témoin de l'appel montré avant un outil external qui n'est pas idempotent (R06 call not shown) et fournit BASE_IDEMPOTENCY_KEY.",
+      "guarantee": "Posture sûre partout par défaut: une ligne Effect: sans mots entre parenthèses est de niveau external, un outil sans ligne Effect: ne tourne que par une ligne d'autorisation qui nomme sa propre adresse, une ligne d'autorisation garde l'empreinte de chaque outil qu'elle couvre, si bien qu'un octet changé fait redemander, et un outil (attest) ne tourne jamais sur un serveur et demande une personne au terminal en ligne de commande.",
+      "limit": "BASE fait respecter l'étiquette Effect: déclarée; il n'analyse pas le code Python ou shell d'un script pour prouver que ce script ne touche que le système déclaré. La revue de code et le confinement système et réseau répondent de l'honnêteté du script. En ligne de commande, BASE ne peut pas savoir qui a tapé base allow --expect ou base run --expect: les deux autorisent, et aucun des deux ne prouve qu'une personne a dit oui. La barrière qui tient est un harnais qui demande à la personne, ou base serve, dont le fichier d'autorisations est lu une fois au démarrage.",
+      "example_title": "Déclaration d'effets et autorisations granulaires sur serveur"
+    },
+    "preview-then-write-edits": {
+      "name": "Aperçu sémantique et réécriture des liens (base change)",
+      "tagline": "Préparez en mémoire écritures, renommages et mises à jour de tableaux pour inspecter les différences exactes et la mise à jour automatique des liens avant de toucher au disque.",
+      "what": "La commande base change accepte des lignes d'édition structurées (écrire un objet, modifier une ligne de tableau, déplacer un chemin, convertir un titre en dossier SKILL.md, actualiser un Record:), calcule l'arbre résultant en mémoire, met à jour automatiquement les liens internes concernés, valide l'ensemble et affiche les tâches touchées.",
+      "why": "Renommer des fichiers Markdown liés à la main casse régulièrement des renvois ou des tables; la préparation en mémoire interdit toute écriture laissant le dossier invalide.",
+      "user_says": "Renomme reception/booking en reception/group-booking, mets à jour la ligne d'arrhes des clubs et montre-moi chaque lien et règle touchés avant d'écrire.",
+      "base_does": "Applique le lot en mémoire, réécrit liens, champs et exemples d'après les coordonnées canoniques, regénère les cartes INDEX.md, valide l'état cible complet (refus R05 new fault si le changement ajoute une faute que le dossier n'avait pas) et imprime diffs, impact et le témoin v3: que porte keep.",
+      "guarantee": "Appeler change ne modifie aucun octet des textes du dossier; aucun keep ne peut ajouter une faute que le dossier n'avait pas (R05 new fault), toucher un fichier d'un paquet monté (inside a package) ou casser en silence une référence interne.",
+      "limit": "change et keep garantissent la validité structurelle et la transparence exacte de l'écart, jamais la justesse métier d'une modification de politique; undo rend au disque l'état convenu pour les chemins qu'un aperçu a montrés, et l'historique complet reste le travail de Git.",
+      "example_title": "Lot multi-éditions avec réécriture automatique des renvois"
+    },
+    "idempotent-witness-2pc-writes": {
+      "name": "Écriture atomique liée par témoin (keep <témoin>)",
+      "tagline": "Liez chaque écriture disque aux empreintes cryptographiques de l'état avant, de l'état après et du diff prévisualisé afin d'empêcher tout écrasement concurrent.",
+      "what": "Chaque change imprime un témoin, v3: suivi de 64 chiffres hexadécimaux, l'empreinte SHA-256 de l'état convenu avant, de l'état après et des éditions exactes. keep <témoin> prend le verrou du dossier, vérifie que le dossier correspond toujours à l'aperçu (ou en porte déjà le résultat lors d'un réessai), écrit les fichiers par fsync, les met en place par lien physique et renommage atomique, et refuse tout état périmé en R05.",
+      "why": "Si un collègue ou un autre processus modifie le dossier entre votre aperçu et votre oui, le témoin bloque l'écrasement tout en rendant les réessais réseau idempotents.",
+      "user_says": "Confirme la modification que nous venons de relire; si la connexion MCP coupe et réessaie, assure-toi qu'elle ne s'applique pas deux fois et n'échoue pas à tort.",
+      "base_does": "Recalcule le témoin à partir de l'état convenu sur lequel l'aperçu a été fait et de la proposition, et refuse un témoin périmé par R05 `changed since shown`. Écrit chaque nouvel objet sous `.base/objects/`, synchronisé, puis le fichier d'intention `.base/pending/<témoin>.<jeton>`, synchronisé. Prend `.base/kept.lock` par création exclusive et convient par un seul renommage de ce verrou sur `.base/kept` (avec git, le magasin annexe est `base/` dans le dossier git, les objets sont ceux de git et l'accord déplace la référence comme `git update-ref`). Place ensuite chaque chemin nommé par une seule routine: les nouveaux octets sont écrits en entier et synchronisés dans `.base/aside/`, l'ancien fichier y est déplacé, le nouveau est lié à sa place par `link()`, les dossiers parents sont synchronisés, puis le fichier d'intention est retiré. Répond `kept`, ou `unchanged` quand une reprise trouve l'accord déjà fait. Un placement coupé par une panne laisse la ligne d'état `placing-incomplete`, et l'appel d'écriture suivant le termine sans nouveau oui.",
+      "guarantee": "Une écriture confirmée couvre les octets exacts d'avant, les octets exacts d'après et les éditions exactes montrées, et rien d'autre. Des écritures base keep concurrentes sur un même dossier ne peuvent pas s'entrelacer (testé sur Linux et macOS; Windows n'est pas testé), une reprise après une réponse perdue n'écrit jamais deux fois, et une écriture refusée ne remet jamais un témoin qui la laisserait passer sans être vue.",
+      "limit": "Un témoin prouve ce qu'un aperçu a imprimé, sans prouver que quelqu'un l'a lu, car un assistant qui peut lancer keep peut prévisualiser et confirmer seul. La barrière humaine est donc un harnais qui demande à la personne avant keep, ou base serve lancé sans --write ni --run. Les renommages POSIX sur plusieurs fichiers se suivent un par un, sans transaction unique du système de fichiers; une coupure de courant au milieu d'une écriture laisse une trace que le prochain appel d'écriture achève, et la restauration complète à un instant donné reste le travail de Git. Un verrou laissé par un appel tué n'est jamais repris: l'appel d'écriture suivant est refusé jusqu'à ce qu'une personne le retire.",
+      "example_title": "Confirmation d'écriture par témoin et réessai idempotent"
+    },
+    "semantic-impact-due-dates": {
+      "name": "Tâches touchées et échéances (change --from, check --on)",
+      "tagline": "Comparez deux états du dossier dans les termes du métier (règles gagnées ou perdues par tâche) et faites remonter les échéances de révision de manière déterministe.",
+      "what": "La commande base change --from <réf> compare deux états (comme le disque courant face à rev:main) pour lister les règles gagnées ou perdues par façon de travailler, les déplacements et les relevés N401 invalidés, tandis que les champs Due: AAAA-MM-JJ remontent via base check --on <date> sans lire l'horloge système.",
+      "why": "Une pull request peut être 100 % valide syntaxiquement tout en retirant par inadvertance trois règles de sécurité à dix procédures; change --from met cet effet métier en tête de revue.",
+      "user_says": "Avant de fusionner cette branche, montre-moi chaque procédure qui gagne ou perd une règle par rapport à main, et liste toutes les révisions échues au 31 janvier 2027.",
+      "base_does": "Différencie de manière symétrique les faits canoniques des deux états, signale les relevés devenus caducs (N401) et filtre toutes les échéances Due: inférieures ou égales à la date fournie à --on.",
+      "guarantee": "change --from est déterministe et symétrique (propriété miroir vérifiée par les tests), révèle des régressions structurelles valides mais involontaires que check ne voit pas, et check --on <date> ne dépend jamais du fuseau horaire local ni de la dérive de l'horloge.",
+      "limit": "change --from indique quelles règles changent de portée, sans juger si une reformulation interne assouplit le sens juridique d'une phrase; sans --on <date>, aucune échéance Due: n'est évaluée.",
+      "example_title": "Revue CI combinant échéances et tâches touchées contre main"
+    },
+    "pinned-external-packages": {
+      "name": "Paquets externes épinglés par SHA-256 (Mounts:, fetch)",
+      "tagline": "Partagez des référentiels de règles et de façons de travailler entre équipes ou entités sous forme de sous-dossiers scellés par empreinte SHA-256, avec aperçu complet avant mise à jour.",
+      "what": "Un paquet monté est un dossier BASE autonome copié dans un sous-dossier et épinglé dans AGENTS.md via Mounts: <chemin> sha256:<empreinte>. Scellé contre toute modification locale, il se contrôle face aux nouveaux tags Git amont via base check --behind et se met à jour après aperçu complet via fetch.",
+      "why": "Plusieurs départements, filiales ou administrations partagent un socle commun vérifiable hors ligne dans Git, sans registre central ni régression surprise.",
+      "user_says": "Vérifie si une nouvelle version de notre paquet de sécurité en montagne est publiée, et montre-moi ce que le passage en v10 changerait sur nos procédures avant d'écrire.",
+      "base_does": "Contrôle l'isolation du paquet (E324, E325) et son empreinte SHA-256 intégrale (E321), interroge les tags distants sur protocoles Git sûrs, simule en mémoire la mise à jour lors de l'aperçu fetch (gains et pertes de règles, empreinte fetched et constats N401) et met à jour fichiers, épingle Mounts: et packages.md#origin en une fois après confirmation.",
+      "guarantee": "Un commit du dossier hôte fige cryptographiquement chaque octet de chaque paquet monté (pages INDEX.md du paquet comprises); un paquet ne dérive jamais en silence de l'étiquette de sa publication, et une mise à jour montre tout son impact sur la livraison avant de toucher le disque.",
+      "limit": "BASE vérifie l'identité des octets contre l'empreinte SHA-256 épinglée et restreint les protocoles Git, sans vérifier de signature cryptographique de commit (la signature GPG ou SSH des étiquettes et la confiance dans un dépôt relèvent de Git et de votre forge). check --behind et fetch demandent un accès réseau au dépôt Git distant de la publication.",
+      "example_title": "Détection d'une mise à jour amont et aperçu d'upgrade"
+    },
+    "sound-incremental-verification": {
+      "name": "Rapports de vérification à double empreinte (check --json)",
+      "tagline": "Distinguez une simple normalisation de fins de lignes d'un vrai changement métier grâce au couple empreinte d'octets et empreinte sémantique.",
+      "what": "Tout dossier valide produit à la fois un tree_hash sur les octets exacts des fichiers et un semantic_tree_hash sur les faits analysés, règles, cellules de tables, liens et octets d'information. Une normalisation CRLF/LF dans un fichier d'instruction change tree_hash sans modifier semantic_tree_hash.",
+      "why": "Les pipelines CI évitent de relancer des évaluations coûteuses quand un commit ne touche qu'aux lignes vides finales, sans jamais manquer le moindre chiffre modifié.",
+      "user_says": "Émets un rapport verify-report.json déterministe en CI pour réutiliser les validations quand seules les fins de lignes changent.",
+      "base_does": "Exécute d'abord la validation complète sur les octets bruts, calcule tree_hash et semantic_tree_hash depuis les faits, les donne dans sa réponse sous --json, que la CI écrit hors de l'état où elle veut (check lui-même n'écrit aucun fichier), garde le rapport séparé des évaluations stochastiques et garde le cache de base serve en mémoire vive seulement, effacé avec le processus.",
+      "guarantee": "Tout changement de ce que dit le dossier change semantic_tree_hash (un commentaire dans un fichier d'instructions est l'erreur E203, et chaque octet d'un fichier d'information compte), et un changement de fins de ligne ou de lignes vides finales dans un fichier d'instructions le laisse égal; le cache en mémoire du serveur ne change jamais un octet de sortie et n'écrit aucun fichier de cache dans le dossier.",
+      "limit": "L'invalidation d'un cache de CI externe repose encore sur le runner de CI, qui compare tree_hash et semantic_tree_hash du rapport et garde les rapports hors du dossier servi. L'empreinte laisse de côté l'ordre des éléments d'une section et les octets des pages générées, et base check valide lui-même les octets bruts à chaque appel.",
+      "example_title": "Écriture d'un rapport déterministe à double empreinte"
+    },
+    "sandboxed-evaluation-run-store": {
+      "name": "Évaluation multi-essais et magasin d'exécutions (scripts/bench)",
+      "tagline": "Mesurez la fiabilité réelle d'un assistant sur des copies isolées du dossier et archivez les traces dédupliquées dans un magasin local adressé par contenu.",
+      "what": "Avec --play, le banc d'évaluation node scripts/bench.mjs copie le dossier dans un répertoire isolé par essai, purge les clés API ambiantes des scripts, lance les vérificateurs configurés, calcule pass@1 et pass^k en points de base entiers exacts et enregistre les pièces dédupliquées hors du dossier pour inspection dans BASE Studio.",
+      "why": "Un modèle probabiliste qui réussit une fois peut échouer au tour suivant: l'évaluation répétée sur copies jetables mesure la régularité réelle sans toucher aux fichiers de travail.",
+      "user_says": "Joue tous les exemples de l'accueil sur 3 essais en parallèle, signale tout document requis que le modèle aurait omis d'ouvrir et enregistre les résultats dans ../runs.",
+      "base_does": "Crée une copie par essai, valide les adresses rapportées par le module conversation (R08), contrôle le typage des appels d'outils, calcule pass@1/pass^k/pass@k en entiers exacts ainsi que not_opened, exécute les vérificateurs externes, écrit les blobs SHA-256 hors racine et supprime chaque copie temporaire.",
+      "guarantee": "Les fichiers réels du dossier ne sont jamais modifiés pendant node scripts/bench.mjs --play, les fichiers du dossier ne peuvent jamais injecter de commande de vérification (R07 inside the root), les secrets ambiants sont retirés de l'environnement des scripts lancés dans les copies, et chaque métrique rapportée est un entier exact, identique d'un langage à l'autre, sans aucun flottant (le --strict-finding du banc sort en code 1 sur une cible de recherche manquée).",
+      "limit": "BASE compare les événements rapportés de la session (opened, applied, called, wrote) à need(w) et à delivered calculés; dire si la réponse en langue naturelle d'un modèle est utile ou exacte revient à la relecture humaine ou à vos vérificateurs externes configurés. Les copies ne prennent que les écritures de fichiers d'un essai: les scripts qui y tournent gardent les droits et le réseau de votre compte.",
+      "example_title": "Campagne parallèle en 3 essais vers un magasin d'exécutions"
+    },
+    "local-mcp-multi-root-server": {
+      "name": "Serveur MCP local confiné multi-racines (base serve)",
+      "tagline": "Exposez un ou plusieurs dossiers via stdio ou HTTP local en lecture seule par défaut, avec droits figés au démarrage et confinement strict des chemins.",
+      "what": "base serve implémente les révisions antérieures et courante de MCP listées dans data/protocols.tsv en lecture seule par défaut, n'activant l'écriture ou l'exécution d'outils que si --write ou --run sont passés au lancement, sert plusieurs dossiers nommés (--folders) et refuse toute configuration pointant à l'intérieur d'un dossier servi (R07).",
+      "why": "Un assistant interroge proprement vos règles et tableaux sans accès shell général, sous une frontière de permissions qu'aucun prompt ne peut élargir.",
+      "user_says": "Sers nos dépôts hut et hr sur le port local 4317 avec droit d'écriture, accès au magasin d'exécutions et lecture seule sur les outils ERP.",
+      "base_does": "Contrôle par realpath que --config et ses modules résident hors des racines servies, écoute uniquement sur 127.0.0.1:<port> avec un jeton Bearer aléatoire de 32 octets en mémoire, vérifie Host, Origin et Authorization, et renvoie les mêmes enveloppes structurées qu'en CLI.",
+      "guarantee": "Les droits (--write, --run, le fichier d'autorisations de --allowances, --folders) sont fixés au démarrage par la personne qui lance le serveur et ne peuvent être changés par aucun fichier du dossier ni aucun appel MCP. En HTTP, le serveur refuse par défaut les hôtes distants, le rebinding DNS, les requêtes d'une autre origine et les chemins de configuration liés symboliquement à l'intérieur des dossiers servis.",
+      "limit": "Le serveur local fait confiance aux autres processus du même compte système sur la même machine (ils peuvent déjà lire le dossier et stderr). Dans les droits accordés, demander à une personne avant keep ou run dépend du harnais MCP hôte; le serveur garantit seulement qu'aucun appel ne peut ajouter un droit absent au démarrage.",
+      "example_title": "Démarrage d'un serveur local multi-racines MCP et Studio"
+    },
+    "base-studio-workshop": {
+      "name": "Atelier visuel BASE Studio (studio.html et --export)",
+      "tagline": "Explorez le dossier par métier, lisez vos fiches mises en page, simulez tableaux et outils en un clic et validez vos différences dans un navigateur local sans aucun CDN.",
+      "what": "Servi sur 127.0.0.1 sous jeton de session et Content-Security-Policy hachée, studio.html offre un atelier en quatre langues (français, anglais, allemand et italien) aux couleurs AI Swiss distinguant instructions modèle (tirets), calculs déterministes (trait plein) et informations passives (sans contour), ainsi qu'un export HTML autonome en lecture seule (--export).",
+      "why": "Les responsables métier, les équipes juridiques et les responsables d'équipe parcourent leurs règles, testent les cas limites et valident chaque changement visuellement sans ouvrir de terminal.",
+      "user_says": "Ouvre Studio pour que le comité de cabane vérifie les échéances, simule la table d'arrhes pour une école de 18 élèves et exporte un instantané hors ligne.",
+      "base_does": "Sert studio.html avec CSP stricte (default-src 'none', hachages SHA-256), retire #token= lors d'une copie de lien, s'arrête après check sur un dossier invalide sans répéter le refus R03, désactive les actions absentes des droits du serveur et génère un fichier HTML autonome via --export.",
+      "guarantee": "Studio ne calcule rien en dehors de base: chaque table, parcours, écart et écriture passe par les mêmes opérations MCP et le même témoin v3: que la CLI, avec zéro requête réseau externe et zéro secret stocké dans le navigateur.",
+      "limit": "Un export ne contient le corps d'aucune règle, façon de travailler ou passage, mais il contient des adresses, des titres, des descriptions et les valeurs des exemples d'outils, qui peuvent être des données personnelles (une adresse e-mail, par exemple); sans serveur local actif, il ne peut ni modifier, ni lancer d'outil, ni jouer de session.",
+      "example_title": "Lancement local de Studio et export d'un instantané hors ligne"
+    },
+    "declarative-views-sandboxed-extensions": {
+      "name": "Vues déclaratives et extensions Studio cloisonnées",
+      "tagline": "Ajoutez des tableaux de gouvernance sans JavaScript ou intégrez un co-penseur IA dans une iframe sans origine démontée avant toute confirmation d'écriture.",
+      "what": "La configuration permet de déclarer des vues filtrées (studio_views) sans code client, ou d'embarquer un panneau interactif (studio_extensions, comme studio-cothinker) dans une iframe sandboxée privée de jeton qui ne peut que proposer des diffs et est retirée du DOM avant l'ouverture de la feuille de confirmation d'écriture.",
+      "why": "Les équipes disposent de matrices de suivi sur mesure et d'une aide IA à la rédaction tout en maintenant une cloison étanche entre suggestion du modèle et autorité d'écriture.",
+      "user_says": "Ajoute un onglet «Matrice des responsables» groupé par meta.owner ainsi que notre panneau Co-thinker isolé pour qu'il propose des modifications sans jamais pouvoir cliquer sur Enregistrer.",
+      "base_does": "Vérifie que tous les chemins de configuration résident hors des racines (R07), sert l'iframe avec CSP sandbox allow-scripts et origine opaque null, relaie ext_call côté serveur sans exposer les clés API au navigateur et détruit toute iframe avant d'afficher la confirmation d'écriture.",
+      "guarantee": "Zéro accès same-origin, zéro exposition du jeton Bearer ou des clés API aux cadres d'extension, zéro édition fetch proposée depuis un cadre, et document.querySelectorAll('iframe').length === 0 pendant chaque confirmation keep.",
+      "limit": "Si le bac à sable confine strictement le code navigateur de l'extension, le processus backend que l'opérateur configure dans --config tourne côté serveur avec les droits système et les clés API qui lui ont été confiés.",
+      "example_title": "Déclaration d'une vue sans JS et d'une extension cloisonnée"
+    },
+    "conversational-shaping-scaled-guide": {
+      "name": "Façonnage en parlant et guide à la demande (le dossier du guide)",
+      "tagline": "Construisez et affinez vos dossiers dans les mots du métier grâce à la boucle d'aperçu et au guide de façonnage embarqué lu uniquement à la demande.",
+      "what": "Pour ne pas alourdir chaque conversation d'un manuel de rédaction, BASE livre avec chaque version un guide modulaire, sous forme de dossier BASE que base version nomme (cherché avec base -C <guide> find <mots>, lu page par page avec base -C <guide> at <page>, ou installé depuis le fichier de lignes d'édition guide.edits), couvrant propositions initiales, correction d'erreurs terrain, fiches de décision HTML et registres de travail multi-sessions.",
+      "why": "Les sessions quotidiennes restent légères, tout en donnant à l'assistant une méthode rigoureuse dès qu'une équipe veut structurer des notes brutes ou transformer un raté en test durable.",
+      "user_says": "L'assistant a annoncé un ancien taux d'arrhes à une école; transforme cette erreur en correctif durable avec un cas témoin pour que cela ne se reproduise plus.",
+      "base_does": "Prévisualise l'installation de la partie modifiable guide/ avec base change --edits <guide.edits> et l'écrit sur un seul oui avec base keep <témoin>, oriente les demandes de façonnage vers des procédures ciblées (guide/shape-this-folder, guide/shape/correct-a-mistake, guide/work/create-a-decision-sheet, guide/work/run-a-work-ledger), guide le choix de la sorte d'objet par la table vérifiée guide/kind-choice.md et prévisualise chaque édition proposée par base change avant d'écrire.",
+      "guarantee": "Chaque fichier de guide.edits est une donnée de version vérifiée, avec une empreinte SHA-256 calculée par script, et passe base check sans erreur une fois installé (guide/grammar-card.md reste un fichier d'information, pour que les exemples de syntaxe ne lèvent jamais N426). Avec base change et base keep, aucune conversation de façonnage ne peut écrire un fichier non prévisualisé ou invalide.",
+      "limit": "Choisir l'abstraction la plus nette, respecter la règle contre le gonflement ou poser la bonne question pendant le façonnage dépend du jugement du modèle et de la relecture humaine de chaque aperçu. Dans un registre de travail, l'état, les comptes, les résultats de tests et les contrôles de couloirs viennent du programme qui le tient (prog.mjs); une session ne les écrit ni ne les affirme à la main.",
+      "example_title": "Installation optionnelle du guide modifiable dans un dossier"
+    }
+  }
+}

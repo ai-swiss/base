@@ -1,0 +1,514 @@
+{
+ "agent": {
+  "id": "comptabilite-proprietaires",
+  "title": "Comptabilité des propriétaires",
+  "description": "Tient les comptes de chaque immeuble géré pour le compte de son ou de sa propriétaire: décomptes de gérance, versements, budgets d'immeuble, honoraires et factures imputées à l'immeuble.",
+  "use_when": "Quand la demande concerne ce qu'un ou une propriétaire reçoit, paie ou doit approuver pour son immeuble: décompte de gérance, versement, budget, honoraires ou facture d'immeuble.",
+  "keywords": [
+   "décompte de gérance",
+   "versement",
+   "budget d'immeuble",
+   "honoraires",
+   "facture d'immeuble"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "decompte-gerance-trimestriel",
+   "title": "Établir le décompte de gérance trimestriel",
+   "description": "Relevé trimestriel des encaissements et des dépenses d'un immeuble adressé à son ou sa propriétaire.",
+   "use_when": "Quand un trimestre est clos et qu'un ou une propriétaire sous mandat de gérance doit recevoir son relevé.",
+   "keywords": [
+    "décompte de gérance",
+    "trimestre",
+    "relevé"
+   ],
+   "examples": [
+    "Sors le décompte du 2e trimestre pour l'immeuble des Tilleuls.",
+    "Le propriétaire attend son relevé de fin mars."
+   ],
+   "avoid_when": [
+    "Pour le décompte de fin d'exercice avec bilan: décompte de gérance annuel."
+   ],
+   "etapes": [
+    "Vérifier que le rapprochement du compte de l'immeuble est fait jusqu'à la fin du trimestre",
+    "Éditer loyers encaissés, arriérés et dépenses par nature",
+    "Déduire les honoraires de gérance",
+    "Envoyer le décompte avec les justificatifs des dépenses"
+   ]
+  },
+  {
+   "id": "decompte-gerance-annuel",
+   "title": "Établir le décompte de gérance annuel",
+   "description": "Comptes annuels d'un immeuble locatif: résultat, état locatif, arriérés et provisions, sauf pour une propriété par étages (décompte de l'équipe copropriétés).",
+   "use_when": "Quand l'exercice d'un immeuble locatif est terminé et qu'il faut remettre les comptes annuels au ou à la propriétaire.",
+   "keywords": [
+    "décompte annuel",
+    "clôture",
+    "comptes d'immeuble"
+   ],
+   "examples": [
+    "Il faut boucler les comptes 2025 de l'immeuble rue du Lac.",
+    "Prépare le décompte annuel pour la caisse de pension."
+   ],
+   "avoid_when": [
+    "Pour un relevé en cours d'année: décompte de gérance trimestriel.",
+    "Pour une copropriété: équipe copropriétés."
+   ],
+   "etapes": [
+    "Passer les écritures de clôture: charges à payer, loyers reçus d'avance",
+    "Rapprocher le total des loyers avec l'état locatif",
+    "Comparer le résultat au budget et commenter les écarts",
+    "Remettre le dossier annuel au ou à la propriétaire"
+   ]
+  },
+  {
+   "id": "versement-proprietaire-periodique",
+   "title": "Verser le disponible au ou à la propriétaire",
+   "description": "Versement régulier du solde disponible de l'immeuble selon la périodicité du mandat.",
+   "use_when": "Quand l'échéance de versement prévue au mandat arrive (mensuelle ou trimestrielle).",
+   "keywords": [
+    "versement",
+    "disponible",
+    "propriétaire"
+   ],
+   "examples": [
+    "Fais le versement de juin aux propriétaires en mandat mensuel.",
+    "Combien peut-on verser à M. Aubort ce trimestre?"
+   ],
+   "avoid_when": [
+    "Pour une demande hors échéance: avance exceptionnelle au ou à la propriétaire."
+   ],
+   "etapes": [
+    "Calculer le disponible: solde du compte moins factures en attente et réserve de trésorerie",
+    "Contrôler les coordonnées bancaires enregistrées",
+    "Préparer l'ordre de paiement et le faire valider en double signature",
+    "Joindre l'avis de versement au dossier"
+   ]
+  },
+  {
+   "id": "versement-proprietaire-avance",
+   "title": "Verser une avance exceptionnelle au ou à la propriétaire",
+   "description": "Versement hors calendrier demandé par le ou la propriétaire.",
+   "use_when": "Quand un ou une propriétaire demande de l'argent avant l'échéance normale de versement.",
+   "keywords": [
+    "avance",
+    "versement exceptionnel",
+    "trésorerie"
+   ],
+   "examples": [
+    "La propriétaire a besoin de 20 000 francs avant la fin du mois.",
+    "Peut-on avancer le versement du trimestre?"
+   ],
+   "avoid_when": [
+    "À l'échéance prévue au mandat: verser le disponible."
+   ],
+   "etapes": [
+    "Demander la demande par écrit",
+    "Vérifier que le compte couvre l'avance et les factures des 60 prochains jours",
+    "Faire approuver par la personne responsable du mandat",
+    "Verser et déduire l'avance du prochain versement périodique"
+   ]
+  },
+  {
+   "id": "budget-immeuble-etablissement",
+   "title": "Établir le budget annuel d'un immeuble",
+   "description": "Budget prévisionnel des recettes et dépenses d'un immeuble pour l'exercice suivant.",
+   "use_when": "Quand il faut préparer, à l'automne, le budget de l'année suivante d'un immeuble.",
+   "keywords": [
+    "budget",
+    "prévisionnel",
+    "immeuble"
+   ],
+   "examples": [
+    "Prépare le budget 2027 de l'immeuble des Saules.",
+    "Le propriétaire veut le budget avant fin novembre."
+   ],
+   "avoid_when": [
+    "Pour modifier un budget déjà approuvé: révision du budget en cours d'année."
+   ],
+   "etapes": [
+    "Partir de l'état locatif et du taux de vacance constaté",
+    "Reprendre les charges récurrentes et les contrats d'entretien",
+    "Demander à l'équipe entretien et travaux le plan des travaux de l'année",
+    "Soumettre le budget au ou à la propriétaire pour approbation"
+   ]
+  },
+  {
+   "id": "budget-immeuble-revision",
+   "title": "Réviser un budget en cours d'année",
+   "description": "Adaptation d'un budget approuvé après un événement imprévu.",
+   "use_when": "Quand une dépense non prévue ou une perte de recettes rend le budget approuvé caduc.",
+   "keywords": [
+    "budget",
+    "révision",
+    "dépassement"
+   ],
+   "examples": [
+    "La chaudière a lâché, 45 000 francs hors budget, il faut réviser.",
+    "Deux locaux commerciaux vides depuis mars, le budget ne tient plus."
+   ],
+   "avoid_when": [
+    "Pour le budget de l'année suivante: établir le budget annuel."
+   ],
+   "etapes": [
+    "Chiffrer l'écart et son effet sur les versements",
+    "Proposer le financement: réserve, report de travaux, apport",
+    "Faire approuver le budget révisé par écrit",
+    "Adapter le plan de versements"
+   ]
+  },
+  {
+   "id": "facture-immeuble-saisie",
+   "title": "Saisir une facture d'immeuble courante",
+   "description": "Imputation et paiement d'une facture fournisseur à charge d'un immeuble, dans la limite de compétence de la gérance, sauf pour les frais propres d'Arvelin Immobilier (comptabilité du groupe).",
+   "use_when": "Quand une facture d'entreprise ou de fournisseur concerne un immeuble géré et ne dépasse pas 5 000 francs.",
+   "keywords": [
+    "facture",
+    "fournisseur",
+    "imputation"
+   ],
+   "examples": [
+    "Facture du ramoneur pour l'immeuble des Vignes, 380 francs.",
+    "J'ai la facture du contrat d'ascenseur à passer."
+   ],
+   "avoid_when": [
+    "Au-dessus de 5 000 francs: facture soumise à l'accord du ou de la propriétaire.",
+    "Pour une facture de nos propres bureaux ou fournitures: comptabilité du groupe."
+   ],
+   "etapes": [
+    "Vérifier le visa de la personne qui a commandé la prestation",
+    "Imputer à l'immeuble et au compte de charge",
+    "Indiquer si la dépense est récupérable dans le décompte de charges",
+    "Mettre en paiement à l'échéance"
+   ]
+  },
+  {
+   "id": "facture-immeuble-accord-proprietaire",
+   "title": "Soumettre une facture à l'accord du ou de la propriétaire",
+   "description": "Facture d'immeuble qui dépasse la compétence de la gérance et doit être approuvée avant paiement.",
+   "use_when": "Quand une facture d'immeuble dépasse 5 000 francs ou sort du budget approuvé.",
+   "keywords": [
+    "facture",
+    "approbation",
+    "seuil"
+   ],
+   "examples": [
+    "Facture de 18 400 francs pour la toiture, il faut l'accord du propriétaire?",
+    "Cette facture n'était pas au budget."
+   ],
+   "avoid_when": [
+    "Jusqu'à 5 000 francs et dans le budget: saisir une facture d'immeuble courante."
+   ],
+   "etapes": [
+    "Rapprocher la facture du devis accepté",
+    "Envoyer la facture au ou à la propriétaire avec une recommandation",
+    "Enregistrer l'accord écrit",
+    "Payer et vérifier que la trésorerie de l'immeuble suffit"
+   ]
+  },
+  {
+   "id": "facture-immeuble-contestee",
+   "title": "Traiter une facture contestée",
+   "description": "Suspension et règlement d'une facture d'immeuble dont le montant ou la prestation est contesté.",
+   "use_when": "Quand la gérance ou le ou la propriétaire refuse tout ou partie d'une facture d'entreprise.",
+   "keywords": [
+    "facture contestée",
+    "litige fournisseur",
+    "avoir"
+   ],
+   "examples": [
+    "L'entreprise a facturé 12 heures, on en avait convenu 6.",
+    "Le propriétaire refuse de payer la facture du jardinier."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Bloquer le paiement et noter le motif",
+    "Demander à l'équipe entretien et travaux de confirmer la prestation réellement fournie",
+    "Écrire à l'entreprise pour demander un avoir ou une correction",
+    "Payer la part non contestée et suivre le solde"
+   ]
+  },
+  {
+   "id": "honoraires-gerance-facturation",
+   "title": "Facturer les honoraires de gérance",
+   "description": "Calcul et prélèvement des honoraires courants prévus par le mandat.",
+   "use_when": "Quand il faut calculer les honoraires de gérance d'une période sur les loyers encaissés.",
+   "keywords": [
+    "honoraires",
+    "gérance",
+    "taux"
+   ],
+   "examples": [
+    "Calcule les honoraires du trimestre pour le portefeuille Aubort.",
+    "Le taux est de 4,5 % sur l'encaissé, c'est juste?"
+   ],
+   "avoid_when": [
+    "Pour des honoraires liés à un chantier: honoraires de suivi de travaux."
+   ],
+   "etapes": [
+    "Relire le taux et la base dans le mandat",
+    "Appliquer le taux aux loyers de la période",
+    "Ajouter la TVA et émettre la facture d'honoraires",
+    "Prélever sur le compte de l'immeuble et faire apparaître la ligne au décompte"
+   ]
+  },
+  {
+   "id": "honoraires-travaux-facturation",
+   "title": "Facturer les honoraires de suivi de travaux",
+   "description": "Honoraires particuliers dus pour la conduite d'un chantier, en plus des honoraires de gérance.",
+   "use_when": "Quand un chantier suivi par la gérance est terminé ou atteint une étape de facturation.",
+   "keywords": [
+    "honoraires",
+    "travaux",
+    "chantier"
+   ],
+   "examples": [
+    "La rénovation des cuisines est finie, on facture nos honoraires de suivi.",
+    "Honoraires sur le chantier de façade, 3 % du coût?"
+   ],
+   "avoid_when": [
+    "Pour les honoraires courants sur les loyers: honoraires de gérance."
+   ],
+   "etapes": [
+    "Vérifier que le mandat ou un accord écrit prévoit ces honoraires",
+    "Obtenir le coût final du chantier auprès de l'équipe entretien et travaux",
+    "Calculer et facturer avec la TVA",
+    "Imputer la facture au compte de travaux de l'immeuble"
+   ]
+  },
+  {
+   "id": "coordonnees-bancaires-proprietaire",
+   "title": "Changer les coordonnées bancaires d'un ou une propriétaire",
+   "description": "Modification du compte sur lequel les versements sont faits, avec contrôle contre la fraude.",
+   "use_when": "Quand un ou une propriétaire annonce un nouveau compte bancaire pour ses versements.",
+   "keywords": [
+    "coordonnées bancaires",
+    "compte",
+    "contrôle"
+   ],
+   "examples": [
+    "M. Aubort a changé de banque, voici son nouveau compte.",
+    "On a reçu un courriel demandant de verser sur un autre compte."
+   ],
+   "avoid_when": [
+    "Pour une nouvelle adresse postale ou électronique: changement d'adresse."
+   ],
+   "etapes": [
+    "Exiger une demande signée avec une attestation de la banque",
+    "Rappeler la personne au numéro déjà connu, jamais à celui du message",
+    "Faire saisir par une personne et valider par une autre",
+    "Confirmer le changement par courrier à l'ancienne adresse"
+   ]
+  },
+  {
+   "id": "changement-d-adresse",
+   "title": "Changement d'adresse",
+   "description": "Mise à jour de l'adresse de correspondance d'un ou une propriétaire.",
+   "use_when": "Quand un ou une propriétaire communique une nouvelle adresse postale ou électronique pour ses décomptes.",
+   "keywords": [
+    "adresse",
+    "correspondance",
+    "propriétaire"
+   ],
+   "examples": [
+    "La propriétaire déménage à Lugano le 1er septembre.",
+    "Les décomptes doivent maintenant partir chez la fiduciaire."
+   ],
+   "avoid_when": [
+    "Pour un nouveau compte bancaire: changer les coordonnées bancaires.",
+    "Pour l'adresse d'un ou une locataire: équipe location."
+   ],
+   "etapes": [
+    "Demander une confirmation écrite",
+    "Modifier l'adresse dans la fiche et dans tous les mandats liés",
+    "Vérifier le domicile fiscal si l'adresse est à l'étranger",
+    "Informer la personne responsable du mandat"
+   ]
+  },
+  {
+   "id": "mandat-ouverture-comptable",
+   "title": "Ouvrir la comptabilité d'un nouveau mandat",
+   "description": "Mise en place des comptes d'un immeuble repris en gérance.",
+   "use_when": "Quand un mandat de gérance vient d'être signé pour un immeuble.",
+   "keywords": [
+    "nouveau mandat",
+    "reprise",
+    "ouverture"
+   ],
+   "examples": [
+    "On reprend l'immeuble du chemin des Prés au 1er janvier.",
+    "Nouveau mandat signé, il faut créer l'immeuble en compta."
+   ],
+   "avoid_when": [
+    "Pour la fin d'un mandat: clôturer la comptabilité d'un mandat."
+   ],
+   "etapes": [
+    "Créer l'immeuble, le plan comptable et le compte bancaire dédié",
+    "Reprendre les soldes transmis par l'ancienne gérance: garanties, arriérés, acomptes de charges",
+    "Saisir le taux d'honoraires et la périodicité des versements",
+    "Contrôler le premier encaissement des loyers"
+   ]
+  },
+  {
+   "id": "mandat-cloture-comptable",
+   "title": "Clôturer la comptabilité d'un mandat",
+   "description": "Arrêt des comptes et remise des soldes quand un mandat prend fin.",
+   "use_when": "Quand un mandat de gérance est résilié ou qu'un immeuble est vendu.",
+   "keywords": [
+    "fin de mandat",
+    "clôture",
+    "remise"
+   ],
+   "examples": [
+    "L'immeuble est vendu au 30 juin, il faut clôturer.",
+    "Le propriétaire part chez une autre gérance."
+   ],
+   "avoid_when": [
+    "Pour un mandat qui commence: ouvrir la comptabilité d'un nouveau mandat."
+   ],
+   "etapes": [
+    "Arrêter les comptes à la date de fin du mandat",
+    "Établir le décompte final avec les charges en cours",
+    "Transmettre soldes, garanties et pièces à la personne qui reprend",
+    "Verser le solde et clore le compte bancaire de l'immeuble"
+   ]
+  },
+  {
+   "id": "attestation-fiscale-proprietaire",
+   "title": "Fournir l'attestation fiscale",
+   "description": "Récapitulatif annuel des revenus et des frais d'entretien déductibles d'un immeuble.",
+   "use_when": "Quand un ou une propriétaire demande les chiffres de son immeuble pour sa déclaration d'impôt.",
+   "keywords": [
+    "attestation fiscale",
+    "impôts",
+    "frais d'entretien"
+   ],
+   "examples": [
+    "La propriétaire a besoin du récapitulatif pour ses impôts.",
+    "Quels travaux de 2025 sont déductibles pour l'immeuble des Vignes?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Extraire les loyers encaissés de l'année civile",
+    "Séparer les dépenses d'entretien de celles qui apportent une plus-value",
+    "Éditer l'attestation avec la liste des factures",
+    "Envoyer et rappeler que la qualification fiscale finale revient à l'autorité"
+   ]
+  },
+  {
+   "id": "rapprochement-compte-immeuble",
+   "title": "Rapprocher le compte bancaire d'un immeuble",
+   "description": "Contrôle mensuel entre les écritures comptables et le relevé bancaire de l'immeuble.",
+   "use_when": "Quand le relevé bancaire mensuel d'un immeuble est disponible.",
+   "keywords": [
+    "rapprochement",
+    "banque",
+    "écritures"
+   ],
+   "examples": [
+    "Fais le rapprochement d'avril pour les immeubles du portefeuille B.",
+    "Il y a un écart de 1 240 francs sur le compte des Tilleuls."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Importer le relevé bancaire",
+    "Lettrer les encaissements de loyers et les paiements",
+    "Identifier chaque écriture non lettrée",
+    "Corriger ou documenter l'écart avant la fin du mois suivant"
+   ]
+  },
+  {
+   "id": "traiter-une-reclamation",
+   "title": "Traiter une réclamation",
+   "description": "Réponse à un ou une propriétaire qui conteste un chiffre de son décompte de gérance.",
+   "use_when": "Quand un ou une propriétaire conteste un montant, une imputation ou des honoraires sur un décompte reçu.",
+   "keywords": [
+    "réclamation",
+    "décompte",
+    "écart"
+   ],
+   "examples": [
+    "Le propriétaire ne comprend pas la ligne de 2 300 francs de serrurerie.",
+    "Elle dit qu'on a prélevé deux fois les honoraires."
+   ],
+   "avoid_when": [
+    "Si la contestation vient d'un ou une locataire sur ses charges: équipe charges et loyers."
+   ],
+   "etapes": [
+    "Retrouver la pièce justificative de l'écriture contestée",
+    "Vérifier l'imputation et le calcul",
+    "Corriger par une écriture datée si l'erreur est avérée",
+    "Répondre par écrit avec la pièce jointe"
+   ]
+  },
+  {
+   "id": "tva-immeuble-opte",
+   "title": "Tenir la TVA d'un immeuble avec option",
+   "description": "Décompte de TVA pour un immeuble dont les loyers commerciaux sont soumis à la taxe par option.",
+   "use_when": "Quand un immeuble avec option TVA sur des locaux commerciaux arrive à l'échéance de son décompte.",
+   "keywords": [
+    "TVA",
+    "option",
+    "locaux commerciaux"
+   ],
+   "examples": [
+    "Prépare le décompte TVA du trimestre pour l'immeuble de la rue du Marché.",
+    "On a un nouveau bail commercial avec TVA dans cet immeuble."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Séparer les loyers soumis des loyers d'habitation exonérés",
+    "Calculer l'impôt préalable récupérable selon la clé de surfaces",
+    "Établir le décompte et le faire valider",
+    "Transmettre les chiffres au ou à la propriétaire ou déposer selon le mandat"
+   ]
+  },
+  {
+   "id": "retenue-travaux-versement",
+   "title": "Constituer une retenue pour travaux",
+   "description": "Mise en réserve d'une part des loyers en vue de travaux décidés.",
+   "use_when": "Quand des travaux sont approuvés et qu'il faut réduire les versements pour les financer.",
+   "keywords": [
+    "retenue",
+    "réserve",
+    "travaux"
+   ],
+   "examples": [
+    "On retient 5 000 francs par mois jusqu'au chantier des fenêtres.",
+    "Le propriétaire préfère une retenue plutôt qu'un apport."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Fixer avec le ou la propriétaire le montant et la durée de la retenue",
+    "Paramétrer la retenue sur les versements périodiques",
+    "Faire apparaître la réserve sur chaque décompte",
+    "Libérer le solde à la fin du chantier"
+   ]
+  },
+  {
+   "id": "perte-sur-loyer-comptabilisation",
+   "title": "Comptabiliser une perte sur loyer",
+   "description": "Passage en perte d'un loyer irrécouvrable, uniquement après un acte de défaut de biens ou un abandon de créance transmis par le contentieux locatif.",
+   "use_when": "Quand le contentieux locatif signale qu'une créance de loyer ne sera pas recouvrée.",
+   "keywords": [
+    "perte sur loyer",
+    "irrécouvrable",
+    "acte de défaut de biens"
+   ],
+   "examples": [
+    "Le contentieux a reçu un acte de défaut de biens pour l'ancien locataire du 2B.",
+    "On passe en perte les 3 600 francs du studio?"
+   ],
+   "avoid_when": [
+    "Tant que la procédure de recouvrement est en cours: contentieux locatif."
+   ],
+   "etapes": [
+    "Obtenir la pièce du contentieux: acte de défaut de biens ou abandon approuvé",
+    "Passer l'écriture de perte sur le compte de l'immeuble",
+    "Mentionner la perte au prochain décompte de gérance",
+    "Conserver la créance en suivi hors bilan"
+   ]
+  }
+ ]
+}

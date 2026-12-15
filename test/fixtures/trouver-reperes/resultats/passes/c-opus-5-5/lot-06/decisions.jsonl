@@ -1,0 +1,12 @@
+{"n": 101, "ouverts": ["agents/groupe__rh-paie.md", "agents/groupe__rh-developpement.md"], "decision": {"issue": "question", "texte": "Karim Bensaïd quitte-t-il le groupe (démission, licenciement ou fin de contrat), part-il à la retraite, ou change-t-il d'équipe ou d'entité à l'intérieur du groupe ?", "options": ["groupe:rh-paie/traiter-depart-fin-contrat", "groupe:rh-paie/traiter-depart-retraite", "groupe:rh-developpement/mobilite-interne-meme-entite", "groupe:rh-developpement/mobilite-interne-entre-entites"]}}
+{"n": 102, "ouverts": ["agents/groupe__rh-paie.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/traiter-conge-maternite"]}}
+{"n": 103, "ouverts": ["agents/groupe__rh-developpement.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-nouvelle-creation"]}}
+{"n": 104, "ouverts": ["agents/groupe__communication.md"], "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 105, "ouverts": ["agents/groupe__conformite-risques.md"], "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 106, "ouverts": ["agents/groupe__services-generaux.md"], "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 107, "ouverts": ["agents/groupe__it-securite-projets.md", "agents/groupe__it-support.md"], "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 108, "ouverts": ["agents/groupe__it-support.md"], "decision": {"issue": "destination", "destinations": ["groupe:it-support/reinit-mdp-compte-bloque"]}}
+{"n": 109, "ouverts": ["agents/banque__prevoyance.md", "agents/groupe__rh-paie.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 110, "ouverts": ["agents/banque__guichets.md"], "decision": {"issue": "destination", "destinations": ["banque:guichets/difference-caisse-importante"]}}
+{"n": 111, "ouverts": ["agents/groupe__rh-developpement.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 112, "ouverts": ["agents/groupe__finances.md"], "decision": {"issue": "destination", "destinations": ["groupe:finances/litige-facture-fournisseur"]}}

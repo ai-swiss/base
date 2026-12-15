@@ -1,0 +1,12 @@
+{"n":52,"decision":{"issue":"destination","destinations":["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n":53,"decision":{"issue":"destination","destinations":["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n":54,"decision":{"issue":"destination","destinations":["banque:cartes/blq-perte-vol"]}}
+{"n":55,"decision":{"issue":"destination","destinations":["groupe:finances/ndf-saisie-controle"]}}
+{"n":56,"decision":{"issue":"question","options":["banque:comptes/enregistrer-procuration-compte-prive","banque:successions/recevoir-mandat-inaptitude-non-valide","banque:successions/activer-mandat-inaptitude-valide"],"texte":"Mme Favre est-elle encore capable de discernement et demande-t-elle elle-même à donner procuration à son fils, ou son fils agit-il parce qu'elle ne peut plus décider seule (mandat pour cause d'inaptitude, curatelle)?"}}
+{"n":57,"decision":{"issue":"destination","destinations":["groupe:finances/ndf-saisie-controle"]}}
+{"n":58,"decision":{"issue":"destination","destinations":["banque:successions/enregistrer-deces-client"]}}
+{"n":59,"decision":{"issue":"destination","destinations":["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n":60,"decision":{"issue":"destination","destinations":["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n":61,"decision":{"issue":"destination","destinations":["groupe:finances/ff-sans-bon-commande"]}}
+{"n":62,"decision":{"issue":"abstention"}}
+{"n":63,"decision":{"issue":"destination","destinations":["groupe:conformite-risques/rca-invitation-evenement"]}}

@@ -1,0 +1,456 @@
+{
+  "agent": {
+    "id": "rh-developpement",
+    "title": "Recrutement et formation",
+    "description": "Accompagne les entités du groupe pour ouvrir des postes, recruter, intégrer, former et faire évoluer leur personnel.",
+    "use_when": "Quand la demande concerne un poste à pourvoir, une candidature, l'intégration, la formation, les entretiens annuels ou la mobilité interne.",
+    "keywords": [
+      "recrutement",
+      "formation",
+      "entretien annuel",
+      "mobilité interne"
+    ]
+  },
+  "fiches": [
+    {
+      "id": "ouvrir-poste-nouvelle-creation",
+      "title": "Ouvrir un poste nouvellement créé",
+      "description": "Fait valider et ouvre au recrutement un poste qui n'existait pas dans l'effectif.",
+      "use_when": "Quand une hiérarchie veut recruter sur un poste qui s'ajoute à l'effectif actuel.",
+      "keywords": [
+        "création de poste",
+        "effectif",
+        "validation budgétaire"
+      ],
+      "examples": [
+        "On veut créer un deuxième poste de gestionnaire de sinistres à Sion, quelle est la marche à suivre?",
+        "Il me faut une personne de plus dans l'équipe, le poste n'est pas au budget."
+      ],
+      "avoid_when": [
+        "Le poste existe et se libère: voir le remplacement d'un départ."
+      ],
+      "etapes": [
+        "Recevoir la demande motivée avec le taux et la classe de fonction visée.",
+        "Vérifier avec le contrôle de gestion que le poste est au budget, sinon demander un arbitrage.",
+        "Faire signer la création par la direction de l'entité.",
+        "Rédiger le descriptif de poste avec la hiérarchie et ouvrir la réquisition."
+      ]
+    },
+    {
+      "id": "ouvrir-poste-remplacement-depart",
+      "title": "Ouvrir un poste en remplacement",
+      "description": "Ouvre au recrutement un poste existant libéré par un départ ou une mobilité.",
+      "use_when": "Quand une personne quitte son poste et que la hiérarchie veut la remplacer.",
+      "keywords": [
+        "remplacement",
+        "poste vacant",
+        "réquisition"
+      ],
+      "examples": [
+        "Ma comptable part fin février, je veux la remplacer à l'identique.",
+        "Remplacement d'un départ à la retraite, mais à 80 % au lieu de 100 %."
+      ],
+      "avoid_when": [
+        "Le poste s'ajoute à l'effectif: voir la création de poste.",
+        "Il faut quelqu'un tout de suite pour quelques semaines: voir la demande urgente."
+      ],
+      "etapes": [
+        "Confirmer la date de départ avec la paie.",
+        "Revoir le descriptif de poste existant et l'adapter si nécessaire.",
+        "Ouvrir la réquisition sans nouvelle validation budgétaire si le taux et la classe ne changent pas.",
+        "Vérifier d'abord le vivier et les souhaits de mobilité interne."
+      ]
+    },
+    {
+      "id": "rediger-publier-annonce-emploi",
+      "title": "Rédiger et publier une annonce",
+      "description": "Rédige l'annonce d'un poste ouvert et la diffuse sur les canaux retenus.",
+      "use_when": "Quand un poste est ouvert et qu'il faut le publier.",
+      "keywords": [
+        "annonce",
+        "offre d'emploi",
+        "publication"
+      ],
+      "examples": [
+        "Peux-tu me rédiger l'annonce pour le poste d'acheteur ou acheteuse junior?",
+        "Sur quels sites on publie un poste technique pour Arvelin Énergies à Berne?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Reprendre le descriptif de poste et le traduire en annonce épicène.",
+        "Faire relire par la hiérarchie et choisir les langues de publication.",
+        "Publier d'abord sur l'intranet pendant cinq jours, puis en externe.",
+        "Noter la date de fin de publication dans le suivi du poste."
+      ]
+    },
+    {
+      "id": "republier-annonce-sans-candidatures",
+      "title": "Relancer une annonce restée sans suite",
+      "description": "Reprend une annonce qui n'a pas attiré de candidatures valables après un mois.",
+      "use_when": "Quand une annonce publiée depuis plus de quatre semaines n'a donné aucun dossier retenu.",
+      "keywords": [
+        "republier",
+        "annonce infructueuse",
+        "sourcing"
+      ],
+      "examples": [],
+      "avoid_when": [
+        "Le poste n'a encore jamais été publié: voir la rédaction de l'annonce."
+      ],
+      "etapes": [
+        "Compter les vues et les candidatures par canal.",
+        "Revoir avec la hiérarchie les exigences qui écartent trop de monde.",
+        "Réécrire le titre et l'accroche, ajouter un canal spécialisé.",
+        "Décider avec l'entité d'un mandat à un cabinet si la seconde publication échoue."
+      ]
+    },
+    {
+      "id": "presel-dossiers-candidature",
+      "title": "Présel dossiers",
+      "description": "Trie les dossiers reçus pour un poste et propose une liste courte à la hiérarchie.",
+      "use_when": "Quand les candidatures d'un poste sont arrivées et qu'il faut les trier.",
+      "keywords": [
+        "présélection",
+        "tri",
+        "liste courte"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Classer les dossiers en A, B, C selon les critères du descriptif de poste.",
+        "Écarter les données sans rapport avec le poste (photo, état civil) de la grille.",
+        "Proposer cinq dossiers A au maximum à la hiérarchie.",
+        "Accuser réception aux autres et les garder en attente jusqu'à la décision."
+      ]
+    },
+    {
+      "id": "organiser-entretien-premier-tour",
+      "title": "Organiser un premier entretien",
+      "description": "Planifie et prépare le premier entretien d'une personne candidate.",
+      "use_when": "Quand une personne de la liste courte est convoquée pour la première fois.",
+      "keywords": [
+        "entretien",
+        "premier tour",
+        "convocation"
+      ],
+      "examples": [
+        "J'ai trois personnes à voir la semaine prochaine pour le poste de juriste, tu me prépares la grille?"
+      ],
+      "avoid_when": [
+        "La personne a déjà passé un premier entretien: voir l'ET2."
+      ],
+      "etapes": [
+        "Proposer deux créneaux et réserver une salle ou un lien de visioconférence.",
+        "Envoyer la convocation avec les noms des personnes présentes.",
+        "Préparer la grille d'entretien à partir du descriptif de poste.",
+        "Recueillir l'avis écrit de la hiérarchie dans les 48 heures."
+      ]
+    },
+    {
+      "id": "organiser-entretien-second-tour",
+      "title": "ET2 avec panel",
+      "description": "Organise le second entretien devant un panel, avec mise en situation.",
+      "use_when": "Quand une personne retenue au premier tour doit être revue avant la décision.",
+      "keywords": [
+        "second entretien",
+        "panel",
+        "mise en situation"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Composer le panel: hiérarchie, ressources humaines, un·e futur·e collègue.",
+        "Préparer la mise en situation avec la hiérarchie.",
+        "Demander l'accord de la personne avant la prise de références.",
+        "Consolider les notes du panel et formuler la recommandation."
+      ]
+    },
+    {
+      "id": "envoyer-reponse-negative-candidature",
+      "title": "Répondre négativement à une candidature",
+      "description": "Informe une personne candidate que son dossier n'est pas retenu.",
+      "use_when": "Quand une candidature est écartée, après tri ou après entretien.",
+      "keywords": [
+        "refus",
+        "réponse négative",
+        "candidature"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Choisir le modèle selon l'étape atteinte: tri, premier ou second entretien.",
+        "Après un entretien, téléphoner avant d'écrire.",
+        "Ne donner que des motifs liés aux exigences du poste.",
+        "Supprimer le dossier après trois mois, sauf accord pour le vivier."
+      ]
+    },
+    {
+      "id": "preparer-offre-engagement",
+      "title": "Préparer une offre d'engagement",
+      "description": "Fixe les conditions et rédige la proposition faite à la personne retenue.",
+      "use_when": "Quand la personne finaliste est choisie et qu'il faut lui faire une offre. Sauf pour les membres de direction: leur contrat est rédigé par le service juridique.",
+      "keywords": [
+        "offre",
+        "conditions d'engagement",
+        "classe de salaire"
+      ],
+      "examples": [
+        "On a choisi notre candidate, quel salaire puis-je proposer dans la classe 9?",
+        "La personne demande six semaines de vacances, qui peut accepter?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Positionner le salaire dans la classe de fonction selon l'expérience.",
+        "Faire valider toute condition hors grille par la direction de l'entité.",
+        "Envoyer l'offre écrite avec un délai de réponse de sept jours.",
+        "À l'acceptation, faire établir le contrat et le transmettre signé à la paie."
+      ]
+    },
+    {
+      "id": "onboarding-j1-nouvelle-personne",
+      "title": "Onboarding J1",
+      "description": "Prépare le programme d'accueil du premier jour et des premières semaines.",
+      "use_when": "Quand une nouvelle personne arrive et qu'il faut organiser son accueil.",
+      "keywords": [
+        "intégration",
+        "accueil",
+        "premier jour"
+      ],
+      "examples": [
+        "Ma nouvelle collègue commence lundi, qu'est-ce qui doit être prêt?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Envoyer à la hiérarchie la liste de contrôle d'accueil dix jours avant l'arrivée.",
+        "Faire commander le poste de travail, les accès et le badge auprès des équipes concernées.",
+        "Désigner une marraine ou un parrain dans l'équipe.",
+        "Inscrire la personne à la prochaine journée d'accueil du groupe."
+      ]
+    },
+    {
+      "id": "bilan-fin-periode-essai",
+      "title": "Bilan de fin de période d'essai",
+      "description": "Conduit le point de fin de temps d'essai et consigne la décision.",
+      "use_when": "Quand une personne arrive au terme de ses trois mois d'essai.",
+      "keywords": [
+        "période d'essai",
+        "bilan",
+        "confirmation"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Rappeler l'échéance à la hiérarchie trois semaines avant.",
+        "Fournir le formulaire de bilan et recueillir l'auto-évaluation.",
+        "Consigner la décision: confirmation, prolongation ou fin.",
+        "En cas de fin, prévenir la paie avant l'échéance du temps d'essai."
+      ]
+    },
+    {
+      "id": "inscrire-formation-catalogue-interne",
+      "title": "Inscrire à une formation du catalogue",
+      "description": "Inscrit une personne à un cours du catalogue interne du groupe.",
+      "use_when": "Quand une personne veut suivre une formation proposée par le groupe. Sauf pour les modules obligatoires de sécurité informatique: ils sont attribués par l'équipe projets et sécurité informatiques.",
+      "keywords": [
+        "formation interne",
+        "catalogue",
+        "inscription"
+      ],
+      "examples": [],
+      "avoid_when": [
+        "Le cours est donné par un organisme externe et il est payant: voir la formation externe."
+      ],
+      "etapes": [
+        "Vérifier les places disponibles et les prérequis.",
+        "Obtenir l'accord de la hiérarchie.",
+        "Inscrire la personne et envoyer la convocation.",
+        "Enregistrer la présence dans l'historique de formation."
+      ]
+    },
+    {
+      "id": "demande-formation-externe-payante",
+      "title": "Demande de formation externe",
+      "description": "Instruit une demande de formation externe payante et, au-dessus de 3 000 francs, une convention de remboursement.",
+      "use_when": "Quand une personne demande que le groupe finance un cours ou un diplôme auprès d'un organisme externe.",
+      "keywords": [
+        "formation externe",
+        "convention de formation",
+        "financement"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Recevoir la demande avec le programme, le coût et les jours d'absence.",
+        "Vérifier le lien avec le poste ou le plan de développement.",
+        "Au-dessus de 3 000 francs, établir une convention avec clause de remboursement en cas de départ.",
+        "Faire valider par la hiérarchie et le budget de formation de l'entité.",
+        "Transmettre la facture de l'organisme à la comptabilité."
+      ]
+    },
+    {
+      "id": "lancer-campagne-entretiens-annuels",
+      "title": "Lancer la campagne EAD",
+      "description": "Ouvre la campagne annuelle des entretiens d'appréciation et de développement pour une entité.",
+      "use_when": "Quand la période des entretiens annuels commence.",
+      "keywords": [
+        "entretien annuel",
+        "EAD",
+        "campagne"
+      ],
+      "examples": [
+        "Quand faut-il ouvrir les formulaires d'entretien annuel pour la banque cette année?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Fixer le calendrier avec la direction de l'entité.",
+        "Ouvrir les formulaires et mettre à jour les rattachements hiérarchiques.",
+        "Informer les équipes et proposer une séance de préparation aux responsables.",
+        "Relancer à mi-parcours et sortir le taux de réalisation à la clôture."
+      ]
+    },
+    {
+      "id": "traiter-desaccord-entretien-annuel",
+      "title": "Traiter une réclamation",
+      "description": "Instruit le désaccord d'une personne avec l'appréciation reçue à son entretien annuel.",
+      "use_when": "Quand une personne conteste par écrit l'évaluation de son entretien annuel.",
+      "keywords": [
+        "désaccord",
+        "évaluation",
+        "second regard"
+      ],
+      "examples": [
+        "Une personne de mon équipe refuse de signer son entretien annuel, que dois-je faire?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Accuser réception du désaccord et vérifier le délai de dix jours.",
+        "Entendre séparément la personne et sa hiérarchie directe.",
+        "Organiser un entretien de second regard avec le niveau hiérarchique supérieur.",
+        "Verser la décision et les commentaires des deux parties au dossier."
+      ]
+    },
+    {
+      "id": "mobilite-interne-meme-entite",
+      "title": "Mobilité interne dans la même entité",
+      "description": "Organise le changement de poste d'une personne qui reste dans son entité.",
+      "use_when": "Quand une personne change de poste ou d'équipe sans changer d'entité.",
+      "keywords": [
+        "mobilité",
+        "changement de poste",
+        "avenant"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que la personne a postulé sur le poste publié en interne.",
+        "Fixer la date de transfert entre les deux hiérarchies, trois mois au plus.",
+        "Faire établir l'avenant au contrat et l'annoncer à la paie.",
+        "Ouvrir le remplacement du poste quitté."
+      ]
+    },
+    {
+      "id": "mobilite-interne-entre-entites",
+      "title": "Transfert entre deux entités du groupe",
+      "description": "Organise le passage d'une personne d'une entité du groupe à une autre, avec changement d'employeur.",
+      "use_when": "Quand une personne passe d'une entité à une autre, par exemple de la banque à l'assurance.",
+      "keywords": [
+        "transfert",
+        "inter-entités",
+        "nouveau contrat"
+      ],
+      "examples": [
+        "Une gestionnaire d'Arvelin Immobilier a été retenue à la banque, on fait un nouveau contrat ou un avenant?"
+      ],
+      "avoid_when": [
+        "La personne reste dans la même entité: voir la mobilité dans la même entité."
+      ],
+      "etapes": [
+        "Faire convenir la date de transfert par les deux directions.",
+        "Préparer un nouveau contrat avec reprise de l'ancienneté et sans temps d'essai.",
+        "Régler le sort des soldes de vacances et d'heures avec la paie.",
+        "Signaler le transfert au support informatique pour les accès."
+      ]
+    },
+    {
+      "id": "candidature-spontanee-mise-vivier",
+      "title": "Mise au vivier",
+      "description": "Traite une candidature spontanée et la conserve, avec accord, pour de futurs postes.",
+      "use_when": "Quand un dossier arrive sans poste ouvert correspondant.",
+      "keywords": [
+        "candidature spontanée",
+        "vivier"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Accuser réception dans les cinq jours.",
+        "Demander l'accord écrit de la personne pour conserver son dossier douze mois.",
+        "Étiqueter le dossier par métier, région et langues.",
+        "Supprimer le dossier à l'échéance ou sur demande."
+      ]
+    },
+    {
+      "id": "engager-apprenti-ou-stagiaire",
+      "title": "Engager une personne en apprentissage ou en stage",
+      "description": "Recrute et encadre administrativement un·e apprenti·e ou un·e stagiaire.",
+      "use_when": "Quand une équipe veut accueillir une personne en formation initiale ou en stage.",
+      "keywords": [
+        "apprentissage",
+        "stage",
+        "formateur"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que l'équipe dispose d'une personne formatrice reconnue.",
+        "Publier la place et organiser un stage d'observation de deux jours.",
+        "Faire signer le contrat d'apprentissage ou la convention de stage, par le ou la représentant·e légal·e si la personne est mineure.",
+        "Planifier les points semestriels avec l'école."
+      ]
+    },
+    {
+      "id": "etablir-plan-developpement-individuel",
+      "title": "PDI",
+      "description": "Construit avec une personne et sa hiérarchie un plan de développement sur douze à vingt-quatre mois.",
+      "use_when": "Quand une personne identifiée pour évoluer a besoin d'un plan de développement.",
+      "keywords": [
+        "plan de développement",
+        "PDI",
+        "relève"
+      ],
+      "examples": [
+        "La personne qui me seconde doit reprendre l'équipe dans deux ans, comment je structure son développement?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Partir des conclusions du dernier entretien annuel.",
+        "Définir deux ou trois compétences cibles avec la hiérarchie.",
+        "Choisir les moyens: formation, mission, mentorat.",
+        "Fixer des jalons semestriels et inscrire le plan au dossier."
+      ]
+    },
+    {
+      "id": "demande-urgente-renfort-temporaire",
+      "title": "Demande urgente",
+      "description": "Fait venir en quelques jours une personne intérimaire pour une absence imprévue.",
+      "use_when": "Quand une équipe a besoin d'un renfort temporaire sans délai. Sauf pour le personnel soignant: les remplacements au pied levé passent par la planification des cliniques.",
+      "keywords": [
+        "intérim",
+        "renfort",
+        "urgent"
+      ],
+      "examples": [
+        "Ma réceptionniste est hospitalisée pour un mois, il me faut quelqu'un dès jeudi."
+      ],
+      "avoid_when": [
+        "Il manque une infirmière ou un infirmier pour une garde: planification du personnel soignant."
+      ],
+      "etapes": [
+        "Faire préciser la durée, le taux et les tâches.",
+        "Vérifier si une personne à temps partiel du groupe peut augmenter son taux.",
+        "Sinon, commander la mission auprès d'une agence sous contrat-cadre.",
+        "Prévenir le support informatique pour un accès temporaire."
+      ]
+    }
+  ]
+}

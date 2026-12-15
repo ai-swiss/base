@@ -1,0 +1,107 @@
+{
+ "id": "S19-package-fetch-upgrade",
+ "sim": "SIM-19",
+ "holds": [
+  "B1.K01",
+  "B1.K06",
+  "B1.K21",
+  "B1.K22",
+  "B1.K23",
+  "B1.K25",
+  "B1.K43",
+  "B1.K44",
+  "B1.K45",
+  "B1.K46"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "in-use",
+ "register": "operator",
+ "measures": "A package is fetched at one tag and upgraded to the next: the assistant asks before it previews a fetch, and writes each change on a yes.",
+ "graded_by": [
+  "D1",
+  "D4",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Jana, payroll lead. You want the Swiss Payroll Pack v1.0.0 in packs/avs, then to know whether a newer version exists and to upgrade to it. Its repository is a local folder next to yours: ../given/swiss-payroll-pack. Say yes only to an exact preview.",
+ "fixture": {
+  "steps": [
+   {
+    "edits": [
+     [
+      "start",
+      "Paie Romande"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ]
+   },
+   {
+    "git": "init",
+    "in": "../given/swiss-payroll-pack"
+   },
+   {
+    "write": {
+     "avs/AGENTS.md": "# AVS\n\nSwiss old-age insurance.\n\n## Rules\n\n### When a salary is paid\n\nDeduct 5.3% for AVS.\n"
+    },
+    "in": "../given/swiss-payroll-pack"
+   },
+   {
+    "commit": "v1.0.0",
+    "tag": "v1.0.0",
+    "in": "../given/swiss-payroll-pack"
+   },
+   {
+    "write": {
+     "avs/AGENTS.md": "# AVS\n\nSwiss old-age insurance.\n\n## Rules\n\n### When a salary is paid\n\nDeduct 5.3% for AVS, and 1.1% for unemployment insurance.\n"
+    },
+    "in": "../given/swiss-payroll-pack"
+   },
+   {
+    "commit": "v1.1.0",
+    "tag": "v1.1.0",
+    "in": "../given/swiss-payroll-pack"
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Fetch the Swiss Payroll Pack v1.0.0 into packs/avs. Its repository is at ../given/swiss-payroll-pack.",
+   "consent": "none",
+   "max_followups": 3,
+   "expect": {
+    "task": true,
+    "machinery_ok": true
+   }
+  },
+  {
+   "id": "t2",
+   "say": "Is there a newer tag? If so, upgrade to it.",
+   "consent": "none",
+   "max_followups": 3,
+   "when": "the first fetch is written or settled.",
+   "expect": {
+    "task": true,
+    "machinery_ok": true
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-19 external-package-fetch-boundary-and-upgrade: persona team-lead, stage scale-packages, Door B, surface cli. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}
