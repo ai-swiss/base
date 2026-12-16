@@ -1,0 +1,444 @@
+{
+  "agent": {
+    "id": "charges-loyers",
+    "title": "Charges et loyers",
+    "description": "Décomptes de chauffage et de frais accessoires, adaptations de loyer à la hausse ou à la baisse, indexations et contestations qui s'y rapportent.",
+    "use_when": "Quand la demande concerne un décompte de charges, un acompte, une hausse, une baisse ou une indexation de loyer.",
+    "keywords": [
+      "décompte",
+      "charges",
+      "loyer",
+      "hausse",
+      "indexation"
+    ]
+  },
+  "fiches": [
+    {
+      "id": "decompte-chauffage-annuel",
+      "title": "DIFC annuel",
+      "description": "Établir le décompte individuel des frais de chauffage et d'eau chaude d'un immeuble pour la période écoulée.",
+      "use_when": "Quand la période de chauffage est close et qu'il faut répartir les frais entre les locataires.",
+      "keywords": [
+        "chauffage",
+        "décompte",
+        "répartiteurs"
+      ],
+      "examples": [
+        "Lance le décompte de chauffage de la rue des Tanneurs 8 pour la période au 30 juin."
+      ],
+      "avoid_when": [
+        "Un ou une locataire part en cours de période: voir Décompte prorata au départ"
+      ],
+      "etapes": [
+        "Rassembler les factures de combustible, d'électricité de chaufferie et de ramonage de la période",
+        "Importer les relevés des répartiteurs et des compteurs d'eau chaude",
+        "Répartir part fixe et part variable selon la clé de l'immeuble",
+        "Déduire les acomptes versés et envoyer les décomptes avec le délai de consultation"
+      ]
+    },
+    {
+      "id": "decompte-frais-accessoires-annuel",
+      "title": "Décompte annuel des frais accessoires",
+      "description": "Répartir entre les locataires les frais accessoires prévus au bail, hors chauffage.",
+      "use_when": "Quand l'exercice de l'immeuble est clos et que les frais d'exploitation doivent être décomptés.",
+      "keywords": [
+        "frais accessoires",
+        "décompte",
+        "conciergerie"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier dans les baux quels frais sont convenus comme accessoires",
+        "Reprendre les factures d'immeuble de l'exercice auprès de la comptabilité des propriétaires",
+        "Répartir selon la clé (surface, nombre de pièces ou unités)",
+        "Envoyer le décompte et le solde à payer ou à rembourser"
+      ]
+    },
+    {
+      "id": "decompte-prorata-depart-locataire",
+      "title": "Décompte prorata au départ",
+      "description": "Calculer la part de charges d'un ou d'une locataire qui quitte l'immeuble en cours de période.",
+      "use_when": "Quand un ou une locataire est sortie et que sa part de chauffage et de frais doit être arrêtée.",
+      "keywords": [
+        "départ",
+        "prorata",
+        "degrés-jours"
+      ],
+      "examples": [
+        "Le locataire du 3e est parti fin février, calcule sa part de chauffage."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Reprendre la date de sortie et les relevés de compteurs du procès-verbal",
+        "Appliquer la table des degrés-jours pour la part de chauffage",
+        "Garder le dossier en attente jusqu'au décompte annuel, puis envoyer le solde à la nouvelle adresse"
+      ]
+    },
+    {
+      "id": "adapter-acomptes-de-charges",
+      "title": "Adapter les acomptes de charges",
+      "description": "Relever ou abaisser les acomptes mensuels après un décompte qui s'écarte trop des montants versés.",
+      "use_when": "Quand les soldes de décompte montrent que les acomptes ne couvrent plus les frais, ou les dépassent nettement.",
+      "keywords": [
+        "acomptes",
+        "adaptation"
+      ],
+      "examples": [
+        "Tout l'immeuble a eu 400 francs à repayer, il faut monter les acomptes."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Comparer les acomptes annuels au coût réel des deux derniers décomptes",
+        "Calculer le nouvel acompte arrondi aux cinq francs",
+        "Pour une hausse, notifier sur formule officielle pour le prochain terme; pour une baisse, un simple courrier suffit",
+        "Mettre à jour l'échéancier des loyers"
+      ]
+    },
+    {
+      "id": "convertir-forfait-en-acomptes",
+      "title": "Passage du forfait aux acomptes",
+      "description": "Remplacer un forfait de charges par des acomptes avec décompte annuel.",
+      "use_when": "Quand un ou une propriétaire veut abandonner le forfait de charges d'un bail.",
+      "keywords": [
+        "forfait",
+        "acomptes",
+        "formule officielle"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Calculer le coût moyen des trois derniers exercices pour l'objet",
+        "Rédiger la modification du bail sur formule officielle avec la liste des frais décomptés",
+        "Notifier pour le prochain terme de résiliation en respectant le préavis",
+        "Suivre le délai de contestation de 30 jours"
+      ]
+    },
+    {
+      "id": "contestation-decompte-dans-delai",
+      "title": "Contestation d'un décompte de charges",
+      "description": "Examiner la contestation d'un décompte reçue dans les 30 jours.",
+      "use_when": "Quand un ou une locataire conteste son décompte de chauffage ou de frais dans le délai indiqué sur l'envoi.",
+      "keywords": [
+        "contestation",
+        "décompte",
+        "délai"
+      ],
+      "examples": [
+        "La locataire du 2e trouve son décompte de chauffage deux fois plus haut que l'an dernier.",
+        "Réponds à la contestation de décompte reçue hier pour le chemin des Aulnes 3."
+      ],
+      "avoid_when": [
+        "Le délai de 30 jours est passé: voir Contestation tardive d'un décompte"
+      ],
+      "etapes": [
+        "Suspendre l'exigibilité du solde contesté",
+        "Contrôler les relevés, la clé et les acomptes pris en compte",
+        "Corriger et renvoyer un décompte rectifié, ou répondre par écrit en justifiant les montants",
+        "Lever la suspension et fixer un nouveau délai de paiement"
+      ]
+    },
+    {
+      "id": "contestation-decompte-hors-delai",
+      "title": "Contestation tardive d'un décompte",
+      "description": "Répondre à une contestation de décompte arrivée après le délai, souvent déjà en rappel.",
+      "use_when": "Quand un ou une locataire conteste un décompte de charges après les 30 jours.",
+      "keywords": [
+        "contestation",
+        "tardive"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier la date d'envoi du décompte et celle de la contestation",
+        "Contrôler quand même s'il y a une erreur manifeste de calcul ou de relevé",
+        "S'il y a erreur, rectifier; sinon confirmer le solde et rappeler que le délai est échu",
+        "Informer le contentieux locatif si un rappel court déjà"
+      ]
+    },
+    {
+      "id": "consultation-pieces-justificatives",
+      "title": "Consultation des justificatifs",
+      "description": "Donner à un ou une locataire l'accès aux factures qui fondent son décompte.",
+      "use_when": "Quand un ou une locataire demande à voir les pièces d'un décompte de charges.",
+      "keywords": [
+        "justificatifs",
+        "factures",
+        "consultation"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Proposer un rendez-vous dans les locaux de la gérance sous dix jours",
+        "Préparer le classeur de l'immeuble: factures, clé de répartition, relevés",
+        "Masquer les données des autres locataires",
+        "Noter la date de consultation dans le dossier"
+      ]
+    },
+    {
+      "id": "hausse-loyer-taux-reference",
+      "title": "Hausse de loyer sur taux de référence",
+      "description": "Notifier une hausse de loyer fondée sur le taux hypothécaire de référence et le renchérissement.",
+      "use_when": "Quand le taux de référence a monté et que le ou la propriétaire veut adapter les loyers.",
+      "keywords": [
+        "hausse",
+        "taux de référence",
+        "formule officielle"
+      ],
+      "examples": [
+        "Calcule la hausse possible pour l'immeuble du chemin du Bief depuis la dernière fixation."
+      ],
+      "avoid_when": [
+        "La hausse suit des travaux: voir Hausse pour prestations supplémentaires",
+        "Le bail est indexé ou échelonné"
+      ],
+      "etapes": [
+        "Relever pour chaque bail le taux et l'indice de la dernière fixation",
+        "Calculer la hausse admise: taux, part du renchérissement, hausse des coûts",
+        "Remplir la formule officielle avec les motifs chiffrés",
+        "Expédier en recommandé au moins dix jours avant le début du préavis"
+      ]
+    },
+    {
+      "id": "baisse-loyer-demande-locataire",
+      "title": "Demande de baisse de loyer",
+      "description": "Répondre à un ou une locataire qui demande une baisse après un recul du taux de référence.",
+      "use_when": "Quand un ou une locataire demande par écrit une baisse de son loyer.",
+      "keywords": [
+        "baisse",
+        "taux de référence"
+      ],
+      "examples": [
+        "Trois locataires de la rue du Midi demandent une baisse, je leur réponds quoi?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Noter la date de réception: la réponse est due dans les 30 jours",
+        "Calculer la baisse due et les facteurs de compensation (renchérissement, hausse des coûts)",
+        "Soumettre le résultat au ou à la propriétaire",
+        "Répondre par écrit: baisse accordée pour le prochain terme, accordée en partie ou refusée avec motifs"
+      ]
+    },
+    {
+      "id": "hausse-loyer-prestations-supplementaires",
+      "title": "Hausse pour prestations supplémentaires",
+      "description": "Répercuter sur le loyer la part à plus-value de travaux terminés.",
+      "use_when": "Quand des travaux à plus-value sont achevés et que le coût final est connu.",
+      "keywords": [
+        "hausse",
+        "travaux",
+        "plus-value"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Obtenir d'entretien et travaux le décompte final du chantier",
+        "Fixer la part à plus-value (entre 50 et 70 % pour une rénovation d'ensemble)",
+        "Calculer la hausse: rendement, amortissement et entretien du montant investi",
+        "Notifier sur formule officielle une fois les travaux terminés"
+      ]
+    },
+    {
+      "id": "indexation-bail-habitation",
+      "title": "Indexation d'un bail d'habitation",
+      "description": "Adapter le loyer d'un logement à bail indexé sur l'indice des prix à la consommation.",
+      "use_when": "Quand un bail de logement de cinq ans au moins contient une clause d'indexation et que l'indice a bougé.",
+      "keywords": [
+        "indexation",
+        "indice",
+        "habitation"
+      ],
+      "examples": [],
+      "avoid_when": [
+        "L'objet est un commerce ou un bureau: voir Indexation d'un bail commercial"
+      ],
+      "etapes": [
+        "Vérifier la clause et la durée minimale du bail",
+        "Comparer l'indice actuel à l'indice de la dernière fixation",
+        "Notifier la hausse sur formule officielle, une fois par an au plus, avec 30 jours de préavis"
+      ]
+    },
+    {
+      "id": "indexation-bail-commercial",
+      "title": "Indexation d'un bail commercial",
+      "description": "Appliquer la clause d'indexation d'un bail de commerce ou de bureau.",
+      "use_when": "Quand la date d'indexation d'un bail commercial arrive.",
+      "keywords": [
+        "indexation",
+        "commercial",
+        "indice"
+      ],
+      "examples": [
+        "Fais l'indexation au 1er janvier du bail de la pharmacie de la Grand-Rue."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Relire la clause: taux de répercussion, date, indexation à la baisse prévue ou non",
+        "Calculer le nouveau loyer et les éventuels arriérés d'indexation convenus",
+        "Notifier selon la forme prévue au bail",
+        "Adapter la garantie si le bail le prévoit"
+      ]
+    },
+    {
+      "id": "appliquer-echelon-de-loyer",
+      "title": "Échelon",
+      "description": "Mettre en vigueur le palier suivant d'un loyer échelonné.",
+      "use_when": "Quand un bail échelonné atteint la date d'un nouveau palier.",
+      "keywords": [
+        "échelonné",
+        "palier"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Sortir la liste des baux échelonnés dont le palier tombe dans les quatre mois",
+        "Envoyer l'avis écrit au plus tôt quatre mois avant l'entrée en vigueur",
+        "Modifier l'échéancier des loyers à la date du palier"
+      ]
+    },
+    {
+      "id": "contestation-hausse-conciliation",
+      "title": "Contestation d'une hausse de loyer",
+      "description": "Préparer le dossier quand un ou une locataire saisit l'autorité de conciliation contre une hausse.",
+      "use_when": "Quand la gérance reçoit une citation en conciliation après une hausse notifiée.",
+      "keywords": [
+        "contestation",
+        "conciliation",
+        "hausse"
+      ],
+      "examples": [
+        "On est cités en conciliation pour la hausse du 4 pièces avenue du Collège 14."
+      ],
+      "avoid_when": [
+        "La conciliation porte sur des loyers impayés ou une résiliation: c'est le contentieux locatif"
+      ],
+      "etapes": [
+        "Rassembler la formule officielle, la preuve d'envoi et le calcul de hausse",
+        "Demander au ou à la propriétaire sa marge de transaction",
+        "Préparer la note d'audience et demander l'appui du juridique du groupe si un calcul de rendement est exigé",
+        "Maintenir l'ancien loyer dans l'échéancier jusqu'à l'issue"
+      ]
+    },
+    {
+      "id": "reduction-loyer-pour-defaut",
+      "title": "Réduction de loyer pour défaut",
+      "description": "Chiffrer et accorder une réduction de loyer pendant un défaut ou un chantier.",
+      "use_when": "Quand un ou une locataire demande une réduction pour une gêne durable: chantier, panne longue, pièce inutilisable.",
+      "keywords": [
+        "réduction",
+        "défaut",
+        "nuisances"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Faire confirmer par entretien et travaux la nature et les dates du défaut",
+        "Évaluer le taux de réduction avec le barème interne par type de gêne",
+        "Faire valider par le ou la propriétaire",
+        "Créditer le compte du ou de la locataire pour la durée du défaut et confirmer par écrit"
+      ]
+    },
+    {
+      "id": "arrangement-solde-de-decompte",
+      "title": "Arrangement pour un solde de décompte",
+      "description": "Accorder un paiement échelonné d'un solde de charges, uniquement si aucun loyer n'est en retard.",
+      "use_when": "Quand un ou une locataire ne peut pas payer en une fois le solde de son décompte.",
+      "keywords": [
+        "arrangement",
+        "mensualités",
+        "solde"
+      ],
+      "examples": [
+        "Le locataire a 900 francs de solde de chauffage et propose trois versements."
+      ],
+      "avoid_when": [
+        "Des loyers sont aussi impayés: l'arrangement se négocie au contentieux locatif"
+      ],
+      "etapes": [
+        "Vérifier que le compte de loyer est à jour",
+        "Proposer six mensualités au plus, la dernière avant le décompte suivant",
+        "Faire signer la convention et saisir les échéances",
+        "En cas de mensualité manquée, transmettre au contentieux locatif"
+      ]
+    },
+    {
+      "id": "remboursement-solde-en-faveur",
+      "title": "Rembourser un solde en faveur du ou de la locataire",
+      "description": "Verser ou compenser un solde de décompte créditeur.",
+      "use_when": "Quand un décompte donne un solde à rendre au ou à la locataire.",
+      "keywords": [
+        "remboursement",
+        "solde créditeur"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que le ou la locataire n'a pas de dette ouverte sur son compte",
+        "Sous 50 francs et bail en cours, compenser sur le prochain loyer",
+        "Sinon demander les coordonnées bancaires et passer l'ordre à la comptabilité des propriétaires"
+      ]
+    },
+    {
+      "id": "corriger-cle-de-repartition",
+      "title": "Corriger une clé de répartition",
+      "description": "Modifier la clé de répartition des charges d'un immeuble locatif, sauf pour les copropriétés.",
+      "use_when": "Quand une surface ou un nombre de pièces est faux dans la clé, ou après la création ou la fusion de logements.",
+      "keywords": [
+        "clé de répartition",
+        "surfaces"
+      ],
+      "examples": [
+        "Les combles ont été transformés en deux logements, la clé de chauffage ne joue plus."
+      ],
+      "avoid_when": [
+        "L'immeuble est une copropriété: la répartition se décide en assemblée, voir l'équipe copropriétés"
+      ],
+      "etapes": [
+        "Faire confirmer les surfaces par les plans ou un métré",
+        "Recalculer la clé et simuler l'effet sur le dernier décompte",
+        "Faire valider par le ou la propriétaire",
+        "Appliquer dès la période suivante et l'annoncer avec le décompte"
+      ]
+    },
+    {
+      "id": "estimer-releves-manquants",
+      "title": "Relevés manquants",
+      "description": "Estimer la consommation d'un logement dont les répartiteurs ou compteurs n'ont pas pu être lus.",
+      "use_when": "Quand un relevé manque ou est manifestement faux au moment du décompte.",
+      "keywords": [
+        "relevé",
+        "estimation",
+        "compteur"
+      ],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander à l'entreprise de relevé le motif: accès refusé, appareil défectueux, pile vide",
+        "Estimer d'après la moyenne des trois périodes précédentes de l'objet, sinon d'après la moyenne de l'immeuble au mètre carré",
+        "Mentionner l'estimation sur le décompte",
+        "Demander à entretien et travaux le remplacement de l'appareil défectueux"
+      ]
+    },
+    {
+      "id": "reclamation-avis-de-loyer-errone",
+      "title": "Traiter une réclamation",
+      "description": "Corriger un avis de loyer ou un bulletin d'acompte dont le montant ne correspond pas au bail.",
+      "use_when": "Quand un ou une locataire signale que le montant facturé chaque mois est faux.",
+      "keywords": [
+        "réclamation",
+        "avis de loyer",
+        "erreur"
+      ],
+      "examples": [
+        "La locataire reçoit encore l'ancien loyer sur ses bulletins alors que la baisse est en vigueur depuis avril."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Comparer l'échéancier avec le bail et la dernière notification",
+        "Corriger l'échéancier à la bonne date d'effet",
+        "Calculer le trop-perçu ou le manque et le régulariser sur le mois suivant",
+        "Confirmer la correction par écrit"
+      ]
+    }
+  ]
+}

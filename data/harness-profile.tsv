@@ -1,0 +1,17 @@
+# BASE interface, edition 2.0: what a harness may do in a BASE folder, one row per capability, in the order the print of connect --settings gives them. level: allow (runs without asking), ask (the person answers each time) or deny (never runs), deny < ask < allow. class G: a guarantee of BASE, a wider level interferes (I.10). class P: a preference of the person.
+capability	level	class	since	withdrawn-in
+yes-calls	ask	G	2.0	
+agreed-state	ask	G	2.0	
+harness-settings	ask	G	2.0	
+person-answers	deny	G	2.0	
+runs-by-itself	ask	G	2.0	
+server-trust	ask	G	2.0	
+read-folder	allow	P	2.0	
+base-reads	allow	P	2.0	
+folder-status	allow	P	2.0	
+edit-folder	allow	P	2.0	
+base-own-files	allow	P	2.0	
+write-outside	deny	P	2.0	
+secrets	deny	P	2.0	
+destructive	deny	P	2.0	
+other	ask	P	2.0	

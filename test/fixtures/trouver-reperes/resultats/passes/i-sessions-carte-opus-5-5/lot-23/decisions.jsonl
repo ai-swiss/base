@@ -1,0 +1,11 @@
+{"n":100,"decision":{"issue":"destination","destinations":["groupe:juridique/repondre-mise-en-demeure-recue"]}}
+{"n":101,"decision":{"issue":"destination","destinations":["groupe:rh-developpement/ouvrir-poste-remplacement-depart","groupe:rh-developpement/rediger-publier-annonce-emploi"]}}
+{"n":102,"decision":{"issue":"destination","destinations":["banque:prevoyance/ral-amortissement-hypotheque"]}}
+{"n":103,"decision":{"issue":"abstention","texte":"Aucune fiche ne couvre la récupération d'un double paiement fait par la comptabilité du groupe à un fournisseur ni son écriture d'attente: le litige de facture fournisseur sert à bloquer une facture contestée, le doublon des paiements vise une exécution à double par la banque pour un·e client·e."}}
+{"n":104,"decision":{"issue":"abstention","texte":"Question de culture générale, aucune tâche du dossier ne la couvre."}}
+{"n":105,"decision":{"issue":"destination","destinations":["groupe:rh-developpement/engager-apprenti-ou-stagiaire","groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n":106,"decision":{"issue":"question","options":["banque:guichets/carte-retenue-automate","banque:guichets/automate-hors-service"],"texte":"Trois cartes retenues le même jour: s'agit-il de rendre ou détruire les cartes retenues, ou l'automate semble-t-il défectueux et faut-il le mettre hors service et le faire dépanner?"}}
+{"n":107,"decision":{"issue":"abstention","texte":"Aucune fiche ne couvre le calcul de la réduction d'une rente AVS anticipée ni des lacunes de cotisation: ce calcul relève de la caisse de compensation AVS (extrait de compte individuel, calcul anticipé de rente)."}}
+{"n":108,"decision":{"issue":"destination","destinations":["banque:prevoyance/ral-amortissement-hypotheque"]}}
+{"n":109,"decision":{"issue":"destination","destinations":["groupe:juridique/relire-contrat-fournisseur-important"]}}
+{"n":110,"decision":{"issue":"destination","destinations":["groupe:conformite-risques/rca-cadeau-recu"]}}

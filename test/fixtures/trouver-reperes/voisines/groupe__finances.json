@@ -1,0 +1,332 @@
+[
+  {
+    "id": "ff-paiement-double-recuperation",
+    "title": "Facture fournisseur payée deux fois",
+    "description": "Récupération d'un montant versé deux fois au même fournisseur pour la même facture.",
+    "use_when": "Quand une même facture fournisseur est sortie dans deux lots de paiement et qu'il faut récupérer le trop-versé.",
+    "keywords": ["doublon", "trop-payé", "remboursement fournisseur"],
+    "etapes": [
+      "Confirmer le doublon en comparant numéro de facture, montant, date et IBAN des deux paiements.",
+      "Demander par écrit au fournisseur le remboursement ou un avoir à imputer sur la prochaine facture.",
+      "Comptabiliser le trop-versé en créance sur le compte du tiers.",
+      "Lettrer la créance à réception du remboursement ou de l'avoir.",
+      "Identifier pourquoi le contrôle de doublon n'a pas bloqué la seconde saisie et le noter au registre des incidents."
+    ],
+    "voisine_de": "litige-facture-fournisseur",
+    "reperes": {
+      "questions": [
+        "On s'est rendu compte que le garage qui entretient nos véhicules a reçu deux virements pour la même réparation de mars, comment on récupère l'argent ?",
+        "Fournisseur payé à double, que faire ?",
+        "Comment demander à une entreprise de nous rendre un montant qu'on lui a versé deux fois par erreur ?",
+        "Dis, le traiteur nous a envoyé un message pour dire qu'il a été payé deux fois pour le même repas, je fais quoi de ça ?"
+      ],
+      "questions_langues": {
+        "de": "Wir haben einem Lieferanten dieselbe Rechnung zweimal bezahlt. Wie holen wir das Geld zurück?",
+        "en": "A supplier received the same payment twice for one invoice. How do we get the money back?",
+        "it": "Abbiamo pagato due volte la stessa fattura a un fornitore, come recuperiamo l'importo?"
+      },
+      "utiliser_quand": "Quand on a payé deux fois le même fournisseur pour la même facture (doublon de paiement, trop-versé à récupérer par remboursement ou avoir).",
+      "eviter_si": [
+        {"si": "La facture est contestée et n'a pas encore été payée.", "voir": "litige-facture-fournisseur"},
+        {"si": "Le second paiement est parti vers un mauvais IBAN après un changement de coordonnées.", "voir": "tiers-modif-iban"}
+      ]
+    }
+  },
+  {
+    "id": "ff-facture-devise-etrangere",
+    "title": "Facture fournisseur en monnaie étrangère",
+    "description": "Saisie et paiement d'une facture fournisseur libellée en euros ou dans une autre devise, avec l'impôt sur les acquisitions.",
+    "use_when": "Quand une facture fournisseur arrive en devise étrangère d'un prestataire établi hors de Suisse.",
+    "keywords": ["devise", "euro", "fournisseur étranger", "impôt sur les acquisitions"],
+    "etapes": [
+      "Saisir la facture dans PFX dans sa devise d'origine avec le cours du jour de la facture.",
+      "Pour une prestation de service d'un fournisseur étranger, poser le code de TVA d'acquisition.",
+      "Faire le rapprochement ou le visa comme pour une facture en francs.",
+      "Payer depuis le compte en devise si l'entité en a un, sinon par le compte en francs au cours du jour.",
+      "Comptabiliser la différence de change au paiement."
+    ],
+    "voisine_de": "ff-avec-bon-commande",
+    "reperes": {
+      "questions": [
+        "J'ai reçu une facture en euros d'un éditeur de logiciels allemand, est-ce que je la saisis pareil qu'une facture normale ?",
+        "Facture en dollars d'une société américaine, quel cours de change ?",
+        "Quand un prestataire français nous facture sans TVA suisse, est-ce qu'on doit déclarer quelque chose ?",
+        "Le consultant de Milan nous a envoyé sa note d'honoraires en euros, tu sais comment on la paie ?"
+      ],
+      "questions_langues": {
+        "de": "Wie erfassen wir eine Lieferantenrechnung in Euro von einer Firma aus Deutschland?",
+        "en": "How do we book and pay a supplier invoice in euros from a company outside Switzerland?",
+        "it": "Come registriamo una fattura in euro di un fornitore estero?"
+      },
+      "utiliser_quand": "Quand une facture fournisseur est en euros, en dollars ou dans une autre devise (fournisseur étranger, cours de change, impôt sur les acquisitions).",
+      "eviter_si": [
+        {"si": "La facture est en francs d'un fournisseur suisse avec bon de commande.", "voir": "ff-avec-bon-commande"},
+        {"si": "La facture en devise arrive sans bon de commande.", "voir": "ff-sans-bon-commande"}
+      ]
+    }
+  },
+  {
+    "id": "ndf-carte-entreprise-releve",
+    "title": "Relevé de carte de crédit d'entreprise",
+    "description": "Justification mensuelle des dépenses payées avec une carte de crédit au nom de l'organisation.",
+    "use_when": "Quand le relevé mensuel d'une carte d'entreprise arrive et que chaque dépense doit être justifiée.",
+    "keywords": ["carte de crédit", "carte d'entreprise", "relevé"],
+    "etapes": [
+      "Importer le relevé mensuel de la carte et l'attribuer à la personne titulaire.",
+      "Demander à la personne titulaire un justificatif et un centre de coût pour chaque ligne dans les 15 jours.",
+      "Contrôler les plafonds du règlement des frais et le visa de la hiérarchie.",
+      "Retenir sur le salaire toute dépense privée ou sans justificatif après un rappel.",
+      "Imputer les charges et solder le compte de passage de la carte."
+    ],
+    "voisine_de": "ndf-saisie-controle",
+    "reperes": {
+      "questions": [
+        "J'ai payé l'hôtel de la formation avec la carte de crédit que le service m'a donnée, je dois remplir une note de frais quand même ?",
+        "Carte d'entreprise, où envoyer les tickets ?",
+        "Que se passe-t-il si je ne retrouve pas la quittance d'un achat fait avec la carte de l'entreprise ?",
+        "Le relevé de la Visa de la direction est arrivé, il y a trois lignes qu'on n'arrive pas à expliquer, on fait comment ?"
+      ],
+      "questions_langues": {
+        "de": "Ich habe mit der Firmenkreditkarte bezahlt. Wie reiche ich die Belege ein?",
+        "en": "I paid with the company credit card. How do I justify the expenses on the monthly statement?",
+        "it": "Ho pagato con la carta di credito aziendale, come giustifico le spese dell'estratto conto?"
+      },
+      "utiliser_quand": "Quand une dépense a été payée avec la carte de crédit de l'organisation (relevé de carte d'entreprise, justificatifs, imputation par centre de coût).",
+      "eviter_si": [
+        {"si": "La personne a avancé la dépense avec ses propres moyens.", "voir": "ndf-saisie-controle"},
+        {"si": "Les justificatifs arrivent plus de 90 jours après la dépense.", "voir": "ndf-hors-delai"}
+      ]
+    }
+  },
+  {
+    "id": "ndf-avance-deplacement",
+    "title": "Avance de frais avant un déplacement",
+    "description": "Versement d'une avance avant un voyage professionnel, puis décompte au retour.",
+    "use_when": "Quand une personne demande de l'argent avant un déplacement coûteux pour ne pas avancer les frais elle-même.",
+    "keywords": ["avance", "déplacement", "voyage"],
+    "etapes": [
+      "Recevoir la demande d'avance avec le budget estimé du déplacement, visée par la hiérarchie.",
+      "Verser au maximum 80 % du budget estimé, au plus tôt dix jours avant le départ.",
+      "Enregistrer l'avance en créance sur la personne.",
+      "Au retour, imputer la note de frais sur l'avance dans les 30 jours.",
+      "Rembourser le solde en faveur de la personne ou le retenir sur le salaire suivant."
+    ],
+    "voisine_de": "ndf-saisie-controle",
+    "reperes": {
+      "questions": [
+        "Je pars trois semaines au congrès de Montréal pour l'équipe et je n'ai pas envie d'avancer 4 000 francs de ma poche, il y a une solution ?",
+        "Peut-on recevoir de l'argent avant de partir en mission ?",
+        "Comment on rend ce qui reste d'une avance de voyage quand on a moins dépensé que prévu ?",
+        "Mon collègue part en Asie le mois prochain, il voudrait toucher une avance pour les frais, il s'adresse à qui ?"
+      ],
+      "questions_langues": {
+        "de": "Kann ich vor einer Dienstreise einen Vorschuss für die Spesen erhalten?",
+        "en": "Can I get a cash advance before a business trip instead of paying the costs myself?",
+        "it": "Posso ricevere un anticipo spese prima di una trasferta di lavoro?"
+      },
+      "utiliser_quand": "Quand on veut de l'argent avant de partir en voyage pour le travail (avance de frais, décompte au retour, solde à rendre ou à recevoir).",
+      "eviter_si": [
+        {"si": "Le déplacement a déjà eu lieu sans avance et il faut seulement se faire rembourser.", "voir": "ndf-saisie-controle"},
+        {"si": "Le voyage sera payé avec une carte de crédit de l'organisation.", "voir": "ndf-carte-entreprise-releve"}
+      ]
+    }
+  },
+  {
+    "id": "cloture-reouverture-periode",
+    "title": "Réouverture d'un mois déjà clôturé",
+    "description": "Réouverture exceptionnelle d'une période mensuelle fermée pour passer une écriture oubliée.",
+    "use_when": "Quand une écriture doit absolument être passée sur un mois dont la période est déjà fermée.",
+    "keywords": ["réouverture", "période fermée", "écriture oubliée"],
+    "etapes": [
+      "Vérifier si l'écriture peut être passée sur le mois courant sans fausser les chiffres; si oui, ne pas rouvrir.",
+      "Obtenir l'accord écrit de la direction financière avec le montant et le motif.",
+      "Rouvrir la période pour le seul journal concerné et pour une journée au plus.",
+      "Passer l'écriture, refermer la période et ressortir la balance du mois.",
+      "Envoyer la balance corrigée au contrôle de gestion avec une note sur la différence."
+    ],
+    "voisine_de": "cloture-mensuelle-cm",
+    "reperes": {
+      "questions": [
+        "La facture d'électricité d'octobre est arrivée après qu'on a fermé octobre, et c'est un gros montant, est-ce qu'on peut encore la mettre sur octobre ?",
+        "Rouvrir septembre pour une écriture, c'est possible ?",
+        "Qui peut autoriser qu'on modifie les chiffres d'un mois déjà bouclé ?",
+        "On a oublié de passer la provision des vacances le mois passé et le système refuse la date, tu sais ce qu'il faut faire ?"
+      ],
+      "questions_langues": {
+        "de": "Können wir einen bereits abgeschlossenen Monat wieder öffnen, um eine vergessene Buchung zu erfassen?",
+        "en": "Can we reopen a month that is already closed to post a forgotten entry?",
+        "it": "Possiamo riaprire un mese già chiuso per registrare una scrittura dimenticata?"
+      },
+      "utiliser_quand": "Quand il faut corriger ou compléter un mois déjà fermé (réouverture de période, écriture oubliée, balance mensuelle à ressortir).",
+      "eviter_si": [
+        {"si": "L'écriture porte sur un exercice annuel déjà verrouillé après la révision.", "voir": "cloture-annuelle-ca"},
+        {"si": "Il s'agit de la clôture ordinaire du mois en cours.", "voir": "cloture-mensuelle-cm"}
+      ]
+    }
+  },
+  {
+    "id": "tva-concordance-annuelle",
+    "title": "Concordance annuelle de la TVA",
+    "description": "Rapprochement, après le bouclement, du chiffre d'affaires des comptes annuels avec les quatre décomptes TVA de l'année.",
+    "use_when": "Après la clôture de l'exercice, pour vérifier que les décomptes TVA de l'année concordent avec les comptes.",
+    "keywords": ["concordance", "TVA annuelle", "bouclement"],
+    "etapes": [
+      "Additionner le chiffre d'affaires et l'impôt préalable des quatre décomptes de l'année.",
+      "Comparer avec le chiffre d'affaires et les comptes de TVA des comptes annuels révisés.",
+      "Expliquer chaque différence: décalage de période, produit hors champ, erreur de code de taxe.",
+      "Déposer la concordance dans les 180 jours après la fin de l'exercice.",
+      "Pour une erreur réelle, préparer le décompte rectificatif."
+    ],
+    "voisine_de": "tva-decompte-trimestriel",
+    "reperes": {
+      "questions": [
+        "Les comptes de l'année sont bouclés et révisés, est-ce qu'il reste quelque chose à envoyer à l'administration fiscale pour la TVA ?",
+        "Délai pour la concordance TVA de l'année ?",
+        "Comment vérifie-t-on que le total de nos déclarations TVA de l'année correspond au chiffre d'affaires du bilan ?",
+        "Le chiffre d'affaires des comptes annuels ne colle pas avec ce qu'on a déclaré à la TVA sur l'année, on part d'où ?"
+      ],
+      "questions_langues": {
+        "de": "Wie machen wir die jährliche Umsatzabstimmung zwischen den MWST-Abrechnungen und der Jahresrechnung?",
+        "en": "How do we reconcile the year's VAT returns with the turnover in the annual accounts?",
+        "it": "Come facciamo la concordanza annuale tra i rendiconti IVA e il fatturato del bilancio?"
+      },
+      "utiliser_quand": "Quand l'année est bouclée et qu'il faut comparer le total déclaré à la TVA avec les comptes annuels (concordance annuelle, finalisation TVA).",
+      "eviter_si": [
+        {"si": "Un décompte précis contient une erreur déjà identifiée.", "voir": "tva-correction-decompte"},
+        {"si": "Il s'agit du décompte ordinaire du trimestre.", "voir": "tva-decompte-trimestriel"}
+      ]
+    }
+  },
+  {
+    "id": "budget-nouveau-centre-cout",
+    "title": "Budget d'un centre de coût créé en cours d'année",
+    "description": "Attribution d'un budget à un centre de coût qui n'existait pas au moment du budget initial.",
+    "use_when": "Quand un nouveau service, projet ou site est créé en cours d'année et n'a encore aucun budget.",
+    "keywords": ["nouveau centre de coût", "nouveau service", "budget"],
+    "etapes": [
+      "Faire créer le centre de coût avec son entité et la personne responsable.",
+      "Établir un budget au prorata des mois restants, avec les effectifs prévus.",
+      "Identifier les centres de coût qui cèdent du budget, ou demander un crédit supplémentaire.",
+      "Faire approuver par la direction financière et charger le budget dans le système.",
+      "Intégrer le centre de coût à la révision suivante et au budget initial de l'année d'après."
+    ],
+    "voisine_de": "budget-initial-annuel",
+    "reperes": {
+      "questions": [
+        "On ouvre une antenne à Bulle en avril et elle n'apparaît nulle part dans les chiffres prévus pour cette année, comment on lui donne des moyens ?",
+        "Nouveau service en mai, pas de budget, qui contacter ?",
+        "Comment se calcule le budget d'une équipe créée au milieu de l'année ?",
+        "La direction a lancé un projet en juillet, il faudrait lui ouvrir une enveloppe pour la fin de l'année, ça passe par où ?"
+      ],
+      "questions_langues": {
+        "de": "Ein neues Team wurde im Frühling gegründet und hat noch kein Budget. Wie gehen wir vor?",
+        "en": "A new department was created mid-year and has no budget yet. What is the process?",
+        "it": "Un nuovo servizio è stato creato a metà anno e non ha ancora un budget, come procediamo?"
+      },
+      "utiliser_quand": "Quand un nouveau service ou projet démarre en cours d'année sans budget prévu (nouveau centre de coût, budget au prorata, transfert ou crédit supplémentaire).",
+      "eviter_si": [
+        {"si": "Le centre de coût existe déjà et son budget doit seulement être ajusté.", "voir": "budget-revision-rb2"},
+        {"si": "Il s'agit de préparer le budget de l'année suivante.", "voir": "budget-initial-annuel"}
+      ]
+    }
+  },
+  {
+    "id": "treso-solde-sous-seuil",
+    "title": "Solde bancaire projeté sous le seuil de sécurité",
+    "description": "Mesures à prendre quand la prévision montre qu'une entité va manquer de liquidités.",
+    "use_when": "Quand la prévision hebdomadaire signale qu'un compte d'une entité passera sous le seuil de sécurité.",
+    "keywords": ["manque de liquidités", "découvert", "prêt intragroupe"],
+    "etapes": [
+      "Confirmer la date et le montant du manque avec la personne qui gère la trésorerie de l'entité.",
+      "Chercher d'abord un excédent dans une autre entité et proposer un prêt intragroupe.",
+      "À défaut, décaler les paiements fournisseurs non urgents du prochain lot, sauf salaires et impôts.",
+      "En dernier recours, tirer sur la ligne de crédit avec la signature à deux de la direction financière.",
+      "Documenter le prêt ou le tirage et prévoir son remboursement dans la prévision."
+    ],
+    "voisine_de": "treso-prevision-hebdo",
+    "reperes": {
+      "questions": [
+        "D'après les chiffres de lundi, le compte de l'EMS des Tilleuls sera dans le rouge juste avant les salaires de fin de mois, qu'est-ce qu'on peut faire ?",
+        "Une entité va manquer d'argent la semaine prochaine, quelle marche à suivre ?",
+        "Peut-on prêter de l'argent d'une société du groupe à une autre pour couvrir un trou de quelques jours ?",
+        "On risque un découvert sur le compte principal, qui décide si on tire sur la ligne de crédit ?"
+      ],
+      "questions_langues": {
+        "de": "Ein Konto einer Gesellschaft fällt nächste Woche unter die Sicherheitsschwelle. Was tun wir?",
+        "en": "One entity's bank balance will drop below the safety threshold next week. What should we do?",
+        "it": "Il saldo di un'entità scenderà sotto la soglia di sicurezza la prossima settimana, cosa facciamo?"
+      },
+      "utiliser_quand": "Quand une entité va manquer d'argent sur son compte (solde projeté sous le seuil, découvert, prêt intragroupe, ligne de crédit).",
+      "eviter_si": [
+        {"si": "Il s'agit seulement d'établir la prévision de la semaine.", "voir": "treso-prevision-hebdo"},
+        {"si": "La trésorerie est au contraire excédentaire.", "voir": "treso-placement-court-terme"}
+      ]
+    }
+  },
+  {
+    "id": "tiers-desactivation-inactif",
+    "title": "Désactivation des fournisseurs inactifs",
+    "description": "Revue annuelle et blocage des comptes tiers sans mouvement depuis 18 mois.",
+    "use_when": "Lors de la revue annuelle du fichier des tiers, ou quand un fournisseur a cessé son activité.",
+    "keywords": ["fournisseur inactif", "nettoyage", "blocage tiers"],
+    "etapes": [
+      "Extraire les comptes tiers sans facture ni paiement depuis 18 mois.",
+      "Vérifier qu'aucun solde, litige ou contrat en cours n'y est rattaché.",
+      "Bloquer les comptes retenus en paiement et en saisie, sans les supprimer.",
+      "Faire valider la liste par une seconde personne.",
+      "Pour réactiver un compte bloqué, repasser par les contrôles de doublon et d'IBAN."
+    ],
+    "voisine_de": "tiers-creation-ft1",
+    "reperes": {
+      "questions": [
+        "La liste des fournisseurs dans le système est pleine de vieilles entreprises avec qui on ne travaille plus depuis des années, on peut faire le ménage ?",
+        "Le menuisier a fermé son atelier, on fait quoi de son compte ?",
+        "Est-ce qu'on supprime un fournisseur qu'on n'utilise plus ou on le garde ?",
+        "Un ancien prestataire qu'on n'a pas eu depuis deux ans revient, son compte est bloqué, comment on le remet en route ?"
+      ],
+      "questions_langues": {
+        "de": "Wie bereinigen wir die Lieferantenstammdaten von Firmen, mit denen wir seit Jahren nicht mehr arbeiten?",
+        "en": "How do we deactivate suppliers we have not used for a long time?",
+        "it": "Come disattiviamo i fornitori che non usiamo più da tempo?"
+      },
+      "utiliser_quand": "Quand des fournisseurs ne servent plus ou ont fermé (comptes tiers inactifs, blocage, nettoyage du fichier, réactivation).",
+      "eviter_si": [
+        {"si": "Le fournisseur est nouveau et n'a encore aucun compte.", "voir": "tiers-creation-ft1"},
+        {"si": "Le fournisseur reste actif mais change de banque.", "voir": "tiers-modif-iban"}
+      ]
+    }
+  },
+  {
+    "id": "immo-transfert-entite",
+    "title": "Transfert d'un actif entre entités du groupe",
+    "description": "Passage d'un équipement ou d'un véhicule d'une entité du groupe à une autre.",
+    "use_when": "Quand un bien immobilisé change d'entité au sein du groupe sans quitter le groupe.",
+    "keywords": ["transfert", "entre entités", "immobilisation"],
+    "etapes": [
+      "Obtenir l'accord écrit des deux directions d'entité, avec la date du transfert.",
+      "Calculer la valeur résiduelle à la date du transfert.",
+      "Sortir l'actif de l'entité cédante et l'activer dans l'entité reprenante à la valeur résiduelle, durée restante inchangée.",
+      "Émettre la facture interne à la valeur résiduelle et la faire comptabiliser des deux côtés le même mois.",
+      "Signaler le transfert pour l'élimination des opérations entre entités au bouclement."
+    ],
+    "voisine_de": "immo-sortie-actif",
+    "reperes": {
+      "questions": [
+        "La clinique veut donner son échographe de l'an dernier à la maison de soins du groupe, qu'est-ce qu'il faut faire côté comptes ?",
+        "Déplacer un véhicule d'une société du groupe à une autre ?",
+        "À quel prix passe-t-on une machine d'une entité à une autre quand on reste dans le même groupe ?",
+        "On récupère les serveurs de l'entité de Martigny chez nous, est-ce qu'on doit les racheter ou c'est juste une écriture ?"
+      ],
+      "questions_langues": {
+        "de": "Wie übertragen wir ein Gerät von einer Gesellschaft der Gruppe an eine andere?",
+        "en": "How do we transfer a piece of equipment from one group entity to another?",
+        "it": "Come trasferiamo un'attrezzatura da un'entità del gruppo a un'altra?"
+      },
+      "utiliser_quand": "Quand un équipement, un véhicule ou une machine passe d'une entité du groupe à une autre (transfert d'immobilisation, valeur résiduelle, facture interne).",
+      "eviter_si": [
+        {"si": "L'actif est vendu à l'extérieur du groupe, mis au rebut ou volé.", "voir": "immo-sortie-actif"},
+        {"si": "Le bien vient d'être acheté et doit être activé pour la première fois.", "voir": "immo-mise-en-service"}
+      ]
+    }
+  }
+]

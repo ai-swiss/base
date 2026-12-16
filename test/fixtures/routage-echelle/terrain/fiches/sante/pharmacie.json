@@ -1,0 +1,556 @@
+{
+  "agent": {
+    "id": "pharmacie",
+    "title": "Pharmacie",
+    "description": "Pharmacie des Cliniques Arvelin: approvisionnement des unités, stupéfiants, ruptures, préparations, retraits de lots et erreurs médicamenteuses.",
+    "use_when": "Quand la demande concerne un médicament à la clinique: le commander, le délivrer, le préparer, le remplacer en cas de rupture, le retirer, en tenir le registre ou analyser une erreur qui le concerne.",
+    "keywords": [
+      "médicament",
+      "commande",
+      "stupéfiants",
+      "rupture",
+      "préparation",
+      "retrait de lot"
+    ]
+  },
+  "fiches": [
+    {
+      "id": "commande-ordinaire-unite-de-soins",
+      "title": "Traiter la commande ordinaire d'une unité",
+      "description": "Préparer et livrer le réassort régulier de l'armoire à pharmacie d'une unité de soins.",
+      "use_when": "Quand une unité de soins ou un centre ambulatoire envoie sa commande régulière de médicaments figurant sur la liste de la clinique, pour la tournée de livraison prévue.",
+      "keywords": [
+        "commande d'unité",
+        "réassort",
+        "armoire de l'unité",
+        "tournée"
+      ],
+      "examples": [
+        "La commande du mardi de l'unité 2 est arrivée, je la prépare",
+        "L'unité de chirurgie commande trois fois sa dotation habituelle de paracétamol injectable, je livre tel quel ?",
+        "Le centre ambulatoire de Vevey a oublié sa commande, prochaine tournée quand ?"
+      ],
+      "avoid_when": [
+        "L'unité a besoin du médicament tout de suite, hors tournée: voir la demande urgente",
+        "Le médicament ne figure pas sur la liste de la clinique: voir le médicament hors liste",
+        "La commande contient des stupéfiants: voir la délivrance de stupéfiants à une unité"
+      ],
+      "etapes": [
+        "Contrôler la commande par rapport à la dotation de l'unité",
+        "Questionner l'unité sur toute quantité inhabituelle",
+        "Préparer la caisse en sortant les lots à péremption la plus proche",
+        "Livrer et faire signer la réception"
+      ]
+    },
+    {
+      "id": "demande-urgente-medicament",
+      "title": "Demande urgente",
+      "description": "Délivrer sans attendre un médicament dont une unité a besoin pour un·e patient·e, y compris hors des heures d'ouverture.",
+      "use_when": "Quand une unité ou le bloc a besoin d'un médicament dans l'heure pour une personne précise, pendant la journée hors tournée ou la nuit et le week-end par le piquet de pharmacie.",
+      "keywords": [
+        "urgent",
+        "piquet",
+        "hors tournée",
+        "dépannage"
+      ],
+      "examples": [
+        "L'unité 4 a besoin d'un antibiotique intraveineux maintenant, il n'est pas dans leur armoire",
+        "Appel du piquet à 23 h pour un antidote",
+        "Le bloc demande un curare en urgence, leur stock est vide"
+      ],
+      "avoid_when": [
+        "Le besoin peut attendre la prochaine tournée: voir la commande ordinaire d'une unité",
+        "Le médicament urgent est un stupéfiant: uniquement par la délivrance de stupéfiants, même en urgence",
+        "Le médicament est en rupture partout: voir la rupture effective"
+      ],
+      "etapes": [
+        "Faire préciser le médicament, la dose, la personne concernée et le délai",
+        "Chercher dans le stock central puis dans l'armoire d'une autre unité ou de l'autre site",
+        "Délivrer contre une demande signée ou une prescription",
+        "Enregistrer la sortie et, pour le piquet, l'heure d'appel et de remise"
+      ]
+    },
+    {
+      "id": "medicament-hors-liste-clinique",
+      "title": "Fournir un médicament hors liste",
+      "description": "Évaluer et commander un médicament prescrit qui ne figure pas sur la liste de la clinique.",
+      "use_when": "Quand un·e médecin prescrit pour un séjour un médicament que la pharmacie ne tient pas en stock et qui n'a pas d'équivalent évident sur la liste.",
+      "keywords": [
+        "hors liste",
+        "équivalence",
+        "commande spéciale"
+      ],
+      "examples": [
+        "Prescription d'un antiépileptique qu'on n'a pas en liste, on propose quoi ?",
+        "Le médecin insiste pour la spécialité d'origine, je la commande ?"
+      ],
+      "avoid_when": [
+        "Le médicament est sur la liste mais indisponible: voir les ruptures",
+        "La personne a apporté sa propre boîte: voir les médicaments personnels"
+      ],
+      "etapes": [
+        "Chercher un équivalent sur la liste et le proposer au ou à la médecin",
+        "Si le hors liste est maintenu, obtenir la demande motivée",
+        "Commander la plus petite quantité utile pour la durée du séjour",
+        "Délivrer nominativement et reprendre le reliquat à la sortie"
+      ]
+    },
+    {
+      "id": "commande-reapprovisionnement-grossiste",
+      "title": "Passer la commande de réapprovisionnement",
+      "description": "Commander au grossiste ou au fabricant pour reconstituer le stock central.",
+      "use_when": "Quand le stock central de médicaments passe sous le seuil de commande, ou lors de la commande périodique au grossiste.",
+      "keywords": [
+        "grossiste",
+        "stock central",
+        "seuil de commande",
+        "réception"
+      ],
+      "examples": [
+        "Propositions de commande du jour pour le grossiste, je valide lesquelles ?",
+        "On tombe sous le seuil sur les solutés, je commande combien ?"
+      ],
+      "avoid_when": [
+        "La commande vient d'une unité de soins: voir la commande ordinaire d'une unité",
+        "Il s'agit de dispositifs médicaux du bloc, de matériel non médical ou de fournitures: uniquement par le bloc, l'hôtellerie ou les achats du groupe, la pharmacie ne commande que les médicaments"
+      ],
+      "etapes": [
+        "Éditer les propositions de commande à partir des seuils",
+        "Ajuster selon la consommation des quatre dernières semaines et les ruptures annoncées",
+        "Transmettre la commande au grossiste ou au fabricant",
+        "Contrôler la livraison: quantité, lot, péremption, température pour les produits froids"
+      ]
+    },
+    {
+      "id": "delivrance-stupefiants-a-une-unite",
+      "title": "Délivrer des stupéfiants à une unité",
+      "description": "Remettre des stupéfiants à une unité contre bon signé, avec inscription au registre.",
+      "use_when": "Quand une unité, le bloc ou l'anesthésie commande des stupéfiants pour reconstituer sa dotation ou pour un·e patient·e précis·e.",
+      "keywords": [
+        "stupéfiants",
+        "registre",
+        "bon de commande",
+        "coffre"
+      ],
+      "examples": [
+        "Bon de stupéfiants de l'unité 3: dix ampoules de morphine",
+        "Qui a le droit de venir chercher les stupéfiants pour le bloc ?"
+      ],
+      "avoid_when": [
+        "Le compte du coffre ne correspond pas au registre: voir l'écart de comptage",
+        "Il faut éliminer des stupéfiants périmés ou rendus: voir la destruction de stupéfiants"
+      ],
+      "etapes": [
+        "Vérifier la signature autorisée sur le bon",
+        "Sortir les produits du coffre et inscrire la sortie au registre de la pharmacie",
+        "Remettre en main propre à une personne habilitée, contre signature",
+        "Contrôler que l'unité a inscrit l'entrée dans son propre registre"
+      ]
+    },
+    {
+      "id": "ecart-comptage-stupefiants",
+      "title": "Traiter un écart de comptage de stupéfiants",
+      "description": "Rechercher et déclarer une différence entre le registre et le stock réel de stupéfiants.",
+      "use_when": "Quand le comptage du coffre d'une unité ou de la pharmacie ne correspond pas au solde du registre, qu'il manque ou qu'il y ait trop d'unités.",
+      "keywords": [
+        "stupéfiants",
+        "écart",
+        "comptage",
+        "registre"
+      ],
+      "examples": [
+        "Il manque deux ampoules de fentanyl au comptage de l'unité de soins continus",
+        "Le registre indique 14 comprimés, on en compte 15"
+      ],
+      "avoid_when": [
+        "Une ampoule a été cassée devant témoin: c'est une sortie à inscrire, voir la destruction de stupéfiants",
+        "L'écart concerne un médicament ordinaire: il se règle à l'inventaire"
+      ],
+      "etapes": [
+        "Recompter à deux personnes",
+        "Reprendre les mouvements du registre depuis le dernier comptage juste",
+        "Comparer avec les administrations notées dans les dossiers de soins",
+        "Si l'écart reste inexpliqué, l'annoncer le jour même au ou à la pharmacien·ne responsable",
+        "Rédiger le constat et l'annexer au registre"
+      ]
+    },
+    {
+      "id": "destruction-stupefiants-avec-temoin",
+      "title": "Détruire des stupéfiants",
+      "description": "Éliminer avec témoin des stupéfiants périmés, cassés, entamés ou rendus par une unité.",
+      "use_when": "Quand des stupéfiants ne peuvent plus être utilisés (péremption, casse, reste d'ampoule, retour après sortie ou décès) et doivent sortir du registre.",
+      "keywords": [
+        "stupéfiants",
+        "destruction",
+        "témoin",
+        "périmés"
+      ],
+      "examples": [
+        "L'unité nous rend les patchs d'un patient décédé, je les détruis comment ?",
+        "Ampoules de morphine périmées dans le coffre, procédure de destruction ?"
+      ],
+      "avoid_when": [
+        "La quantité manquante n'a pas d'explication: voir l'écart de comptage",
+        "Les médicaments à éliminer ne sont pas des stupéfiants: voir les retours des unités ou le contrôle des péremptions"
+      ],
+      "etapes": [
+        "Rassembler les produits et les isoler dans le coffre, à part du stock utilisable",
+        "Détruire en présence d'un·e deuxième professionnel·le",
+        "Inscrire la sortie au registre avec les deux signatures",
+        "Conserver le procès-verbal de destruction"
+      ]
+    },
+    {
+      "id": "rupture-annoncee-par-fournisseur",
+      "title": "Anticiper une rupture annoncée",
+      "description": "Préparer la clinique à une rupture de livraison annoncée par un fabricant ou le grossiste.",
+      "use_when": "Quand un fournisseur annonce qu'un médicament ne sera plus livré à partir d'une date à venir, alors que la pharmacie a encore du stock.",
+      "keywords": [
+        "rupture annoncée",
+        "pénurie",
+        "contingentement",
+        "stock de sécurité"
+      ],
+      "examples": [
+        "Le grossiste annonce une rupture de l'héparine en seringues dès le mois prochain",
+        "On a six semaines de stock sur cet antibiotique et le fabricant suspend ses livraisons"
+      ],
+      "avoid_when": [
+        "Le stock est déjà à zéro ou une unité est en panne: voir la rupture effective"
+      ],
+      "etapes": [
+        "Calculer la couverture du stock à la consommation actuelle",
+        "Chercher une autre source ou un autre conditionnement",
+        "Contingenter la délivrance aux unités si la couverture est insuffisante",
+        "Préparer l'alternative avec le corps médical avant l'épuisement"
+      ]
+    },
+    {
+      "id": "rupture-effective-substitution",
+      "title": "Gérer une rupture effective",
+      "description": "Mettre en place un produit de remplacement quand un médicament n'est plus disponible.",
+      "use_when": "Quand un médicament de la liste est épuisé à la pharmacie et ne peut pas être livré, alors que des patient·es en ont besoin.",
+      "keywords": [
+        "rupture",
+        "substitution",
+        "alternative",
+        "importation"
+      ],
+      "examples": [
+        "Plus une seule ampoule de cet anesthésique local, les unités en demandent",
+        "On remplace par quoi et à quelle dose pendant la rupture ?"
+      ],
+      "avoid_when": [
+        "La rupture est annoncée mais il reste du stock: voir la rupture annoncée",
+        "Le produit manque seulement dans une unité alors que le stock central en a: voir la demande urgente"
+      ],
+      "etapes": [
+        "Confirmer l'indisponibilité auprès du grossiste, du fabricant et de l'autre site",
+        "Choisir l'alternative avec le ou la pharmacien·ne responsable et les médecins concerné·es",
+        "Diffuser aux unités une note avec la correspondance des doses et la différence de présentation",
+        "Mettre à jour l'outil de prescription et lever la mesure au retour du produit"
+      ]
+    },
+    {
+      "id": "preparation-magistrale-non-sterile",
+      "title": "Réaliser une préparation magistrale",
+      "description": "Fabriquer pour un·e patient·e une préparation non stérile qui n'existe pas dans le commerce.",
+      "use_when": "Quand une prescription demande une forme ou un dosage non commercialisé (suspension buvable, gélules à dose réduite, pommade) pour une personne précise.",
+      "keywords": [
+        "préparation magistrale",
+        "non stérile",
+        "gélules",
+        "suspension"
+      ],
+      "examples": [
+        "Il faut une suspension buvable pour un patient qui ne peut pas avaler les comprimés",
+        "Gélules à 2,5 mg demandées par la pédiatrie, on peut les faire ?"
+      ],
+      "avoid_when": [
+        "La préparation est un cytostatique ou doit être stérile: voir la préparation stérile de cytostatique"
+      ],
+      "etapes": [
+        "Valider la prescription et la faisabilité de la formule",
+        "Rédiger la fiche de fabrication avec les lots des matières premières",
+        "Préparer, puis faire contrôler par une deuxième personne",
+        "Étiqueter au nom de la personne avec la date limite d'utilisation"
+      ]
+    },
+    {
+      "id": "preparation-sterile-cytostatique",
+      "title": "Préparer un cytostatique",
+      "description": "Reconstituer sous isolateur une chimiothérapie prescrite pour un jour donné.",
+      "use_when": "Quand une cure de chimiothérapie est prescrite pour l'hôpital de jour ou une unité et que la poche doit être préparée après le feu vert médical.",
+      "keywords": [
+        "cytostatique",
+        "chimiothérapie",
+        "préparation stérile",
+        "isolateur"
+      ],
+      "examples": [
+        "Trois cures prévues demain à l'hôpital de jour, on prépare à partir de quand ?",
+        "Le feu vert est donné pour la patiente de 9 h, je lance la préparation"
+      ],
+      "avoid_when": [
+        "La préparation n'est ni stérile ni cytostatique: voir la préparation magistrale"
+      ],
+      "etapes": [
+        "Valider la prescription: protocole, dose calculée, date de la cure précédente",
+        "Attendre le feu vert médical du jour avant de préparer",
+        "Préparer sous isolateur avec double contrôle du produit et du volume",
+        "Étiqueter et libérer la poche",
+        "Livrer dans le conteneur de transport dédié et faire signer la réception"
+      ]
+    },
+    {
+      "id": "retrait-de-lot-stock-et-unites",
+      "title": "Exécuter un retrait de lot",
+      "description": "Retirer du stock central et des unités un lot rappelé par le fabricant ou l'autorité.",
+      "use_when": "Quand un avis de retrait de lot arrive pour un médicament et que le lot doit être recherché et mis en quarantaine à la pharmacie et dans les unités.",
+      "keywords": [
+        "retrait de lot",
+        "rappel",
+        "quarantaine",
+        "fabricant"
+      ],
+      "examples": [
+        "Avis de retrait reçu ce matin pour un lot de solution pour perfusion",
+        "Quelles unités ont reçu le lot rappelé ?"
+      ],
+      "avoid_when": [
+        "Le lot a déjà été administré à des patient·es: voir le retrait de lot avec patient·es exposé·es",
+        "L'avis concerne un dispositif médical ou un implant: c'est la vigilance des dispositifs, à la qualité"
+      ],
+      "etapes": [
+        "Vérifier si le lot est entré à la clinique et en quelle quantité",
+        "Bloquer le lot dans le stock central",
+        "Faire rechercher et retourner le lot par chaque unité livrée, avec réponse écrite même négative",
+        "Mettre en quarantaine et renvoyer au fournisseur",
+        "Répondre à l'avis de retrait dans le délai indiqué"
+      ]
+    },
+    {
+      "id": "retrait-de-lot-patients-exposes",
+      "title": "Suivre un retrait de lot avec patient·es exposé·es",
+      "description": "Identifier les personnes qui ont reçu un lot rappelé et organiser leur information.",
+      "use_when": "Quand un lot rappelé pour un défaut pouvant nuire a déjà été administré ou remis à des patient·es de la clinique.",
+      "keywords": [
+        "retrait de lot",
+        "patient·es exposé·es",
+        "traçabilité",
+        "information"
+      ],
+      "examples": [
+        "Le lot rappelé a été utilisé au bloc la semaine dernière, qui l'a reçu ?",
+        "Faut-il prévenir les patientes sorties avec ce médicament ?"
+      ],
+      "avoid_when": [
+        "Le lot est encore entièrement en stock ou dans les armoires: voir l'exécution d'un retrait de lot"
+      ],
+      "etapes": [
+        "Établir la liste des personnes exposées à partir des délivrances et des dossiers",
+        "Évaluer le risque avec le ou la pharmacien·ne responsable et la direction médicale",
+        "Transmettre la liste aux médecins qui décident de l'information et du suivi",
+        "Déclarer le cas à l'équipe qualité et sécurité des patient·es"
+      ]
+    },
+    {
+      "id": "erreur-medicamenteuse-interceptee",
+      "title": "Analyser une erreur médicamenteuse interceptée",
+      "description": "Enregistrer et analyser une erreur de prescription, de délivrance ou de préparation arrêtée avant d'atteindre la personne.",
+      "use_when": "Quand une erreur sur un médicament a été repérée à temps: mauvaise dose prescrite corrigée à la validation, mauvais produit livré repéré par l'unité, confusion entre deux emballages.",
+      "keywords": [
+        "erreur médicamenteuse",
+        "presque-accident",
+        "interception",
+        "analyse"
+      ],
+      "examples": [
+        "L'unité nous signale qu'on a livré le dosage à 10 mg au lieu de 1 mg, rien n'a été donné",
+        "J'ai intercepté une prescription dix fois trop dosée à la validation"
+      ],
+      "avoid_when": [
+        "Le médicament a été administré: voir l'erreur médicamenteuse ayant atteint un·e patient·e"
+      ],
+      "etapes": [
+        "Corriger tout de suite (reprendre le produit, faire modifier la prescription)",
+        "Enregistrer l'erreur dans le registre de pharmacie avec l'étape où elle est née",
+        "Rechercher la cause: emballages ressemblants, rangement, saisie",
+        "Proposer une mesure et la présenter au colloque de pharmacie"
+      ]
+    },
+    {
+      "id": "erreur-medicamenteuse-ayant-atteint-patient",
+      "title": "Traiter une erreur médicamenteuse ayant atteint un·e patient·e",
+      "description": "Apporter l'appui pharmaceutique après l'administration d'un mauvais médicament ou d'une mauvaise dose.",
+      "use_when": "Quand un médicament erroné, une dose fausse ou un médicament destiné à quelqu'un d'autre a été effectivement administré, et que l'unité ou le ou la médecin sollicite la pharmacie.",
+      "keywords": [
+        "erreur médicamenteuse",
+        "erreur d'administration",
+        "surdosage",
+        "conduite à tenir"
+      ],
+      "examples": [
+        "Un patient a reçu le double de la dose d'anticoagulant, que conseille la pharmacie ?",
+        "Le traitement du lit voisin a été administré à la mauvaise personne ce matin"
+      ],
+      "avoid_when": [
+        "L'erreur a été arrêtée avant l'administration: voir l'erreur médicamenteuse interceptée",
+        "Il faut déclarer et instruire l'événement indésirable, ou la personne a subi un dommage: uniquement à l'équipe qualité et sécurité des patient·es, la pharmacie y contribue pour l'analyse"
+      ],
+      "etapes": [
+        "Renseigner l'unité sur les risques, la surveillance et l'antidote éventuel",
+        "Sécuriser le produit en cause et les lots voisins",
+        "Rédiger la contribution pharmaceutique: circuit du médicament, cause probable",
+        "Transmettre cette contribution à la qualité, qui tient la déclaration"
+      ]
+    },
+    {
+      "id": "excursion-temperature-chaine-du-froid",
+      "title": "Gérer une rupture de la chaîne du froid",
+      "description": "Décider du sort des médicaments après une panne de réfrigérateur ou une livraison hors température.",
+      "use_when": "Quand un réfrigérateur de la pharmacie ou d'une unité est sorti de la plage de 2 à 8 degrés, ou qu'un colis froid arrive avec un enregistreur en alarme.",
+      "keywords": [
+        "chaîne du froid",
+        "réfrigérateur",
+        "température",
+        "quarantaine"
+      ],
+      "examples": [
+        "Le frigo de l'unité 1 est resté à 14 degrés toute la nuit, on jette tout ?",
+        "Le colis d'insulines est arrivé avec l'indicateur de température déclenché"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Mettre les produits en quarantaine dans un réfrigérateur conforme, sans les jeter",
+        "Relever la durée et la température maximale de l'écart",
+        "Demander pour chaque produit la donnée de stabilité au fabricant",
+        "Libérer ou détruire selon la réponse et noter la décision",
+        "Demander le dépannage de l'appareil"
+      ]
+    },
+    {
+      "id": "controle-mensuel-des-peremptions",
+      "title": "Contrôler les péremptions",
+      "description": "Retirer chaque mois les médicaments qui arrivent à échéance au stock central et dans les unités.",
+      "use_when": "Quand le contrôle mensuel des dates de péremption doit être fait, à la pharmacie ou dans l'armoire d'une unité.",
+      "keywords": [
+        "péremption",
+        "contrôle mensuel",
+        "armoire de l'unité"
+      ],
+      "examples": [
+        "Liste des produits qui périment dans les trois mois pour l'unité de médecine",
+        "C'est la semaine du contrôle des péremptions, par où je commence ?"
+      ],
+      "avoid_when": [
+        "Le produit périmé est un stupéfiant: voir la destruction de stupéfiants"
+      ],
+      "etapes": [
+        "Éditer la liste des lots qui périment dans les trois mois",
+        "Retirer les périmés et marquer les lots à utiliser en premier",
+        "Proposer aux unités à forte consommation les lots proches de l'échéance",
+        "Éliminer les périmés par la filière des déchets médicamenteux"
+      ]
+    },
+    {
+      "id": "retour-medicaments-non-utilises",
+      "title": "Reprendre les médicaments rendus par une unité",
+      "description": "Trier les médicaments qu'une unité renvoie et décider de leur remise en stock.",
+      "use_when": "Quand une unité renvoie des médicaments ordinaires non utilisés: surstock, traitement arrêté, réduction de dotation.",
+      "keywords": [
+        "retour",
+        "remise en stock",
+        "surstock"
+      ],
+      "examples": [
+        "L'unité 2 nous renvoie une caisse de médicaments après la révision de sa dotation",
+        "Je peux remettre en stock des blisters découpés ?"
+      ],
+      "avoid_when": [
+        "Les produits rendus sont des stupéfiants: voir la destruction de stupéfiants",
+        "Le retour est demandé à cause d'un rappel: voir le retrait de lot"
+      ],
+      "etapes": [
+        "Contrôler l'intégrité, le lot, la péremption et les conditions de conservation",
+        "Remettre en stock uniquement les emballages intacts et identifiables",
+        "Éliminer le reste par la filière des déchets médicamenteux",
+        "Créditer l'unité des quantités reprises"
+      ]
+    },
+    {
+      "id": "conciliation-medicamenteuse-entree",
+      "title": "Faire la conciliation médicamenteuse à l'entrée",
+      "description": "Comparer le traitement habituel d'un·e patient·e avec la prescription d'entrée.",
+      "use_when": "Quand une personne entre avec un traitement habituel important (cinq médicaments ou plus, anticoagulant, immunosuppresseur) et que la prescription d'entrée doit être vérifiée.",
+      "keywords": [
+        "conciliation",
+        "entrée",
+        "traitement habituel",
+        "divergence"
+      ],
+      "examples": [
+        "Patiente de 84 ans entrée hier avec onze médicaments, tu fais la conciliation ?",
+        "La prescription d'entrée ne reprend pas son anticoagulant, oubli ou volonté ?"
+      ],
+      "avoid_when": [
+        "La personne quitte la clinique: voir la conciliation à la sortie"
+      ],
+      "etapes": [
+        "Établir la liste du traitement habituel à partir d'au moins deux sources",
+        "Comparer ligne par ligne avec la prescription d'entrée",
+        "Signaler chaque divergence non expliquée au ou à la médecin",
+        "Consigner la liste et les décisions dans le dossier"
+      ]
+    },
+    {
+      "id": "conciliation-medicamenteuse-sortie",
+      "title": "Faire la conciliation médicamenteuse à la sortie",
+      "description": "Vérifier l'ordonnance de sortie et expliquer les changements de traitement.",
+      "use_when": "Quand une personne dont le traitement a changé pendant le séjour va sortir et que l'ordonnance de sortie doit être relue par la pharmacie.",
+      "keywords": [
+        "conciliation",
+        "sortie",
+        "ordonnance de sortie",
+        "plan de traitement"
+      ],
+      "examples": [
+        "Sortie demain du patient de la 212, trois médicaments arrêtés et deux nouveaux",
+        "Prépare le plan de traitement à remettre à la patiente"
+      ],
+      "avoid_when": [
+        "La personne vient d'entrer: voir la conciliation à l'entrée"
+      ],
+      "etapes": [
+        "Comparer l'ordonnance de sortie avec le traitement d'avant le séjour et celui du séjour",
+        "Faire corriger les oublis et les doublons",
+        "Rédiger le plan de traitement avec les arrêts, les nouveautés et leurs raisons",
+        "Remettre le plan à la personne et en adresser une copie à sa pharmacie habituelle si elle le souhaite"
+      ]
+    },
+    {
+      "id": "medicaments-personnels-apportes",
+      "title": "Gérer les médicaments personnels d'un·e patient·e",
+      "description": "Identifier, conserver et rendre les médicaments qu'une personne a apportés de chez elle.",
+      "use_when": "Quand un·e patient·e arrive avec ses propres médicaments et que l'unité demande s'ils peuvent être utilisés pendant le séjour ou comment les conserver.",
+      "keywords": [
+        "médicaments personnels",
+        "traitement apporté",
+        "identification"
+      ],
+      "examples": [
+        "Le patient a apporté son traitement dans un pilulier, on peut l'utiliser ?",
+        "Médicament acheté à l'étranger, je n'arrive pas à l'identifier"
+      ],
+      "avoid_when": [
+        "Le médicament n'a pas été apporté et il faut le commander: voir le médicament hors liste"
+      ],
+      "etapes": [
+        "Identifier chaque médicament et vérifier la péremption et l'emballage d'origine",
+        "N'autoriser l'usage que sur prescription et si la clinique n'a pas d'équivalent",
+        "Étiqueter au nom de la personne et ranger à part dans l'armoire de l'unité",
+        "Rendre les médicaments à la sortie ou les éliminer avec son accord"
+      ]
+    }
+  ]
+}

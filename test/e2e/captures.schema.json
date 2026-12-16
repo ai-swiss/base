@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "base.e2e-captures.v1",
+  "title": "The manifest of a capture run of the browser suite",
+  "description": "index.json, written by `npm run test:e2e -- --capture <dir>` beside the captures. One entry per capture: the declared state of test/e2e/states.mjs that drew it, the check of the index of checks that plays that state, its axes (test/checks/axes.json, kind journey) and its combination. A run is complete when no declared capture is missing and no file stands outside the declaration: the manifest then lists exactly the states played times their matrices. test/e2e/lib/captures.mjs writes it; test/cases/instrument-e2e-harness.mjs holds what it writes to this schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "complete", "states", "captures", "missing", "extra"],
+  "properties": {
+    "schema": { "const": "base.e2e-captures.v1" },
+    "complete": { "type": "boolean", "description": "True when missing and extra are both empty." },
+    "states": { "type": "array", "items": { "type": "string" }, "description": "The ids of the states the run played, in their order (all of them, or those --only named)." },
+    "captures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["file", "state", "check", "kind", "surface", "width", "theme", "lang", "mode", "axes"],
+        "properties": {
+          "file": { "type": "string", "pattern": "^(studio|portal|sheet|panel)-[a-z0-9-]+-[0-9]+-(light|dark)-(en|fr)(-focus|-zoom200)?\\.png$" },
+          "state": { "type": "string" },
+          "check": { "type": "string", "pattern": "^state:" },
+          "kind": { "const": "state" },
+          "surface": { "enum": ["studio", "portal", "sheet", "panel"] },
+          "width": { "type": "integer" },
+          "theme": { "enum": ["light", "dark"] },
+          "lang": { "enum": ["en", "fr"] },
+          "mode": { "enum": [null, "focus", "zoom200"] },
+          "axes": {
+            "type": "object",
+            "description": "The axes of the state in the index of checks: mechanism and surface, and any other axis of test/checks/axes.json it names.",
+            "required": ["mechanism", "surface"],
+            "additionalProperties": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "missing": {
+      "type": "array",
+      "description": "Each declared capture that was not drawn: the run that wrote it failed, naming the state.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["file", "state"],
+        "properties": { "file": { "type": "string" }, "state": { "type": "string" } }
+      }
+    },
+    "extra": { "type": "array", "items": { "type": "string" }, "description": "Each capture drawn that no declared state names." }
+  }
+}

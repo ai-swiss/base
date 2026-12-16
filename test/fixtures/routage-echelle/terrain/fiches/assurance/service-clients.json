@@ -1,0 +1,456 @@
+{
+ "agent": {
+  "id": "service-clients",
+  "title": "Service à la clientèle",
+  "description": "Tient à jour les données des personnes assurées et répond à leurs demandes courantes: adresse, attestations, cartes, résiliations, réclamations, portail.",
+  "use_when": "Quand la demande concerne les données d'une personne assurée, une attestation, une carte d'assuré·e, une résiliation, une réclamation ou l'accès au portail client.",
+  "keywords": [
+   "adresse",
+   "attestation",
+   "carte d'assuré·e",
+   "résiliation",
+   "réclamation",
+   "portail"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "changement-adresse-personne-assuree",
+   "title": "Changement d'adresse",
+   "description": "Enregistrer la nouvelle adresse d'une personne assurée à titre privé et en tirer les conséquences sur ses contrats.",
+   "use_when": "Quand une personne assurée à titre privé annonce un déménagement en Suisse.",
+   "keywords": [
+    "déménagement",
+    "adresse",
+    "mutation"
+   ],
+   "examples": [
+    "Madame Rochat déménage de Morges à Bulle au 1er mars, je fais quoi dans son dossier?",
+    "Changement d'adresse pour toute une famille, quatre polices"
+   ],
+   "avoid_when": [
+    "Le preneur est une entreprise qui déplace son siège",
+    "La personne quitte la Suisse"
+   ],
+   "etapes": [
+    "Vérifier l'identité de la personne qui annonce et la date d'effet du déménagement",
+    "Saisir la nouvelle adresse sur toutes les polices du ménage",
+    "Signaler le changement de zone de prime ou de lieu de risque (ménage, véhicule) pour recalcul",
+    "Envoyer la confirmation et, si besoin, la nouvelle police"
+   ]
+  },
+  {
+   "id": "changement-siege-entreprise-preneuse",
+   "title": "Mutation de siège d'un preneur entreprise",
+   "description": "Mettre à jour l'adresse du siège ou d'un site d'une entreprise assurée par contrat collectif.",
+   "use_when": "Quand une entreprise assurée annonce un nouveau siège ou une nouvelle adresse de correspondance.",
+   "keywords": [
+    "siège",
+    "entreprise",
+    "adresse"
+   ],
+   "examples": [
+    "La menuiserie Dufaux SA transfère son siège à Aigle, il faut mettre à jour ses contrats"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Demander l'extrait du registre du commerce à jour ou la confirmation signée",
+    "Modifier l'adresse du siège et celle de facturation si elles diffèrent",
+    "Informer la souscription entreprises si le lieu de risque change (locaux, flotte)",
+    "Confirmer par écrit au preneur et au courtier s'il y en a un"
+   ]
+  },
+  {
+   "id": "depart-etranger-personne-assuree",
+   "title": "Départ à l'étranger",
+   "description": "Traiter l'annonce d'un départ définitif de Suisse et ses effets sur chaque contrat.",
+   "use_when": "Quand une personne assurée annonce qu'elle quitte la Suisse.",
+   "keywords": [
+    "départ",
+    "étranger",
+    "fin de couverture"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Le séjour à l'étranger est temporaire et la personne garde son domicile en Suisse: les questions de soins à l'étranger vont aux prestations maladie"
+   ],
+   "etapes": [
+    "Demander l'attestation de départ de la commune et la date effective",
+    "Lister les contrats qui s'éteignent au départ et ceux qui peuvent être maintenus",
+    "Enregistrer les fins de couverture, sauf pour les complémentaires maintenables qui partent à la souscription particuliers",
+    "Annoncer la date de sortie à l'encaissement pour le décompte de prime"
+   ]
+  },
+  {
+   "id": "attestation-assurance-standard",
+   "title": "Attestation d'assurance",
+   "description": "Établir une attestation de couverture standard à partir des contrats en vigueur.",
+   "use_when": "Quand une personne assurée demande une preuve de couverture pour un tiers.",
+   "keywords": [
+    "attestation",
+    "couverture",
+    "preuve"
+   ],
+   "examples": [
+    "J'ai besoin d'une attestation de couverture accident pour le club de sport de Monsieur Favre",
+    "Attestation en anglais pour un visa"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier que le contrat est en vigueur et sans suspension",
+    "Choisir le modèle selon la branche et la langue",
+    "Générer l'attestation et la contrôler (dates, sommes, personnes couvertes)",
+    "Envoyer par le portail ou par courrier"
+   ]
+  },
+  {
+   "id": "attestation-rc-pour-bailleur",
+   "title": "Attestation RC pour la gérance",
+   "description": "Fournir à une gérance ou à un·e propriétaire la preuve de responsabilité civile privée du ou de la locataire.",
+   "use_when": "Quand un·e locataire doit prouver sa RC à son bailleur.",
+   "keywords": [
+    "RC",
+    "bail",
+    "gérance",
+    "attestation"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier que la police RC couvre les dommages de locataire et l'adresse du bail",
+    "Établir l'attestation au nom du ou de la locataire avec l'adresse de l'objet loué",
+    "Envoyer à la personne assurée, jamais directement à la gérance sans son accord"
+   ]
+  },
+  {
+   "id": "attestation-fiscale-des-primes",
+   "title": "Attestation fiscale",
+   "description": "Produire le relevé annuel des primes payées et des prestations reçues pour la déclaration d'impôt.",
+   "use_when": "Quand une personne assurée demande son relevé annuel pour les impôts.",
+   "keywords": [
+    "impôts",
+    "relevé annuel",
+    "primes payées"
+   ],
+   "examples": [
+    "Il manque le relevé fiscal 2025 de la famille Monnier dans le portail"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier que l'année est clôturée dans le système de primes",
+    "Générer le relevé par personne assurée du ménage",
+    "Si un montant est contesté, renvoyer vers l'encaissement avant tout nouvel envoi",
+    "Déposer dans le portail ou envoyer par courrier"
+   ]
+  },
+  {
+   "id": "carte-assure-premiere-emission",
+   "title": "Carte d'assuré·e: première émission",
+   "description": "Commander la première carte d'une personne nouvellement assurée ou d'un nouveau-né.",
+   "use_when": "Quand une personne nouvellement assurée n'a pas encore reçu de carte.",
+   "keywords": [
+    "carte",
+    "nouvelle affiliation"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "La personne avait déjà une carte qu'elle a perdue ou abîmée"
+   ],
+   "etapes": [
+    "Vérifier que la police est émise et que les données d'identité sont complètes",
+    "Lancer la commande de carte et noter le délai annoncé",
+    "Remettre une attestation provisoire si des soins sont prévus avant réception"
+   ]
+  },
+  {
+   "id": "carte-assure-remplacement-perte",
+   "title": "Carte d'assuré·e perdue ou volée",
+   "description": "Bloquer l'ancienne carte et en commander une nouvelle.",
+   "use_when": "Quand une personne assurée signale la perte, le vol ou la détérioration de sa carte.",
+   "keywords": [
+    "carte",
+    "perte",
+    "duplicata"
+   ],
+   "examples": [
+    "Monsieur Blanc a perdu son portefeuille avec sa carte, il a rendez-vous chez le dentiste jeudi"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier l'identité de la personne qui appelle",
+    "Bloquer l'ancienne carte dans le registre",
+    "Commander le remplacement et indiquer les frais éventuels",
+    "Envoyer une attestation provisoire sur demande"
+   ]
+  },
+  {
+   "id": "resiliation-ordinaire-a-echeance",
+   "title": "Résiliation à l'échéance",
+   "description": "Enregistrer une résiliation reçue dans le délai contractuel pour la fin de la période d'assurance.",
+   "use_when": "Quand une résiliation arrive dans le délai pour l'échéance du contrat.",
+   "keywords": [
+    "résiliation",
+    "échéance",
+    "préavis"
+   ],
+   "examples": [
+    "Lettre de résiliation de la police ménage reçue le 20 septembre pour fin décembre"
+   ],
+   "avoid_when": [
+    "La lettre est arrivée après le délai de préavis",
+    "La résiliation fait suite à un sinistre ou à une hausse de prime"
+   ],
+   "etapes": [
+    "Contrôler la signature et le droit de résilier (preneur, représentant·e)",
+    "Vérifier la date de réception par rapport au préavis",
+    "Enregistrer la fin du contrat à l'échéance",
+    "Confirmer par écrit et informer le courtier s'il y a un mandat"
+   ]
+  },
+  {
+   "id": "resiliation-recue-hors-delai",
+   "title": "Résil. tardive",
+   "description": "Répondre à une résiliation arrivée après le délai de préavis.",
+   "use_when": "Quand une résiliation ordinaire arrive trop tard pour l'échéance visée.",
+   "keywords": [
+    "résiliation",
+    "hors délai",
+    "refus"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Établir la date de réception avec le timbre ou l'accusé du portail",
+    "Reporter la résiliation à l'échéance suivante dans le système",
+    "Envoyer la lettre de refus pour l'échéance demandée avec la nouvelle date de fin",
+    "Noter au dossier toute demande de geste commercial et la soumettre à la personne responsable d'équipe"
+   ]
+  },
+  {
+   "id": "resiliation-apres-un-sinistre",
+   "title": "Résiliation après sinistre",
+   "description": "Traiter une résiliation exercée par la personne assurée à la suite d'un sinistre réglé.",
+   "use_when": "Quand une personne assurée résilie en invoquant un sinistre.",
+   "keywords": [
+    "résiliation",
+    "sinistre"
+   ],
+   "examples": [
+    "La cliente veut résilier sa casco après le règlement de sa collision, elle en a le droit?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier au dossier la date du règlement ou du refus du sinistre",
+    "Contrôler que la résiliation respecte le délai prévu aux conditions générales",
+    "Enregistrer la fin du contrat à la date prévue par les conditions",
+    "Annoncer la fin à l'encaissement pour le remboursement de la prime non courue"
+   ]
+  },
+  {
+   "id": "resiliation-suite-hausse-prime",
+   "title": "Résiliation pour hausse de prime",
+   "description": "Traiter une résiliation extraordinaire motivée par une adaptation de prime ou de conditions.",
+   "use_when": "Quand une personne assurée résilie après avoir reçu un avis de modification de prime.",
+   "keywords": [
+    "résiliation extraordinaire",
+    "hausse",
+    "adaptation"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Retrouver l'avis d'adaptation envoyé et sa date",
+    "Vérifier que la résiliation est arrivée avant l'entrée en vigueur de la nouvelle prime",
+    "Enregistrer la fin du contrat à la veille de l'adaptation",
+    "Confirmer par écrit"
+   ]
+  },
+  {
+   "id": "traiter-une-reclamation-client",
+   "title": "Traiter une réclamation",
+   "description": "Enregistrer, instruire et répondre à une réclamation de premier niveau d'une personne assurée.",
+   "use_when": "Quand une personne assurée se plaint d'un traitement, d'un délai ou d'une décision.",
+   "keywords": [
+    "réclamation",
+    "plainte",
+    "insatisfaction"
+   ],
+   "examples": [
+    "Un client écrit qu'il attend son remboursement depuis six semaines et menace de partir",
+    "Réclamation par courriel sur le ton d'une collaboratrice au téléphone"
+   ],
+   "avoid_when": [
+    "La personne a déjà reçu une réponse écrite et la conteste"
+   ],
+   "etapes": [
+    "Enregistrer la réclamation avec son motif et envoyer l'accusé de réception sous deux jours",
+    "Demander la prise de position de l'équipe concernée",
+    "Rédiger la réponse et la faire relire si une prestation est en jeu",
+    "Clôturer en notant le motif pour la statistique"
+   ]
+  },
+  {
+   "id": "reclamation-deuxieme-niveau-mediation",
+   "title": "Réclamation N2",
+   "description": "Reprendre une réclamation contestée après une première réponse, ou transmise par un organe de médiation.",
+   "use_when": "Quand une réclamation revient après une première réponse écrite ou arrive par la médiation.",
+   "keywords": [
+    "N2",
+    "médiation",
+    "réexamen"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Rassembler la première réponse et tout le dossier",
+    "Faire réexaminer par une personne qui n'a pas traité le premier niveau",
+    "Soumettre le projet de réponse à la direction du service, et au juridique du groupe si une action en justice est annoncée",
+    "Répondre dans le délai fixé par la médiation"
+   ]
+  },
+  {
+   "id": "portail-premiere-activation-compte",
+   "title": "Portail: première activation",
+   "description": "Ouvrir l'accès au portail client pour une personne qui ne s'est jamais connectée.",
+   "use_when": "Quand une personne assurée veut créer son accès au portail.",
+   "keywords": [
+    "portail",
+    "activation",
+    "code"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "La personne avait un compte et n'arrive plus à se connecter"
+   ],
+   "etapes": [
+    "Vérifier l'adresse électronique et le numéro de mobile au dossier",
+    "Envoyer le code d'activation par courrier postal à l'adresse enregistrée",
+    "Expliquer la première connexion et la double authentification"
+   ]
+  },
+  {
+   "id": "portail-compte-bloque-reinitialisation",
+   "title": "Portail: compte bloqué",
+   "description": "Débloquer un compte du portail ou réinitialiser l'authentification d'une personne assurée.",
+   "use_when": "Quand une personne assurée n'arrive plus à se connecter au portail.",
+   "keywords": [
+    "portail",
+    "mot de passe",
+    "blocage"
+   ],
+   "examples": [
+    "Madame Pittet a changé de téléphone et ne reçoit plus le code du portail"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier l'identité par les questions de contrôle",
+    "Lever le blocage ou réinitialiser le second facteur",
+    "Si le portail lui-même est en panne pour tout le monde, ouvrir un incident au support informatique du groupe",
+    "Confirmer la remise en service avec la personne"
+   ]
+  },
+  {
+   "id": "portail-acces-pour-representant",
+   "title": "Accès d'un tiers au dossier",
+   "description": "Donner à un·e proche ou à un·e représentant·e légal·e l'accès au dossier et au portail d'une personne assurée.",
+   "use_when": "Quand un tiers demande à gérer le dossier d'une personne assurée.",
+   "keywords": [
+    "procuration",
+    "représentation",
+    "curatelle"
+   ],
+   "examples": [
+    "La fille d'un assuré âgé veut recevoir ses décomptes et gérer son portail"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Demander la procuration signée ou la décision de l'autorité de protection",
+    "Vérifier l'étendue des pouvoirs, uniquement si le document est clair, sinon demander l'avis du juridique du groupe",
+    "Enregistrer la personne représentante et son adresse de correspondance",
+    "Ouvrir un accès portail distinct, sans partager les identifiants"
+   ]
+  },
+  {
+   "id": "mutation-etat-civil-nom",
+   "title": "Mutation d'état civil",
+   "description": "Mettre à jour le nom ou l'état civil d'une personne assurée après un mariage, un divorce ou un changement de nom.",
+   "use_when": "Quand une personne assurée annonce un changement de nom ou d'état civil.",
+   "keywords": [
+    "nom",
+    "mariage",
+    "divorce"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Demander la pièce officielle (acte, livret, décision)",
+    "Modifier les données d'identité et regrouper ou séparer les polices du ménage",
+    "Commander une nouvelle carte d'assuré·e",
+    "Signaler à la souscription particuliers si la couverture doit être adaptée"
+   ]
+  },
+  {
+   "id": "annonce-deces-personne-assuree",
+   "title": "Décès d'une personne assurée",
+   "description": "Enregistrer le décès, clore les contrats personnels et identifier l'interlocuteur de la succession.",
+   "use_when": "Quand un·e proche annonce le décès d'une personne assurée.",
+   "keywords": [
+    "décès",
+    "succession",
+    "clôture"
+   ],
+   "examples": [
+    "Le fils de Monsieur Henchoz nous annonce son décès, il y a une police ménage et une complémentaire"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Demander l'acte de décès et les coordonnées de la personne qui représente la succession",
+    "Clore les contrats liés à la personne et maintenir provisoirement les contrats de choses",
+    "Bloquer la carte et l'accès au portail",
+    "Transmettre à l'encaissement pour le décompte final des primes"
+   ]
+  },
+  {
+   "id": "changement-compte-de-remboursement",
+   "title": "Changement de compte de versement",
+   "description": "Modifier le compte bancaire sur lequel la personne assurée reçoit ses remboursements.",
+   "use_when": "Quand une personne assurée communique un nouvel IBAN pour ses remboursements.",
+   "keywords": [
+    "IBAN",
+    "compte",
+    "versement"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Le changement concerne le prélèvement des primes: c'est l'encaissement"
+   ],
+   "etapes": [
+    "Exiger une demande écrite ou faite depuis le portail authentifié",
+    "Vérifier que le compte est au nom de la personne assurée ou de son ou sa représentant·e",
+    "Saisir le nouveau compte avec contrôle par une deuxième personne",
+    "Envoyer une confirmation à l'ancienne adresse de contact"
+   ]
+  },
+  {
+   "id": "demande-urgente-preuve-couverture",
+   "title": "Demande urgente",
+   "description": "Fournir le jour même une preuve de couverture à une personne assurée bloquée sans carte ni attestation.",
+   "use_when": "Quand une personne assurée a besoin d'une preuve de couverture dans la journée.",
+   "keywords": [
+    "urgent",
+    "preuve de couverture",
+    "jour même"
+   ],
+   "examples": [
+    "Un assuré est au guichet d'une clinique sans sa carte, on lui demande une preuve tout de suite"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier l'identité et l'état du contrat pendant l'appel",
+    "Établir l'attestation provisoire et l'envoyer par le canal sécurisé",
+    "Uniquement si l'établissement réclame une garantie de paiement, passer la main aux prestations maladie",
+    "Noter l'urgence au dossier et lancer la commande de carte si nécessaire"
+   ]
+  }
+ ]
+}

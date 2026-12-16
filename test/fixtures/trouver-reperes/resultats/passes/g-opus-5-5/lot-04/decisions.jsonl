@@ -1,0 +1,28 @@
+{"n": 85, "decision": {"issue": "destination", "destinations": ["banque:guichets/difference-caisse-importante"]}}
+{"n": 86, "decision": {"issue": "destination", "destinations": ["banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n": 87, "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}
+{"n": 88, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-accident-declaration-sinistre", "groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 89, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 90, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 91, "decision": {"issue": "question", "texte": "Avez-vous ouvert la pièce jointe, cliqué sur un lien ou saisi votre mot de passe, ou seulement reçu le courriel ?", "options": ["groupe:it-support/signalement-courriel-douteux", "groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 92, "decision": {"issue": "question", "texte": "Une auto-déclaration fiscale figure-t-elle déjà au dossier de Mme Sorvari ?", "options": ["banque:conformite-bancaire/traiter-changement-circonstances-fiscal", "banque:conformite-bancaire/documenter-statut-fiscal-etranger-particulier"]}}
+{"n": 93, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 94, "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client"]}}
+{"n": 95, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/engager-apprenti-ou-stagiaire", "groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 96, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-achat-logement"]}}
+{"n": 97, "decision": {"issue": "destination", "destinations": ["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n": 98, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/corriger-salaire-apres-versement"]}}
+{"n": 99, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/onboarding-j1-nouvelle-personne", "groupe:rh-developpement/inscrire-formation-catalogue-interne"]}}
+{"n": 100, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu", "groupe:conformite-risques/rca-invitation-evenement"]}}
+{"n": 101, "decision": {"issue": "question", "texte": "Karim Bensaïd part-il à la retraite, ou s'agit-il d'une démission, d'un licenciement ou d'une fin de contrat à durée déterminée ?", "options": ["groupe:rh-paie/traiter-depart-fin-contrat", "groupe:rh-paie/traiter-depart-retraite"]}}
+{"n": 102, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/traiter-conge-maternite"]}}
+{"n": 103, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-nouvelle-creation"]}}
+{"n": 104, "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 105, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 106, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 107, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 108, "decision": {"issue": "destination", "destinations": ["groupe:it-support/reinit-mdp-compte-bloque"]}}
+{"n": 109, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 110, "decision": {"issue": "destination", "destinations": ["banque:guichets/difference-caisse-importante"]}}
+{"n": 111, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 112, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}

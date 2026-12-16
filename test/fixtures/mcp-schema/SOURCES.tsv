@@ -1,0 +1,5 @@
+# The official JSON schemas of the tool protocol, one per revision the server announces (data/protocols.tsv), copied from the repository of the protocol at one commit. sha256: the digest of the file as copied; a file that differs fails node test/cases/server-mcp-schemas.mjs.
+revision	commit	url	sha256
+2025-06-18	e1effa02221f6406a7ae04940df16801c9e16351	https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/e1effa02221f6406a7ae04940df16801c9e16351/schema/2025-06-18/schema.json	af845e7e5b9d27107d1690f0936022546177a1403e63ffb11470135b296a2e01
+2025-11-25	e1effa02221f6406a7ae04940df16801c9e16351	https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/e1effa02221f6406a7ae04940df16801c9e16351/schema/2025-11-25/schema.json	268a5f82ba70fd7e4b6dc4aa1e64f116f74b4d0edcb69dc046829c79dd4e97e7
+2026-07-28	e1effa02221f6406a7ae04940df16801c9e16351	https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/e1effa02221f6406a7ae04940df16801c9e16351/schema/2026-07-28/schema.json	2e3a8972df2154523045cd33e388f8856b3505cbcd7d38d048f3cd3cf6c5d937

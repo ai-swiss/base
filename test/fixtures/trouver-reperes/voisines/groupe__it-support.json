@@ -1,0 +1,324 @@
+[
+  {
+    "id": "double-authentification-nouveau-telephone",
+    "title": "Réenrôler la double authentification après un changement de téléphone",
+    "description": "Rétablit la double authentification d'une personne qui a changé, réinitialisé ou cassé le téléphone portant son application de validation.",
+    "use_when": "Quand le mot de passe est connu et accepté, mais que la personne ne peut plus valider la connexion faute de code sur son téléphone.",
+    "keywords": ["double authentification", "nouveau téléphone", "code de validation", "réenrôlement"],
+    "etapes": [
+      "Vérifier l'identité par rappel sur le numéro interne ou par la hiérarchie.",
+      "Supprimer l'ancien appareil enregistré dans la console d'authentification.",
+      "Générer un code d'enrôlement à usage unique valable 24 heures.",
+      "Accompagner l'installation de l'application sur le nouveau téléphone et tester une connexion."
+    ],
+    "voisine_de": "reinit-mdp-compte-bloque",
+    "reperes": {
+      "questions": [
+        "J'ai changé de smartphone ce week-end et maintenant l'application qui me donne le code pour me connecter n'est plus là.",
+        "Mon mot de passe passe, mais ensuite on me demande un code que je ne reçois plus.",
+        "Comment je fais pour me connecter si j'ai remis mon téléphone à zéro et perdu l'appli de validation ?",
+        "Allô, oui, alors mon écran de téléphone est cassé et du coup je ne peux plus confirmer quand je me connecte depuis chez moi."
+      ],
+      "questions_langues": {
+        "de": "Ich habe ein neues Handy und bekomme keinen Bestätigungscode mehr für die Anmeldung, was muss ich tun?",
+        "en": "I got a new phone and the app that gives me my login code is gone, how do I log in now?",
+        "it": "Ho cambiato telefono e non ricevo più il codice per confermare l'accesso, come posso fare?"
+      },
+      "utiliser_quand": "Quand le code de connexion n'arrive plus sur le téléphone, soit quand l'appareil de double authentification doit être réenrôlé.",
+      "eviter_si": [
+        {"si": "La personne a oublié son mot de passe ou son compte est verrouillé.", "voir": "reinit-mdp-compte-bloque"},
+        {"si": "Le téléphone professionnel a été perdu ou volé.", "voir": "appareil-mobile-perdu-ou-vole"}
+      ]
+    }
+  },
+  {
+    "id": "creer-compte-externe-temporaire",
+    "title": "Créer le compte d'une personne externe pour une durée limitée",
+    "description": "Crée un compte à échéance fixe pour une personne consultante, intérimaire ou prestataire qui n'est pas annoncée par les ressources humaines.",
+    "use_when": "Quand une personne extérieure au personnel doit travailler quelques semaines ou mois sur le réseau du groupe.",
+    "keywords": ["compte externe", "prestataire", "intérimaire", "date d'expiration"],
+    "etapes": [
+      "Obtenir la demande signée par la personne responsable interne, avec le nom de l'entreprise et la date de fin du mandat.",
+      "Créer le compte avec le préfixe externe et une date d'expiration de six mois au plus.",
+      "Appliquer un profil d'accès restreint, sans messagerie sauf demande motivée.",
+      "Programmer un rappel à la personne responsable dix jours avant l'expiration."
+    ],
+    "voisine_de": "creer-compte-nouvelle-arrivee",
+    "reperes": {
+      "questions": [
+        "Un consultant d'une société externe vient renforcer notre équipe pendant trois mois, il lui faut de quoi se connecter.",
+        "Compte pour une intérimaire qui commence lundi, elle n'est pas engagée chez nous.",
+        "Est-ce qu'on peut donner un login à un prestataire qui doit travailler sur nos ordinateurs jusqu'à fin mars ?",
+        "On a un gars de l'agence qui vient dépanner chez nous deux mois, il faut lui ouvrir quelque chose pour qu'il puisse bosser."
+      ],
+      "questions_langues": {
+        "de": "Ein externer Berater arbeitet drei Monate bei uns, wie bekommt er einen Zugang zum Netzwerk?",
+        "en": "A contractor from an outside firm is joining us for two months, can we set up a login for him?",
+        "it": "Una consulente esterna lavorerà da noi fino a marzo, le serve un account per collegarsi."
+      },
+      "utiliser_quand": "Quand il faut un accès pour quelqu'un qui n'est pas salarié du groupe: compte externe à durée limitée pour consultant·e, intérimaire ou prestataire.",
+      "eviter_si": [
+        {"si": "La personne est engagée par le groupe et annoncée par les ressources humaines.", "voir": "creer-compte-nouvelle-arrivee"},
+        {"si": "La personne externe a seulement besoin d'un dossier partagé en plus d'un compte existant.", "voir": "demande-acces-dossier-application"}
+      ]
+    }
+  },
+  {
+    "id": "couper-acces-depart-immediat",
+    "title": "Couper les accès sur-le-champ lors d'un départ immédiat",
+    "description": "Désactive sans délai le compte et les appareils d'une personne dont le contrat prend fin avec effet immédiat.",
+    "use_when": "Quand les ressources humaines ou la direction demandent de couper les accès d'une personne dans l'heure, sans attendre la date habituelle de fin.",
+    "keywords": ["départ immédiat", "coupure d'accès", "licenciement", "libération de l'obligation de travailler"],
+    "etapes": [
+      "Confirmer la demande par écrit auprès des ressources humaines, avec l'heure exacte de la coupure.",
+      "Désactiver le compte, fermer les sessions ouvertes et révoquer les accès à distance à l'heure convenue.",
+      "Verrouiller à distance le téléphone et le portable professionnels jusqu'à leur restitution.",
+      "Mettre la boîte en accès délégué à la hiérarchie et consigner chaque action avec l'heure."
+    ],
+    "voisine_de": "desactiver-compte-depart",
+    "reperes": {
+      "questions": [
+        "Une personne de mon équipe est libérée aujourd'hui avec effet immédiat, ses accès doivent être fermés avant qu'elle quitte le bâtiment.",
+        "Couper tout de suite le compte d'un collaborateur, l'entretien avec les RH est à 14 heures.",
+        "Comment bloquer son ordinateur et son téléphone pro dès cet après-midi si on se sépare de quelqu'un sans préavis ?",
+        "Il faut que ce soit fait pendant l'entretien, qu'elle ne puisse plus rien ouvrir en sortant, vous pouvez faire ça ?"
+      ],
+      "questions_langues": {
+        "de": "Ein Mitarbeiter wird heute fristlos freigestellt, können Sie seine Zugänge sofort sperren?",
+        "en": "We are letting someone go this afternoon with immediate effect, can you shut off all their access right away?",
+        "it": "Una collaboratrice lascia l'azienda oggi con effetto immediato, bisogna bloccare subito tutti i suoi accessi."
+      },
+      "utiliser_quand": "Quand il faut tout couper maintenant et non à 18 heures le dernier jour: départ immédiat, fin de contrat sans préavis, coupure d'accès urgente.",
+      "eviter_si": [
+        {"si": "Le départ est planifié et suit sa date de fin normale.", "voir": "desactiver-compte-depart"},
+        {"si": "On soupçonne la personne d'avoir déjà détourné des données ou utilisé un compte d'autrui.", "voir": null}
+      ]
+    }
+  },
+  {
+    "id": "acces-boite-collegue-absente",
+    "title": "Donner accès à la boîte de messagerie d'une personne absente",
+    "description": "Ouvre à une personne désignée l'accès à la boîte d'une collègue absente pour une longue durée, sur autorisation de la hiérarchie.",
+    "use_when": "Quand une personne est en maladie, en congé maternité ou en absence prolongée et que des messages urgents doivent être traités dans sa boîte.",
+    "keywords": ["délégation de messagerie", "absence prolongée", "boîte d'une collègue"],
+    "etapes": [
+      "Obtenir l'autorisation écrite de la hiérarchie et, si possible, informer la personne absente.",
+      "Accorder une délégation en lecture sur la boîte de réception seulement, hors dossiers privés.",
+      "Fixer une date de fin alignée sur le retour prévu.",
+      "Retirer la délégation au retour et l'enregistrer dans le journal des accès."
+    ],
+    "voisine_de": "demande-acces-dossier-application",
+    "reperes": {
+      "questions": [
+        "Ma collègue est en arrêt maladie pour plusieurs semaines et des clients lui écrivent encore, je dois pouvoir lire ses mails.",
+        "Accès aux messages d'une personne en congé maternité, ma cheffe est d'accord.",
+        "Est-ce que je peux voir ce qui arrive dans la messagerie de quelqu'un qui est absent longtemps ?",
+        "Notre responsable est hospitalisé, il y a sûrement des factures qui attendent dans sa boîte, on fait comment ?"
+      ],
+      "questions_langues": {
+        "de": "Meine Kollegin ist länger krank, kann ich vorübergehend ihre E-Mails lesen?",
+        "en": "My colleague is on long sick leave and clients keep emailing her, can I get access to her inbox?",
+        "it": "Il mio collega è assente per diversi mesi, posso accedere alla sua casella di posta per le urgenze?"
+      },
+      "utiliser_quand": "Quand on doit lire les mails d'une collègue absente: délégation de messagerie temporaire sur autorisation de la hiérarchie.",
+      "eviter_si": [
+        {"si": "La personne absente veut seulement que ses appels sonnent chez quelqu'un d'autre.", "voir": "telephonie-renvoi-et-messagerie"},
+        {"si": "L'équipe veut une adresse commune durable.", "voir": "boite-partagee-liste-diffusion"},
+        {"si": "La personne a quitté le groupe.", "voir": "desactiver-compte-depart"}
+      ]
+    }
+  },
+  {
+    "id": "badge-impression-non-reconnu",
+    "title": "Débloquer un badge refusé par les imprimantes",
+    "description": "Rétablit la libération des impressions pour une personne dont le badge n'est plus reconnu, alors que l'imprimante fonctionne pour les autres.",
+    "use_when": "Quand une seule personne ne peut plus récupérer ses documents en passant son badge sur l'imprimante.",
+    "keywords": ["badge", "impression sécurisée", "documents en attente"],
+    "etapes": [
+      "Vérifier dans la console d'impression que le numéro du badge est associé au bon compte.",
+      "Réassocier le badge, ou enregistrer le nouveau badge remis par l'accueil.",
+      "Contrôler que les travaux de la personne sont bien en attente et non expirés après 24 heures.",
+      "Faire passer le badge devant l'imprimante pendant l'appel et vérifier la sortie."
+    ],
+    "voisine_de": "depanner-imprimante-qui-bloque",
+    "reperes": {
+      "questions": [
+        "Quand je passe ma carte sur la photocopieuse, rien ne sort, alors que mes collègues impriment sans souci.",
+        "Nouveau badge depuis hier, il n'est pas accepté par l'imprimante.",
+        "Pourquoi mes documents restent bloqués quand je badge, alors que la machine marche ?",
+        "J'ai envoyé mon document, je passe ma carte, ça bipe en rouge et il ne se passe rien, c'est que moi."
+      ],
+      "questions_langues": {
+        "de": "Mein Badge wird am Drucker nicht erkannt, die anderen können aber normal drucken.",
+        "en": "The printer doesn't accept my badge anymore, but it works fine for everyone else.",
+        "it": "La stampante non riconosce più il mio badge, mentre per i colleghi funziona."
+      },
+      "utiliser_quand": "Quand la carte ne libère plus les documents d'une seule personne: badge non reconnu sur l'impression sécurisée.",
+      "eviter_si": [
+        {"si": "L'imprimante affiche une erreur et ne sort plus rien pour personne.", "voir": "depanner-imprimante-qui-bloque"},
+        {"si": "L'imprimante n'apparaît pas dans la liste du poste.", "voir": "installer-imprimante-sur-poste"}
+      ]
+    }
+  },
+  {
+    "id": "reprendre-numero-mobile-au-depart",
+    "title": "Transférer un numéro mobile professionnel à titre privé",
+    "description": "Instruit la demande d'une personne qui quitte le groupe et souhaite garder son numéro de mobile professionnel à son nom.",
+    "use_when": "Quand une personne qui part demande à reprendre son numéro de mobile chez un opérateur privé.",
+    "keywords": ["reprise de numéro", "portabilité", "départ", "mobile"],
+    "etapes": [
+      "Obtenir l'accord de la hiérarchie: le numéro ne doit pas être connu des client·es comme ligne du service.",
+      "Faire signer la demande de transfert de titulaire à l'opérateur du groupe.",
+      "Effacer le téléphone professionnel et retirer le numéro de l'annuaire interne à la date de départ.",
+      "Confirmer le transfert à la personne et clôturer l'abonnement dans la facturation du groupe."
+    ],
+    "voisine_de": "telephonie-nouvelle-ligne-numero",
+    "reperes": {
+      "questions": [
+        "Je quitte l'entreprise fin janvier et j'aimerais beaucoup garder mon numéro de portable, tout le monde le connaît.",
+        "Garder mon numéro pro après mon départ, c'est possible ?",
+        "Quelles démarches pour passer mon numéro de téléphone du travail sur un abonnement privé ?",
+        "Dites, ce numéro je l'ai depuis dix ans, si je pars je peux le prendre avec moi ou pas ?"
+      ],
+      "questions_langues": {
+        "de": "Ich verlasse die Firma, kann ich meine geschäftliche Handynummer privat übernehmen?",
+        "en": "I'm leaving the company, can I keep my work mobile number and move it to my own plan?",
+        "it": "Lascio l'azienda a fine mese, posso tenere il mio numero di cellulare aziendale?"
+      },
+      "utiliser_quand": "Quand quelqu'un qui part veut garder son numéro de portable: reprise du numéro mobile professionnel à titre privé.",
+      "eviter_si": [
+        {"si": "La personne a besoin d'un nouveau numéro ou d'un abonnement mobile.", "voir": "telephonie-nouvelle-ligne-numero"},
+        {"si": "Il s'agit de fermer les accès informatiques de la personne qui part.", "voir": "desactiver-compte-depart"}
+      ]
+    }
+  },
+  {
+    "id": "poste-lent-sans-panne",
+    "title": "Accélérer un poste devenu très lent",
+    "description": "Diagnostique et corrige la lenteur générale d'un poste qui fonctionne encore mais rend le travail pénible.",
+    "use_when": "Quand un poste démarre et fonctionne, mais met plusieurs minutes à s'ouvrir ou rame dans toutes les applications.",
+    "keywords": ["lenteur", "poste lent", "performance"],
+    "etapes": [
+      "Mesurer à distance l'occupation du disque, de la mémoire et du processeur.",
+      "Libérer le disque, désactiver les programmes au démarrage et appliquer les mises à jour en attente.",
+      "Contrôler l'âge du poste et l'état du disque.",
+      "Si le poste a plus de cinq ans ou le disque est fatigué, avancer son renouvellement."
+    ],
+    "voisine_de": "remplacer-poste-en-panne",
+    "reperes": {
+      "questions": [
+        "Mon ordinateur marche, mais il lui faut dix minutes pour s'allumer et tout rame dès que j'ouvre deux fenêtres.",
+        "PC très lent depuis quelques semaines.",
+        "Est-ce normal que mon portable mouline autant pour ouvrir un simple fichier ?",
+        "Franchement je perds une demi-heure par jour à attendre que ma machine réagisse, quelqu'un peut regarder ?"
+      ],
+      "questions_langues": {
+        "de": "Mein Computer funktioniert noch, ist aber extrem langsam geworden.",
+        "en": "My laptop still works but it has become painfully slow, everything takes ages.",
+        "it": "Il mio computer funziona ma è diventato lentissimo, ci mette minuti ad aprire qualsiasi cosa."
+      },
+      "utiliser_quand": "Quand l'ordinateur rame partout sans être en panne: lenteur générale du poste, performance dégradée.",
+      "eviter_si": [
+        {"si": "Le poste ne démarre plus ou est cassé.", "voir": "remplacer-poste-en-panne"},
+        {"si": "Une seule application plante ou se fige.", "voir": "panne-application-de-bureau"},
+        {"si": "Seule la connexion à distance est lente ou coupe.", "voir": "connexion-wifi-vpn-ko"}
+      ]
+    }
+  },
+  {
+    "id": "courriel-legitime-en-quarantaine",
+    "title": "Libérer un courriel légitime retenu par le filtre",
+    "description": "Retrouve et libère un message attendu qu'un filtre a retenu à tort, puis évite que cela se reproduise.",
+    "use_when": "Quand une personne attend un message d'un contact connu et qu'il n'arrive pas, alors que l'expéditeur affirme l'avoir envoyé.",
+    "keywords": ["quarantaine", "message bloqué", "filtre anti-spam", "expéditeur de confiance"],
+    "etapes": [
+      "Rechercher le message dans la quarantaine par expéditeur, date et objet.",
+      "Vérifier qu'il est sain: expéditeur réel, pièces jointes analysées.",
+      "Libérer le message vers la boîte de la personne.",
+      "Ajouter le domaine à la liste de confiance si l'expéditeur est un partenaire régulier."
+    ],
+    "voisine_de": "signalement-courriel-douteux",
+    "reperes": {
+      "questions": [
+        "Notre fournisseur jure qu'il m'a envoyé le devis hier, mais je n'ai rien reçu, même pas dans les indésirables.",
+        "Mail d'un partenaire jamais arrivé.",
+        "Est-ce que vos filtres auraient pu bloquer un message d'un client qu'on connaît bien ?",
+        "Ça fait trois fois que la fiduciaire m'écrit et ça ne passe jamais, vous pouvez voir s'il est coincé quelque part ?"
+      ],
+      "questions_langues": {
+        "de": "Ein Lieferant hat mir eine E-Mail geschickt, aber sie ist nie angekommen, wurde sie blockiert?",
+        "en": "A supplier says he sent me an email yesterday but it never arrived, could it be stuck in a filter?",
+        "it": "Un cliente dice di avermi scritto ma il messaggio non è mai arrivato, potrebbe essere stato bloccato?"
+      },
+      "utiliser_quand": "Quand un mail attendu d'un contact connu n'arrive pas: message légitime retenu en quarantaine par le filtre anti-spam.",
+      "eviter_si": [
+        {"si": "Le message reçu paraît suspect.", "voir": "signalement-courriel-douteux"},
+        {"si": "La messagerie elle-même plante ou ne s'ouvre plus.", "voir": "panne-application-de-bureau"}
+      ]
+    }
+  },
+  {
+    "id": "materiel-pour-formation-ou-evenement",
+    "title": "Équiper une formation ou un événement en lot de matériel",
+    "description": "Prépare et installe un lot de portables, d'écrans ou de micros pour une formation, un atelier ou un événement de plusieurs dizaines de personnes.",
+    "use_when": "Quand une équipe organise une session pour un groupe et a besoin de plusieurs appareils prêts à l'emploi au même endroit.",
+    "keywords": ["formation", "événement", "lot de portables", "salle"],
+    "etapes": [
+      "Recevoir la demande au moins dix jours ouvrables avant, avec le nombre de places, la salle et les logiciels voulus.",
+      "Réserver le lot au stock de prêt et préparer les portables avec des comptes de session génériques.",
+      "Installer et tester le matériel dans la salle la veille.",
+      "Reprendre le lot après la session et effacer les comptes de session."
+    ],
+    "voisine_de": "pret-materiel-temporaire",
+    "reperes": {
+      "questions": [
+        "On organise une journée de formation pour vingt personnes en mars et chacune devrait avoir un ordinateur devant elle.",
+        "Quinze portables pour un atelier jeudi prochain.",
+        "Pouvez-vous installer des micros et un grand écran pour notre assemblée des membres à Sion ?",
+        "On fait un cours en salle avec des gens qui n'ont pas de machine, c'est vous qui fournissez les PC et vous les mettez en place ?"
+      ],
+      "questions_langues": {
+        "de": "Wir brauchen zwanzig Laptops für eine Schulung nächsten Monat, können Sie diese bereitstellen?",
+        "en": "We're running a training day for twenty people and need a laptop for each of them, can you set it up?",
+        "it": "Organizziamo un corso per quindici persone, ci servono dei portatili pronti in sala."
+      },
+      "utiliser_quand": "Quand il faut beaucoup d'appareils pour un groupe au même moment: lot de matériel préparé et installé pour une formation ou un événement.",
+      "eviter_si": [
+        {"si": "Une seule personne a besoin d'un portable ou d'un casque pour quelques jours.", "voir": "pret-materiel-temporaire"},
+        {"si": "La séance commence dans l'heure et le matériel de la salle ne marche pas.", "voir": "demande-urgente-blocage-total"}
+      ]
+    }
+  },
+  {
+    "id": "connexion-depuis-etranger",
+    "title": "Autoriser la connexion à distance depuis l'étranger",
+    "description": "Ouvre temporairement la connexion à distance pour une personne qui doit travailler depuis un pays où elle est bloquée par défaut.",
+    "use_when": "Quand une personne part travailler hors de Suisse et que la connexion au réseau du groupe est refusée depuis ce pays.",
+    "keywords": ["étranger", "travail à distance", "blocage géographique"],
+    "etapes": [
+      "Faire préciser le pays, les dates et l'accord de la hiérarchie.",
+      "Vérifier que le pays figure sur la liste admise; sinon, transmettre à l'équipe projets et sécurité informatiques.",
+      "Ouvrir l'exception géographique pour le compte et la période, 30 jours au plus.",
+      "Retirer l'exception à la date de retour."
+    ],
+    "voisine_de": "connexion-wifi-vpn-ko",
+    "reperes": {
+      "questions": [
+        "Je suis à Lisbonne pour deux semaines, tout marchait en Suisse et maintenant la connexion au réseau est refusée dès que j'essaie.",
+        "Télétravail depuis l'Italie en août, il faut faire quelque chose avant ?",
+        "Pourquoi je ne peux pas me connecter au bureau depuis un hôtel à l'étranger ?",
+        "Ma fille habite au Canada, je voudrais bosser de là-bas un mois, est-ce que la connexion va passer ?"
+      ],
+      "questions_langues": {
+        "de": "Ich arbeite nächste Woche aus Frankreich, muss ich den Fernzugang vorher freischalten lassen?",
+        "en": "I'm working from abroad for two weeks and the remote connection is refused, it worked fine at home.",
+        "it": "Sono all'estero per lavoro e non riesco a collegarmi alla rete aziendale, in Svizzera funzionava."
+      },
+      "utiliser_quand": "Quand on veut travailler hors de Suisse et que la connexion est refusée: exception géographique sur l'accès à distance.",
+      "eviter_si": [
+        {"si": "La connexion à distance coupe ou échoue en Suisse.", "voir": "connexion-wifi-vpn-ko"},
+        {"si": "L'appareil a été perdu ou volé pendant le voyage.", "voir": "appareil-mobile-perdu-ou-vole"}
+      ]
+    }
+  }
+]

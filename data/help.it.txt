@@ -1,0 +1,50 @@
+# source sha256:7cdb1634a66b2b086c94b340c46d861b998910c9b9538caaa6eaa0941b2b23b1 help.en.txt
+base: leggi, verifica e modifica una cartella BASE.
+
+Usage: base [-C <folder>] [--state <reference>] [--json] [--lang <tag>] [--config <file>] <word> ...
+       base [<word>] --help
+       base --version
+
+Leggere
+  facts [<relation>...]
+  at <address>... [--body | --brief] [--pack <budget_tokens>]
+  find [<word-or-prefix*>...] [--exact] [--part <part>] [--kind <kind>] [--meta <key>=<value>...] [--limit <n>] [--finder <name>]
+  why <rule> [<way of working>]
+  check [--on <date>] [--pin sha256:<digest>] [--packages] [--behind]
+
+Agire
+  change [--put <path>[=<file>]...] [--edit <path> --old <text> --new <text>...] [--only <path>...] [--pages] [--back <witness>] [--from <state>] [--to <state>] [--edits <file>]
+  keep <witness> [the arguments of its change]
+  undo [<witness>] [--only <path>...] [--list] [--drop <date>] [--expect <drop witness>]
+  start <title> [pages-3]
+  connect <harness> [--settings] [--set <capability>=<level>...]
+  run <tool> [<value>...] [--expect <run witness>] [--env <name>...] [--allowances <file>]
+  test [<address>] [--request <text>] [--finding <cmd>] [--allowances <file>] [--finder <name>]
+  allow [<tool or grant>] [--expect <digest>] [--list] [--drop <subject>] [--allowances <file>]
+
+Altro
+  serve [--http <port or address:port or socket>] [--write] [--write-mode <read|write>] [--run] [--allowances <file>] [--expose-tools] [--runs <runs-dir>] [--folders <name=path>...] [--pin <digest>] [--audit <file>] [--audit-words] [--subject-header <name>] [--export <file>]
+  data [<name> | guide | <page> | guide <page>]
+  version
+  help [<name>]
+
+Un riferimento è disk, dir:<folder>, rev:<revision> o facts:<file>.
+Un indirizzo è ciò che stampa find. <table>[<value>,...] indica la riga di una tabella che risponde a questi valori, uno per colonna chiave: at stampa ciò che decide quella riga.
+find cerca ogni parola nei titoli, nei valori when, nei testi e nelle righe di esempio di ogni elemento; --exact mantiene gli elementi che contengono tutte le parole. Metti tra virgolette un prefisso che termina con *, come 'disd*', altrimenti la shell lo espande.
+check --on <date> elenca anche le righe in scadenza entro quella data; check non legge alcun orologio.
+check --packages elenca i pacchetti montati senza aprire connessioni; check --behind interroga le loro origini solo sugli host in behind_hosts della configurazione.
+Un'opzione con ... si ripete per ogni valore: --meta a=1 --meta b=2.
+Una concessione è una parola tra virgolette, "<prefisso capacità> (<livello>)", con livello none, read, local o external; senza parentesi vale read. Esempio: base allow "mail.send (external)". base allow stampa ciò che consentirebbe e scrive la riga solo con --expect e il digest stampato, dopo il sì della persona.
+test --finding riceve <cmd> come una parola tra virgolette, divisa come in una shell: le virgolette preservano gli spazi e nulla viene espanso. Esempio: --finding "node '/opt/my tools/finder.mjs'".
+change stampa cosa farebbe una modifica e non scrive nulla; keep, con il testimone stampato e gli stessi argomenti, dopo il sì della persona a quell'anteprima, la scrive. Il testimone copre ogni file letto dall'anteprima: usa il testimone dell'anteprima mostrata, mai uno stampato dopo il sì; se la cartella è cambiata nel frattempo, keep viene rifiutato e serve una nuova anteprima e un nuovo sì. Un'anteprima fermata dalla tua sessione non ha scritto nulla e non attende permessi: leggi base data reading-a-print prima di rispondere.
+change --edits accetta un file di modifiche, un array JSON per riga, o - da standard input; le modifiche sono elencate in base data guide/grammar-card.md
+run riceve i valori di uno strumento per nome, <name>=<value>; un valore senza nome serve uno strumento con un solo ingresso. Nessuno strumento gira senza codice concordato e un'autorizzazione della persona (base allow); uno strumento che agisce fuori dalla cartella e non è idempotente richiede --expect e il testimone della chiamata mostrata; una chiamata rifiutata stampa lo strumento e il sì necessario, e non esegue nulla.
+Una nuova cartella inizia con la modifica ["start","<title>"].
+Leggi le pagine della guida su richiesta senza installarle nella cartella: base data guide le elenca e base data <page> ne legge una per percorso o solo nome, come base data reading-a-print; l'indice è base data guide/AGENTS.md
+Modifica completa opzionale della guida (per il montaggio in un repository): base data guide.edits
+I nomi dei campi di una lista: aggiungi --json.
+serve senza --http serve su standard input e output; --runs e --subject-header richiedono --http, --allowances richiede --run, --audit-words richiede --audit, e --pin sta senza --folders. serve --export <file> scrive Studio in un solo file con le risposte registrate e non accetta altre opzioni di serve.
+--help o -h dopo qualsiasi parola stampa l'uso di quella parola, come base help <word>, e non esegue nulla.
+--version o -V stampa una riga, base e la versione, e non esegue nulla; base version stampa ciò che il programma dice di sé.
+Codici di uscita: 0 risposto; 1 la cartella non è a posto; 2 chiamata rifiutata; 3 nessuna risposta. Una riga che inizia con refused: indica il motivo, qualunque sia il codice.
+Cosa fa ciascuna operazione: base data operations.tsv

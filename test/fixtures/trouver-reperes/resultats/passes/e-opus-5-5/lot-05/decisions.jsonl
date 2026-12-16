@@ -1,0 +1,20 @@
+{"n": 81, "decision": {"issue": "destination", "destinations": ["groupe:achats/renouveler-contrat-cadre-echeance"]}}
+{"n": 82, "decision": {"issue": "destination", "destinations": ["banque:paiements/contester-prelevement-dans-delai"]}}
+{"n": 83, "decision": {"issue": "destination", "destinations": ["groupe:juridique/avis-licenciement-ordinaire-rh"]}}
+{"n": 84, "decision": {"issue": "question", "texte": "Die Mutter ist sie noch urteilsfähig und kann sie die Vollmacht selbst unterschreiben, oder legt der Sohn einen Vorsorgeauftrag (bzw. eine Massnahme der KESB) vor?", "options": ["banque:comptes/enregistrer-procuration-compte-prive", "banque:successions/recevoir-mandat-inaptitude-non-valide"]}}
+{"n": 85, "decision": {"issue": "destination", "destinations": ["banque:guichets/difference-caisse-importante"]}}
+{"n": 86, "decision": {"issue": "destination", "destinations": ["banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n": 87, "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}
+{"n": 88, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-accident-declaration-sinistre", "groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 89, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 90, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 91, "decision": {"issue": "question", "texte": "Have you opened the attachment, clicked a link or entered a password?", "options": ["groupe:it-support/signalement-courriel-douteux", "groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 92, "decision": {"issue": "destination", "destinations": ["banque:conformite-bancaire/traiter-changement-circonstances-fiscal"]}}
+{"n": 93, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 94, "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client"]}}
+{"n": 95, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/engager-apprenti-ou-stagiaire", "groupe:rh-developpement/rediger-publier-annonce-emploi"]}}
+{"n": 96, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-achat-logement"]}}
+{"n": 97, "decision": {"issue": "destination", "destinations": ["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n": 98, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/corriger-salaire-apres-versement"]}}
+{"n": 99, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/inscrire-formation-catalogue-interne"]}}
+{"n": 100, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}

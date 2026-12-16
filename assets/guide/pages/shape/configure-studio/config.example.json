@@ -1,0 +1,40 @@
+{
+  "lang": "en",
+  "messages": {
+    "en": "/etc/base/messages.hut.en.tsv"
+  },
+  "modules": {
+    "finding": ["node", "/opt/base/contrib/find-bm25f.mjs"]
+  },
+  "studio_views": [
+    {
+      "id": "open-feedback",
+      "label": "Open feedback",
+      "where": { "kind": "information", "part": "feedback", "meta": { "status": "open" } },
+      "columns": ["address", "description", "meta.severity", "meta.reporter"],
+      "group_by": ["meta.severity"]
+    },
+    {
+      "id": "in-review",
+      "label": "In review",
+      "where": { "kind": ["rule", "table"], "meta": { "status": "review" } },
+      "columns": ["address", "description", "meta.owner", "due"],
+      "group_by": ["meta.owner"]
+    }
+  ],
+  "studio_extensions": [
+    {
+      "id": "cothinker",
+      "label": "Co-thinker",
+      "slot": "thing-drawer",
+      "file": "/opt/base/contrib/studio-cothinker/panel.html",
+      "backend": {
+        "cmd": ["node", "/opt/base/contrib/studio-cothinker/backend.mjs"],
+        "time_limit": 60
+      }
+    }
+  ],
+  "verifiers": [
+    { "id": "no-secret-written", "command": ["node", "/opt/base/verifiers/no-secret-written.mjs"], "timeout": 30 }
+  ]
+}

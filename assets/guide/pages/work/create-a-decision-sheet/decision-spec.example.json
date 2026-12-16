@@ -1,0 +1,85 @@
+{
+  "form": 1,
+  "title": "Group bookings: three open points",
+  "intro": "The option I recommend is selected on each card. Confirm it or pick another; a card you leave untouched stays open. Your comments are read first.",
+  "map": {
+    "title": "The three points at a glance",
+    "columns": ["Point", "Today", "Proposed"],
+    "rows": [
+      { "card": "D1", "cells": ["Deposit for clubs", "From ten people", "Keep ten"] },
+      { "card": "D2", "cells": ["School classes", "Pay on arrival", "No change"] },
+      { "card": "D3", "cells": ["Reminder of the deposit", "None", "Fourteen days before it is due"] }
+    ]
+  },
+  "sections": [
+    {
+      "title": "Deposits",
+      "cards": [
+        {
+          "id": "D1",
+          "kind": "real-choice",
+          "title": "From how many people is a deposit asked?",
+          "context": "Today the price list asks clubs of ten or more for half the stay.",
+          "current": "A club of ten or more pays half the stay as a deposit. A smaller party pays on arrival.",
+          "proposed": "Keep ten for this season, and look again in the autumn.",
+          "why": "Three parties of eight or nine cancelled late last season.",
+          "what_breaks": "With no decision the front desk goes on deciding case by case, and two clubs of the same size are treated differently.",
+          "scenario": "A club of nine books four rooms for a weekend in July and cancels five days before.",
+          "snippet": "| club | 10.. | half |",
+          "options": [
+            {
+              "id": "a",
+              "label": "Keep ten",
+              "recommended": true,
+              "practice": "Nothing changes in the price list. The late cancellations of small parties are noted for the autumn.",
+              "pros": ["No change for the clubs that booked this year"],
+              "cons": ["Parties of eight or nine still cancel late"]
+            },
+            {
+              "id": "b",
+              "label": "Lower to eight",
+              "practice": "One row of the price list changes. About two more deposits a month are followed.",
+              "pros": ["Covers the parties that cancelled last season"],
+              "cons": ["Two more deposits a month to follow"],
+              "diff": "- | club | 10.. | half |\n+ | club | 8.. | half |"
+            }
+          ]
+        },
+        {
+          "id": "D2",
+          "kind": "confirm",
+          "title": "Schools pay on arrival",
+          "context": "No deposit is asked of a school class. This stays as it is.",
+          "options": [
+            { "id": "a", "label": "Confirm", "recommended": true }
+          ]
+        },
+        {
+          "id": "D3",
+          "kind": "real-choice",
+          "title": "Is a club reminded of its deposit?",
+          "context": "A deposit that is not paid on its date is noticed only when someone looks.",
+          "current": "No reminder is sent. The front desk checks the open deposits on Mondays.",
+          "proposed": "The assistant prepares a reminder fourteen days before the date; the front desk reads it and sends it.",
+          "why": "Two deposits arrived after the stay last season.",
+          "what_breaks": "With no decision the Monday check stays the only safeguard, and it is skipped in the high season.",
+          "scenario": "The walking club owes its deposit on the first of July and has not paid by mid-June.",
+          "mockup_html": "<p><strong>Reminder</strong>: your deposit for the stay of 12 July is due on 1 July.</p>",
+          "options": [
+            {
+              "id": "a",
+              "label": "Fourteen days before",
+              "recommended": true,
+              "practice": "One reminder per open deposit is prepared, read by the front desk and sent by it."
+            },
+            {
+              "id": "b",
+              "label": "No reminder",
+              "practice": "The Monday check stays as it is."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# BASE interface, edition 2.0: the harness files, which some harness loads by its own convention: instruction files, server configurations and settings files. Each is in the agreed set where it exists. A file ending in /*.<ext> names every regular file directly in that folder whose name ends with .<ext>, folder and name compared by their door key (program 4.3), so approve.JSON ends with .json.
+harness	file	since	withdrawn-in
+claude	CLAUDE.md	2.0	
+gemini	GEMINI.md	2.0	
+copilot	.github/copilot-instructions.md	2.0	
+claude-code	.mcp.json	2.0	
+cursor	.cursor/mcp.json	2.0	
+vscode	.vscode/mcp.json	2.0	
+claude-code-settings	.claude/settings.json	2.0	
+cursor-permissions	.cursor/permissions.json	2.0	
+cursor-sandbox	.cursor/sandbox.json	2.0	
+cursor-hooks	.cursor/hooks.json	2.0	
+cursor-cli	.cursor/cli.json	2.0	
+grok-config	.grok/config.toml	2.0	
+grok-hooks	.grok/hooks/*.json	2.0	
+codex-config	.codex/config.toml	2.0	
+codex-hooks	.codex/hooks.json	2.0	
+codex-rules	.codex/rules/*.rules	2.0	
+gemini-settings	.gemini/settings.json	2.0	
+copilot-settings	.github/copilot/settings.json	2.0	
+copilot-hooks	.github/hooks/*.json	2.0	
+vscode-settings	.vscode/settings.json	2.0	

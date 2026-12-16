@@ -1,0 +1,221 @@
+{
+ "agent": {
+  "id": "courtiers",
+  "title": "Courtiers et partenaires",
+  "description": "Gère la relation contractuelle et financière d'Arvelin Assurances avec les courtiers et les partenaires de distribution: conventions, mandats de gestion, commissions, accès à l'extranet, litiges de portefeuille.",
+  "use_when": "Quand la demande concerne un courtier ou un partenaire de distribution d'Arvelin Assurances: sa convention, un mandat de gestion remis par un·e client·e, ses commissions, son accès à l'extranet ou un litige sur l'attribution d'un portefeuille.",
+  "keywords": ["courtier", "convention de courtage", "commission", "mandat de gestion", "portefeuille"]
+ },
+ "fiches": [
+  {
+   "id": "convention-courtage-premiere-signature",
+   "title": "Conclure une convention de courtage avec un nouveau courtier",
+   "description": "Instruire la demande d'un courtier qui n'a encore aucune convention avec Arvelin Assurances, jusqu'à la signature.",
+   "use_when": "Quand un cabinet de courtage sans convention en vigueur demande à collaborer avec Arvelin Assurances ou nous apporte une première affaire.",
+   "keywords": ["convention de courtage", "nouveau courtier", "agrément", "première collaboration"],
+   "examples": ["Le cabinet Courtage du Lavaux Sàrl veut placer des affaires chez nous, par où je commence?", "Un courtier inconnu nous envoie un mandat, on n'a pas de convention avec lui"],
+   "avoid_when": ["Le courtier a déjà une convention qui arrive à échéance: voir le renouvellement de convention", "L'interlocuteur n'est pas un courtier mais un partenaire qui apporte des contacts (garage, gérance): voir la convention de partenariat de distribution"],
+   "etapes": ["Demander le dossier d'entrée: inscription au registre des intermédiaires, assurance RC professionnelle, extrait du registre du commerce", "Faire le contrôle d'honorabilité et de conflits d'intérêts", "Choisir le barème de commissions applicable au profil du cabinet", "Faire signer la convention type et créer le code courtier", "Annoncer le nouveau code aux équipes de souscription"]
+  },
+  {
+   "id": "convention-courtage-renouvellement-avenant",
+   "title": "Renouveler ou amender une convention de courtage",
+   "description": "Reconduire une convention existante ou en modifier les conditions par avenant.",
+   "use_when": "Quand un courtier déjà conventionné arrive à l'échéance de sa convention, ou quand l'une des parties veut en changer le barème ou le périmètre.",
+   "keywords": ["renouvellement", "avenant", "barème", "convention de courtage"],
+   "examples": ["La convention de Helvia Conseil SA échoit fin décembre, on reconduit aux mêmes conditions?", "Le courtier demande un taux de commission plus élevé sur la branche véhicules"],
+   "avoid_when": ["Le courtier n'a jamais eu de convention: voir la première signature", "L'une des parties veut mettre fin à la collaboration: voir la résiliation d'une convention"],
+   "etapes": ["Sortir le bilan du portefeuille du courtier: volume, sinistralité, réclamations", "Vérifier que les pièces du dossier d'entrée sont encore valables", "Négocier dans la fourchette du barème; au-delà, obtenir l'accord de la direction de la distribution", "Faire signer l'avenant et mettre à jour le barème dans le système de commissions à la date d'effet"]
+  },
+  {
+   "id": "convention-courtage-resiliation",
+   "title": "Résilier une convention de courtage",
+   "description": "Mettre fin à la collaboration avec un courtier, à notre initiative ou à la sienne, et régler le sort de son portefeuille.",
+   "use_when": "Quand Arvelin Assurances ou un courtier décide de mettre fin à la convention qui les lie, le cabinet restant en activité.",
+   "keywords": ["résiliation", "fin de collaboration", "convention de courtage"],
+   "examples": ["On veut arrêter avec un courtier qui cumule les réclamations, quelle est la procédure?", "Lettre de résiliation de convention reçue du cabinet Brandt et Associés"],
+   "avoid_when": ["Le cabinet ferme, fait faillite ou perd son inscription: voir la cessation d'activité d'un courtier", "Le courtier cède son portefeuille à un confrère tout en restant conventionné: voir le transfert de portefeuille"],
+   "etapes": ["Vérifier le préavis et la forme prévus par la convention", "Faire valider la lettre par le juridique du groupe si la résiliation est immédiate pour justes motifs", "Arrêter la liste des contrats en portefeuille et le droit aux commissions de suivi après la fin", "Fermer le code courtier aux affaires nouvelles et programmer le retrait des accès extranet"]
+  },
+  {
+   "id": "controle-annuel-dossier-courtier",
+   "title": "Faire le contrôle annuel du dossier d'un courtier",
+   "description": "Vérifier chaque année que le courtier remplit toujours les conditions de sa convention.",
+   "use_when": "Quand la revue annuelle des courtiers conventionnés est lancée, ou quand une alerte fait douter de l'inscription ou de la RC professionnelle d'un courtier.",
+   "keywords": ["contrôle annuel", "registre des intermédiaires", "RC professionnelle"],
+   "examples": ["Je dois faire la revue annuelle de mes quarante courtiers, quelles pièces je réclame?", "L'attestation RC professionnelle d'un cabinet est échue depuis mars"],
+   "avoid_when": ["Le courtier n'est pas encore conventionné: les contrôles se font dans la première signature"],
+   "etapes": ["Demander les attestations à jour et la déclaration annuelle de conformité", "Vérifier l'inscription au registre des intermédiaires", "En cas de pièce manquante après relance, bloquer les affaires nouvelles sur le code courtier", "Consigner le résultat et signaler les écarts graves à la conformité du groupe"]
+  },
+  {
+   "id": "mandat-gestion-enregistrement-particulier",
+   "title": "Enregistrer un mandat de gestion (client·e particulier)",
+   "description": "Rattacher les polices d'une personne privée au courtier qu'elle vient de mandater.",
+   "use_when": "Quand un courtier conventionné remet le mandat de gestion signé par une personne assurée à titre privé, sans autre courtier déjà inscrit sur ses polices.",
+   "keywords": ["mandat de gestion", "particulier", "rattachement", "code courtier"],
+   "examples": ["Mandat de courtage reçu pour les polices ménage et véhicule de Madame Aebischer", "Le courtier demande à recevoir la correspondance de son nouveau client"],
+   "avoid_when": ["Le mandat est signé par une entreprise pour ses contrats collectifs: voir le mandat de gestion d'une entreprise", "Un autre courtier est déjà inscrit sur ces polices: voir le conflit entre deux mandats"],
+   "etapes": ["Contrôler la signature du mandat, sa date et les polices qu'il vise", "Vérifier que le courtier a une convention en vigueur", "Rattacher les polices au code courtier à la date de réception", "Envoyer l'accusé au courtier et l'avis de changement d'interlocuteur à la personne assurée"]
+  },
+  {
+   "id": "mandat-gestion-enregistrement-entreprise",
+   "title": "Enregistrer un mandat de gestion (entreprise)",
+   "description": "Rattacher les contrats collectifs d'une entreprise au courtier qu'elle a mandaté et fixer la date d'effet sur les commissions.",
+   "use_when": "Quand un courtier conventionné remet le mandat signé par une entreprise pour ses contrats collectifs (perte de gain, accident, flotte).",
+   "keywords": ["mandat de gestion", "entreprise", "contrat collectif", "date d'effet"],
+   "examples": ["Mandat reçu de la part de Scierie Mottier SA en faveur de son nouveau courtier", "L'entreprise a signé le mandat en octobre, le renouvellement est en janvier: qui touche la commission?"],
+   "avoid_when": ["Le mandat vient d'une personne privée: voir le mandat de gestion d'un·e client·e particulier", "Le courtier joint au mandat une demande d'offre ou un appel d'offres: voir la réception d'un appel d'offres de courtier"],
+   "etapes": ["Vérifier que les signataires engagent l'entreprise selon le registre du commerce", "Contrôler l'étendue du mandat: toutes les branches ou certaines seulement", "Fixer la date d'effet sur les commissions selon la règle de la prochaine échéance du contrat", "Rattacher les contrats et informer la souscription entreprises"]
+  },
+  {
+   "id": "mandat-gestion-revocation-client",
+   "title": "Enregistrer la révocation d'un mandat de gestion",
+   "description": "Détacher les polices d'un courtier lorsque le ou la client·e met fin à son mandat sans en donner à un autre.",
+   "use_when": "Quand une personne assurée ou une entreprise écrit qu'elle retire le mandat donné à son courtier et veut traiter en direct.",
+   "keywords": ["révocation", "fin de mandat", "gestion directe"],
+   "examples": ["Un assuré ne veut plus passer par son courtier, il nous écrit directement", "Révocation de mandat reçue, que deviennent les commissions du courtier?"],
+   "avoid_when": ["Le ou la client·e a signé un nouveau mandat en faveur d'un autre courtier: voir le conflit entre deux mandats", "C'est le courtier qui cesse son activité: voir la cessation d'activité d'un courtier"],
+   "etapes": ["Vérifier que la révocation est signée par la personne qui avait donné le mandat", "Passer les polices en gestion directe à la date de réception", "Informer le courtier et arrêter son droit aux commissions selon la convention", "Rediriger la correspondance vers le ou la client·e"]
+  },
+  {
+   "id": "conflit-deux-mandats-meme-client",
+   "title": "Trancher un conflit entre deux mandats sur le même portefeuille",
+   "description": "Déterminer quel courtier est rattaché aux polices quand deux mandats se chevauchent.",
+   "use_when": "Quand un courtier présente un mandat pour des polices déjà rattachées à un confrère, ou quand deux courtiers revendiquent le même client ou la même commission.",
+   "keywords": ["litige de portefeuille", "double mandat", "changement de courtier"],
+   "examples": ["Deux courtiers nous envoient chacun un mandat signé par la même entreprise à trois semaines d'écart", "L'ancien courtier dit qu'il a négocié le renouvellement et réclame la commission"],
+   "avoid_when": ["Aucun autre courtier n'est inscrit sur les polices: voir l'enregistrement d'un mandat", "Le désaccord porte seulement sur le calcul d'une commission, pas sur son bénéficiaire: voir les commissions contestées"],
+   "etapes": ["Comparer les dates et l'étendue des deux mandats; le plus récent prévaut pour la gestion", "Demander au ou à la client·e une confirmation écrite en cas de doute", "Appliquer la règle de la convention pour la commission de l'année en cours", "Notifier la décision aux deux courtiers par écrit", "Si l'un des deux annonce une action en justice, transmettre au juridique du groupe"]
+  },
+  {
+   "id": "decompte-commissions-cloture-mensuelle",
+   "title": "Établir le décompte mensuel des commissions",
+   "description": "Calculer, contrôler et verser les commissions dues aux courtiers pour le mois écoulé.",
+   "use_when": "Quand la clôture mensuelle des commissions doit être lancée, ou quand un courtier demande où en est son décompte du mois.",
+   "keywords": ["décompte de commissions", "clôture mensuelle", "versement"],
+   "examples": ["On est le 3 du mois, je lance les décomptes de commissions comment?", "Un courtier n'a pas reçu son relevé de commissions de septembre"],
+   "avoid_when": ["Le courtier conteste un montant déjà décompté: voir les commissions contestées", "Le courtier demande une avance avant l'encaissement des primes: voir l'avance sur commissions"],
+   "etapes": ["Lancer le calcul sur les primes encaissées du mois", "Contrôler les écarts de plus de 20 % par rapport au mois précédent", "Déduire les reprises de commissions et les avances en cours", "Valider le lot et le transmettre aux finances du groupe pour paiement", "Publier les relevés dans l'extranet"]
+  },
+  {
+   "id": "commission-contestee-sous-seuil",
+   "title": "Traiter une commission contestée jusqu'à 2 000 francs",
+   "description": "Vérifier et corriger un écart de commission de faible montant signalé par un courtier.",
+   "use_when": "Quand un courtier conteste une ligne de son décompte et que l'écart réclamé ne dépasse pas 2 000 francs.",
+   "keywords": ["commission contestée", "écart", "correction", "petit montant"],
+   "examples": ["Le courtier dit qu'il lui manque 340 francs de commission sur une police ménage", "Taux de 12 % appliqué au lieu de 15 % sur trois contrats, écart de 600 francs"],
+   "avoid_when": ["L'écart réclamé dépasse 2 000 francs: voir la commission contestée au-dessus du seuil", "Le courtier conteste une commission qu'on lui a reprise après une résiliation: voir la reprise de commission"],
+   "etapes": ["Retrouver la ligne dans le décompte et le barème applicable", "Vérifier le rattachement de la police et la prime encaissée", "Si l'erreur est avérée, saisir la correction sur le prochain décompte", "Répondre au courtier avec le détail du calcul"]
+  },
+  {
+   "id": "commission-contestee-au-dessus-seuil",
+   "title": "Traiter une commission contestée de plus de 2 000 francs",
+   "description": "Instruire une contestation de commission importante, avec validation à deux niveaux.",
+   "use_when": "Quand un courtier conteste son décompte pour un écart de plus de 2 000 francs, ou pour une série de contrats sur plusieurs mois.",
+   "keywords": ["commission contestée", "litige", "validation", "gros montant"],
+   "examples": ["Le cabinet réclame 18 000 francs de commissions sur un contrat flotte renouvelé", "Un courtier conteste tous ses décomptes depuis le changement de barème de janvier"],
+   "avoid_when": ["L'écart ne dépasse pas 2 000 francs: voir la commission contestée jusqu'à 2 000 francs", "Le différend porte sur le courtier bénéficiaire et non sur le montant: voir le conflit entre deux mandats"],
+   "etapes": ["Ouvrir un dossier de litige et accuser réception sous cinq jours", "Reconstituer le calcul contrat par contrat avec la convention et ses avenants", "Soumettre la proposition de règlement à la direction de la distribution", "Verser le complément hors cycle ou envoyer le refus motivé", "Corriger le paramétrage si l'erreur est systématique"]
+  },
+  {
+   "id": "reprise-commission-resiliation-anticipee",
+   "title": "Reprendre une commission après une résiliation anticipée",
+   "description": "Récupérer auprès du courtier la part de commission d'acquisition non acquise quand le contrat s'arrête avant la fin de la période de garantie.",
+   "use_when": "Quand un contrat apporté par un courtier est résilié, annulé ou reste impayé pendant la période où la commission d'acquisition n'est pas définitivement acquise.",
+   "keywords": ["reprise de commission", "extourne", "résiliation anticipée"],
+   "examples": ["Contrat annulé après quatre mois, on avait versé la commission d'acquisition entière", "Le courtier conteste l'extourne sur une police jamais payée par le client"],
+   "avoid_when": ["Le courtier conteste le taux ou le calcul d'une commission versée sur un contrat toujours en vigueur: voir les commissions contestées"],
+   "etapes": ["Vérifier la date de fin du contrat et la durée de garantie prévue par la convention", "Calculer la part à reprendre au prorata", "Inscrire la reprise sur le prochain décompte et en avertir le courtier", "Si le solde du courtier devient négatif, établir une facture"]
+  },
+  {
+   "id": "avance-sur-commissions-courtier",
+   "title": "Accorder une avance sur commissions",
+   "description": "Décider d'une avance demandée par un courtier sur des commissions non encore encaissées et en organiser le remboursement.",
+   "use_when": "Quand un courtier conventionné demande à toucher des commissions avant l'encaissement des primes correspondantes.",
+   "keywords": ["avance", "commissions", "trésorerie du courtier"],
+   "examples": ["Un jeune cabinet demande une avance de 10 000 francs sur ses commissions de l'année", "Peut-on verser la commission d'un gros contrat avant le paiement de la première prime?"],
+   "avoid_when": ["Le courtier demande simplement son décompte habituel: voir le décompte mensuel des commissions"],
+   "etapes": ["Vérifier l'ancienneté de la convention et l'absence de solde négatif", "Plafonner l'avance à trois mois de commissions moyennes", "Faire signer la reconnaissance de dette et le plan de compensation", "Enregistrer l'avance pour déduction automatique sur les décomptes"]
+  },
+  {
+   "id": "transfert-portefeuille-entre-courtiers",
+   "title": "Transférer un portefeuille d'un courtier à un autre",
+   "description": "Basculer un ensemble de polices vers le code d'un autre courtier à la suite d'une cession ou d'une fusion de cabinets.",
+   "use_when": "Quand deux courtiers conventionnés annoncent d'un commun accord la cession, la fusion ou la reprise d'un portefeuille.",
+   "keywords": ["transfert de portefeuille", "cession", "fusion de cabinets"],
+   "examples": ["Le cabinet Rime reprend le portefeuille du cabinet Golay au 1er janvier, 420 polices", "Deux courtiers fusionnent, on garde quel code?"],
+   "avoid_when": ["Les deux courtiers ne sont pas d'accord entre eux: voir le conflit entre deux mandats", "Le courtier cédant ferme sans repreneur: voir la cessation d'activité d'un courtier"],
+   "etapes": ["Obtenir l'accord de transfert signé par les deux cabinets avec la liste des polices", "Vérifier que le repreneur est conventionné, sinon lancer d'abord une première signature", "Fixer la date de bascule et la répartition des commissions en cours", "Basculer les polices en masse et contrôler un échantillon", "Informer les client·es du changement d'interlocuteur"]
+  },
+  {
+   "id": "cessation-activite-courtier-orphelins",
+   "title": "Gérer la cessation d'activité d'un courtier",
+   "description": "Reprendre en gestion directe les polices d'un courtier qui ferme, fait faillite, décède ou perd son inscription.",
+   "use_when": "Quand un courtier cesse son activité sans repreneur désigné, ou perd le droit d'exercer.",
+   "keywords": ["cessation d'activité", "portefeuille orphelin", "radiation", "faillite"],
+   "examples": ["Le cabinet Moret Courtage est radié du registre, il a 180 polices chez nous", "Un courtier indépendant est décédé, ses clients nous appellent"],
+   "avoid_when": ["Le cabinet continue mais la convention prend fin: voir la résiliation d'une convention", "Un repreneur est désigné: voir le transfert de portefeuille"],
+   "etapes": ["Bloquer le code courtier et suspendre le versement des commissions", "Passer les polices en gestion directe", "Écrire aux client·es pour leur indiquer leur nouvel interlocuteur", "Arrêter le solde de commissions et, en cas de faillite, le déclarer avec l'appui du juridique du groupe", "Retirer tous les accès extranet du cabinet"]
+  },
+  {
+   "id": "extranet-courtier-ouverture-acces",
+   "title": "Ouvrir un accès à l'extranet des courtiers",
+   "description": "Créer le compte extranet d'une personne employée par un cabinet conventionné.",
+   "use_when": "Quand un cabinet conventionné demande un accès à l'extranet pour une nouvelle personne de son équipe.",
+   "keywords": ["extranet", "accès", "compte utilisateur", "courtier"],
+   "examples": ["Le cabinet Jordan demande un accès extranet pour sa nouvelle gestionnaire", "Comment je donne à un courtier l'accès aux polices de ses clients?"],
+   "avoid_when": ["Il faut supprimer ou réduire un accès existant: voir le retrait d'un accès extranet", "Une personne interne d'Arvelin a un problème de compte ou de poste: c'est le support informatique du groupe", "Une personne assurée n'arrive pas à se connecter au portail client: c'est le service à la clientèle"],
+   "etapes": ["Vérifier que la demande vient de la personne désignée comme administratrice du cabinet", "Créer le compte limité au code courtier du cabinet", "Attribuer le profil: consultation seule ou saisie d'offres", "Envoyer les identifiants par deux canaux séparés"]
+  },
+  {
+   "id": "extranet-courtier-retrait-acces",
+   "title": "Retirer un accès à l'extranet des courtiers",
+   "description": "Fermer le compte extranet d'une personne qui quitte un cabinet de courtage, ou en urgence après un doute sur son usage.",
+   "use_when": "Quand un cabinet annonce le départ d'une personne de son équipe, ou quand un accès extranet semble utilisé de façon abusive.",
+   "keywords": ["extranet", "retrait d'accès", "départ", "blocage"],
+   "examples": ["Un collaborateur du cabinet Savary est parti chez un concurrent, il a encore son accès", "On voit des consultations massives de polices depuis un compte courtier cette nuit"],
+   "avoid_when": ["Il s'agit de créer un accès: voir l'ouverture d'un accès extranet", "Tout le cabinet cesse son activité: voir la cessation d'activité d'un courtier"],
+   "etapes": ["Désactiver le compte immédiatement", "En cas de soupçon d'abus, uniquement alors, annoncer un incident de sécurité à l'équipe projets et sécurité informatiques du groupe", "Demander au cabinet la confirmation écrite du départ", "Consigner le retrait dans le registre des accès"]
+  },
+  {
+   "id": "reclamation-contre-un-courtier",
+   "title": "Traiter une réclamation",
+   "description": "Instruire la plainte d'un·e client·e ou d'une équipe interne sur le comportement d'un courtier.",
+   "use_when": "Quand une personne assurée, une entreprise ou une équipe d'Arvelin se plaint d'un courtier: conseil trompeur, signature douteuse, pression à changer de contrat.",
+   "keywords": ["réclamation", "courtier", "conseil", "comportement"],
+   "examples": ["Une cliente dit que son courtier a résilié sa police sans son accord", "La souscription signale des propositions avec des signatures qui se ressemblent toutes"],
+   "avoid_when": ["La personne se plaint d'Arvelin et non de son courtier: c'est une réclamation au service à la clientèle", "C'est le courtier qui se plaint de sa commission: voir les commissions contestées"],
+   "etapes": ["Enregistrer la réclamation et réunir les pièces (mandat, proposition, correspondance)", "Demander la prise de position écrite du courtier sous dix jours", "Qualifier le cas: malentendu, manquement à la convention, soupçon de faux", "Répondre à la personne qui réclame et décider d'un avertissement ou d'une résiliation de convention", "En cas de soupçon de faux, saisir le juridique du groupe"]
+  },
+  {
+   "id": "appel-offres-courtier-reception",
+   "title": "Réceptionner un appel d'offres envoyé par un courtier",
+   "description": "Contrôler la recevabilité d'un appel d'offres reçu d'un courtier et l'aiguiller vers la souscription.",
+   "use_when": "Quand un courtier adresse à l'équipe courtiers un appel d'offres ou une demande de cotation pour un·e client·e.",
+   "keywords": ["appel d'offres", "courtier", "recevabilité", "aiguillage"],
+   "examples": ["Appel d'offres perte de gain pour 85 salariés reçu d'un courtier dans notre boîte générale", "Le courtier nous demande une offre mais on n'a pas de mandat de son client"],
+   "avoid_when": ["La question porte sur le contenu de l'offre, le tarif ou l'acceptation du risque: c'est la souscription entreprises, ou la souscription particuliers pour une personne privée"],
+   "etapes": ["Vérifier que le courtier est conventionné et son code actif", "Contrôler la présence d'un mandat ou d'une autorisation de consulter", "Transmettre le dossier à la souscription compétente le jour même avec le délai de réponse", "Confirmer la réception au courtier et lui indiquer son interlocuteur"]
+  },
+  {
+   "id": "convention-partenariat-distribution",
+   "title": "Conclure une convention avec un partenaire de distribution",
+   "description": "Mettre en place l'accord avec un partenaire qui recommande Arvelin sans être courtier: garage, gérance, association, employeur.",
+   "use_when": "Quand une organisation qui n'est pas un intermédiaire d'assurance inscrit veut recommander nos produits contre une indemnité d'apport.",
+   "keywords": ["partenariat", "apporteur d'affaires", "indemnité d'apport", "convention"],
+   "examples": ["Un garage de Payerne veut proposer notre assurance véhicule à ses clients", "Une association de locataires voudrait un rabais pour ses membres en échange de sa recommandation"],
+   "avoid_when": ["L'interlocuteur est un courtier inscrit au registre: voir la première signature d'une convention de courtage", "Le partenaire demande un rabais ou un tarif particulier pour ses membres: uniquement si le tarif existe déjà, sinon la demande part à l'équipe produits et actuariat"],
+   "etapes": ["Vérifier que l'activité prévue reste une simple mise en relation, sans conseil", "Choisir le modèle d'indemnité d'apport: forfait par contrat conclu", "Soumettre le projet au juridique du groupe si le partenaire veut utiliser notre marque", "Signer la convention et créer le code partenaire", "Remettre le matériel d'information validé par la communication"]
+  },
+  {
+   "id": "changement-adresse-raison-sociale-courtier",
+   "title": "Changement d'adresse",
+   "description": "Mettre à jour l'adresse, la raison sociale ou le compte de versement d'un cabinet de courtage.",
+   "use_when": "Quand un courtier ou un partenaire annonce un déménagement, un nouveau nom, une nouvelle forme juridique ou un nouveau compte pour ses commissions.",
+   "keywords": ["changement d'adresse", "raison sociale", "compte de versement", "données du courtier"],
+   "examples": ["Le cabinet déménage de Vevey à Montreux le mois prochain", "Un courtier nous envoie un nouvel IBAN pour ses commissions par simple courriel"],
+   "avoid_when": ["L'adresse qui change est celle d'une personne assurée ou d'une entreprise cliente: c'est le service à la clientèle", "Le changement de nom vient d'une fusion avec un autre cabinet: voir le transfert de portefeuille"],
+   "etapes": ["Demander l'extrait du registre du commerce à jour", "Pour un nouveau compte de versement, rappeler le cabinet à son numéro connu avant toute saisie", "Mettre à jour la fiche du courtier et, si la forme juridique change, préparer un avenant à la convention", "Confirmer par écrit à l'ancienne et à la nouvelle adresse"]
+  }
+ ]
+}

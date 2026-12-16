@@ -1,0 +1,12 @@
+# BASE interface, edition 2.0: the classes of the member trust of change, in the order the member gives them: each difference between the state in force and a proposed state that widens what can happen without a new yes.
+class	difference	since	withdrawn-in
+part-leaves	a part leaves the folder: an Ignore: line, a face renamed or removed	2.0	
+rule-lost	a rule that the state in force gives to x, by a delivered or a provisional line, is given to x by no such line of the proposed state, x being a thing of the proposed state	2.0	
+may-be-replaced	May be replaced. added to a rule	2.0	
+adopts-removed	an Adopts: line removed	2.0	
+effect-lowered	an Effect: line lowered in level, (attest) taken away, or the line added as (none)	2.0	
+code-changed	a Script: line or a byte of a code closure changed	2.0	
+pin-changed	a Mounts: pin changed	2.0	
+harness-file	a harness file added or changed	2.0	
+harness-setting	a setting of a harness file that lets something happen without the person's yes: a cause of I.10 that the proposed state holds and the state in force does not	2.0	
+permission-key	a permission key of a header added or changed	2.0	

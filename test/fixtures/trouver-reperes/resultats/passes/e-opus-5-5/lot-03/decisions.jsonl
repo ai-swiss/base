@@ -1,0 +1,20 @@
+{"n": 41, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}
+{"n": 42, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/etablir-attestation-employeur-tiers"]}}
+{"n": 43, "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 44, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/badge-desactivation-depart"]}}
+{"n": 45, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 46, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 47, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 48, "decision": {"issue": "destination", "destinations": ["banque:guichets/versement-especes-important-origine"]}}
+{"n": 49, "decision": {"issue": "destination", "destinations": ["groupe:it-support/depanner-imprimante-qui-bloque"]}}
+{"n": 50, "decision": {"issue": "destination", "destinations": ["groupe:communication/communique-de-presse-planifie", "groupe:communication/intranet-publier-une-actualite"]}}
+{"n": 51, "decision": {"issue": "destination", "destinations": ["groupe:finances/ff-sans-bon-commande"]}}
+{"n": 52, "decision": {"issue": "destination", "destinations": ["groupe:juridique/traiter-demande-acces-donnees", "groupe:juridique/traiter-demande-effacement-donnees"]}}
+{"n": 53, "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}
+{"n": 54, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 55, "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 56, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/refaire-certificat-salaire-individuel"]}}
+{"n": 57, "decision": {"issue": "destination", "destinations": ["banque:conformite-bancaire/identifier-pep-entree-relation"]}}
+{"n": 58, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 59, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 60, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}

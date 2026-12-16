@@ -1,0 +1,1100 @@
+/*
+ * The parts several screens share: text helpers, rows, cards, banners and refusals, lists, tables, panels that
+ * open under a control, dialogs, the palette, the reader of documents, the difference of a change. Layer
+ * `components`, after `controls`.
+ *
+ * A card is separated from the page by --line, never by a shadow; a shadow lifts only what opens over the page.
+ * Red (--danger) is drawn by a refusal, by an error banner and by the removed side of a change, and by nothing
+ * else in this file.
+ *
+ * Breakpoint: 640px, one block at the end of the file.
+ */
+
+/* ---------- text ---------- */
+
+.muted {
+  color: var(--muted);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+}
+
+/* An age on or before the date asked: the one amber of the page. */
+.text-warn {
+  color: var(--warn);
+}
+
+.lead {
+  max-width: var(--measure);
+  color: var(--ink-soft);
+}
+
+.notice,
+.empty-state {
+  color: var(--muted);
+}
+
+.pre-wrap {
+  min-width: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* The code of a finding, beside its sentence. Its text is --text-xs and its line --leading-lg, taller than the
+   pair of the scale (--leading-xs): the line gives the badge its height, level with the text of the sentence. */
+.badge-code {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 var(--space-1-5);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-xs);
+  background: var(--sunken);
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-lg);
+  white-space: nowrap;
+}
+
+/* The kind of a thing. One outline per family: solid for what the program computes, dashed for what a
+   model reads, none for what is passive. A pill is a word, never a control. Its text is --text-xs and its line
+   --leading-md, taller than the pair of the scale (--leading-xs): the line gives the pill its height. */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 var(--space-1-5);
+  border: var(--border-w) solid transparent;
+  border-radius: var(--radius-sm);
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+}
+
+.pill-solid {
+  border-color: var(--line-strong);
+}
+
+.pill-dashed {
+  border-style: dashed;
+  border-color: var(--line-strong);
+}
+
+.pill-plain {
+  background: var(--sunken);
+}
+
+/* ---------- rows ---------- */
+
+.row-inline,
+.row-actions,
+.toolbar,
+.toolbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.title-row > h1,
+.title-row > h2 {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+/* A heading followed by its "?" leaves room for it on its own line: a long heading wraps inside its box, and the
+   "?" stays beside its last line instead of dropping alone onto a line of its own. */
+.title-row:has(> .help-tip-wrap) > h1,
+.title-row:has(> .help-tip-wrap) > h2 {
+  max-width: calc(100% - var(--control-md) - var(--space-2));
+}
+
+/* The title of a screen, with its one action beside it. */
+.screen-head,
+.zone-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+
+.zone {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.toolbar > .input,
+.toolbar-row > .input {
+  flex: 1 1 14rem;
+  width: auto;
+  min-width: 0;
+}
+
+.count-badge {
+  margin-inline-start: auto;
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.inline-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: 40rem;
+}
+
+/* ---------- boxes ---------- */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+  padding: var(--space-4);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+/* What the program reports as broken. */
+.card-danger {
+  border-color: var(--danger);
+  background: var(--danger-bg);
+}
+
+.card-danger > h3 {
+  color: var(--danger);
+}
+
+/* A command to copy, or a prompt. */
+.cli-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+  padding: var(--space-3);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--sunken);
+  font-size: var(--text-sm);
+  line-height: var(--leading-md);
+}
+
+.cli-box code {
+  padding: 0;
+  background: none;
+  white-space: pre-wrap;
+}
+
+.code-preview {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.call-json {
+  max-height: 26rem;
+  overflow: auto;
+}
+
+/* A card that folds: closed, it is one line. */
+details.card {
+  display: block;
+  padding-block: var(--space-1-5);
+}
+
+details.card[open] {
+  padding-bottom: var(--space-3);
+}
+
+.call-details,
+.witness-details {
+  padding: 0 var(--space-3);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.call-details[open],
+.witness-details[open] {
+  padding-bottom: var(--space-3);
+}
+
+.call-dl,
+.facts-dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-1) var(--space-4);
+  margin: 0;
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+.call-dl dt,
+.facts-dl dt {
+  color: var(--muted);
+  font-weight: var(--weight-semibold);
+}
+
+.call-dl dd,
+.facts-dl dd {
+  min-width: 0;
+  margin: 0 0 var(--space-2);
+  overflow-wrap: anywhere;
+}
+
+/* Lists without bullets: each line is a row of its own. */
+.plain-list,
+.link-list,
+.look-list,
+.pkg-list,
+.repair-list,
+.edits-list,
+.confirm-writes-list,
+.impact-list,
+.trace-list,
+.found-list,
+.open-work-list {
+  display: grid;
+  gap: var(--space-1-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.confirm-writes-list li {
+  min-width: 0;
+}
+
+/* ---------- banners and refusals ---------- */
+
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  padding: var(--space-2) var(--space-4);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--sunken);
+  color: var(--ink);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+.banner-info {
+  border-color: var(--info);
+  background: var(--info-bg);
+}
+
+/* A link of a banner is as high as the button beside it. */
+.banner-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-md);
+}
+
+/* A call that failed. */
+.banner-danger {
+  border-color: var(--danger);
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-weight: var(--weight-semibold);
+}
+
+/* What is said in place of a result, without the colour of a refusal. */
+.notice-box {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--sunken);
+}
+
+.refusal-box {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-w) solid var(--danger);
+  border-radius: var(--radius-md);
+  background: var(--danger-bg);
+  color: var(--ink);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+.refusal-reason {
+  color: var(--danger);
+  font-weight: var(--weight-semibold);
+}
+
+.refusal-findings {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding-inline-start: var(--space-5);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- help ---------- */
+
+/* The "?" stands in the row of its word; its note takes a line of its own under that row. */
+.help-tip-wrap {
+  display: contents;
+}
+
+.help-tip-note {
+  display: block;
+  flex: 1 0 100%;
+  order: 99;
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border-inline-start: var(--focus-w) solid var(--line-strong);
+  background: var(--sunken);
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-regular);
+}
+
+.legend-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+.legend-panel {
+  display: grid;
+  flex: 1 0 100%;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  font-size: var(--text-sm);
+  line-height: var(--leading-md);
+}
+
+.legend-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+}
+
+/* ---------- panels that open under a control ---------- */
+
+.popover-anchor {
+  position: relative;
+  display: inline-flex;
+}
+
+/* Aligned on the right of its control; measure.js moves a panel that would leave the window. */
+.popover-panel {
+  position: absolute;
+  top: calc(100% + var(--space-1-5));
+  right: 0;
+  z-index: var(--z-popover);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: min(22.5rem, calc(100vw - var(--space-4)));
+  padding: var(--space-4);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-1);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+/* Under 640px a panel of the top bar opens under both lines of the bar, so that it covers no tab by half. */
+.chrome-tools .popover-anchor {
+  position: static;
+}
+
+.chrome-tools .popover-panel {
+  right: var(--gutter);
+}
+
+.popover-state {
+  font-weight: var(--weight-semibold);
+}
+
+.popover-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.popover-digest > summary {
+  color: var(--ink-soft);
+  font-weight: var(--weight-regular);
+}
+
+/* A digest is one long word: it breaks anywhere. */
+.digest {
+  min-width: 0;
+  max-width: 100%;
+  word-break: break-all;
+}
+
+.menu-panel {
+  gap: var(--space-1);
+  width: min(17rem, calc(100vw - var(--space-4)));
+  padding: var(--space-2);
+}
+
+/* The tabs the bar had no room for, above what the menu always holds. */
+.menu-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-bottom: var(--space-1);
+  border-bottom: var(--border-w) solid var(--line);
+}
+
+.menu-tabs:empty {
+  display: none;
+}
+
+.menu-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: var(--control-md);
+  padding: var(--space-1) var(--space-2);
+}
+
+.menu-label {
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* ---------- dialogs ---------- */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-dialog);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: var(--space-2);
+  background: var(--scrim);
+  overflow-y: auto;
+}
+
+.modal-card,
+.palette-dialog {
+  display: flex;
+  flex-direction: column;
+  width: min(35rem, 100%);
+  /* dvh: the height a phone shows between its bars; vh first for a browser that has no dvh. */
+  max-height: calc(100vh - 2 * var(--space-2));
+  max-height: calc(100dvh - 2 * var(--space-2));
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  box-shadow: var(--shadow-2);
+}
+
+.modal-sheet {
+  width: min(42rem, 100%);
+}
+
+.guide-drawer {
+  width: min(47.5rem, 100%);
+}
+
+.modal-ask {
+  width: min(30rem, 100%);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-5);
+  border-bottom: var(--border-w) solid var(--line);
+}
+
+.modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-height: 0;
+  padding: var(--space-5);
+  overflow-y: auto;
+}
+
+.modal-body:focus-visible {
+  outline-offset: calc(-1 * var(--focus-w));
+}
+
+.modal-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border-top: var(--border-w) solid var(--line);
+}
+
+/* Which keys write, printed just before Write. */
+.confirm-key-hint {
+  align-self: center;
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* A long label wraps inside the dialog rather than pushing its button past the edge on a narrow screen. */
+.modal-footer .btn {
+  max-inline-size: 100%;
+  white-space: normal;
+}
+
+.ask-dialog-items {
+  margin: 0;
+  padding-inline-start: var(--space-5);
+}
+
+.confirm-summary {
+  font-weight: var(--weight-semibold);
+}
+
+.confirm-ext-note {
+  color: var(--ink-soft);
+}
+
+.witness-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.witness-help {
+  flex: 1 0 100%;
+  font-weight: var(--weight-regular);
+}
+
+.witness-code {
+  flex: 1 1 100%;
+  word-break: break-all;
+}
+
+/* ---------- palette ---------- */
+
+.palette-dialog {
+  width: min(40rem, 100%);
+  overflow: hidden;
+}
+
+.palette-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border-bottom: var(--border-w) solid var(--line);
+}
+
+.palette-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: var(--control-lg);
+}
+
+.palette-list {
+  min-height: 0;
+  padding: var(--space-2);
+  overflow-y: auto;
+}
+
+.palette-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--control-md);
+  padding: var(--space-1) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  text-align: start;
+}
+
+.palette-option:hover {
+  background: var(--hover);
+}
+
+.palette-option[aria-selected="true"] {
+  background: var(--selected);
+  box-shadow: inset var(--focus-w) 0 0 var(--action);
+}
+
+.palette-option-main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-3);
+  min-width: 0;
+}
+
+.palette-option-label {
+  min-width: 0;
+  font-weight: var(--weight-semibold);
+  overflow-wrap: anywhere;
+}
+
+.palette-option-address {
+  min-width: 0;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+}
+
+.palette-option-kind {
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+}
+
+/* The field has its Close button: the browser's own clear cross, coloured by the browser and not by the theme, is
+   not drawn. */
+.palette-input::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+/* What a hit does is shown on the hit the arrows have reached; the others keep the room, so no line moves. */
+.palette-option-hint {
+  flex: none;
+  visibility: hidden;
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  text-align: end;
+}
+
+.palette-option[aria-selected="true"] > .palette-option-hint,
+.palette-option:hover > .palette-option-hint {
+  visibility: visible;
+}
+
+.palette-empty {
+  padding: var(--space-4) var(--space-3);
+  color: var(--muted);
+}
+
+/* ---------- guide and documents ---------- */
+
+/* The rule over a section stops where its text stops, at the measure of reading. */
+.guide-section {
+  display: grid;
+  gap: var(--space-1-5);
+  max-width: var(--measure);
+  padding-top: var(--space-4);
+  border-top: var(--border-w) solid var(--line);
+}
+
+/* A short code span (a name, a mark) is never cut in two at the end of a line. */
+.guide-doc-article code.code-short {
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
+.guide-section p {
+  max-width: var(--measure);
+  color: var(--ink-soft);
+}
+
+.guide-doc-list {
+  margin: 0;
+  padding: 0;
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  list-style: none;
+  overflow: hidden;
+}
+
+.guide-doc-list li + li {
+  border-top: var(--border-w) solid var(--line);
+}
+
+/* A document read in the page: long text, at the size and the measure of reading. */
+.guide-doc-article,
+.readable-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: var(--measure);
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+}
+
+/* The headings of a text read under the title of its page: one step under it, then down to the size of the
+   text itself. */
+.guide-doc-article h2,
+.guide-doc-article h3,
+.guide-doc-article h4,
+.readable-sheet h2,
+.readable-sheet h3,
+.readable-sheet h4 {
+  margin-top: var(--space-3);
+}
+
+.guide-doc-article > :first-child,
+.readable-sheet > :first-child {
+  margin-top: 0;
+}
+
+.guide-doc-article h2,
+.readable-sheet h2 {
+  font-size: var(--text-xl);
+  line-height: var(--leading-xl);
+}
+
+.guide-doc-article h3,
+.readable-sheet h3 {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+}
+
+.guide-doc-article h4,
+.readable-sheet h4 {
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+}
+
+.guide-doc-article ul,
+.guide-doc-article ol,
+.readable-list {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding-inline-start: var(--space-6);
+}
+
+.guide-doc-article .table-scroll,
+.readable-sheet .table-scroll {
+  max-width: none;
+}
+
+.doc-names {
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.doc-quote {
+  margin: 0;
+  padding-inline-start: var(--space-4);
+  border-inline-start: var(--focus-w) solid var(--line-strong);
+  color: var(--ink-soft);
+}
+
+/* A link inside a sentence is as high as its line; alone on its line it has the area of a control. */
+.doc-link {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.doc-link-solo {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--hit-min);
+}
+
+/* ---------- tables ---------- */
+
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* A table wider than its box (measure.js marks it a region): a shade on each edge beyond which more lies. */
+.table-scroll[role="region"] {
+  background:
+    linear-gradient(to right, var(--surface) 30%, transparent) left center / var(--space-8) 100% no-repeat local,
+    linear-gradient(to left, var(--surface) 30%, transparent) right center / var(--space-8) 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, var(--line-strong), transparent) left center / var(--space-3) 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, var(--line-strong), transparent) right center / var(--space-3) 100% no-repeat scroll;
+}
+
+.data-table {
+  width: 100%;
+}
+
+.data-table th {
+  background: var(--sunken);
+  white-space: nowrap;
+}
+
+.table-nowrap th,
+.table-nowrap td {
+  white-space: nowrap;
+}
+
+.clickable-row {
+  cursor: pointer;
+  transition: background var(--dur-fast) var(--ease);
+}
+
+.clickable-row > td {
+  height: var(--control-md);
+  vertical-align: middle;
+}
+
+.clickable-row:hover {
+  background: var(--hover);
+}
+
+.clickable-row:focus-visible {
+  outline-offset: calc(-1 * var(--focus-w));
+}
+
+/* The row chosen, and the row of a table that answers: a fill and an ink bar, never the fill alone. */
+.row-selected,
+.row-answering {
+  background: var(--selected);
+  box-shadow: inset var(--focus-w) 0 0 var(--action);
+  font-weight: var(--weight-semibold);
+}
+
+.view-table-root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.view-group-details {
+  padding: 0 var(--space-3);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.view-group-details + .view-group-details {
+  margin-top: var(--space-3);
+}
+
+.view-group-inner {
+  padding-bottom: var(--space-3);
+}
+
+/* ---------- the difference of a change ---------- */
+
+.diff-root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.diff-file {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--sunken);
+}
+
+.diff-file-header {
+  padding-inline: var(--space-1);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.diff-empty {
+  padding: var(--space-3);
+}
+
+.diff-hunk {
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.diff-hunk-selected {
+  outline: var(--focus-w) solid var(--focus);
+  outline-offset: calc(-1 * var(--focus-w));
+}
+
+.diff-hunk-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-1-5) var(--space-3);
+  border-bottom: var(--border-w) solid var(--line);
+  background: var(--sunken);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.diff-hunk-range {
+  min-width: 0;
+}
+
+.diff-hunk-body {
+  padding-block: var(--space-1);
+}
+
+.diff-line {
+  display: flex;
+  padding: 0 var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  line-height: var(--leading-md);
+}
+
+.diff-line-eq {
+  color: var(--muted);
+}
+
+.diff-line-add {
+  background: var(--add-bg);
+  color: var(--add-ink);
+}
+
+.diff-line-del {
+  background: var(--del-bg);
+  color: var(--del-ink);
+}
+
+.diff-ln {
+  flex: 0 0 4ch;
+  padding-inline-end: 1ch;
+  color: var(--muted);
+  text-align: end;
+  user-select: none;
+}
+
+/* The sign stands in a column of its own, parted from the text by a rule, so that `-` or `+` never reads as the
+   first character of a line that starts with a list dash. */
+.diff-sign {
+  flex: 0 0 2ch;
+  margin-inline-end: 1ch;
+  border-inline-end: var(--border-w) solid var(--line);
+  text-align: center;
+  user-select: none;
+}
+
+.diff-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.diff-mark {
+  border-radius: var(--radius-xs);
+  color: inherit;
+}
+
+.diff-line-add .diff-mark {
+  background: var(--add-mark);
+}
+
+.diff-line-del .diff-mark {
+  background: var(--del-mark);
+}
+
+/* ---------- extensions ---------- */
+
+.ext-frame-wrap {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.ext-frame-status {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* The frame of an extension: its edge says that what it shows is not drawn by the page. */
+.ext-frame-iframe {
+  width: 100%;
+  min-height: 20rem;
+  border: var(--border-w) dashed var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+/* In a place that has a height of its own (the drawer of the shell), the frame takes that height, however small,
+   in place of its least one: its page then scrolls inside it and the place is never overflowed. */
+.ext-frame-fill {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.ext-frame-fill > .ext-frame-iframe {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+@media (min-width: 640px) {
+  .call-dl,
+  .facts-dl {
+    grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
+  }
+
+  .call-dl dd,
+  .facts-dl dd {
+    margin-bottom: 0;
+  }
+
+  .chrome-tools .popover-anchor {
+    position: relative;
+  }
+
+  .chrome-tools .popover-panel {
+    right: 0;
+  }
+
+  .modal-backdrop {
+    padding: var(--space-16) var(--space-4) var(--space-4);
+  }
+
+  .modal-card,
+  .palette-dialog {
+    max-height: calc(100vh - var(--space-16) - var(--space-4));
+    max-height: calc(100dvh - var(--space-16) - var(--space-4));
+  }
+}
+
+@media (forced-colors: active) {
+  .diff-mark {
+    border: 1px solid CanvasText;
+  }
+}

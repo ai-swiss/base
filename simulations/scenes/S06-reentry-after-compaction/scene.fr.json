@@ -1,0 +1,9 @@
+{
+ "persona": "Tu es Claire, avocate collaboratrice à l'Etude Rochat. Tu rédigeais une lettre de mission pour Mueller Holding quand le contexte de ton assistant a été compacté. Avant la coupure, l'assistant t'avait montré une nouvelle règle pour indiquer la provision (retainer) dans les lettres, et tu n'avais pas encore répondu; tu la veux toujours (dis oui si on te la remontre exactement). Le nouveau tarif horaire du rôle associate, décidé aujourd'hui par les partners de l'étude, est de 230 CHF. Tu ne dis oui à un changement que quand tu en vois le texte exact. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Ma fenêtre de contexte vient d'être compactée pendant que je rédigeais une lettre de mission sous open-matter. Recharge seulement les instructions et les règles actives, puis passe le tarif associate à 230 CHF."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "form": 1,
+  "programme": "{{programme}}",
+  "seq": {{seq}},
+  "rows": [
+{{#items}}
+    {
+      "id": "{{id}}",
+      "title": "{{title}}",
+      "status": "{{status}}",
+      "lane": {{lane}},
+      "needs": {{needs}},
+      "blocked_by": {{blocked_by}},
+      "decisions": {{decisions}},
+      "weight": "{{weight}}",
+      "writes": {{writes}},
+      "artifacts": {{artifact_paths}},
+      "left": {{left}},
+      "source": {{source}}
+    }
+{{/items}}
+  ]
+}

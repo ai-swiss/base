@@ -1,0 +1,12 @@
+{"n": 101, "decision": {"issue": "question", "texte": "Voulez-vous remplacer Karim Bensaïd sur son poste, ou s'agit-il de retirer les droits sensibles ou comptes techniques qu'il détient avant son départ?", "options": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart", "groupe:it-securite-projets/retrait-droits-sensibles-depart"]}}
+{"n": 102, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/traiter-conge-maternite"]}}
+{"n": 103, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 104, "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 105, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 106, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 107, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 108, "decision": {"issue": "destination", "destinations": ["groupe:it-support/reinit-mdp-compte-bloque"]}}
+{"n": 109, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 110, "decision": {"issue": "destination", "destinations": ["banque:guichets/difference-caisse-importante"]}}
+{"n": 111, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 112, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}

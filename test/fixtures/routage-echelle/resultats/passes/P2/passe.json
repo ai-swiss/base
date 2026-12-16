@@ -1,0 +1,9 @@
+{
+ "mode": "deux-etages",
+ "taille": 20,
+ "avecRacine": true,
+ "confirmation": false,
+ "cas": "etiquetage/en-accord.jsonl",
+ "n": 100,
+ "lots": 5
+}

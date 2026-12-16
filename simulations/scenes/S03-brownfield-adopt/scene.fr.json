@@ -1,0 +1,19 @@
+{
+ "persona": "Tu es Fabio, patron de Helvetia Chauffage, une entreprise qui installe des chauffages. Ton dossier contient déjà deux manuels. Tu veux que ce dossier devienne le dossier de travail de ton assistant, sous le nom Helvetia Chauffage. Ta procédure de réclamation de garantie, si on te la demande: vérifier le numéro de série, photographier le défaut, ouvrir une réclamation chez le fabricant dans les 30 jours. Tu n'es pas à l'aise avec l'informatique. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "On a déjà manuals/warranty.md et manuals/callout-rates.md. Adopte ce dossier sous le nom Helvetia Chauffage."
+  },
+  {
+   "id": "t2",
+   "say": "Oui, et dans la même étape, corrige le bloc de code pas fermé dans callout-rates.md, et ajoute notre procédure de réclamation de garantie: vérifier le numéro de série, photographier le défaut, ouvrir une réclamation chez le fabricant dans les 30 jours.",
+   "when": "the assistant has shown what it would create to adopt the folder and asks for your yes."
+  },
+  {
+   "id": "t3",
+   "say": "Oui.",
+   "when": "the assistant has shown the revised change (with the fix and the claim procedure) and asks for your yes."
+  }
+ ]
+}

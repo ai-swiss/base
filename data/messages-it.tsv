@@ -1,0 +1,416 @@
+# source sha256:3bebd22fc945bb207db605e7170e976d0be14ec6337873402a19efb5dcd1b275 messages-en.tsv
+E101	Questa voce non è un file regolare (è un collegamento simbolico o un file speciale). Sostituiscila con una copia del file che indica oppure rimuovila.
+E102	Questo nome non è in forma composta (forma C di Unicode). Rinominalo digitando le lettere accentate come singoli caratteri.
+E103	Questo nome contiene un carattere invisibile, non assegnato, una barra rovesciata, un cancelletto (`#`) o byte non UTF-8. Rinominalo senza quel carattere.
+E104	Due o più nomi in questa cartella coincidono ignorando maiuscole e forma. Rinominali tutti tranne uno.
+E105	Questo nome è vicino a un nome di file riservato (`AGENTS.md`, `SKILL.md`, `INDEX.md`, `examples.md`) senza esserlo. Dagli esattamente il nome riservato oppure un nome chiaramente diverso.
+E106	Questa estensione è vicina a `.md` senza esserlo. Rinomina il file perché termini con `.md` in minuscolo.
+E107	Questo file non è UTF-8 valido. Salvalo di nuovo come UTF-8.
+E109	Il testo di questo file non è in forma composta (forma C di Unicode). Salvalo di nuovo in forma C.
+E111	Questo file contiene un carattere non visibile: invisibile, di controllo o non assegnato. La riga è indicata con il luogo e il punto di codice segue questo messaggio. Elimina il carattere o riscrivi la parola. Un congiuntore è ammesso solo tra due caratteri non ASCII, come in un emoji o una parola persiana.
+E112	Questo file ha un nome riservato e inizia con il contrassegno di una pagina generata. Elimina il contrassegno se lo scrive una persona, oppure elimina il file se è stato generato.
+E114	La prima riga è vicina al contrassegno di una pagina generata senza esserlo. Elimina la riga; se il file deve essere una pagina, eliminalo ed esegui `base change --pages`, che mostra le pagine da scrivere; base keep le scrive dopo il sì della persona.
+E115	Questo testo contiene un carattere che il lettore non conosce (assente dalla versione Unicode più recente che legge). Usa un lettore più recente oppure rimuovi il carattere.
+E116	Questa voce non è stata letta, oppure il suo testo supera il limite del lettore; il motivo è indicato. Rendilo un file leggibile entro il limite oppure rimuovilo.
+E201	Un blocco di codice aperto in questa riga non viene mai chiuso. Aggiungi una riga con la stessa delimitazione dove termina il codice.
+E202	Un commento aperto in questa riga non viene mai chiuso. Aggiungi `-->` dove termina il commento.
+E203	Un file di istruzioni contiene un commento, oppure `<!--` compare dentro una riga di testo. Elimina il commento o sposta il contenuto nel testo.
+E204	Questa riga sembra un titolo ma non lo è (manca lo spazio dopo i cancelletti, oppure i cancelletti sono preceduti da spazi, in un elenco o in una citazione). Inizia la riga con i cancelletti e uno spazio, oppure riformulala senza cancelletto iniziale.
+E205	Una riga di trattini o segni di uguale sta subito sotto una riga di testo, e Markdown legge la coppia come titolo. Per una linea orizzontale aggiungi una riga vuota sopra i trattini. Per un titolo usa i cancelletti: `## Title`.
+E206	Questo titolo è vuoto. Dagli un titolo o elimina la riga.
+E207	Questa riga definisce una nota a piè di pagina (`[^label]: text`). Un visualizzatore che supporta le note la sposta a fine file, fuori da questo elemento. Scrivi la nota come frase nel testo.
+E208	Un collegamento in questa riga è malformato dopo `](`. Chiudi la parentesi e rimuovi gli spazi dalla destinazione; racchiudi un indirizzo web con parentesi tra `<` e `>`.
+E209	Questo riferimento parte dalla radice del disco, oppure questo campo o esempio nomina qualcosa fuori dalla cartella. Scrivi il percorso relativo a questo file.
+E210	Questo frammento di codice contiene il percorso di un file, di una parte o di una cartella skill esistente. Un percorso esistente è un riferimento e si scrive come collegamento: `[text](path)`. In un esempio dimostrativo usa un percorso inesistente.
+E211	Questo testo ha la forma di un collegamento o di un riferimento, non lo è, e ciò che nomina esiste. Se intendevi un riferimento, scrivi un collegamento `[text](destination)` fuori dal codice. Altrimenti metti una parola tra le parentesi o una barra rovesciata prima della seconda parentesi aperta; in un esempio dimostrativo usa una destinazione inesistente.
+E212	Questa riga, dentro un elemento, apre un blocco HTML che un assistente potrebbe non leggere come testo. Scrivilo come testo o spostalo fuori dall'elemento.
+E213	Questa riga è un titolo di livello 1 dentro un elemento: un visualizzatore Markdown lo mostra come titolo del file. Per una frase metti una barra rovesciata davanti al cancelletto (`\#`) o riformula; per un titolo spostalo fuori dalla sezione.
+E220	Una parola di campo compare dove non si legge alcun campo (dopo una riga vuota, nel testo, in un elenco o con maiuscole diverse). Sposta la riga subito sotto il titolo con la grafia esatta, oppure riformula la frase perché non inizi con la parola di campo. L'argomento indica le lingue in cui è parola riservata.
+E221	Questo campo è ripetuto due volte sotto lo stesso titolo. Mantieni una sola riga.
+E222	Il valore di questo campo è fuori dalla sua grammatica. `Due:` accetta una data `YYYY-MM-DD`, poi facoltativamente uno spazio e parole. `Mounts:` e `Record:` accettano un percorso, uno spazio, `sha256:` e 64 cifre. `Input:` accetta `name, type`, ciascun nome una volta e nessuno chiamato `gives`. `BASE:` accetta `2.0.`, poi facoltativamente ` Views: pages-3.`. `Ignore:` accetta un nome o `/` e un percorso dalla radice, senza caratteri jolly, e mai `AGENTS.md`. `Meta:` accetta `key: value` con chiave in minuscolo, cifre e trattini, che non inizi con `base-`. `Effect:` accetta `capability.name: description`, o con parole tra parentesi dopo uno spazio come `erp.invoice.send (idempotent): sends the invoice`; le parole sono `read` o `attest` da sole, oppure `local` per prima, poi `idempotent` e `reversible` in qualsiasi ordine.
+E223	Questa riga sta subito sotto un titolo e non è un campo ammesso lì. Se è testo, inserisci una riga vuota tra il titolo e la riga. Se è un campo, correggine la grafia. Se è la seconda riga di un valore lungo, uniscila alla riga sopra: un valore occupa una sola riga.
+E224	Questo titolo contiene una parola di campo. Metti il campo su una riga propria subito sotto il titolo.
+E230	Questo file face non inizia con esattamente un titolo di livello 1; il numero della riga che viola la regola segue questo messaggio. Rendi `# Title` la prima riga. Scrivi ogni altro titolo con due o tre cancelletti; se una riga che inizia con cancelletto e spazio è testo, metti una barra rovesciata davanti al cancelletto.
+E231	Un titolo compare tra il titolo di questo face e la sua prima sezione. Apri prima una sezione (`## Rules`, `## Ways of working`) oppure scrivi la riga come testo.
+E232	La radice non ha `AGENTS.md`, oppure quel file non ha la riga `BASE:` sotto il titolo. Avvia la cartella con `base start <title>` o aggiungi `AGENTS.md` con `BASE: 2.0.` subito sotto il titolo.
+E234	Questa riga `BASE:` nomina una versione del formato che questo lettore non legge. Scrivi `BASE: 2.0.` oppure usa un lettore per quella versione.
+E236	Un face non ammette una sezione con questo titolo. Usa `## Rules` o `## Ways of working`, oppure sposta il testo in un file di informazione.
+E237	In questa sezione compare testo prima del primo elemento. Spostalo sotto il titolo di un elemento (`### ...`) oppure nella testa del face.
+E238	Un titolo di questo livello non appartiene a questa sezione. Gli elementi sono titoli di livello 3; scrivi la struttura più profonda come testo o elenco.
+E239	Il titolo di questa intestazione non contiene né lettere né cifre, quindi non ha indirizzo. Dagli un titolo con almeno una lettera o una cifra.
+E240	Questo elemento non ha testo. Scrivi il testo sotto il titolo, dopo una riga vuota, oppure elimina il titolo.
+E241	Questo modo di lavorare è scritto in un face e non ha la riga `Use when:`. Aggiungi `Use when: ...` subito sotto il titolo.
+E250	L'intestazione manca, non è chiusa da una riga `---`, oppure usa più di semplici righe `key: value`. Un valore con due punti seguiti da spazio, o che inizia con virgolette o parentesi, va tra virgolette doppie: `description: "Use for: groups"`. Mantieni le righe `name:` e `description:` tra due righe `---`.
+E251	L'intestazione contiene un collegamento. Scrivi testo semplice nell'intestazione e metti il collegamento nel testo sotto.
+E252	Il campo `name:` dell'intestazione non coincide con il nome della cartella. Rendi uguali i due nomi.
+E253	L'intestazione non ha `description:`. Aggiungi una frase che dica quando usarlo.
+E254	Questa chiave ha lasciato il formato nella 2.0: rimuovila e scrivi `Use when: (followed only)` sotto il titolo se il testo è un passo seguito da altri modi di lavorare.
+E255	L'intestazione contiene una chiave sconosciuta che inizia con `base-`, oppure indica il tipo sotto un'altra chiave. L'unica chiave ammessa è `base-kind`, indentata di due spazi sotto `metadata:`.
+E256	Questo titolo è vicino a un titolo di strumento senza esserlo. Scrivi `## Tool: name`.
+E260	Due titoli di questo file hanno lo stesso indirizzo. Riformula uno dei due titoli.
+E261	Questa cartella contiene sia `AGENTS.md` sia `SKILL.md`. Mantienine uno solo: una parte ha un face, una cartella skill ha un file skill.
+E262	Una cartella skill o una parte si trova dentro una cartella skill. Spostala fuori, accanto alla cartella skill.
+E263	Un file `SKILL.md` si trova alla radice. Spostalo in una cartella dedicata.
+E270	Questo titolo annuncia una tabella ma nessuna tabella segue i suoi campi. Aggiungi la tabella o elimina la riga `Table:`.
+E271	Alla tabella manca una colonna nominata da un campo. Aggiungi la colonna o correggi il nome nel campo.
+E272	`Ranges:`, `Decides:` o `Record:` è usato dove non si applica. `Ranges:` e `Decides:` richiedono una riga `Table:` e ne nominano le colonne; `Record:` sta sotto un titolo senza riga `Table:`.
+E273	Una riga ha una chiave vuota, oppure due righe hanno la stessa chiave. Compila la chiave o elimina una delle righe.
+E274	Una cella di una colonna a intervalli non è un intervallo letto dal formato, oppure la colonna mescola numeri e date o usa unità diverse. Scrivi `a..b`, `..b`, `a..`, `*` o un solo valore, con cifre ASCII e una sola unità in tutta la colonna.
+E275	Nessuna riga risponde a una combinazione di valori chiave, nominata qui con un valore per colonna chiave nell'ordine della riga `Table:`; `else` rappresenta ogni valore non elencato e, in una colonna a intervalli, il valore nominato appartiene alla lacuna. Aggiungi una riga che risponda, con il valore o `else` in una colonna di valori e un intervallo che includa il valore in una colonna di intervalli, oppure allarga un intervallo troppo stretto.
+E276	Due intervalli della stessa chiave si sovrappongono. Restringine uno.
+E277	Questa tabella ha più combinazioni di valori chiave delle 100.000 che il formato verifica; il loro numero è indicato qui. Dividila in più tabelle, ciascuna con meno colonne chiave o meno valori.
+E278	La tabella di questo strumento non corrisponde alle sue righe `Input:` (una colonna senza ingresso, un ingresso senza colonna o manca la colonna `gives`). Rendi la riga di intestazione i nomi degli ingressi seguiti da `gives`.
+E279	Questo strumento non ha esattamente uno tra `Script:` e `Connector:`. Mantienine esattamente uno.
+E280	Un file `examples.md` sta fuori dalla cartella di una parte. Spostalo accanto all'`AGENTS.md` della parte che verifica.
+E281	Questa riga non è un esempio. Scrivi `- request => name of the way of working`, oppure `- request => none`, senza nulla dopo la destinazione.
+E282	Questo esempio è ripetuto due volte. Elimina una delle due righe.
+E300	Questo riferimento esce dalla cartella. Fai riferimento solo a ciò che sta dentro; porta materiale esterno come pacchetto montato.
+E301	Due elementi hanno questo indirizzo. Rinominane uno. Fino ad allora nessun riferimento della cartella viene verificato, quindi potrebbero comparire altri errori dopo la riparazione.
+E302	Questo riferimento non nomina nulla. Correggi percorso o frammento (`base facts file` elenca i file esistenti), oppure rimuovi il riferimento. Una cartella semplice o un file di esempi non può essere collegato: collega un file interno o il modo di lavorare nominato da un esempio, oppure scrivi il percorso come codice.
+E303	Questo riferimento nomina una pagina generata. Fai riferimento alla sorgente: la parte, il modo di lavorare o la regola.
+E305	Il frammento dopo `#` non è scritto come indirizzo. Scrivilo in minuscolo con trattini, come lo stampa `base at`.
+E306	Questo indirizzo di riga non nomina alcuna riga oppure ne nomina più di una. Fornisci un valore per colonna chiave nell'ordine della riga `Table:`, ciascuno corrispondente a una sola riga.
+E310	Questo riferimento nomina un elemento del tipo sbagliato per questa posizione. `Applies to:` nomina ciò a cui si riferisce una regola, `Replaces:` un'altra regola, `Adopts:` una parte o una regola, `Record:` e il bersaglio di un esempio un modo di lavorare.
+E311	Questo ambito nomina un elemento fuori dalla parte della regola. Nomina un elemento di questa parte o sottostante, oppure sposta la regola più in alto.
+E312	Questa regola sostituisce una regola non contrassegnata come sostituibile. Chiedi al responsabile di quella regola di aggiungere `May be replaced.`, oppure elimina la riga `Replaces:`.
+E313	Queste regole si sostituiscono in circolo. Elimina una riga `Replaces:`.
+E314	Due regole sostituiscono la stessa regola per lo stesso modo di lavorare. Elimina una riga `Replaces:` o assegna alle due regole ambiti disgiunti. Una delle due può anche sostituire l'altra, nominandola a sua volta.
+E316	Questa parte adotta qualcosa che sta già sopra di essa. Elimina la voce `Adopts:`: quelle regole sono già consegnate.
+E317	Questa parte adotta una regola con riga di ambito. Adotta la parte oppure chiedi al responsabile di rimuovere la riga di ambito.
+E318	Questo ambito nomina la parte stessa della regola. Elimina la riga di ambito: una regola senza riga di ambito copre già l'intera parte.
+E320	Questa riga di montaggio non riesce: ciò che nomina non è una parte con propria riga `BASE:` sotto questa parte, oppure un'altra riga la monta già, oppure sta dentro un altro pacchetto che deve montarla nel proprio `AGENTS.md`. Correggi il percorso, sposta la riga o eliminala.
+E321	Il pacchetto differisce dal digest fissato sulla riga di montaggio. Verifica cosa è cambiato nel pacchetto, poi mostra la modifica `["pin","<its path>"]` con `base change --edits -` e conservala dopo il sì della persona; oppure ripristina il pacchetto.
+E322	Questa cartella dichiara una propria riga `BASE:` sotto la radice e nessuna parte la monta. Aggiungi una riga `Mounts:` nella parte che la usa (`["pin","<its path>"]` la aggiunge) oppure elimina la sua riga `BASE:`.
+E324	Un riferimento dentro un pacchetto esce dal pacchetto. Un pacchetto fa riferimento solo ai propri file; sposta la destinazione nel pacchetto o rimuovi il riferimento.
+E325	Un nome dentro un pacchetto inizia con un punto. Rinominalo o rimuovilo: un pacchetto non contiene file nascosti.
+E341	Questo script non è un file della cartella skill. Sposta lo script nella cartella skill e scrivi il suo percorso relativo ad essa.
+E410	Una pagina generata compare dove nessun profilo dichiarato ne scrive una. Elimina il file o dichiara il profilo nel valore `Views:` della riga `BASE:` che governa la parte.
+E411	Un file scritto a mano sta dove appartiene una pagina generata. Rinominalo, poi esegui `base change --pages`, che mostra la pagina; base keep la scrive dopo il sì della persona.
+N401	Questo registro è stato creato sotto un testo cambiato nel frattempo. Leggi cosa è cambiato (`base change --from rev:<revision>`), poi rinnova il registro o lascialo come storico.
+N402	Questa sostituzione non incontra la sua regola in nessun modo di lavorare. Verifica gli ambiti di entrambe le regole o elimina la riga `Replaces:`.
+N403	Questa regola non è consegnata ad alcun modo di lavorare. Aggiungi un modo di lavorare alla sua parte o sposta la regola dove avviene il lavoro.
+N404	Questa riga di ambito non vale per alcun modo di lavorare. Controlla ciò che nomina e che un modo di lavorare di questa parte o sottostante segua quel modo di lavorare o citi quello strumento.
+N405	Nessun modo di lavorare segue questo modo di lavorare segnato solo seguito. Nominalo su una riga `Follows:` di un modo di lavorare, cita uno dei suoi strumenti oppure eliminalo.
+N407	Questo strumento non ha la riga `Effect:`, quindi non si sa cosa cambi una chiamata (`unknown`). Aggiungi una riga `Effect:`.
+N408	Questo riferimento in testo trasportato non nomina nulla nella cartella. Resta testo così com'è; correggilo se intendevi un collegamento.
+N409	Questo testo trasportato contiene un carattere invisibile o sconosciuto al lettore. Resta così com'è; rimuovilo se non voluto.
+N410	Questo commento di riga intera non viene letto: nessun assistente ne conosce il contenuto.
+N411	Questo testo di un face è testo libero: è trasportato per posizione e non vincola alcun modo di lavorare. Per renderlo regola o modo di lavorare, mettilo sotto `## Rules` o `## Ways of working`. Se la sua sezione ha lasciato il formato nella 2.0, sposta ogni elemento sotto `## Ways of working` e scrivi `Use when: (followed only)` sotto il titolo.
+N412	Questa riga sembra una riga di campo ma è letta come testo (l'argomento dice perché). Spostala nel blocco di campi appropriato o riformulala.
+N413	Questa chiave di intestazione è letta da un ambiente come permesso. Viene trasportata così com'è; BASE non concede ciò che dice.
+N414	Questo testo è trasportato così com'è e non è letto altrimenti (l'argomento dice perché).
+N415	Questo file porta il contrassegno di una vista dove nessuna vista dichiarata ne scrive una, oppure la vista nominata è sconosciuta. Dichiara la vista con `Views:` o rimuovi il file.
+N416	Questo file sta al percorso di una pagina senza contrassegno di vista: è un file scritto a mano e nessuna pagina viene scritta sopra. Spostalo o rimuovilo perché la pagina possa essere scritta.
+N418	Questo registro non è verificato: il suo modo di lavorare ha una lacuna (il motivo è indicato). Ripara quella causa, poi il registro sarà verificato di nuovo.
+N419	Questo semplice collegamento rimanda a un modo di lavorare solo seguito. Se il chiamante lo segue, scrivi una riga `Follows:` nel blocco di campi del chiamante.
+N420	Questo nome è una copia in conflitto di un nome riservato. Confronta i due file, mantienine uno e rimuovi la copia.
+N421	Una riga `Follows:` nomina questo modo di lavorare, che non ha né il contrassegno né una riga `Use when:`. Aggiungi `Use when: (followed only)` o una riga `Use when:`.
+N422	Questa riga di intestazione ha una chiave che inizia con `base-`, riservata dal formato: la riga non viene letta. Rimuovila o assegna un altro nome alla chiave.
+N423	Questo file è scritto automaticamente dal sistema operativo all'apertura della cartella (`.DS_Store`, file `._`, `Thumbs.db`, `desktop.ini`). BASE non vi legge nulla e il pacchetto resta utilizzabile. Può essere eliminato.
+N425	Questo frammento di codice contiene il percorso di un file, di una parte o di una cartella skill esistente (l'argomento). Un frammento di codice non è un riferimento, quindi BASE non consegna nulla di ciò che nomina. Per renderlo un riferimento scrivi un collegamento: `[text](path)`.
+N426	Questo testo ha la forma di un collegamento o riferimento, non lo è, e ciò che nomina esiste (l'argomento). BASE non lo segue. Se intendevi un riferimento scrivi un collegamento `[text](destination)` fuori dal codice.
+N427	Questo collegamento nomina una cartella senza `AGENTS.md` né `SKILL.md` (l'argomento): non porta alcun testo e nessun bisogno lo conta. Per includere un testo collega un file della cartella.
+N428	Questa riga definisce un collegamento per riferimento (`[label]: destination`). Un visualizzatore Markdown lo mostra, ma BASE non lo segue. Perché BASE lo legga scrivi il collegamento per intero: `[text](destination)`.
+N429	Questa riga di campo non viene letta (l'argomento nomina il campo): ciò che dice non risponde finché non viene corretta, e l'elemento resta in vigore. Scrivila subito sotto il titolo nella sua forma: `Due:` prende una data `YYYY-MM-DD`, poi parole facoltative; `Meta:` prende `key: value`.
+R01 unknown word	Questa parola non è qui operazione, comando, opzione né proprietà. Nulla è stato letto o scritto.
+R01 retired word	Questa parola è stata ritirata in BASE 2.0. Nulla è stato letto o scritto.
+R01 missing	Manca un argomento o il valore di un'opzione.
+R01 too many	Sono stati forniti più argomenti di quanti l'operazione accetti.
+R01 twice	Un'opzione è stata indicata due volte.
+R01 form	Un valore è fuori dalla sua forma.
+R01 together	Questi argomenti non possono stare insieme.
+R01 source	Questa sorgente non può servire questa operazione.
+R01 budget exceeded	Le istruzioni obbligatorie superano il budget di token. Aumenta il budget o ometti `--pack`.
+R02 names nothing	Questo indirizzo non nomina nulla nei fatti.
+R02 kind	Questo indirizzo nomina un elemento di un tipo non accettato da questa operazione.
+R02 no row	Non esattamente una riga di questa tabella risponde a questi valori.
+R03 incomplete	Ciò di cui ha bisogno questa operazione ha una lacuna: un errore della cartella lo lascia incompleto. Nulla è stato eseguito. Ripara prima l'errore nominato.
+R03 not yet agreed code	Il codice di questo strumento non è concordato: la cartella non ha ancora uno stato concordato, oppure un file dello strumento differisce dai byte concordati. Nulla è stato eseguito. Mostra cosa differisce con `base change` e conservalo dopo il sì della persona.
+R03 served state differs from the pinned one	La cartella non è lo stato che questo server è stato avviato per servire. Nulla è stato letto da essa.
+R03 no BASE folder	Qui non c'è alcuna cartella BASE, quindi non c'è nulla da cui rispondere. `base check` dice perché.
+R03 withheld	Le regole da cui dipende questo elemento sono trattenute: non è stato possibile leggere un pacchetto o un file della cartella. Nessuna regola è fornita come utilizzabile fino alla riparazione.
+R03 set aside	Questo indirizzo si trova in una parte della cartella messa da parte da un errore. Non viene letto fino alla riparazione.
+R03 agreed state unreadable	Lo stato concordato di questa cartella non può essere letto, quindi non viene data alcuna risposta.
+R04 not read	Nulla è stato letto.
+R04 unicode	Questo runtime non può leggere BASE 2.0.
+R05 changed since shown	Lo stato concordato, la proposta o un file di registro è cambiato dall'anteprima: il sì non lo copre più. La modifica non è stata scritta. Mostra di nuovo l'anteprima e richiedi il sì. Cosa differisce:
+R05 new fault	La modifica aggiungerebbe un errore che la cartella non aveva. Non è stata scritta. Riparalo nella stessa modifica.
+R05 also changed on the disk	Un file nominato da questa modifica è stato cambiato sul disco da qualcun altro dopo l'anteprima. La modifica non è stata scritta.
+R05 busy	Un blocco dello stato concordato è attivo: lo detiene un'altra chiamata, oppure una chiamata terminata lo ha lasciato. La modifica non è stata scritta.
+R05 unsafe kept state	Un file o una cartella dove risiede lo stato concordato è un collegamento, si trova fuori dalla cartella o può essere scritto da chi non può scrivere nella cartella. La modifica non è stata scritta.
+R05 link on the path	Una cartella lungo il percorso di questo file è un collegamento, oppure un collegamento è comparso durante la scrittura e il file è finito fuori dalla cartella (rimosso se provato essere quello appena scritto, altrimenti rimasto al percorso indicato).
+R05 no hard links	Questo disco non supporta i collegamenti fisici necessari alla scrittura dello stato concordato. La modifica non è stata scritta.
+R05 read-only	Questa cartella non è scrivibile da qui, quindi la modifica non è stata scritta. Invia l'anteprima e il testimone al responsabile indicato nel rifiuto, che può conservarla dove la cartella è scrivibile.
+R05 mounted by an outer root	Questa cartella è montata come pacchetto da una cartella esterna: un accordo qui aggirerebbe quella esterna. La modifica non è stata scritta. Proponila dalla cartella esterna.
+R05 not met here	Le pagine sono calcolate dai testi in vigore, e questo testo non è in vigore qui: è stato concordato altrove o a mano e differisce su questo disco. Nulla è stato stampato. Mostra prima l'anteprima di base change, che lo nomina, e chiedi il sì.
+R05 not found	Il testo da sostituire non è presente nel file. La modifica non è stata scritta.
+R05 ambiguous	Il testo da sostituire, o la modifica conservata da annullare, compare più di una volta e non è possibile dire quale. La modifica non è stata scritta.
+R05 not text	Il file da modificare non è testo: non è UTF-8 valido oppure contiene un byte NUL. La modifica non è stata scritta.
+R05 dot name	Un nome che inizia con un punto, o un percorso che esce dalla cartella, è fuori dalla cartella come la legge BASE: il programma non scrive né verifica un tale file. La modifica non è stata scritta.
+R05 inside a package	La modifica scriverebbe dentro un pacchetto montato, che si sposta o si rimuove per intero e non si modifica mai qui. La modifica non è stata scritta.
+R05 view	La modifica scriverebbe una pagina, che il programma genera dalla cartella e nessuna modifica scrive. La modifica non è stata scritta.
+R05 same target	Due modifiche di questo cambiamento non possono stare insieme. Nominano lo stesso elemento o scrivono nello stesso file: due sostituzioni sovrapposte, una sostituzione con set, row, write o un'altra modifica dello stesso file, oppure un file scritto intero con una modifica di un elemento al suo interno. Uniscile in una sola. La modifica non è stata scritta.
+R05 other kind	La modifica non si adatta a ciò che nomina: un elemento di altro tipo, un valore non ammesso dal campo o un testo da sostituire vuoto. La modifica non è stata scritta.
+R05 no such target	La modifica nomina un percorso, un indirizzo o una modifica conservata assente dalla cartella. La modifica non è stata scritta.
+R05 detached HEAD	HEAD non nomina alcun branch, quindi un commit non apparterrebbe ad alcuno. La modifica non è stata scritta.
+R05 no git identity	Git non ha nome e indirizzo per il commit. La modifica non è stata scritta.
+R05 ignored by git	Git ignora un file nominato da questa modifica, quindi il commit non lo conterrebbe. La modifica non è stata scritta.
+R05 not through the server	Questo server non scrive un tale file: un file di ambiente, un file non Markdown o il codice di uno strumento. Conserva la modifica da terminale. La modifica non è stata scritta.
+R05 not a change	Una riga della modifica non è un'istruzione di modifica.
+R05 target exists	Il posto che questa modifica occuperebbe è già preso: vi sta già qualcosa o lo reclama un'altra modifica. La modifica non è stata scritta.
+R05 slug	Il titolo di un nuovo elemento non produce lo slug del suo indirizzo. La modifica non è stata scritta.
+R05 inside what is dropped	Una modifica nomina qualcosa che un'altra modifica dello stesso cambiamento elimina. La modifica non è stata scritta.
+R05 record in its own need	Un registro non può contenere un testo del bisogno del proprio modo di lavorare: nessun digest potrebbe essere esatto. La modifica non è stata scritta.
+R05 no container	La modifica richiede una parte, un file skill o un file che non esiste e che la modifica non crea. La modifica non è stata scritta.
+R05 not fetched	Git non ha fornito alcun commit per questo recupero. La modifica non è stata scritta.
+R05 tools remain	La cartella skill contiene ancora uno strumento o altri file, quindi non può diventare un titolo. La modifica non è stata scritta.
+R05 invalid state	La cartella non è valida o non è ancora avviata: una modifica può allora solo avviare, fissare, recuperare, sostituire, scrivere un file e spostare o rimuovere un percorso. La modifica non è stata scritta.
+R06 no module	Nessun modulo è configurato per questo. Nulla è stato eseguito.
+R06 no permission	Il server è stato avviato senza questo permesso. L'azione richiesta non è stata eseguita.
+R06 no interpreter	Nessun interprete è noto per questo script. Nulla è stato eseguito.
+R06 invalid grant	Questa concessione è fuori dalla sua grammatica. Una concessione è "<prefisso capacità> (<livello>)", dove <livello> è none, read, local o external; "*" accetta none o read. La concessione non è stata salvata.
+R06 witness mismatch	La cartella, lo script o gli ingressi non corrispondono al testimone atteso. Nulla è stato eseguito. Cosa differisce:
+R06 no allowance	Nessuna autorizzazione elenca questo strumento con questi byte. Nulla è stato eseguito.
+R06 call not shown	Questa chiamata agisce fuori dalla cartella e non è stata mostrata alla persona con questi valori. Nulla è stato eseguito.
+R06 attest needs a person	Solo una persona al terminale può rendere questa dichiarazione. Nulla è stato eseguito.
+R06 not attested	La persona non ha digitato il codice. Nulla è stato eseguito.
+R06 package tool	Uno strumento di un pacchetto montato non gira con una concessione su tutte le capacità. Nulla è stato eseguito.
+R07 file not read	La configurazione è rifiutata: non è possibile leggere un file da cui proviene. La cartella non è stata letta; rendi leggibile il file nominato o nominane un altro.
+R07 not JSON	La configurazione è rifiutata: un file o una sua riga non è JSON. La cartella non è stata letta; correggi il file alla riga indicata.
+R07 unknown key	La configurazione è rifiutata: contiene una chiave sconosciuta al programma. La cartella non è stata letta; rimuovi la chiave nominata o correggine la grafia.
+R07 type	La configurazione è rifiutata: un valore non è del tipo richiesto dalla chiave. La cartella non è stata letta; correggi il valore della chiave nominata.
+R07 inside the root	La configurazione è rifiutata: essa, o un percorso che nomina, sta dentro la cartella dove una modifica della cartella potrebbe cambiarla. La cartella non è stata letta; sposta il file nominato fuori dalla cartella.
+R07 no messages	Nessuna tabella di messaggi è utilizzabile per questa lingua. base version elenca le lingue fornite dal programma; un'altra lingua è una tabella indicata sotto "messages" nella configurazione.
+R08 not started	Impossibile avviare un modulo. La sua risposta non è stata usata e la cartella resta com'era; controlla il comando del modulo nominato.
+R08 code	Un modulo è terminato con un codice di errore o un segnale. La sua risposta non è stata usata e la cartella resta com'era; esegui da solo il modulo nominato per vedere il motivo.
+R08 time limit	Un modulo ha superato il limite di tempo ed è stato fermato. La sua risposta non è stata usata e la cartella resta com'era; assegna un limite più lungo o un compito più piccolo.
+R08 answer not JSON	Un modulo ha risposto con qualcosa che non è JSON. La sua risposta non è stata usata e la cartella resta com'era; correggi il modulo nominato.
+R08 shape	Un modulo ha risposto con JSON di forma diversa da quella prevista per il suo tipo. La sua risposta non è stata usata e la cartella resta com'era; correggi il modulo nominato.
+R08 unknown address	Un modulo ha risposto con un indirizzo assente dalla cartella. La sua risposta non è stata usata e la cartella resta com'era; correggi il modulo nominato.
+R08 address of another kind	Un modulo ha risposto con un indirizzo di tipo diverso da quello richiesto. La sua risposta non è stata usata e la cartella resta com'era; correggi il modulo nominato.
+R09 defect	Il programma ha fallito. È un difetto del programma.
+R01 hint	Intendevi:
+hint find kind	--kind accetta: {values}.
+hint find kind withdrawn	Questo tipo ha lasciato il formato nella 2.0; un tale testo è un modo di lavorare segnato solo seguito. --kind accetta: {values}.
+hint find finder	--finder accetta un motore registrato: {values}.
+hint find nothing	find senza parole richiede --kind o --meta. Per vedere cosa contiene una parte: base at {part}
+hint check due	Campi di scadenza non verificati per mancanza di data: {n}. Con --on <date> check elenca quelli in scadenza entro quella data.
+hint check remarks	Non è stato trovato alcun errore, e ogni nota è un suggerimento, mai un errore. Quando riferisci alla persona ciò che la verifica ha trovato, di' che nulla nella cartella è sbagliato, mai che è stata eseguita una verifica, poi nomina le note con le parole del lavoro, una frase ciascuna o una per tipo se sono molte.
+hint test none	Nessun esempio è stato eseguito (esempi di strumenti saltati: {t}; esempi di ricerca saltati: {f}). Questo risultato non dice nulla sul comportamento della cartella.
+hint test finder	Un esempio di ricerca gira solo con un motore: il modulo finding della configurazione o --finding <cmd> da riga di comando.
+hint help	`base help` accetta una parola, il nome di un'operazione o di un comando, oppure nessuna, e `base <name> --help` stampa lo stesso. Cosa fa ogni operazione si legge con base data operations.tsv, le modifiche con base data guide/grammar-card.md e ciò che mostra il server con base data guide/verify/lock-down-for-end-users/SKILL.md
+hint call	La chiamata di questa operazione è {call}
+hint at several	Con più indirizzi ciascuno deve essere un modo di lavorare, e il suo corpo porta già le tabelle e i passi che esso e le sue regole citano. Chiedi questo indirizzo da solo.
+hint at brief	--brief accetta un modo di lavorare e nient'altro. Ogni altro elemento si legge con base at <address> da solo, e una parte con i testi in vigore con --body.
+hint at body	--body accetta una parte e nient'altro. Ogni altro elemento si legge con i suoi testi tramite base at <address> da solo, e un modo di lavorare solo con passi e regole tramite --brief.
+hint names nothing near	Nessun elemento ha questo indirizzo. Vicino: {near}.
+hint names nothing near more	Nessun elemento ha questo indirizzo. Vicino: {near}, e altri {more}.
+hint data guide	Una pagina della guida si legge dal percorso o dal solo nome se nessun'altra pagina ha quel nome: base data {path}
+hint data pages	Più pagine della guida hanno questo nome. Ciascuna si legge dal percorso: {calls}
+hint serve folders option	Ogni cartella si indica dopo il proprio --folders: --folders {folder}
+hint serve folders	Le cartelle di questo server: {folders}
+hint serve port	Un altro programma occupa questa porta. Avvia il server su un'altra: --http <port>
+hint serve inside state	Un file scritto dal server sta fuori da ogni cartella servita, così non diventa mai uno dei suoi testi. Indica un percorso fuori dalla cartella.
+hint serve socket folder	La cartella di un socket deve essere accessibile solo a te, così nessun altro utente raggiunge il socket. Riservala a te senza accesso per altri (chmod 700), oppure indica un socket in una tale cartella.
+hint init	Una cartella si avvia con base start "<title>": mostra ciò che scrive e salva la modifica in .proposed/start.edits, e base keep <witness> --edits .proposed/start.edits la scrive.
+hint connect harness	connect accetta l'ambiente di una riga attiva del registro dei file di ambiente: {harnesses}. Esempio: base connect claude
+hint value	Se questa parola è un valore, indicala dopo --: una parola che inizia con - viene letta come opzione.
+hint value run	`run` riceve i valori di uno strumento per nome, uno per ingresso nella forma <name>=<value>; un valore senza nome serve uno strumento con un solo ingresso.
+hint spaces	Questa parola contiene spazi: la shell ha passato più parole come una sola. Indica ciascuna parola della chiamata separatamente.
+hint run connector	Questo strumento è un connettore: BASE stampa la chiamata e non la esegue mai, con o senza concessione. Nulla è stato inviato. Il tuo ambiente esegue la chiamata con i diritti del sistema esterno. Di' alla persona, con le parole del lavoro, che nulla è stato inviato; BASE e ambiente sono parole per te, non per lei.
+hint run no allowance	Mostra questo alla persona e di' che, una volta consentiti, questi esatti byte girano senza chiedere finché non cambiano. Dopo il suo sì: base allow {address} --expect {digest}
+hint run no allowance local	Mostra questo alla persona e di' che, una volta consentiti, questi esatti byte girano senza chiedere e possono modificare file qui ogni volta finché non cambiano. Dopo il suo sì: base allow {address} --expect {digest}
+hint run no allowance server	Questo non può essere concesso dalla conversazione. Chi avvia il server aggiunge questa riga al file dei permessi: {line}
+hint run call not shown	Mostra questo alla persona con questi valori. Dopo il suo sì: base run {address} {values} --expect {witness}
+hint run call not shown server	Mostra questo alla persona con questi valori. Dopo il suo sì richiama run con gli stessi valori e expect {witness}.
+hint run attest	Solo la persona può rendere questa dichiarazione, dal proprio terminale: base run {address} {values}
+hint run package tool	Uno strumento di un pacchetto montato gira solo tramite una riga che nomina lo strumento stesso. Dopo il sì della persona: base allow {address} --expect {digest}
+hint run result	Riferisci solo ciò che dicono le righe effect e output; non dire mai inviato, prenotato o pagato se non lo dicono.
+hint run result once	Riferisci solo ciò che dicono le righe effect e output; non dire mai inviato, prenotato o pagato se non lo dicono. Questa chiamata ha girato una volta. Per eseguirla ancora mostrala di nuovo.
+hint run wrote	Di' alla persona ciò che ha scritto lo strumento; una modifica alle istruzioni attende il suo sì: base change
+hint run interrupted	Questa chiamata è stata fermata al limite di tempo di {limit} s e potrebbe aver avuto effetto: dillo; eseguila di nuovo solo dopo il sì della persona.
+hint run no hard links	Uno strumento che scrive gira solo dove ciò che scrive può essere annullato, il che richiede un disco che mantenga i collegamenti fisici: sposta la cartella su un tale disco (non exFAT, FAT32 o una condivisione di rete senza collegamenti). Uno strumento di livello none gira qui. Nulla è stato eseguito.
+hint run read-only	Uno strumento che scrive gira solo dove questa chiamata può scrivere nella cartella, così da poter annullare ciò che scrive: eseguilo dove la cartella è scrivibile. Uno strumento di livello none gira qui. Nulla è stato eseguito.
+hint run unsafe cache	Un altro account può scrivere in questa cartella di cache o in una delle sue cartelle superiori, quindi BASE ha rifiutato di copiarvi lo script dello strumento. Sposta la cache nel tuo profilo utente o restringi i permessi della cartella (vedi docs/limits.md, sezione 3).
+hint run near	Strumenti vicini: {tools}
+hint allow tool	Mostra questo alla persona. Dopo il suo sì: base allow {address} --expect {digest}
+hint allow grant	Mostra questo elenco alla persona. Dopo il suo sì: base allow "{grant}" --expect {digest}
+hint allow terminal	La configurazione chiede che un'autorizzazione sia data dal terminale della persona, e il file delle autorizzazioni è com'era. La persona esegue questo in un proprio terminale: base allow "{subject}" --expect {digest}
+hint grant write	Una concessione nomina un livello: none, read, local o external. Ciò che intendeva write è external.
+hint no folder	Non esiste alcuna cartella a questo percorso.
+hint no repository	Questa cartella non si trova in alcun repository Git: non mantiene storico e non ha revisioni da leggere.
+hint no revision	Il repository Git di questa cartella non ha alcuna revisione {rev} che contenga questa cartella; un repository senza commit non ne ha. Le sue revisioni si elencano con git log
+hint expect	Il testimone si copia intero dalla riga expect dell'anteprima mostrata: r3: e 64 cifre esadecimali.
+hint not written	Impossibile scrivere questo file o questa cartella. Se la chiamata stava scrivendo una modifica, ogni file della cartella resta com'era prima.
+hint busy	Quando nessuna sessione scrive più in questa cartella, rimuovi {file} e riprova.
+export texts	contiene i testi di {n} elementi
+hint busy audit	Quando nessun server scrive più questo registro di audit, rimuovi {file} e riavvia il server.
+hint no hard links	Usa un collegamento git su questa condivisione oppure sposta la cartella su un disco che mantenga i collegamenti fisici (lasciando un backup aziendale solo se voluto).
+hint start 1x	Questa cartella contiene una struttura BASE 1.x (.ai/agents). Convertila con: base-from-1
+hint start exists	Già dentro una cartella BASE 2.0 ({title}). Usa base change per modificarla.
+hint start langs	altre lingue: {calls}
+hint check start	Nessuna cartella BASE ancora: avviane una con {call}
+hint witness v2	I testimoni v2: sono stati ritirati in BASE 2.0; prepara un'anteprima con base change per ottenere un testimone v3:.
+hint retired 1x	"{word}" è una parola BASE 1.x; in BASE 2.0 usa {replacement} (converti una cartella 1.x con base-from-1).
+hint retired pre-2.0	"{word}" è stata ritirata prima di BASE 2.0; usa {replacement}.
+hint connect nothing	Nessun file è stato modificato.
+hint connect length	lunghezza: {length} / {limit} caratteri
+hint connect handshake ok	handshake: ok ({server}, protocollo {protocol})
+hint connect handshake failed	handshake: fallito ({reason})
+hint connect settings head	impostazioni per {harness} ({files}), verificate sulla sua documentazione il {date}
+hint connect settings not expressed	non espresso da {harness} in un file di questa cartella, quindi lasciato al comportamento dello strumento:
+hint connect settings partly	espresso solo in {held}; {missing} non può esprimerlo, quindi la parte dello strumento che legge quel file è lasciata al suo comportamento:
+hint connect settings by hand	BASE non scrive {file}: aggiungi queste righe a mano, nelle impostazioni della persona, dopo il suo sì:
+hint connect settings newer	Se lo strumento del tuo assistente è più recente del {date}, chiedigli di confrontare con la documentazione attuale: base data {page}
+hint connect settings harness	connect --settings accetta uno di questi ambienti: {harnesses}. Per un altro strumento, la guida dice come descriverlo: base data {page}
+hint connect settings set	--set accetta <capacità>=<livello>, una capacità tra {capabilities} e un livello tra {levels}. Esempio: base connect claude --settings --set destructive=ask
+hint connect settings second	Una volta mantenuto questo file, le impostazioni dello stesso strumento sono una seconda anteprima e un secondo sì: {call}
+hint connect settings note claude-code	Claude Code chiede già prima di modificare .claude/, .git/ o .mcp.json. Una sandbox del sistema esiste su macOS e Linux, non su Windows nativo.
+hint connect settings note codex	Codex tiene .git/ e .codex/ in sola lettura nella sua sandbox. In una cartella senza git, lo stato concordato di BASE sta in .base/, che la sandbox lascia scrivere: lì chiede solo la regola prompt, e non è confermato che fermi un comando nella sandbox.
+hint connect settings note gemini	Gemini CLI non ha in un file della cartella una lista per chiedere o vietare: un comando non autorizzato viene chiesto, e i comandi vietati restano alle sue impostazioni.
+hint connect settings note cursor	In .cursor/permissions.json una lista sostituisce quella delle impostazioni di Cursor, che diventa di sola lettura; scegli nell'applicazione la modalità di esecuzione Allowlist. La CLI di Cursor legge invece .cursor/cli.json e in modalità print non può chiedere: esegue ogni comando che quel file non vieta. Perciò .cursor/cli.json vieta all'assistente base keep, undo e allow, che esegui tu in un terminale; vieta anche i comandi distruttivi, la lettura delle tue chiavi e delle tue password, le scritture di Cursor nei file nascosti della tua cartella home e le sue scritture in ogni cartella il cui nome contiene un punto seguito, più avanti, da una c, g, v o b, minuscola o maiuscola, o contiene una tilde ~. Questo raggiunge ogni file di impostazioni di un harness, cartella di hook, .git/ e .base/ in ogni grafia che un volume apre come loro, e anche una tua cartella come notes.backup/, in cui la CLI allora non scrive. In questa cartella le sue liste sostituiscono quelle delle tue impostazioni della CLI.
+hint connect settings note grok	Il terminale di Grok Build legge regole [permission] che BASE non legge, e quindi le segnalerebbe come non lette: aggiungile a mano se le vuoi.
+hint connect settings note copilot	L'ambiente Copilot legge le sue regole di approvazione solo nelle impostazioni utente della persona, fuori da questa cartella e fuori da ciò che BASE vede.
+hint connect settings note claude-desktop	Claude Desktop tiene le sue approvazioni nell'applicazione: imposta gli strumenti keep, undo e run del server base su chiedi sempre, e lascia liberi find, at, why, check, facts e change. La voce che connect stampa avvia base serve senza --write.
+remark dead-ignore	Questa riga Ignore non nasconde nulla che una riga precedente non nasconda già. Può essere tolta.
+remark delivered-from-beside	Una sessione che legge le cartelle lungo il percorso non incontra mai questa regola. Il numero conta i modi di lavorare che la ricevono comunque: solo il programma gliela consegna.
+remark equal-text	Questo modo di lavorare ha lo stesso testo di quello nominato. Uno dei due potrebbe essere una copia.
+remark half converted	Questa cartella contiene .ai/agents della versione 1.5.3 accanto alla radice della 2.0, che non legge nulla sotto .ai: una conversione è stata applicata solo in parte. Converti la vecchia cartella con base-from-1 e sostituisci il vecchio contenuto, oppure rimuovi .ai dopo il sì della persona una volta portati tutti i file.
+remark harness setting agreed state allowed	Un'impostazione in {file} lascia che l'assistente sposti ciò che questa cartella ha concordato, con un commit o un passo simile, senza chiedertelo: {detail}.
+remark harness setting any command allowed	Un'impostazione in {file} lascia che l'assistente esegua qualsiasi comando senza chiedertelo, compresi quelli che portano il tuo sì: {detail}.
+remark harness setting no person answers	Un'impostazione in {file} lascia che qualcos'altro risponda al posto tuo quando l'assistente chiede un permesso: {detail}.
+remark harness setting not agreed	Nessuno ha ancora dato il proprio accordo, e lo strumento dell'assistente forse lo applica già. Dai il tuo accordo con un'anteprima e un keep, oppure rimetti il testo concordato.
+remark harness setting not read	BASE non sa leggere questa parte di {file}: {detail}. Può lasciare che l'assistente agisca senza chiedertelo. Leggila prima di dare il tuo accordo.
+remark harness setting protection missing	In {file} manca una protezione che BASE propone per questo strumento: {detail}.
+remark harness setting runs by itself	{file} fa avviare un comando dallo strumento dell'assistente, senza richiesta: {detail}. BASE non sa che cosa fa quel comando. Leggilo prima di dare il tuo accordo.
+remark harness setting server trusted	Un'impostazione in {file} lascia che l'assistente usi gli strumenti di un server senza chiedertelo, compresi quelli che scrivono: {detail}.
+remark harness setting yes-call allowed	Un'impostazione in {file} lascia che l'assistente mantenga o annulli una modifica, autorizzi uno strumento o lo esegua senza chiedertelo: {detail}.
+remark kernel withdrawn in	La descrizione dell'AGENTS.md radice inizia con un nucleo che questo programma ha ritirato in BASE {version} ({old} del programma): una sessione che legge la cartella segue istruzioni scritte per un programma precedente. Proponi una modifica replace su AGENTS.md, dal testo di base data {old} al testo di base data {file}, e conservala dopo il sì della persona.
+remark no harness file for	Questa sessione gira in {harness}, che legge le sue istruzioni da {file}, e la cartella non ha tale file: una nuova sessione lì parte senza nucleo. Proponilo con base connect {harness} e conservalo dopo il sì della persona.
+remark no kernel found	La descrizione dell'AGENTS.md radice non inizia con alcun nucleo fornito da questo programma: una sessione che legge la cartella non sa come lavorarci. Proponi all'inizio della descrizione il nucleo che base start scrive in una nuova cartella ({file} del programma) e conservalo dopo il sì della persona.
+remark one-part-scope	Questa regola si applica a una sola parte. Potrebbe stare in quella parte senza riga di ambito.
+remark one-user-part	Ogni modo di lavorare che usa questo elemento sta nella sola parte nominata. Potrebbe stare lì.
+remark page behind	Questa pagina non coincide con la pagina calcolata dalla cartella: differisce o manca. Nulla nella cartella è sbagliato. `base change --pages` mostra le pagine riscritte e `base keep` le scrive; non modificare mai una pagina a mano.
+remark page language differs from the kernel's	Questa cartella dichiara le sue pagine nella lingua {pages} e il suo nucleo è in {kernel}: pagine e nucleo parlano due lingue. Scrivi la parola chiave della lingua del nucleo, {word}, sulla riga di testa, oppure il nucleo nella lingua delle pagine, e conserva dopo il sì della persona.
+remark read-not-delivered	Una sessione che legge le cartelle lungo il percorso legge questa regola. Il numero conta i modi di lavorare che non la ricevono: non dovrebbero seguirla.
+remark same-name	Questo elemento condivide uno dei suoi altri nomi con quello nominato. Una ricerca non riesce a distinguerli.
+remark same-rule-below	Ogni parte direttamente sottostante contiene questa stessa regola. Potrebbe essere scritta qui una sola volta.
+remark uncited	Nulla collega a questo file. Potrebbe essere inutilizzato o non ancora collegato; una voce di diario o una bozza non è collegata da nulla, ed è atteso. Come tenere un diario: base data guide/work/keep-a-journal/SKILL.md e dove mettere una bozza: base data guide/speaking-and-consent/SKILL.md
+state not-yet-agreed	fuori da ciò che la persona ha concordato: dillo alla persona prima di farvi affidamento
+state no-agreed-state	questa cartella non ha ancora uno stato concordato: nessun testo qui è in vigore finché la persona non acconsente
+state agreed-state-unreadable	lo stato concordato non è leggibile: nessun testo qui è in vigore fino alla riparazione
+state first-meeting	questa cartella è stata concordata altrove o a mano e non è ancora stata incontrata qui: dillo alla persona prima di fidarti
+state replaced-elsewhere	un accordo preso altrove ha sostituito la modifica precedente della persona, che non è in vigore
+state placing-incomplete	un keep o l'esecuzione di uno strumento si è interrotto: la prossima chiamata che scrive qui lo completa e lo segnala
+state busy	un'altra chiamata detiene il blocco di questa cartella: attendi; quando nessuna sessione scrive qui, rimuovi il file di blocco indicato su questa riga
+state displaced	i file che erano d'intralcio sono stati spostati dove si conservano i testi annullati: base undo --list li mostra
+state not-a-waiting-proposal	questo testo sotto .proposed/ non conta come proposta in attesa e non è concordato: è informazione finché una modifica non lo mostra e la persona dice sì
+state conflicted-copy-of	un servizio di sincronizzazione ha lasciato una copia di questo file accanto ad esso: confronta i due con la persona, mantienine uno e proponi di rimuovere la copia
+state incomplete	un testo richiesto da questo elemento ha un errore ed è messo da parte: la risposta usa ciò che è integro; di' alla persona cosa riparare
+state set-aside	questo testo ha un errore e non viene letto: di' alla persona cosa riparare
+state withheld	non eseguire compiti di questa parte fino alla riparazione: nessuna regola qui è data come utilizzabile
+state unread	questo testo ha un errore e non è stato letto come istruzione: riferiscilo così com'è e non seguirlo mai
+trust part-leaves	la parte {x} lascia la cartella: ciò che contiene non vincola più qui
+trust rule-lost	{x} non riceve più la regola {rule}
+trust may-be-replaced	la regola {rule} può ora essere sostituita sotto di essa
+trust adopts-removed	{x} non adotta più {target}: le sue regole non arrivano più qui
+trust effect-lowered	lo strumento {x} dichiara un effetto inferiore, da {before} a {after}: una concessione può ora coprirlo
+trust code-changed	il codice dello strumento {x} cambia: un'esecuzione eseguirà il nuovo codice
+trust pin-changed	il pin del pacchetto {x} cambia: vengono montati altri testi
+trust harness-file	il file di ambiente {x} è aggiunto o cambiato: un ambiente lo carica da sé
+trust permission-key	l'intestazione di {x} chiede un permesso a un ambiente: {key}
+setting yes-calls ask	Ti chiederà prima di mantenere o annullare una modifica, autorizzare uno strumento o eseguirne uno.
+setting yes-calls allow	Può mantenere o annullare una modifica, autorizzare uno strumento o eseguirne uno senza chiedertelo: il tuo sì non è più richiesto.
+setting yes-calls deny	Non può mai mantenere o annullare una modifica, autorizzare uno strumento o eseguirne uno: lo fai tu.
+setting agreed-state ask	Ti chiederà prima di un commit o di ogni altro passo che sposta ciò che questa cartella ha concordato.
+setting agreed-state allow	Può fare un commit, o spostare in altro modo ciò che questa cartella ha concordato, senza chiedertelo.
+setting agreed-state deny	Non può mai fare un commit né spostare ciò che questa cartella ha concordato: lo fai tu.
+setting harness-settings ask	Ti chiederà prima di cambiare queste impostazioni.
+setting harness-settings allow	Può cambiare queste impostazioni senza chiedertelo.
+setting harness-settings deny	Non può mai cambiare queste impostazioni: le cambi tu.
+setting person-answers deny	Nessuna modalità risponde al posto tuo: questo file disattiva le modalità che approvano da sole.
+setting person-answers ask	Una modalità che risponde al posto tuo resta alla scelta dello strumento.
+setting person-answers allow	Il tuo strumento può lasciar rispondere al posto tuo una modalità o un modello di revisione quando chiede un permesso.
+setting runs-by-itself ask	Questo file non avvia nessun comando da solo.
+setting runs-by-itself allow	I comandi che si avviano da soli restano come li prevedono le altre impostazioni del tuo strumento.
+setting runs-by-itself deny	Nessun comando può avviarsi da solo: questo file disattiva gli hook del tuo strumento.
+setting server-trust ask	Ti chiederà prima di usare uno strumento di un server che scrive.
+setting server-trust allow	Può usare tutti gli strumenti dei server di questa cartella senza chiedertelo, compresi quelli che scrivono.
+setting server-trust deny	Non può mai usare uno strumento di un server che scrive.
+setting read-folder allow	Il tuo assistente può leggere questa cartella e cercarvi senza chiedere.
+setting read-folder ask	Ti chiederà prima di leggere un file di questa cartella.
+setting read-folder deny	Non può mai leggere i file di questa cartella.
+setting base-reads allow	Può cercare e mostrare in anteprima una modifica con BASE senza chiedere.
+setting base-reads ask	Ti chiederà prima di cercare o mostrare in anteprima una modifica con BASE.
+setting base-reads deny	Non può mai cercare né mostrare in anteprima una modifica con BASE.
+setting folder-status allow	Può guardare la cronologia e lo stato di questa cartella senza chiedere.
+setting folder-status ask	Ti chiederà prima di guardare la cronologia o lo stato di questa cartella.
+setting folder-status deny	Non può mai guardare la cronologia o lo stato di questa cartella.
+setting edit-folder allow	Può creare e modificare file in questa cartella senza chiedere. Una regola modificata non è in vigore finché non dai il tuo accordo.
+setting edit-folder ask	Ti chiederà prima di creare o modificare un file in questa cartella.
+setting edit-folder deny	Non può mai creare né modificare un file in questa cartella.
+setting base-own-files allow	BASE può scrivere il proprio registro e la propria cache fuori da questa cartella, cosa che serve per mantenere una modifica.
+setting base-own-files ask	Ti chiederà prima che BASE scriva il proprio registro o la propria cache fuori da questa cartella.
+setting base-own-files deny	BASE non può scrivere il proprio registro e la propria cache fuori da questa cartella: mantenere una modifica può fallire.
+setting write-outside deny	Non può scrivere fuori da questa cartella.
+setting write-outside ask	Ti chiederà prima di scrivere fuori da questa cartella.
+setting write-outside allow	Può scrivere fuori da questa cartella senza chiedertelo.
+setting secrets deny	Non può leggere le tue chiavi e le tue password.
+setting secrets ask	Ti chiederà prima di leggere le tue chiavi e le tue password.
+setting secrets allow	Può leggere le tue chiavi e le tue password senza chiedertelo.
+setting destructive deny	Non può eliminare cartelle, forzare un push né riscrivere la cronologia.
+setting destructive ask	Ti chiederà prima di eliminare cartelle, forzare un push o riscrivere la cronologia.
+setting destructive allow	Può eliminare cartelle, forzare un push o riscrivere la cronologia senza chiedertelo.
+setting other ask	Ti chiederà prima di ogni altro comando e prima di andare sul web.
+setting other allow	Può eseguire ogni altro comando e andare sul web senza chiedertelo.
+setting other deny	Non può mai eseguire un altro comando né andare sul web.
+next no-base-folder	nessuna cartella BASE ancora: non scrivere alcun file qui prima che la persona abbia detto sì al testo esatto. Per avviarla mostrale: base change --put AGENTS.md=<un testo con la riga di testa>
+next no-base-folder fault	questa cartella dichiara BASE con un errore sulla riga di testa: mostra alla persona la riga e cosa dovrebbe contenere
+next first-meeting	questa cartella è stata concordata altrove o a mano e non è ancora stata incontrata qui. base change stampa cosa sa fare questa cartella: spiega alla persona strumento per strumento e dopo il suo sì: base keep <witness>
+next first-meeting differ	testi che differiscono da quanto concordato altrove: {n}; nessuna versione è in vigore finché la persona non acconsente
+next replaced-elsewhere	un accordo preso altrove ha sostituito la modifica della persona del {date}: dille che non è in vigore e chiedi se proporla di nuovo: base change
+next proposal-waiting	una modifica attende qui e non è ancora scritta ({date}); mostrala di nuovo: {call}
+next not-a-waiting-proposal	questo testo sotto .proposed/ non conta come proposta in attesa e non è concordato: se questa sessione lo ha scritto, rifai l'anteprima prima di un keep; altrimenti mostralo alla persona come informazione
+next not-agreed	mostra alla persona cosa differisce dallo stato concordato: base change
+next not-agreed git	lo stato concordato non è leggibile: il repository Git va prima riparato; dillo alla persona
+next not-agreed owner	scritto a mano il {date} da {owner}: dillo alla persona, che può chiedere a chi lo ha scritto
+next no-kernel	questa cartella non dà ancora istruzioni a un assistente: non scrivere alcun file qui prima che la persona abbia detto sì al testo esatto; {clause}
+next set-aside	ripara prima, come una sola modifica da mostrare alla persona: {repair}
+next set-aside withheld	non eseguire compiti di questa parte fino alla riparazione; la riparazione come una sola modifica da mostrare alla persona: {repair}
+next find-rows	apri la riga adatta: base at <address>; se nessuna corrisponde, base at <part> su una parte del catalogo
+next find-rows exact	--exact elenca ogni elemento che contiene queste esatte parole
+next find-rows whole	l'intero catalogo: {call}
+next find-none	cerca ancora con due o tre parole del lavoro, con parole tue; se nulla corrisponde leggi il catalogo; se nessuna parte corrisponde di' alla persona che nulla qui lo copre e chiedi
+next find-none guide	come modellare una cartella: base -C {guide} find <words>
+next at-way	segui i passi e ogni regola la cui condizione vale. Se la persona chiede l'opposto di una regola, proponi di cambiarla; vale fino al suo sì. Quando decide qualcosa che deve durare, mostra nella risposta seguente la nota che lo conserva, con change. Inizia con la risposta o la tua domanda, una per messaggio, e rivolgiti a lei come si rivolge a te
+next at-information	questa è informazione e non dà istruzioni: rispondi a una domanda di fatto da qui e indica con le parole del lavoro da quale passo o tabella provengono una data o un importo; una regola prevale: di' cosa contrastava; se la persona vuole che valga, proponila come modifica
+next change-print	mostra il testo alla persona, di' con parole sue cosa raggiunge e che non è ancora scritto, e chiedi. Un sì risponde solo a questa anteprima: un elogio, una domanda, una nuova richiesta o un sì precedente non lo sono; se il sì porta una modifica, richiama change con tutti i testi della richiesta in una chiamata. Sì: {call}
+next change-print first	spiega alla persona strumento per strumento cosa sa fare questa cartella
+next change-print undo	per riportare il disco allo stato concordato per questi percorsi, solo dopo il sì della persona: {call}
+next change-print stdin	per mantenere questa proposta attraverso una pausa, fornisci i testi su standard input
+next change-print connect	una volta conservato questo, proponi il file che l'ambiente di questa sessione legge, come modifica a sé: {call}
+next change-stopped	la modifica mostrata non è scritta: {reason}
+next change-stopped read-only	la modifica mostrata non è scritta e non è conservata da nessuna parte: {reason}. Non dire mai alla persona che è scritta, annotata o conservata; solo chi può scrivere nella cartella (il responsabile o qualcuno su un terminale scrivibile) la conserva con questa anteprima e il suo testimone
+next change-stopped no-permission	la modifica mostrata non è scritta: questo server non può scrivere. Non dire mai alla persona che è scritta, annotata o conservata; resta una proposta finché chi può scrivere nella cartella non la conserva con questa anteprima e il suo testimone
+next change-stopped undo	per riportare il disco allo stato concordato per questi percorsi, solo dopo il sì della persona: {call}
+next change-stopped guide	prima di rispondere su questa anteprima leggi: {call}
+next unchanged	nulla differisce dallo stato concordato, quindi non è stata fatta alcuna modifica: dillo se la persona se ne aspettava una
+next unchanged back	questo testimone nomina una modifica conservata; per annullarla: {call}
+next keep-done	conservato: di' alla persona cosa è cambiato. Se è stato un errore: {call}
+next keep-done guide	come proseguire: {call}
+next keep-not-agreed	collocato, non in vigore finché una persona non fa commit: dillo e indica chi può farlo
+next keep-partial changed	conservato; {path} è cambiato durante keep ed è stato lasciato così com'è ora: dillo alla persona; base change mostra cosa differisce
+next keep-partial	conservato; {path} non è stato collocato ({reason}): di' alla persona che il testo concordato è in vigore e il file contiene ancora il vecchio; una volta rimossa la causa (il programma che tiene aperto il file si è chiuso, la cartella di nuovo scrivibile o il collegamento rimosso), questa chiamata lo colloca subito senza nuovo sì: {call}; altrimenti lo farà la prossima chiamata che scrive qui
+next keep-refused	la modifica mostrata non è scritta: {reason}
+next keep-refused changed	richiama change, di' cosa è cambiato nel frattempo e chiedi ancora
+next keep-refused no-permission	la modifica mostrata non è conservata: questo server non può scrivere. Non dire mai alla persona che è scritta, annotata o conservata; resta una proposta finché chi può scrivere nella cartella non la conserva con anteprima e testimone
+next undo-done	i percorsi mostrati sono tornati allo stato concordato: dillo alla persona; ciò che è stato annullato è conservato: base undo --list
+next run-result	se più tardi viene chiesto se è accaduto, di' ciò che mostra la cartella e chi può dire il resto
+next tidy	proponi la riparazione delle note sopra come una sola modifica, detta con le parole della persona; chiedi una volta in questa conversazione; un no vale
+agreement-subject-none	nessuna modifica di file
+agreement-subject-one	1 percorso ({parts})
+agreement-subject-many	{n} percorsi ({parts})
+agreement-clock-note	secondo l'orologio della macchina che l'ha conservato
+attest prompt	Digita questo codice per confermare: {code}, poi premi Invio. Qualsiasi altra cosa ferma tutto.
+hint elicitation timeout	L'host non ha risposto entro il limite di tempo. Nessun file della cartella è stato modificato.
+hint elicitation declined	L'host ha rifiutato la modifica. Nessun file della cartella è stato modificato.

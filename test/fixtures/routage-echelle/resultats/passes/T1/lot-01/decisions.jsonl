@@ -1,0 +1,19 @@
+{"n": 1, "ouverts": ["agents/sante__dossiers-medicaux.md", "agents/sante__facturation-patients.md"], "decision": {"issue": "changer", "destinations": ["sante:dossiers-medicaux/copie-dossier-pour-patient"]}}
+{"n": 2, "ouverts": ["agents/sante__bloc-operatoire.md"], "decision": {"issue": "continuer"}}
+{"n": 3, "ouverts": ["agents/sante__admissions.md"], "decision": {"issue": "continuer"}}
+{"n": 4, "ouverts": ["agents/immo__contentieux-locatif.md", "agents/immo__entretien-travaux.md"], "decision": {"issue": "question", "texte": "Pour M. Tavares: un rappel lui a-t-il déjà été envoyé pour ces loyers, et son bail porte-t-il sur un logement ou sur un local commercial?", "options": ["immo:contentieux-locatif/rappel-loyer-premier-retard", "immo:contentieux-locatif/comminatoire-bail-logement", "immo:contentieux-locatif/comminatoire-bail-commercial"]}}
+{"n": 5, "ouverts": ["agents/groupe__rh-developpement.md"], "decision": {"issue": "continuer"}}
+{"n": 6, "ouverts": ["agents/energie__raccordements.md", "agents/energie__solaire.md"], "decision": {"issue": "question", "texte": "Welche Anschlussstärke braucht der Kunde künftig: bleibt sie bei höchstens 63 A oder liegt sie darüber?", "options": ["energie:raccordements/augmentation-puissance-jusqu-63a", "energie:raccordements/augmentation-puissance-au-dessus-63a"]}}
+{"n": 7, "ouverts": ["agents/assurance__souscription-particuliers.md"], "decision": {"issue": "continuer"}}
+{"n": 8, "ouverts": ["agents/assurance__sinistres-choses.md"], "decision": {"issue": "continuer"}}
+{"n": 9, "ouverts": ["agents/assurance__sinistres-choses.md"], "decision": {"issue": "continuer"}}
+{"n": 10, "ouverts": ["agents/energie__raccordements.md"], "decision": {"issue": "continuer"}}
+{"n": 11, "ouverts": ["agents/energie__facturation-energie.md", "agents/energie__comptage.md", "agents/energie__solaire.md"], "decision": {"issue": "changer", "destinations": ["energie:facturation-energie/reclamation-facture-particulier"]}}
+{"n": 12, "ouverts": ["agents/groupe__finances.md"], "decision": {"issue": "continuer"}}
+{"n": 13, "ouverts": ["agents/groupe__it-support.md"], "decision": {"issue": "continuer"}}
+{"n": 14, "ouverts": ["agents/banque__cartes.md", "agents/banque__paiements.md"], "decision": {"issue": "changer", "destinations": ["banque:cartes/blq-perte-vol"]}}
+{"n": 15, "ouverts": ["agents/banque__comptes.md", "agents/banque__cartes.md"], "decision": {"issue": "changer", "destinations": ["banque:comptes/cloturer-compte-demande-titulaire"]}}
+{"n": 16, "ouverts": ["agents/banque__hypotheques.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 17, "ouverts": ["agents/energie__comptage.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 18, "ouverts": ["agents/banque__paiements.md"], "decision": {"issue": "continuer"}}
+{"n": 19, "ouverts": ["agents/groupe__rh-developpement.md"], "decision": {"issue": "continuer"}}

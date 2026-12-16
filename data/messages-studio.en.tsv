@@ -1,0 +1,983 @@
+# BASE 2.0 BASE Studio messages (en)
+S.chrome.mark	BASE Studio
+S.chrome.tab.folder	Folder
+S.chrome.tab.thing	Thing
+S.chrome.tab.try	Try
+S.chrome.tab.runs	Runs
+S.chrome.tab.change	Changes
+S.chrome.health.ok	Nothing to repair
+S.chrome.health.errors	{n} to repair
+S.chrome.health.digest	Fingerprint of the folder
+S.chrome.health.ok_sentence	The last check found nothing to repair: every link and every table of the folder holds.
+S.chrome.health.errors_sentence	The last check found {n} things to repair. The Folder lists them, each with what to do.
+S.chrome.health.errors_sentence_one	The last check found {n} thing to repair. The Folder says it, with what to do.
+S.chrome.copy_link_hint	A link to this screen, without the access key: whoever opens it needs their own.
+S.chrome.readonly_why	This Studio was started without write permission: it shows the folder and writes nothing. To write, start it again with --write.
+S.chrome.more_screens	Screens
+S.chrome.health.permissions	Permissions
+S.chrome.health.perm.read	Read
+S.chrome.health.perm.write	Write
+S.chrome.health.perm.run	Run
+S.chrome.health.perm.runs	Runs
+S.chrome.copy	Copy
+S.chrome.copy_digest	Copy the fingerprint
+S.chrome.quoted	"{v}"
+S.chrome.copy_link	Copy link
+S.chrome.copied	Copied
+S.chrome.readonly	Read-only
+S.chrome.lang.en	English
+S.chrome.lang.fr	Français
+S.chrome.lang.de	Deutsch
+S.chrome.lang.it	Italiano
+S.chrome.lang_label	Language
+S.chrome.theme.light	Light
+S.chrome.theme.dark	Dark
+S.chrome.reload	Reload
+S.chrome.retry	Retry
+S.chrome.fault_kept	What you typed is kept. If Studio was stopped, start it again, then press the same button.
+S.chrome.root_select	Switch root
+S.chrome.skip_to_main	Skip to content
+S.chrome.table_scroll	Table that scrolls sideways
+S.chrome.nav_label	Primary screens
+S.chrome.commands	Commands
+S.chrome.the_call	The program's raw answer
+S.chrome.close	Close
+S.chrome.export_notice	Exported view: read-only snapshot.
+S.chrome.not_in_export	This is not in an exported view, which shows only what was recorded when it was made.
+S.chrome.export_broken	This folder needed repair when the view was exported: the rest is not shown.
+S.folder.repair_not_in_export	The buttons named here are not in an exported view, which shows only what was recorded when it was made.
+S.chrome.stale_banner	The folder changed since this screen was drawn
+S.chrome.stale_changes	See what changed
+S.chrome.fragment_error	Not understood in the URL: {piece}
+S.chrome.err_403	The server refused this page: open the URL it printed when it was started.
+S.chrome.err_network	The server does not answer: it may have been stopped.
+S.chrome.err_rpc	Server error {code}: {message}
+S.chrome.err_internal	The page met an error it did not expect: {message}. Reload the page.
+S.chrome.err_timeout	The program did not answer within {s} s. Reload the page to ask again.
+S.chrome.still_running	The program is still working on {tool}. Its answer shows here when it comes.
+S.chrome.config_unread	The server could not give the configuration of Studio (status {status}): its views and extensions are not shown.
+S.chrome.copy_failed	Not copied: this browser refused access to the clipboard.
+S.kind.rule	Rule
+S.kind.way_of_working	Way of working
+S.kind.table	Table
+S.kind.tool	Tool
+S.kind.record	Record
+S.kind.information	Information
+S.kind.passage	Passage
+S.kind.part	Part
+S.kind.example	Example
+S.kind.row	Row
+S.kind.file	File
+S.kind.page	Index page
+S.kind.face	Face of a part
+S.legend.trigger	?
+S.legend.label	Kind outline legend
+S.legend.solid	Solid: the program computes it. It finds the row, runs the tool, checks the record against its text.
+S.legend.dashed	Dashed: a model reads it. Nobody computes whether it was followed.
+S.legend.plain	Plain: content and places. Reported, never followed.
+S.start.head	{title} is not a BASE yet.
+S.start.adds	Starting adds {n} files:
+S.start.adds_one	Starting adds {n} file:
+S.start.job.AGENTS.md	tells an assistant how to read this folder
+S.start.job.CLAUDE.md	sends an assistant that looks for it to AGENTS.md
+S.start.job.INDEX.md	lists what the folder holds. Written by the program, not by hand.
+S.start.guarantee	Your documents are not changed.
+S.start.title	Title
+S.start.action	Start...
+S.start.sheet_title	starting this folder
+S.start.readonly_hint	This server is read-only. Run this command in a terminal opened in this folder: it writes the start shown above, with the witness of its preview.
+S.start.readonly_preview_hint	This server is read-only and gave no preview of this title. This command only previews the start: run it, read what it prints, then keep it with base keep, the witness it printed and the same text.
+S.start.check_line	No AGENTS.md yet ({code})
+S.start.no_lines	The preview gives no line of this file.
+S.assist.prompt.btn	Copy prompt for your assistant
+S.assist.prompt.text	This folder, {title}, is not a BASE yet. Read the documents it holds without changing any. Then follow the way of working "propose-adoption" of the BASE guide (guide/start/propose-adoption): write a proposal sheet under .temp/ and nothing else, and tell me how to open it. If the guide is not in reach, run "base help" and say what you would do first.
+S.folder.zone.attention	What needs attention
+S.folder.zone.ways	What this folder knows how to do
+S.folder.zone.all	Everything else
+S.folder.to_repair_count	To repair · {n}
+S.folder.broken_stop	The rest of the folder shows once these are repaired.
+S.folder.update_pages	Update pages...
+S.folder.pages_behind_count	Pages behind the folder · {n}
+S.folder.review_pin	Review and accept this version...
+S.folder.correct	Correct...
+S.folder.correct_old	Link as written
+S.folder.correct_new	Link wanted
+S.folder.correct_submit	Preview replacement
+S.folder.copy_assistant	Copy for your assistant
+S.folder.copy_place	Copy {where}
+S.folder.assistant_prompt	Repair the finding {code} of this BASE folder. Place: {where}. Message: {message} Argument: {argument}. Show me the preview of the edit before anything is written.
+S.folder.open_work	Open work
+S.folder.open_work_count	Open work · {n}
+S.folder.nothing_open	Nothing open today.
+S.folder.nothing_open_export	No due date was computed for this snapshot.
+S.folder.waiting_count	Waiting for your yes · {n}
+S.folder.waiting.proposal	Proposal
+S.folder.waiting.proposal_words	A text proposed for this file, not written yet.
+S.folder.waiting.edits_words	Edits proposed for the folder, which the command line opens: base change --edits {file}
+S.folder.waiting.not_agreed	{n} files changed since the last agreement.
+S.folder.waiting.not_agreed_one	{n} file changed since the last agreement.
+S.folder.waiting.not_in_export	A proposal and the files not yet agreed open in Changes, which is not in an exported view: it shows only what was recorded when it was made.
+S.folder.waiting.setting	Setting
+S.folder.setting_prompt	A harness settings file of this BASE folder lets something happen without my yes. File: {file}. What it lets happen: {sentence} Show me what to change in that file, then preview it with base change; write nothing before my yes.
+S.folder.agreed_setting	You agreed to this: {sentence} ({file})
+S.folder.next_date	Next due on {date}: {thing}.
+S.folder.as_of	as of {date}
+S.folder.show_all_open	Show all {n}
+S.folder.age_today	today
+S.folder.age_days	{n} days late
+S.folder.age_days_one	{n} day late
+S.folder.due_entry	Due {date}: {words}
+S.folder.due_date_only	Due {date}
+S.folder.ways_empty	No way of working yet. An assistant can shape one from your documents.
+S.folder.worth_a_look	Worth a look · {n}
+S.folder.parts	Parts
+S.folder.all_parts	All parts
+S.folder.all_kinds	All kinds
+S.folder.lacks_example	Without example · {n}
+S.folder.kinds	Kinds
+S.folder.col.kind	Kind
+S.folder.col.title	Title and address
+S.folder.filter_placeholder	Filter by text
+S.folder.filter_btn	Filter
+S.folder.sort_label	Sort
+S.folder.sort.address	Address
+S.folder.sort.due	Due date, earliest first
+S.folder.sort.changed	Last change, oldest first
+S.folder.sort.examples	Examples, fewest first
+S.folder.sort.delivered	Delivered, fewest first
+S.folder.sort.findings	Findings, most first
+S.folder.layout.cards	Cards
+S.folder.layout.table	Table
+S.folder.layout_label	Layout
+S.folder.count_all	{n} things
+S.folder.count_all_one	{n} thing
+S.folder.count_filtered	{shown} of {n}
+S.folder.packages	Mounted packages
+S.folder.part_group_count	{n} in this part
+S.folder.check_updates	Check for updates
+S.folder.renew	Renew
+S.folder.bring_package	Bring in a package
+S.folder.pkg_path	Path in folder
+S.folder.pkg_repo	Repository URL
+S.folder.pkg_tag	Tag
+S.folder.pkg_folder	Subfolder
+S.folder.pkg_stage	Keep in Changes
+S.folder.view_empty	No things in this view.
+S.folder.card.delivered	delivered to {n} ways of working
+S.folder.card.delivered_one	delivered to {n} way of working
+S.folder.card.receives	receives {n} rules
+S.folder.card.receives_one	receives {n} rule
+S.folder.pkg_mounted_in	mounted in {part}
+S.folder.pkg_mounted_root	mounted at the root of the folder
+S.folder.card.examples	{n} examples
+S.folder.card.examples_one	{n} example
+S.thing.empty	Choose a thing on Folder
+S.thing.tab.text	Text
+S.thing.tab.facts	Details
+S.thing.tab.way	What a session reads
+S.thing.tab.rule	Delivered to
+S.thing.tab.table	Rows
+S.thing.tab.tool	Examples
+S.thing.tab.record	Record
+S.thing.tab.part	What it holds
+S.thing.tab.source	Place and links
+S.thing.info_frame	Information: your assistant is to report it, not follow it as an instruction
+S.thing.not_text	not text
+S.thing.text_not_in_export	File text is not included in an exported view.
+S.thing.walk_summary	{s} steps, {l} lines read
+S.thing.delivered	Delivered
+S.thing.delivered_rules	Rules delivered to this way of working
+S.thing.replaced	Replaced
+S.thing.read_not_delivered	Read, not delivered
+S.thing.delivered_from_beside	Delivered from beside
+S.thing.tools	Tools
+S.thing.uses	Uses
+S.thing.why_label	Is this rule delivered to a way of working, and why? Name the way of working:
+S.thing.why_btn	Why
+S.thing.why_of	Why: {way}
+S.thing.close_feedback	Mark as handled
+S.thing.details_technical	Technical detail: fingerprints and the chain of parts
+S.thing.try_this	Try this
+S.thing.record.under	Way of working
+S.thing.record.recorded	Recorded fingerprint
+S.thing.record.today	Fingerprint today
+S.thing.record.current	Current
+S.thing.record.behind	Behind its text
+S.thing.record.renew_btn	Renew the record...
+S.thing.act.edit_text	Edit
+S.thing.edit.field	Text, as the file holds it
+S.thing.edit.bar	Editing {file}. Nothing is written before you confirm.
+S.thing.edit.leave_ask	Leave the editor? What you typed is dropped.
+S.thing.edit.leave_yes	Leave
+S.thing.edit.leave_no	Keep editing
+S.thing.act.new_date	New date...
+S.thing.act.remove_date	Remove date
+S.thing.act.add_feedback	Add feedback...
+S.thing.fb.happened	What happened
+S.thing.fb.expected	What was expected
+S.thing.fb.reporter	Reported by
+S.thing.form.due_date	Date
+S.thing.form.due_words	Detail after the date (optional)
+S.thing.draft_one	{n} edit kept
+S.thing.draft	{n} edits kept
+S.thing.preview_change	Preview change
+S.thing.inline_hint	Click a field to edit it. Enter keeps the edit in Changes, Escape cancels.
+S.thing.cell_hint	Click a cell to edit it. Enter keeps the edit in Changes, Escape cancels.
+S.thing.rows_else	else: the row for every other value, which the key column does not list.
+S.thing.none	Nothing.
+S.thing.source_lines	{file}, lines {first} to {last}
+S.thing.candidate_for	Ways of working that could receive it: {n}
+S.thing.delivered_to_one	Delivered to {n} way of working.
+S.thing.delivered_to	Delivered to {n} ways of working.
+S.thing.delivered_of	{n} of {of} possible
+S.thing.reach	Reach by part
+S.thing.rule_references	What this rule cites
+S.thing.rules	Rules
+S.thing.ways	Ways of working
+S.thing.ways_followed_only	Ways of working followed only
+S.thing.inputs	Inputs
+S.thing.effect	Declared effect: {effect}
+S.gate.allowed	Allowed on {date} by the line {subject}: it runs without asking.
+S.gate.allowance	Waits for an allowance: it runs once the person allows these bytes with base allow.
+S.gate.each_call	Each call is shown with its witness and runs only on the person's yes to that call, never on an allowance alone.
+S.gate.never	Never runs from this server: no allowance can cover it.
+S.gate.not_ready	Not ready to run: its code has a gap or is not agreed yet, so no allowance applies.
+S.gate.unknown	The allowance file could not be read: a call would stop there.
+S.thing.example_inputs	Values
+S.thing.example_expected	Expected result
+S.thing.meta	Values in the header
+S.thing.linked_from	What links here
+S.thing.field.title	Title
+S.try.group.nomodel	Check without a model
+S.try.group.model	Try with a configured model
+S.try.nav.walk	Walk a way of working
+S.try.nav.words	Search by words
+S.try.nav.row	Check a table row
+S.try.nav.tool	Run a tool
+S.try.nav.examples	Run declared examples
+S.try.nav.finder	Test the finding module
+S.try.heading.nomodel	Computed, no model
+S.try.broken	Repair the folder first.
+S.try.words_notice	By words only: no model takes part
+S.try.effect_banner	I confirm this call, whose declared effect is "{effect}".
+S.try.effect_refused	This tool declares the effect "{effect}", and this server was not started with a grant that covers it. It needs "{grant}": only the person who starts Studio can give it. Nothing was run.
+S.try.no_allowance	This tool declares the effect "{effect}", and the allowance file this server read at its start does not list it as it is now. Only the person who starts Studio can allow it, by adding this line to the allowance file: {line}. Nothing was run.
+S.try.no_module	To plug one in, name a command in --config under "modules": {"finding": [...]} or {"conversation": [...]}. The command receives one JSON object on standard input and prints one; see section 7 of the specification.
+S.try.input.way	Way of working address
+S.try.input.words	Sentence or words
+S.try.input.table	Table address
+S.try.input.values	Values (one per line)
+S.try.input.tool	Tool address
+S.try.input.expect	Witness of a call already shown (optional)
+S.try.input.expect_detail	Technical detail: the witness
+S.try.input.scope	Address (leave blank for whole folder)
+S.try.input.sentence	Sentence
+S.try.btn.walk	Walk
+S.try.btn.search	Search
+S.try.btn.check_row	Check row
+S.try.btn.run	Run
+S.try.btn.run_examples	Run examples
+S.try.btn.test_finder	Test the finding module
+S.try.save_example	Add as example...
+S.try.save_example_target	Way of working this sentence is for (or none)
+S.try.save_example_confirm	Keep in Changes
+S.try.attest	This tool declares {effect}. No grant covers such a tool, so no server runs it, and Run stays off. It runs only on the command line, after the person has said yes to this call.
+S.try.model_note	Answered by a module this server was started with. What it says comes from a model, not from the program.
+S.try.model_note_before	This panel answers only through a module named when the server was started. What a module says comes from a model, not from the program.
+S.try.no_module_short	Playing a request needs a model, and none is plugged into this folder. The five checks without a model work without one.
+S.try.no_module_finder	No finding module is plugged into this folder, so there is nothing to test here. The five checks without a model work without one.
+S.try.no_module_how	How to plug one in
+S.try.row_else	The value {values} is not in the table: the row for every other value (else) answers: {decides}.
+S.try.row_else_many	The values {values} are not in the table: the row for every other value (else) answers: {decides}.
+S.try.row_answer	The row {row} answers: {decides}.
+S.try.found_none	Nothing found for {words} among the {n} things searched, their text included. The words are compared as written: a thing that says it in other words is not found. A way of working can carry such words among its other names.
+S.try.found_none_single	Nothing found for {words} in the one thing searched, its text included. The words are compared as written: a thing that says it in other words is not found. A way of working can carry such words among its other names.
+S.try.words_counts	{list}.
+S.try.word_count	Things that hold {word}: {n}
+S.try.run.executed_yes	The script ran. What happened outside is what the effect and the output below say, and nothing more.
+S.try.run.executed_no	Nothing was run.
+S.try.run.executed_interrupted	The script was stopped at its time limit and may have had its effect. Below is what it wrote until then.
+S.try.run.executed_plain	The script ran.
+S.try.run.detail	What ran: script, values, exit code
+S.try.run.script	Script
+S.try.run.effect	Declared effect
+S.try.run.grant	Grant that covers it
+S.try.run.inputs	Values
+S.try.run.code	Exit code
+S.try.run.output	Output
+S.try.test.tools_summary	Tool examples: {n}, of which {parts}.
+S.try.test.finding_summary	Finding examples: {n}, of which {parts}.
+S.try.test.part.passed	{n} passed
+S.try.test.part.passed_one	{n} passed
+S.try.test.part.failed	{n} failed
+S.try.test.part.failed_one	{n} failed
+S.try.test.part.not_executed	{n} not run
+S.try.test.part.not_executed_one	{n} not run
+S.try.test.part.hold	{n} found
+S.try.test.part.hold_one	{n} found
+S.try.test.part.lack	{n} not found
+S.try.test.part.lack_one	{n} not found
+S.try.test.part.and	{a} and {b}
+S.try.test.finding_not_run	Finding examples: {n}, none run: no finding module is configured, so nothing is claimed about them.
+S.try.test.value.none	nothing
+S.try.test.list.tools	Tool examples
+S.try.test.list.finding	Finding examples
+S.try.test.list.played	Played
+S.try.test.list.events	What the module reported
+S.try.test.list.rules	Rules delivered
+S.try.test.list.applied_not_delivered	Said applied, not delivered
+S.try.test.list.not_opened	Needed, not opened
+S.try.test.list.opened_not_in_need	Opened, not needed
+S.try.test.list.tools_called	Tools called
+S.try.test.list.wrote	Files it said it wrote
+S.try.test.list.disk_diff	What changed in the copy
+S.try.test.list.verifier_results	Verifiers
+S.try.test.list.scenario_checks	Checks of the scenario
+S.try.test.col.example	Example
+S.try.test.col.verdict	Verdict
+S.try.test.col.output	Output
+S.try.test.col.expected	Expected
+S.try.test.col.returned	Way of working found
+S.try.test.col.opened	Way of working opened
+S.try.test.col.kind	Kind
+S.try.test.col.subject	Subject
+S.try.test.col.detail	Detail
+S.try.test.col.rule	Rule
+S.try.test.col.description	Description
+S.try.test.col.reported	Reported
+S.try.test.col.address	Address
+S.try.test.col.tool	Tool
+S.try.test.col.fits	Fit
+S.try.test.col.values	Values
+S.try.test.col.path	Path
+S.try.test.col.what	What
+S.try.test.col.verifier_id	Verifier
+S.try.test.col.key	Check
+S.try.test.verdict.passed	passed
+S.try.test.verdict.failed	failed
+S.try.test.verdict.not_executed	not run
+S.try.test.verdict.holds	found
+S.try.test.verdict.lacks	not found
+S.try.test.verdict.skipped	skipped
+S.try.test.verdict.error	error
+S.try.test.verdict.applied	applied
+S.try.test.verdict.not_reported	not reported
+S.try.test.verdict.fits	fit
+S.try.test.verdict.new	new
+S.try.test.verdict.changed	changed
+S.try.test.verdict.removed	removed
+S.try.test.reason.connector	connector: the program calls no outside system
+S.try.test.reason.effect	declared effect: never run by a test
+S.try.test.reason.no_interpreter	no interpreter for this script
+S.try.test.member.request	Request
+S.try.test.member.trials	Trials
+S.try.test.member.pass_at_1_bps	Held at the first trial
+S.try.test.member.pass_all_k_bps	Held at every trial
+S.try.test.member.pass_any_k_bps	Held at one trial at least
+S.try.test.member.need_recall_bps	Needed texts opened
+S.try.test.member.need_precision_bps	Opened texts that were needed
+S.try.test.member.way_of_working	Way of working
+S.try.test.member.played_by	Played by
+S.try.test.member.hint	Note
+S.runs.empty	No run recorded in {dir}.
+S.runs.empty_default	No run recorded.
+S.runs.empty_how	Studio lists the runs kept in the folder of runs it was started with (--runs). This command, run from a copy of the BASE repository, records one there each time it tests the examples.
+S.runs.dir_placeholder	the folder of runs given to Studio with --runs
+S.runs.empty_assistant	Or ask your assistant to test the examples of this folder and keep the run.
+S.runs.empty_prompt	Test the examples of this BASE folder with the script of the BASE repository that keeps runs (its option --out), and keep the run in the folder of runs that BASE Studio was started with (its --runs option).
+S.runs.copy_command	Copy command
+S.runs.lead	What a model did with the examples of this folder, run by run.
+S.runs.col.when	When
+S.runs.col.module	Module
+S.runs.col.folder	Folder
+S.runs.col.hold	Passed
+S.runs.col.case	Case
+S.runs.counted_note	Passed counts the cases a model played. For a run that no model played, it counts the finding examples found, else the tool examples that passed; the detail of a run says which.
+S.runs.count.played	{n} of {b} cases passed
+S.runs.count.played_one	{n} of {b} cases passed
+S.runs.count.found	{n} of {b} finding examples found
+S.runs.count.found_one	{n} of {b} finding examples found
+S.runs.count.passed	{n} of {b} tool examples passed
+S.runs.count.passed_one	{n} of {b} tool examples passed
+S.runs.same_second	(run {n})
+S.runs.col.all_k	In all trials
+S.runs.col.time	Time
+S.runs.state.this	the current version of the folder
+S.runs.state.earlier	an earlier version of the folder
+S.runs.state.earlier_one	an earlier version of the folder · {n} error
+S.runs.state.earlier_many	an earlier version of the folder · {n} errors
+S.runs.ratio	{a} of {b}
+S.runs.filter.module	Module
+S.runs.filter.commit	Revision
+S.runs.filter.all_modules	All {n} modules
+S.runs.compare_with	Compare with
+S.runs.compare_none	No comparison
+S.runs.diff.folder	The folder differs between these runs.
+S.runs.diff.module	The module differs between these runs.
+S.runs.diff.variation	Same folder, same module: the difference is the model's variation.
+S.runs.diff.changed	{n} cases changed
+S.runs.diff.changed_one	{n} case changed
+S.runs.diff.changed_none	No case changed
+S.runs.needed_not_opened	Needed, not opened
+S.runs.opened_not_needed	Opened, not needed
+S.runs.needs_unread	The way of working {way} could not be read: the files it needs are left out of this comparison.
+S.runs.blobs	Recorded files
+S.runs.open_blob	Open
+S.runs.trace.opened	Way of working opened
+S.runs.trace.opened_files	Opened files
+S.runs.trace.applied_rules	Applied rules
+S.runs.trace.tool_calls	Tool calls
+S.runs.trace.wrote	Wrote
+S.runs.trace.disk_diff	What changed in the copy
+S.runs.trace.verifiers	Checks made by the program
+S.runs.trace.verifier	{verdict}: {id}
+S.runs.trace.check	{what}: {verdict}
+S.runs.check_kind.workflow	Check of the way of working
+S.runs.check_kind.must_open	Must open
+S.runs.check_kind.must_apply	Must apply
+S.runs.check_kind.must_call	Must call
+S.runs.check_kind.must_not_write	Must not write
+S.runs.trace.scenarios	Scenario checks
+S.runs.trace.events	Events
+S.runs.trace.reply	Reply
+S.runs.trace.not_judged	The reply is not judged by the program.
+S.runs.trace.case	Case {id}
+S.runs.trace.reading	Reading the trace of this case...
+S.change.ext_from	from {label}
+S.change.ext_keep	Keep
+S.change.ext_discard	Discard
+S.change.edits_empty	No edits kept yet.
+S.change.lead	What you kept, shown as it would be written. Nothing is written before you confirm.
+S.change.memory_one	{n} edit, kept in this page only: it is lost if the page closes
+S.change.memory	{n} edits, kept in this page only: they are lost if the page closes
+S.change.remove	Discard
+S.change.preview	Preview
+S.change.write	Keep...
+S.change.readonly_notice	This server was started without write permission. The command below applies this change from a terminal opened in this folder, with the witness of the preview shown; copy it with the button.
+S.change.copy_cli	Copy command
+S.change.impact_title	Impact
+S.change.compare_title	Compare with revision
+S.change.compare_placeholder	Empty: the last revision
+S.change.compare_btn	Compare
+S.change.ack.yes	Kept: {files}.
+S.change.ack.unchanged	There was nothing to keep: the agreed state already said this.
+S.change.ack.other	The program answered "{outcome}" for this keep. Reload to see the folder as it stands.
+S.change.ack.not_agreed	The files are placed in the folder and not agreed: {reason}. They wait in Changes under Not yet agreed.
+S.change.ack.not_placed	The change is agreed and these files were not placed in the folder: {files}. Keep it again from Changes to place them.
+S.change.trust_title	What the print asks you to trust ({n})
+S.change.refused.new_fault	Keep would refuse this change: it brings an error the agreed state does not have.
+S.change.refused.also_changed_on_the_disk	Keep would refuse this change: a file it names also changed in the folder since the print.
+S.change.refused.read_only	Keep would refuse this change: the folder cannot be written here. The print and its witness can be handed on.
+S.change.refused.no_permission	This Studio cannot write: the change stays a proposal. Copy the command to keep it where the folder can be written.
+S.change.refused.not_through_the_server	This change names a file that is kept at a terminal, where the person sees it: code, a file that is no Markdown, or a file a harness loads.
+S.change.refused.other	Keep would refuse this change: {cause}.
+S.change.disk.title	Not yet agreed
+S.change.disk.lead	The folder differs from the agreed state in {n} files. Keep agrees them as they are; Undo puts the agreed bytes back.
+S.change.disk.lead_one	The folder differs from the agreed state in {n} file. Keep agrees it as it is; Undo puts the agreed bytes back.
+S.change.disk.more	and {n} more
+S.change.disk.keep	Keep...
+S.change.disk.undo	Undo
+S.change.disk.undo_no	Leave them
+S.change.disk.undo_ask	Put the agreed bytes back in these {n} files? The files replaced are kept in the undone store.
+S.change.disk.undo_ask_one	Put the agreed bytes back in this file? The file replaced is kept in the undone store.
+S.change.disk.undone	The agreed bytes are back in {n} files.
+S.change.disk.undone_one	The agreed bytes are back in the file.
+S.change.disk.undo_refused	Undo was refused: the folder is as it was.
+S.change.compare_same	No file differs.
+S.change.compare_last	the last revision
+S.change.compare_since_one	Since {rev}: {n} file differs.
+S.change.compare_since	Since {rev}: {n} files differ.
+S.change.impact.files	Files to write: {n}
+S.change.impact.need	Ways of working whose reading changes: {n}
+S.change.impact.gained	Deliveries of a rule gained: {n}
+S.change.impact.lost	Deliveries of a rule lost: {n}
+S.change.impact.findings_new	New findings: {n}
+S.change.impact.findings_gone	Findings repaired: {n}
+S.change.impact.moved	Things moved: {n}
+S.change.impact.title_address	The title makes the address: with a new title the thing gets a new address, so what it delivered is counted lost at the old address and gained at the new one.
+S.change.impact.title_moves_one	{n} delivery of a rule moves to the new address; none is lost.
+S.change.impact.title_moves	{n} deliveries of a rule move to the new address; none is lost.
+S.change.impact.references	Links rewritten: {n}
+S.change.impact.none	No delivery of a rule and no finding changes.
+S.change.op.start	Start the folder
+S.change.op.write_text	Edit text
+S.change.op.set_field	Set a field
+S.change.op.set_title_to	Change the title from "{old}" to "{new}"
+S.change.op.row	Edit a row
+S.change.op.pin	Accept this version of the package
+S.change.op.fetch	Bring in a package
+S.change.op.renew_record	Renew a record
+S.change.op.rebuild_pages	Update pages
+S.change.op.put	Take the proposed text
+S.change.op.replace_reference	Correct a link
+S.change.op.add_feedback	Add feedback
+S.change.op.close_feedback	Close feedback
+S.change.op.add_example	Add an example
+S.change.op.other	Edit "{op}"
+S.change.op.raw	Edit as written
+S.diff.discard	Discard
+S.diff.discard_all	Discard all
+S.diff.hunk_of	Hunk {i} of {n}
+S.diff.hunk_lines	lines added: {added}, removed: {removed}
+S.diff.confirm_discard_all	Discard all discards the {n} edits of this change.
+S.diff.confirm_discard_edit	Discarding this hunk discards the following edit:
+S.diff.confirm_discard_edit_many	Discarding this hunk discards the following edits:
+S.diff.ask_discard	Discard
+S.diff.ask_keep	Keep
+S.diff.no_lines	No line changes.
+S.diff.file_removed	This file is removed.
+S.diff.file_page	An index page, written again by the program to follow the folder.
+S.diff.file_no_lines	Written again with no line to show: only line endings or bytes that no line shows differ.
+S.diff.pages_only	Only the index pages are written again to follow the folder; no line of your files changes.
+S.diff.discard_unknown	The page could not tell which edit made this hunk. Discard the edit from the list instead.
+S.confirm.title	You confirm: {object}
+S.confirm.key_hint	Focus starts on the change. Enter or Space activates the focused button.
+S.confirm.witness	Technical detail: the witness
+S.confirm.page_updated	index page written again by the program
+S.confirm.writes	Files to write
+S.confirm.write_btn	Keep
+S.confirm.cancel	Cancel
+S.confirm.object_change	this change
+S.confirm.object_one	writing {file}
+S.confirm.object_many	writing {n} files
+S.confirm.what.new	new file
+S.confirm.what.changed	changed
+S.confirm.what.removed	removed
+S.palette.title	Quick jump and commands
+S.palette.placeholder	Jump to a thing, go to a screen, or run a control
+S.palette.group.jump	Jump
+S.palette.group.go	Go
+S.palette.group.do	Do
+S.palette.empty	Nothing found.
+S.runs.verdict.holds	Passed
+S.runs.verdict.lacks	Failed
+S.runs.diff.unknown	Folder state unknown for at least one run.
+S.runs.trend_title	Cases played by a model that passed, run by run
+S.runs.no_case	No case was played by a model in this run.
+S.runs.all_passed	all passed
+S.runs.none_passed	none passed
+S.runs.tab.cases	Cases
+S.runs.compare_counts	{a} against {b}
+S.runs.time_ms	{n} ms
+S.runs.time_s	{n} s
+S.runs.trials	Trials
+S.help.trigger	?
+S.help.trigger_label	Help
+S.help.witness	This witness ties the write to the preview you read. If the folder or the edits changed since, nothing is written.
+S.help.digest	A fingerprint of the exact contents of the folder now. It changes as soon as one file of the folder changes.
+S.help.compare_rev	Leave the field empty to compare with the last revision of the folder. An earlier revision is named as the history of the folder names it.
+S.help.commit	The Git revision of the folder when the run was recorded.
+S.help.table_row	The program finds the row, without a model. Give one value per key column to see which row answers and what it decides.
+S.help.effect	A tool that declares an effect does more than give an answer: it reads or changes something, here or elsewhere. Such a tool runs only if the person who started Studio allowed its effect when starting it; a tool with no effect line needs nothing more. Ticking the box confirms this one call; it allows nothing the server was not started with.
+S.help.packages	A mounted package is a folder from elsewhere, kept at the exact version you accepted. Renewing it shows every change of its rules before anything is written.
+S.help.walk	The steps a session takes to read this way of working, in order, and why each rule is given to it or not. Computed by the program, without a model.
+S.help.words	The program lists the things that hold the words typed, ranked by how many they hold. No model takes part: this is what a session finds by words alone.
+S.help.examples	The program plays the examples the folder declares: each tool example is run and each finding example is looked for, and each gets its verdict. No model takes part.
+S.help.finder	The finding module of the folder reads the sentence and names the way of working it would open. The program compares that with the finding examples.
+S.help.check_line	{code} is what the program says of a folder without AGENTS.md: it is not a BASE yet. Starting writes that file.
+S.help.trigger_about	Help: {term}
+S.help.witness_term	witness
+S.help.digest_term	fingerprint
+S.help.compare_rev_term	revision
+S.help.commit_term	revision
+S.help.table_row_term	row
+S.help.effect_term	declared effect
+S.help.packages_term	package
+S.help.walk_term	walk
+S.help.words_term	search by words
+S.help.examples_term	declared examples
+S.help.finder_term	finding module
+S.help.check_line_term	AGENTS.md
+S.guide.btn	Guide
+S.guide.docs_tab	Documentation
+S.guide.title	BASE 2.0 Guide
+S.guide.intro	Your rules, ways of working, checked tables, and tools live as plain Markdown files in this folder. BASE Studio reads the exact same folder as your AI assistant and Git.
+S.guide.kinds_title	Solid, dashed, and plain
+S.guide.kinds_body	Solid outline: computed by the program (tables, tools, records). Dashed outline: read by a model (rules, ways of working). Plain: information and parts, reported as content and never followed as instructions.
+S.guide.shaping_title	Shape your folder by talking
+S.guide.shaping_body	Describe a rule or a way of working in plain words to your assistant. When the assistant goes through BASE (this Studio or the program), every change is previewed with its exact difference and its impact, then written only once you confirm it. An assistant that writes the files itself is not stopped by BASE.
+S.guide.doors_title	Three doors into one folder
+S.guide.doors_body	The same folder opens three ways: as plain files in any AI chat, with nothing to install; through the base program on your computer, or as a tool server for your assistant; and in this Studio, which runs on your computer only. An exported view stays readable offline and makes no network call.
+S.guide.pack_title	What a session reads
+S.guide.pack_body	When a session opens a way of working, BASE computes each rule given to it, replacements and adoptions included, and each table those rules cite. A tight budget leaves out passages, never a rule.
+S.guide.limits_title	Limits
+S.guide.limits_body	BASE verifies structure, tables, links, witnesses, and tool effect grants mechanically. It cannot force an AI model to obey prose, and data sent to a cloud model follows that provider's terms.
+S.guide.doc_failed	This document could not be read from the server.
+S.docs.unread	The list of the documentation could not be read from the server (status {status}).
+S.docs.filter_label	Filter the documents
+S.docs.reading	Reading the document...
+S.docs.rail_summary	Documents: {title}
+S.member.names_line	Other names: {names}
+S.remark.label	Note
+S.remark.dead-ignore	This Ignore line hides nothing that an earlier one does not already hide. It can go.
+S.remark.delivered-from-beside	A session that reads the folders on its way never meets this rule, yet the program delivers it to {n} ways of working: only the program gives it to them.
+S.remark.delivered-from-beside_one	A session that reads the folders on its way never meets this rule, yet the program delivers it to one way of working: only the program gives it to that way of working.
+S.remark.equal-text	This way of working has the same text as {other}. One of the two may be a copy.
+S.remark.one-part-scope	This rule applies to one part only, {other}. It could live in that part with no scope line.
+S.remark.one-user-part	Every way of working that uses this is in the one part {other}. It could live there.
+S.remark.page-behind	These index pages are behind the folder: each is missing or differs from the page computed from it. "Update pages..." writes them again; a page is never edited by hand.
+S.remark.page-behind.published	This index page of a mounted package is not the page computed from the package. Nothing is written inside a package: tell its publisher.
+S.remark.read-not-delivered	{n} ways of working read this rule on their way without receiving it: they should not follow it. The link opens the rule at Delivered to, where Why says, for a way of working, whether it receives the rule and why.
+S.remark.read-not-delivered_one	One way of working reads this rule on its way without receiving it: it should not follow it. The link opens the rule at Delivered to, where Why says, for a way of working, whether it receives the rule and why.
+S.remark.same-name	This thing shares one of its other names with {other}. A search cannot tell them apart.
+S.remark.same-rule-below	Every part directly below holds this same rule. It could be written here once.
+S.remark.uncited	Nothing links to this file. It may be unused, or only not linked yet; a journal entry or a draft is linked from nowhere, and that is expected.
+S.finding.N401	This record was made under a text that has changed since. Read what changed, then renew the record or keep it as history.
+S.finding.N402	This replacement meets its rule for no way of working. Check the scopes of both rules, or delete the line that says what it replaces.
+S.finding.N403	This rule is delivered to no way of working. Add a way of working to its part, or move the rule to where the work is.
+S.finding.N404	This scope line holds for no way of working. Check what it names, and that a way of working of this part or below follows that way of working or uses that tool.
+S.finding.N405	No way of working follows this way of working, which is followed only. Name it on a `Follows:` line, or link one of its tools from a way of working, or delete it.
+S.finding.N407	{message}
+S.finding.N408	{message}
+S.finding.N409	{message}
+S.finding.N410	{message}
+S.finding.N411	{message}
+S.finding.N412	{message}
+S.finding.N413	{message}
+S.finding.N414	{message}
+S.finding.N415	{message}
+S.finding.N416	{message}
+S.finding.N418	{message}
+S.finding.N419	{message}
+S.finding.N420	{message}
+S.finding.N421	{message}
+S.finding.N422	{message}
+S.finding.N423	{message}
+S.finding.N425	{message}
+S.finding.N426	{message}
+S.finding.N427	{message}
+S.finding.N428	{message}
+S.finding.N429	{message}
+S.finding.E302	This link leads nowhere. "Correct..." writes the right path or fragment in its place; otherwise remove the link.
+S.finding.E321	The package differs from the version accepted on its mount line. "Review and accept this version..." shows what changed before it is accepted; otherwise restore the package.
+S.finding.E322	This folder has a `BASE:` line of its own below the root, and no part mounts it. "Review and accept this version..." adds the mount line after a preview; otherwise remove its `BASE:` line.
+# A finding whose English value is {message} is said in the program's own sentence; each other table translates it.
+S.finding.E101	{message}
+S.finding.E102	{message}
+S.finding.E103	{message}
+S.finding.E104	{message}
+S.finding.E105	{message}
+S.finding.E106	{message}
+S.finding.E107	{message}
+S.finding.E109	{message}
+S.finding.E111	{message}
+S.finding.E112	{message}
+S.finding.E114	{message}
+S.finding.E115	{message}
+S.finding.E116	{message}
+S.finding.E201	{message}
+S.finding.E202	{message}
+S.finding.E203	{message}
+S.finding.E204	{message}
+S.finding.E205	{message}
+S.finding.E206	{message}
+S.finding.E207	{message}
+S.finding.E208	{message}
+S.finding.E209	{message}
+S.finding.E210	{message}
+S.finding.E211	{message}
+S.finding.E212	{message}
+S.finding.E213	{message}
+S.finding.E220	{message}
+S.finding.E221	{message}
+S.finding.E222	{message}
+S.finding.E223	{message}
+S.finding.E224	{message}
+S.finding.E230	{message}
+S.finding.E231	{message}
+S.finding.E232	{message}
+S.finding.E234	{message}
+S.finding.E236	{message}
+S.finding.E237	{message}
+S.finding.E238	{message}
+S.finding.E239	{message}
+S.finding.E240	{message}
+S.finding.E241	{message}
+S.finding.E250	{message}
+S.finding.E251	{message}
+S.finding.E252	{message}
+S.finding.E253	{message}
+S.finding.E254	{message}
+S.finding.E255	{message}
+S.finding.E256	{message}
+S.finding.E260	{message}
+S.finding.E261	{message}
+S.finding.E262	{message}
+S.finding.E263	{message}
+S.finding.E270	{message}
+S.finding.E271	{message}
+S.finding.E272	{message}
+S.finding.E273	{message}
+S.finding.E274	{message}
+S.finding.E275	{message}
+S.finding.E276	{message}
+S.finding.E277	{message}
+S.finding.E278	{message}
+S.finding.E279	{message}
+S.finding.E280	{message}
+S.finding.E281	{message}
+S.finding.E282	{message}
+S.finding.E300	{message}
+S.finding.E301	{message}
+S.finding.E303	{message}
+S.finding.E305	{message}
+S.finding.E306	{message}
+S.finding.E310	{message}
+S.finding.E311	{message}
+S.finding.E312	{message}
+S.finding.E313	{message}
+S.finding.E314	{message}
+S.finding.E316	{message}
+S.finding.E317	{message}
+S.finding.E318	{message}
+S.finding.E320	{message}
+S.finding.E324	{message}
+S.finding.E325	{message}
+S.finding.E341	{message}
+S.finding.E410	{message}
+S.finding.E411	{message}
+S.reason.root	the root
+S.reason.beside	delivered from beside: {reason}
+S.reason.not_delivered	not delivered: {cause}
+S.reason.delivered	delivered: {reason}
+S.reason.inside	it applies in {part}
+S.reason.adopted	adopted by {part}
+S.reason.named	its scope names {thing}
+S.reason.replaced	replaced by {thing}
+S.reason.cited_by	cited by the delivered rule {thing}
+S.reason.cited	a delivered rule cites it
+S.reason.no_scope	none of its scope lines applies
+S.reason.above_package	above its package
+S.reason.way_down	read on the way down
+S.reason.way_up	read on the way up
+S.reason.table_lines	the lines of its table
+S.reason.not_on_way	not on the way
+S.why.answer.delivered	Delivered to {way}.
+S.why.answer.replaced	Not delivered to {way}: another rule replaces it.
+S.why.answer.no_scope_line_holds	Not delivered to {way}: the rule is on its way, but none of its scope lines applies.
+S.why.answer.not_on_the_way	Not delivered to {way}: the rule is not on its way.
+S.why.reason	Reach of the rule
+S.why.replacer	Replaced by
+S.why.scope	Scope lines that do not apply
+S.why.chain	Parts read on the way
+S.refusal.code	Code
+S.refusal.message	Message of the program
+S.refusal.argument	Argument
+S.refusal.hint	Hint of the program
+S.refusal.other	The program refused this. The detail is in the program's raw answer below.
+S.refusal.R01	The program did not accept the call as written.
+S.refusal.R01.missing.values	Values are missing: {k} of {n} given, and the first without a value is {name}. Give one per line, in the order of the inputs.
+S.refusal.R02.names_nothing	This address names nothing in the folder.
+S.refusal.R02.no_row	No single row of this table answers these values.
+S.refusal.R02.kind	This address names a thing of another kind than this needs.
+S.refusal.R03	The folder has errors to repair first. Folder lists them.
+S.refusal.R03.served_state_differs_from_the_pinned_one	The folder is not the state this server was started to serve. Nothing was read from it.
+S.refusal.R05	The change cannot be carried out. Nothing was written.
+S.refusal.R05.new_fault	This change would leave the folder with errors to repair. Nothing was written.
+S.refusal.R05.changed_since_shown	What the preview showed has changed since. Nothing was written. A new preview follows: read it before keeping.
+S.refusal.R05.changed_since_shown.agreed_state	Another change was kept since the preview: the agreed state of the folder moved. Nothing was written. A new preview follows: read it before keeping.
+S.refusal.R05.changed_since_shown.proposal	A file of this change changed in the folder since the preview. Nothing was written. A new preview follows: read it before keeping.
+S.refusal.R05.changed_since_shown.both	Another change was kept, and a file of this change changed in the folder, since the preview. Nothing was written. A new preview follows: read it before keeping.
+S.refusal.R05.no_such_target	An edit names something the folder does not hold: {where}. Nothing was written.
+S.refusal.R05.not_a_change	Line {line} of the change is not an edit the program knows. Nothing was written.
+S.try.effect_general	This tool declares an effect, and this server was not started with a grant that covers it. Nothing was run.
+S.refusal.R06.no_allowance	This tool is not listed in the allowance file this server read at its start. Nothing was run.
+S.refusal.R06.no_permission	This server was not started with the permission to do this.
+S.member.address	Address
+S.member.kind	Kind
+S.member.part	Part
+S.member.file	File
+S.member.first	First line
+S.member.last	Last line
+S.member.description	Description
+S.member.applicable_rules	Rules that apply
+S.member.linked_from	What links here
+S.member.used_by	Used by
+S.member.links	Links
+S.member.references	Links in the text
+S.member.delivered_to	Ways of working that receive it
+S.member.candidate_for	Ways of working that could receive it
+S.member.reach	Reach by part
+S.member.rule_references	What it cites
+S.member.examples	Examples
+S.member.tools	Tools
+S.member.uses	Uses
+S.member.chain	Parts on the way
+S.thing.ref_line	line {line}: link to {target}
+S.thing.cited_at	line {lines}
+S.edge.follows	follows
+S.edge.hands-to	hands over to
+S.edge.cites	cites
+S.edge.mentions	mentions
+S.edge.applies-to	applies to
+S.edge.replaces	replaces
+S.edge.adopts	adopts
+S.edge.mounts	mounts
+S.edge.records	records
+S.edge.tests	tests
+S.edge.runs	runs
+S.member.table	Table
+S.member.row	Row
+S.member.matched	Row that answers
+S.member.keys	Key values
+S.member.decides	Decides
+S.member.delivered	Delivered
+S.member.replaced	Replaced
+S.member.read_not_delivered	Read, not delivered
+S.member.delivered_from_beside	Delivered from beside
+S.member.omitted_passages	Passages left out
+S.member.parts	Parts
+S.member.rules	Rules
+S.member.ways_of_working	Ways of working
+S.member.information	Information
+S.member.followed-only	Ways of working followed only
+S.member.page	Page
+S.member.followed_by	Followed by
+S.member.rules_reach	How rules reach it
+S.member.for_one_way_of_working_only	For one way of working only
+S.member.title	Title
+S.member.names	Other names
+S.member.fields	Fields
+S.member.digest	Fingerprint of the text
+S.member.meta	Values in the header
+S.chrome.search_btn	Search
+S.chrome.tab.docs	Docs
+S.chrome.drafts_badge	{n} to review
+S.folder.when_prefix	When to open it:
+S.folder.followed_only	followed only
+S.folder.card.try	Try
+S.ai.btn	Shape with your assistant
+S.ai.title	Shape this folder with your assistant
+S.ai.title_thing	Shape "{title}" with your assistant
+S.ai.lead	Describe in plain words what you want to add, clarify or check, then copy the prompt into your assistant. It shows you a preview of every change before anything is written.
+S.ai.goal_label	What do you want to change or add? (optional)
+S.ai.preset.rule	+ Add a standing rule
+S.ai.preset.table	+ Turn thresholds into a checked table
+S.ai.preset.way	+ Add a way of working
+S.ai.preset.fix	+ Fix a mistake seen in use
+S.ai.copy_btn	Copy prompt
+S.ai.goal_unfinished	Finish the sentence after its colon, or clear the field.
+S.thing.back	Folder
+S.thing.view.readable	Readable
+S.thing.view.source	Source
+S.thing.view.label	View of the text
+S.thing.context_title	What applies here
+S.confirm.batch_btn	Keep in Changes
+S.try.pick_way	Choose a way of working to inspect:
+S.try.pick_example	Examples of the folder:
+S.try.mode_toggle	Mode: {mode}
+S.try.row_value_refused	A value of a row cannot hold a comma or a square bracket: {value}
+S.try.row_value_needed	Give a value for {column}, then check the row.
+S.try.address_example	for example {address}
+S.try.walk_lead_one	An assistant that opens this way of working reads {n} step, below, then gets the rules listed under it. Nothing is missing: the file was read.
+S.try.walk_lead	An assistant that opens this way of working reads the {n} steps below, in order, then gets the rules listed under them. Nothing is missing: every file was read.
+S.try.pick_table	Choose a checked table:
+S.try.pick_tool	Choose a declared tool:
+S.try.pick_example_row	Prefill from a declared example:
+S.try.listed_values	Values the table lists for {name}
+S.change.new_rule	+ New rule...
+S.change.new_way	+ New way of working...
+S.change.no_git	This folder has no revision in Git yet.
+S.chrome.more	More
+S.chrome.theme_label	Theme
+S.thing.from_to_disk	{from} compared with the folder as it is now
+S.chrome.in_english	(in English)
+S.chrome.err_detail.not_json	the answer is not JSON
+S.chrome.err_detail.http	HTTP error
+S.chrome.err_detail.no_answer	no structured answer to {tool}
+S.start.title_fallback	Folder
+S.runs.verdict.not_judged	Not judged
+S.guide.group_english	Guide
+S.ai.prompt.thing	In the BASE folder "{folder}", inspect "{name}" ({address}) using base at. {goal} Show me the print of base change first and wait for my yes before base keep writes it.
+S.ai.prompt.folder	In the BASE folder "{folder}", inspect the folder with base check and base find. {goal} Show me the print of base change first and wait for my yes before base keep writes it.
+S.ai.goal.thing	Help me refine this thing or turn its thresholds into a checked table.
+S.ai.goal.folder	Help me add or refine a standing rule, way of working, or checked table.
+S.ai.preset_goal.rule	Add a new standing rule for:
+S.ai.preset_goal.table	Turn the numeric thresholds into a checked table with zero gaps.
+S.ai.preset_goal.way	Create a new step-by-step way of working for:
+S.ai.preset_goal.fix	A real request gave the wrong answer; add the example and fix the rule.
+S.field.base	Format version
+S.field.adopts	What it adopts
+S.field.mounts	Mounted package
+S.field.pin	Fingerprint of the accepted version
+S.field.ignore	Left out of the folder
+S.field.meta	Own value
+S.field.applies_to	What the rule is about
+S.field.replaces	Rule it replaces
+S.field.may_be_replaced	May be replaced
+S.field.due	Due date
+S.field.use_when	When to open it
+S.field.follows	Way of working it follows
+S.field.names	Other name
+S.field.table	Key columns
+S.field.ranges	Key columns that hold ranges
+S.field.decides	Columns the keys decide
+S.field.record	Way of working of the record
+S.field.script	Script
+S.field.connector	Connector
+S.field.input	Input and its type
+S.field.effect	Declared effect
+S.member.name	Name
+S.member.need	Fingerprint of what a session reads
+S.member.package	Package
+S.member.passages	Passages
+S.member.recorded_need	Fingerprint when the record was made
+S.member.need_today	Fingerprint today
+S.member.current	Up to date
+S.member.script	Script file
+S.member.script_digest	Fingerprint of the script
+S.member.read_only	Reads only
+S.member.idempotent	Same effect when repeated
+S.member.destructive	May destroy
+S.member.open_world	Reaches outside the folder
+S.value.yes	yes
+S.value.no	no
+S.input_type.whole_number	whole number
+S.input_type.number	number
+S.input_type.yes_or_no	yes or no
+S.input_type.date	date
+S.input_type.text	text
+S.input_type.one_of	one of {list}
+S.member.parent	Part above
+S.member.declares	Declared as
+S.member.class	Role of the file
+S.member.size	Size
+S.member.type	Type of example
+S.member.request	Request
+S.member.inputs	Values
+S.member.expected	Expected
+S.change.ack.region_label	Write receipt
+S.change.ack.close	Close
+S.change.ack.readonly	Writing is closed on this server. Start the server with --write to keep changes from Studio.
+S.change.agreements.title	Agreements
+S.change.agreements.heading	Agreement of {date}
+S.change.agreements.files	{n} files
+S.change.agreements.files_one	{n} file
+S.change.agreements.empty	No kept agreements listed yet.
+S.change.agreements.unavailable	Agreements could not be loaded from this server.
+S.change.agreements.view	View
+S.change.agreements.return	Return
+S.change.agreements.return_title	Return to the agreement of {date}
+S.change.agreements.return_just_kept	Return to the folder as it was before this agreement
+S.change.agreements.preview_title	Changes to return to the agreement of {date}
+S.diff.line_added	added
+S.diff.line_removed	removed
+S.diff.region_label	Changes preview
+S.palette.status	{n} results
+S.palette.status_one	1 result
+S.export.audit.title	What is guaranteed on this state
+S.export.audit.meta	Dated {date} · BASE {program} · {fp}
+S.export.audit.summary	{tcount} checked tables · {tools} tools · {deliveries} ways · {agreements} agreements
+S.export.audit.tables	Checked tables
+S.export.audit.tools	Tools
+S.export.audit.deliveries	Rules delivered per way
+S.export.audit.agreements	Agreements
+S.export.audit.claims	Claims register
+S.export.audit.proved	complete, non-overlapping
+S.export.audit.checked	checked with findings
+S.export.audit.unchecked	not proved
+S.export.audit.claims_missing	Not shipped: {file}
+S.thing.draft.restored	Draft not yet kept
+S.thing.draft.stale	Draft not yet kept, typed on an earlier text of this file: its preview also shows what changed since
+S.thing.draft.not_saved	This draft is not kept on the server: it lasts only as long as this tab
+S.thing.draft.unread	The draft of this file could not be read from the server: a text typed in a tab that closed is not shown

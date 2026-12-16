@@ -1,0 +1,111 @@
+{"fits": true, "id": "fit-01", "type": "whole number", "value": "0"}
+{"fits": true, "id": "fit-02", "type": "whole number", "value": "7"}
+{"fits": true, "id": "fit-03", "type": "whole number", "value": "-7"}
+{"fits": true, "id": "fit-04", "type": "whole number", "value": "007"}
+{"fits": true, "id": "fit-05", "type": "whole number", "value": "-0"}
+{"fits": false, "id": "fit-06", "type": "whole number", "value": "+7"}
+{"fits": false, "id": "fit-07", "type": "whole number", "value": ""}
+{"fits": false, "id": "fit-08", "type": "whole number", "value": "-"}
+{"fits": false, "id": "fit-09", "type": "whole number", "value": "7.0"}
+{"fits": false, "id": "fit-10", "type": "whole number", "value": " 7"}
+{"fits": false, "id": "fit-11", "type": "whole number", "value": "1e3"}
+{"fits": true, "id": "fit-12", "type": "whole number", "value": "12345678901234567890123456789012345678901234567890"}
+{"fits": false, "id": "fit-13", "type": "whole number", "value": "７"}
+{"fits": false, "id": "fit-14", "type": "whole number", "value": "7 "}
+{"fits": true, "id": "fit-15", "type": "number", "value": "7"}
+{"fits": true, "id": "fit-16", "type": "number", "value": "-7"}
+{"fits": true, "id": "fit-17", "type": "number", "value": "7.5"}
+{"fits": true, "id": "fit-18", "type": "number", "value": "-0.50"}
+{"fits": false, "id": "fit-19", "type": "number", "value": "7."}
+{"fits": false, "id": "fit-20", "type": "number", "value": ".5"}
+{"fits": false, "id": "fit-21", "type": "number", "value": "7.5.1"}
+{"fits": false, "id": "fit-22", "type": "number", "value": "1,5"}
+{"fits": false, "id": "fit-23", "type": "number", "value": ""}
+{"fits": false, "id": "fit-24", "type": "number", "value": "-.5"}
+{"fits": false, "id": "fit-25", "type": "number", "value": "7.５"}
+{"fits": true, "id": "fit-26", "type": "yes or no", "value": "yes"}
+{"fits": true, "id": "fit-27", "type": "yes or no", "value": "no"}
+{"fits": false, "id": "fit-28", "type": "yes or no", "value": "Yes"}
+{"fits": false, "id": "fit-29", "type": "yes or no", "value": ""}
+{"fits": false, "id": "fit-30", "type": "yes or no", "value": "y"}
+{"fits": false, "id": "fit-31", "type": "yes or no", "value": "yes "}
+{"fits": false, "id": "fit-32", "type": "yes or no", "value": "true"}
+{"fits": true, "id": "fit-33", "type": "date", "value": "2027-03-01"}
+{"fits": true, "id": "fit-34", "type": "date", "value": "2028-02-29"}
+{"fits": false, "id": "fit-35", "type": "date", "value": "2027-02-29"}
+{"fits": false, "id": "fit-36", "type": "date", "value": "1900-02-29"}
+{"fits": true, "id": "fit-37", "type": "date", "value": "2000-02-29"}
+{"fits": true, "id": "fit-38", "type": "date", "value": "0001-01-01"}
+{"fits": true, "id": "fit-39", "type": "date", "value": "9999-12-31"}
+{"fits": false, "id": "fit-40", "type": "date", "value": "0000-12-31"}
+{"fits": false, "id": "fit-41", "type": "date", "value": "2027-13-01"}
+{"fits": false, "id": "fit-42", "type": "date", "value": "2027-00-10"}
+{"fits": false, "id": "fit-43", "type": "date", "value": "2027-3-1"}
+{"fits": false, "id": "fit-44", "type": "date", "value": "2027-03-01 "}
+{"fits": false, "id": "fit-45", "type": "date", "value": "27-03-01"}
+{"fits": false, "id": "fit-46", "type": "date", "value": ""}
+{"fits": true, "id": "fit-47", "type": "text", "value": ""}
+{"fits": true, "id": "fit-48", "type": "text", "value": "anything"}
+{"fits": true, "id": "fit-49", "type": "text", "value": "a, b"}
+{"fits": true, "id": "fit-50", "type": "text", "value": "été | x"}
+{"fits": true, "id": "fit-51", "type": "one of a, b", "value": "a"}
+{"fits": true, "id": "fit-52", "type": "one of a, b", "value": "b"}
+{"fits": false, "id": "fit-53", "type": "one of a, b", "value": "A"}
+{"fits": false, "id": "fit-54", "type": "one of a, b", "value": "a, b"}
+{"fits": false, "id": "fit-55", "type": "one of a, b", "value": ""}
+{"fits": false, "id": "fit-56", "type": "one of a, b", "value": " a"}
+{"fits": true, "id": "fit-57", "type": "one of  red ,green,\tblue\t", "value": "red"}
+{"fits": true, "id": "fit-58", "type": "one of  red ,green,\tblue\t", "value": "green"}
+{"fits": true, "id": "fit-59", "type": "one of  red ,green,\tblue\t", "value": "blue"}
+{"fits": false, "id": "fit-60", "type": "one of  red ,green,\tblue\t", "value": " red "}
+{"fits": false, "id": "fit-61", "type": "one of  red ,green,\tblue\t", "value": "red ,green"}
+{"fits": true, "id": "fit-62", "type": "one of a,,b", "value": ""}
+{"fits": true, "id": "fit-63", "type": "one of a,,b", "value": "a"}
+{"fits": false, "id": "fit-64", "type": "one of a,,b", "value": ","}
+{"fits": true, "id": "fit-65", "type": "one of yes or no", "value": "yes or no"}
+{"fits": false, "id": "fit-66", "type": "one of yes or no", "value": "yes"}
+{"fits": false, "id": "fit-67", "type": "Text", "value": "a"}
+{"fits": false, "id": "fit-68", "type": "TEXT", "value": ""}
+{"fits": false, "id": "fit-69", "type": "one of ", "value": "a"}
+{"fits": false, "id": "fit-70", "type": "one of ", "value": ""}
+{"fits": false, "id": "fit-71", "type": "", "value": ""}
+{"fits": false, "id": "fit-72", "type": "", "value": "a"}
+{"fits": false, "id": "fit-73", "type": "one of", "value": "one of"}
+{"fits": false, "id": "fit-74", "type": "one of", "value": ""}
+{"fits": false, "id": "fit-75", "type": "whole  number", "value": "7"}
+{"fits": false, "id": "fit-76", "type": " text", "value": "a"}
+{"fits": false, "id": "fit-77", "type": "text ", "value": "a"}
+{"fits": false, "id": "fit-78", "type": "Date", "value": "2027-03-01"}
+{"fits": false, "id": "fit-79", "type": "integer", "value": "7"}
+{"fits": false, "id": "fit-80", "type": "one of\ta", "value": "a"}
+{"fits": true, "id": "fit-81", "type": "one of  ", "value": ""}
+{"fits": false, "id": "fit-82", "type": "one of  ", "value": "a"}
+{"fits": false, "id": "fit-83", "type": "yes or no ", "value": "yes"}
+{"fits": false, "id": "fit-84", "type": "number, whole", "value": "7"}
+{"fits": true, "id": "fit-85", "input": "size, one of small, large", "value": "large"}
+{"fits": true, "id": "fit-86", "input": "a, one of x, text", "value": "y"}
+{"fits": false, "id": "fit-87", "input": "a, b, whole number", "value": "seven"}
+{"id": "out-01", "output": "MTI=", "result": "12"}
+{"id": "out-02", "output": "MTIK", "result": "12"}
+{"id": "out-03", "output": "MTINCg==", "result": "12"}
+{"id": "out-04", "output": "MTIN", "result": "12"}
+{"id": "out-05", "output": "ICAxMiAJCg==", "result": "12"}
+{"id": "out-06", "output": "YQpiCg==", "result": "a b"}
+{"id": "out-07", "output": "YQ0KYg1jCmQ=", "result": "a b c d"}
+{"id": "out-08", "output": "YQoKYgo=", "result": "a  b"}
+{"id": "out-09", "output": "Cgo=", "result": ""}
+{"id": "out-10", "output": "", "result": ""}
+{"id": "out-11", "output": "IAkg", "result": ""}
+{"id": "out-12", "output": "YSAgYg==", "result": "a  b"}
+{"id": "out-13", "output": "YQliCg==", "result": "a\tb"}
+{"id": "out-14", "output": "w6l0w6kK", "result": "été"}
+{"id": "out-15", "output": "//4=", "result": null}
+{"id": "out-16", "output": "b2sKww==", "result": null}
+{"id": "out-17", "output": "77u/eAo=", "result": "﻿x"}
+{"id": "out-18", "output": "eAt5DAo=", "result": "x\u000by\f"}
+{"id": "out-19", "output": "YcKgCg==", "result": "a "}
+{"id": "out-20", "output": "wqBh4oCoYgo=", "result": " a b"}
+{"id": "out-21", "output": "CWEKCWIKCQ==", "result": "a \tb"}
+{"id": "out-22", "output": "DQoNCjEyDQoNCg==", "result": "12"}
+{"id": "out-23", "output": "YSAKYg==", "result": "a  b"}
+{"id": "out-24", "output": "eWVzCg==", "result": "yes"}

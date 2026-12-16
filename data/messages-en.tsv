@@ -1,0 +1,415 @@
+E101	This entry is not a regular file (a symbolic link or a special file). Replace it by a copy of the file it stands for, or remove it.
+E102	This name is not in composed form (form C of Unicode). Rename it, typing the accented letters as single characters.
+E103	This name holds an invisible character, an unassigned character, a backslash, a number sign (`#`), or bytes that are not UTF-8. Rename it without that character.
+E104	Two or more names in this folder are equal once case and form are ignored. Rename all but one of them.
+E105	This name is close to a reserved file name (`AGENTS.md`, `SKILL.md`, `INDEX.md`, `examples.md`) and is not it. Give it the exact reserved name, or a name that is clearly different.
+E106	This extension is close to `.md` and is not it. Rename the file to end in `.md` in lower case.
+E107	This file is not valid UTF-8. Save it again as UTF-8.
+E109	The text of this file is not in composed form (form C of Unicode). Save it again in form C.
+E111	This file holds a character that cannot be seen: an invisible, control or unassigned character. Its line is given with the place and its code point follows this message. Delete the character, or retype the word. A joiner is allowed only between two characters that are not ASCII, as inside an emoji or a Persian word.
+E112	This file has a reserved name and starts with the mark of a generated page. Delete the mark if a person writes this file, or delete the file if it was generated.
+E114	The first line is close to the mark of a generated page and is not it. Delete the line; if the file is meant to be a page, delete the file and run `base change --pages`, which shows the pages to write; base keep writes them on the person's yes.
+E115	This text holds a character that the reader does not know (not in the newest version of Unicode it reads by). Use a newer reader, or remove the character.
+E116	This entry could not be read, or its text is too large for this reader; the reason is given. Make it a readable file within the size, or remove it.
+E201	A code fence opened on this line is never closed. Add a line with the same fence where the code ends.
+E202	A comment opened on this line is never closed. Add `-->` where the comment ends.
+E203	An instruction file holds a comment, or `<!--` stands inside a line of text. Delete the comment, or move what it says into the text.
+E204	This line looks like a heading and is none (no space after the number signs, or the signs stand after spaces, in a list item or in a quote). Start the line with the number signs and one space, or reword it so that it does not start with a number sign.
+E205	A line of hyphens or equals signs stands directly under a line of text, and Markdown reads that pair as a heading. For a horizontal rule, put a blank line above the hyphens. For a heading, write it with number signs: `## Title`.
+E206	This heading has no title. Give it a title or delete the line.
+E207	This line defines a footnote (`[^label]: text`). A viewer that reads footnotes moves the note to the end of the file, out of this item. Write the note as a sentence in the text.
+E208	A link on this line is malformed after `](`. Close the parenthesis and remove spaces from the destination; put a web address that holds parentheses or brackets between `<` and `>`.
+E209	This reference starts at the top of the disk, or this field or example names something outside the folder. Write the path relative to this file.
+E210	This code span holds the path of a file, a part or a skill folder that exists. A path that exists is a reference, and a reference is written as a link: `[text](path)`. In a sample, use a path that does not exist.
+E211	This text has the shape of a link or of a reference, is none, and what it names exists. If a reference is meant, write a link, `[text](destination)`, outside code. If not, put a word between the two brackets or a backslash before the second opening bracket; in a sample, use a destination that names nothing.
+E212	This line, inside an item, starts an HTML block, which an agent may not read as text. Write it as text, or move it out of the item.
+E213	This line is a heading of level 1 inside an item: a Markdown viewer shows it as a title of the file. For a sentence, write a backslash before the number sign (`\#`) or reword the line; for a title, move it out of the section.
+E220	A field token stands where no field is read (after a blank line, in the text, in a list item, or with another case). Move the line directly under its heading with the exact spelling, or reword the sentence so that it does not start with the token. The argument names the languages in which the token is a reserved word.
+E221	This field is given twice under one heading. Keep one line.
+E222	The value of this field is outside its grammar. `Due:` takes a date `YYYY-MM-DD`, then optionally one space and words. `Mounts:` and `Record:` take a path, one space, `sha256:` and 64 digits. `Input:` takes `name, type`, each name once and none named `gives`. `BASE:` takes `2.0.`, then optionally ` Views: pages-3.`. `Ignore:` takes one name, or `/` and a path from the root, with no wildcard, and never `AGENTS.md`. `Meta:` takes `key: value`, with a key in lower-case letters, digits and hyphens that does not start with `base-`. `Effect:` takes `capability.name: description`, or with words in brackets after one space, such as `erp.invoice.send (idempotent): sends the invoice`; the words are `read` or `attest` alone, or `local` first, then `idempotent` and `reversible` in either order.
+E223	This line stands directly under a heading and is no field allowed there. If it is text, put a blank line between the heading and it. If it is a field, correct its spelling. If it is the second line of a long value, join it to the line above: a value is one line.
+E224	This heading holds a field token. Put the field on its own line, directly under the heading.
+E230	This face does not start with exactly one title of level 1; the number of the line that breaks the rule follows this message. Make the first line `# Title`. Write every other heading with two or three number signs; if a line that starts with a number sign and a space is meant as text, put a backslash before the number sign.
+E231	A heading stands between the title of this face and its first section. Open a section first (`## Rules`, `## Ways of working`), or write the line as text.
+E232	The root has no `AGENTS.md`, or that file has no `BASE:` line under its title. Start the folder with `base start <title>`, or add `AGENTS.md` with `BASE: 2.0.` directly under its title.
+E234	This `BASE:` line names a format version this reader does not read. Write `BASE: 2.0.`, or use a reader for that version.
+E236	A face does not hold a section with this title. Use `## Rules` or `## Ways of working`, or move the text to an information file.
+E237	Text stands in this section before its first item. Move it under an item heading (`### ...`) or into the head of the face.
+E238	A heading of this level does not belong in this section. Items are headings of level 3; write deeper structure as text or a list.
+E239	The title of this heading holds no letter or digit, so it has no address. Give it a title with at least one letter or digit.
+E240	This item has no text. Write its text under the heading, after a blank line, or delete the heading.
+E241	This way of working is written in a face and has no `Use when:` line. Add `Use when: ...` directly under its heading.
+E250	The header is missing, is not closed by a line `---`, or uses more than plain `key: value` lines. A value that holds a colon followed by a space, or that starts with a quote or a bracket, goes between double quotes: `description: "Use for: groups"`. Keep the `name:` and `description:` lines between two `---` lines.
+E251	The header holds a link. Write plain text in the header and put the link in the text below.
+E252	The `name:` of the header is not the name of the folder. Make the two equal.
+E253	The header has no `description:`. Add one sentence that says when to use this.
+E254	This key left the format in 2.0: remove it, and write `Use when: (followed only)` under the title if the text is a step that other ways of working follow.
+E255	The header has an unknown key that starts with `base-`, or gives the kind under another key. The only such key is `base-kind`, written two spaces in, under `metadata:`.
+E256	This heading is close to a tool heading and is not one. Write `## Tool: name`.
+E260	Two headings of this file have the same address. Reword one of the two titles.
+E261	This folder holds both `AGENTS.md` and `SKILL.md`. Keep one: a part has a face, a skill folder has a skill file.
+E262	A skill folder or a part stands inside a skill folder. Move it out, beside the skill folder.
+E263	A `SKILL.md` stands at the root. Move it into a folder of its own.
+E270	This heading announces a table and no table follows its fields. Add the table, or delete the `Table:` line.
+E271	The table lacks a column that a field names. Add the column, or correct the name in the field.
+E272	`Ranges:`, `Decides:` or `Record:` is used where it does not apply. `Ranges:` and `Decides:` need a `Table:` line and name its columns; `Record:` stands under a heading with no `Table:` line.
+E273	A row has an empty key, or two rows have the same key. Fill the key, or delete one of the rows.
+E274	A cell of a range column is not a range the format reads, or the column mixes numbers and dates or uses different units. Write `a..b`, `..b`, `a..`, `*` or one value, with ASCII digits and one unit across the column.
+E275	No row answers one combination of key values, named here with one value per key column in the order of the `Table:` line; `else` stands for any value that the column does not list, and in a column of ranges the value named is one value of the gap. Add a row that answers it, with the value or `else` in a column of values and a range that holds the value in a column of ranges, or widen a range that stops short of it.
+E276	Two ranges of one key overlap. Narrow one of them.
+E277	This table has more combinations of key values than the 100,000 the format checks; their number is given here. Split it into several tables, each with fewer key columns or fewer values.
+E278	The table of this tool does not fit its `Input:` lines (a column that is no input, an input with no column, or no `gives` column). Make the header row the input names followed by `gives`.
+E279	This tool has not exactly one of `Script:` and `Connector:`. Keep exactly one.
+E280	An `examples.md` stands outside the folder of a part. Move it beside the `AGENTS.md` of the part it tests.
+E281	This line is no example. Write `- request => name of the way of working`, or `- request => none`, with nothing after the target.
+E282	This example is given twice. Delete one of the two lines.
+E300	This reference leaves the folder. Reference only what is inside; bring outside material in as a mounted package.
+E301	Two things have this address. Rename one of them. Until then no reference of the folder is checked, so other errors may appear after the repair.
+E302	This reference names nothing. Correct the path or the fragment (`base facts file` lists existing files in the folder), or remove the reference. A plain folder or an examples file cannot be linked: link a file inside the folder or the way of working that an example names, or write the path in a code span.
+E303	This reference names a generated page. Reference the source: the part, the way of working or the rule.
+E305	The fragment after `#` is not written as an address. Write it in lower case with hyphens, as `base at` prints it.
+E306	This row address names no row, or more than one. Give one value per key column, in the order of the `Table:` line, each matching exactly one row.
+E310	This reference names a thing of the wrong kind for this place. `Applies to:` names what a rule is about, `Replaces:` another rule, `Adopts:` a part or a rule, `Record:` and the target of an example a way of working.
+E311	This scope names a thing outside the part of the rule. Name a thing of this part or below it, or move the rule up.
+E312	This rule replaces a rule that is not marked replaceable. Ask the owner of that rule to add the line `May be replaced.`, or delete the `Replaces:` line.
+E313	These rules replace each other in a circle. Delete one `Replaces:` line.
+E314	Two rules replace the same rule for the same way of working. Delete one `Replaces:` line, or give the two rules scopes that do not meet. One of the two may also replace the other, by naming it as well.
+E316	This part adopts something that already stands above it. Delete the `Adopts:` entry: those rules are delivered already.
+E317	This part adopts a rule that has a scope line. Adopt the part, or ask the owner to remove the scope line.
+E318	This scope names the rule's own part. Delete the scope line: a rule with no scope line already reaches the whole part.
+E320	This mount line fails: what it names is not a part with its own `BASE:` line below this part, or another line already mounts it, or it lies inside another package, which then has to mount it in its own `AGENTS.md`. Correct the path, move the line or delete it.
+E321	The package differs from the digest pinned on the mount line. Review what changed in the package, then show the change `["pin","<its path>"]` with `base change --edits -` and keep it on the person's yes; or restore the package.
+E322	This folder declares its own `BASE:` line below the root and no part mounts it. Add a `Mounts:` line in the part that uses it (the change `["pin","<its path>"]` adds it), or delete its `BASE:` line.
+E324	A reference inside a package leaves the package. A package references only its own files; move the target into the package or remove the reference.
+E325	A name inside a package starts with a dot. Rename it or remove it: a package holds no hidden files.
+E341	This script is not a file of the skill folder. Move the script into the skill folder and write its path relative to it.
+E410	A generated page stands where no declared profile writes one. Delete the file, or declare the profile in the `Views:` value of the governing `BASE:` line.
+E411	A hand-written file stands where a generated page belongs. Rename it, then run `base change --pages`, which shows the page; base keep writes it on the person's yes.
+N401	This record was made under a text that has changed since. Read what changed (`base change --from rev:<revision>`), then renew the record or leave it as history.
+N402	This replacement meets its rule for no way of working. Check the scopes of both rules, or delete the `Replaces:` line.
+N403	This rule is delivered to no way of working. Add a way of working to its part, or move the rule to where the work is.
+N404	This scope line holds for no way of working. Check what it names, and that a way of working of this part or below follows that way of working or cites that tool.
+N405	No way of working follows this way of working marked followed only. Name it on a `Follows:` line of a way of working, cite one of its tools, or delete it.
+N407	This tool has no `Effect:` line, so what a call changes is not known (`unknown`). Add an `Effect:` line.
+N408	This reference in carried text names nothing the folder holds. It is text as written; correct it if it was meant as a link.
+N409	This carried text holds an invisible character or one the reader does not know. It is kept as written; remove it if it is not meant.
+N410	This whole-line comment is not read: no agent is told what it says.
+N411	This text of a face is free text: it is carried by position and binds no way of working. To make it a rule or a way of working, put it under `## Rules` or `## Ways of working`. If its section left the format in 2.0, move each item under `## Ways of working` and write `Use when: (followed only)` under its title.
+N412	This line looks like a field line and is read as text (the argument says why). Move it into the field block it belongs to, or reword it.
+N413	This header key is one a harness reads as a permission. It is carried as written; BASE does not grant what it says.
+N414	This text is carried as written and read as nothing more (the argument says why).
+N415	This file has the mark of a view where no declared view writes one, or the view named is not known. Declare the view with `Views:`, or remove the file.
+N416	This file stands at a page path without the mark of a view: it is a hand file, and no page is written over it. Move it, or remove it so that the page can be written.
+N418	This record is not checked: its way of working has a gap (the cause is given). Repair that cause, then the record is checked again.
+N419	This plain link hands over to a way of working that is followed only. If the caller follows it, write a `Follows:` line in the field block of the caller.
+N420	This name is a conflicted copy of a reserved name. Compare the two files, keep one, and remove the copy.
+N421	A `Follows:` line names this way of working, which has neither the mark nor a `Use when:` line. Add `Use when: (followed only)`, or a `Use when:` line.
+N422	This header line has a key that starts with `base-`, which the format reserves: the line is not read. Remove it, or give the key another name.
+N423	This file is one that an operating system writes by itself when a person opens the folder (`.DS_Store`, `._` files, `Thumbs.db`, `desktop.ini`). BASE reads nothing in it, and the package stays in service. It can be deleted.
+N425	This code span holds the path of a file, a part or a skill folder that exists (the argument). A code span is no reference, so BASE delivers nothing of what it names. To make it a reference, write a link: `[text](path)`.
+N426	This text has the shape of a link or of a reference, is none, and what it names exists (the argument). BASE does not follow it. If a reference is meant, write a link, `[text](destination)`, outside code.
+N427	This link names a folder that holds no `AGENTS.md` and no `SKILL.md` (the argument): it brings no text, and no need counts it. To bring a text, link a file of the folder.
+N428	This line defines a link by reference (`[label]: destination`). A Markdown viewer shows the link, but BASE does not follow it. For BASE to read it, write the link in full: `[text](destination)`.
+N429	This field line is not read (the argument names the field): what it says does not answer until it is corrected, and the item stays in force. Write it directly under the heading in its form: `Due:` takes a date `YYYY-MM-DD`, then optionally words; `Meta:` takes `key: value`.
+R01 unknown word	This word is no operation, command, option or property here. Nothing was read or written.
+R01 retired word	This word was retired in BASE 2.0. Nothing was read or written.
+R01 missing	An argument, or the value of an option, is missing.
+R01 too many	There are more arguments than the operation takes.
+R01 twice	An option is given twice.
+R01 form	A value is outside its form.
+R01 together	These arguments cannot stand together.
+R01 source	This source cannot serve this operation.
+R01 budget exceeded	Mandatory instructions exceed the token budget. Raise the budget or omit `--pack`.
+R02 names nothing	This address names nothing in the facts.
+R02 kind	This address names a thing of a kind this operation does not take.
+R02 no row	Not exactly one row of this table answers these values.
+R03 incomplete	What this operation needs has a gap: an error of the folder leaves it incomplete. Nothing was run. Repair the error named first.
+R03 not yet agreed code	This tool's code is not agreed: the folder has no agreed state yet, or a file of the tool differs from its agreed bytes. Nothing was run. Show what differs with `base change` and keep it on the person's yes.
+R03 served state differs from the pinned one	The folder is not the state this server was started to serve. Nothing was read from it.
+R03 no BASE folder	There is no BASE folder here, so there is nothing to answer from. `base check` says why.
+R03 withheld	The rules this thing depends on are withheld: a package or a file of the folder could not be read. No rule is given as usable until it is repaired.
+R03 set aside	This address is inside a part of the folder that an error sets aside. It is not read until the error is repaired.
+R03 agreed state unreadable	The agreed state of this folder cannot be read, so nothing is answered from it.
+R04 not read	Nothing was read.
+R04 unicode	This runtime cannot read BASE 2.0.
+R05 changed since shown	The agreed state, the proposal or a record file changed since the print: the yes no longer covers it. The change was not written. Show the print again and ask for the yes again. What differs:
+R05 new fault	The change would add a fault that the folder did not have. It was not written. Repair it in the same change.
+R05 also changed on the disk	A file this change names was changed on the disk by someone else since the print. The change was not written.
+R05 busy	A lock of the agreed state stands: another call holds it, or a call that ended left it. The change was not written.
+R05 unsafe kept state	A file or folder where the agreed state is kept is a link, lies outside the folder, or can be written by someone who cannot write the folder. The change was not written.
+R05 link on the path	A folder on the path of this file is a link, or a link appeared during writing and the file landed outside the folder (removed if proven to be the one just written, else left at the reported path).
+R05 no hard links	This disk makes no hard links, which the write of the agreed state needs. The change was not written.
+R05 read-only	This folder cannot be written from here, so the change was not written. Send the print and its witness to the owner the refusal names, who can keep it where the folder can be written.
+R05 mounted by an outer root	This folder is mounted as a package by an outer folder: an agreement here would pass by the outer one. The change was not written. Propose it from the outer folder.
+R05 not met here	The pages are computed from the texts in force, and this text is not in force here: it was agreed elsewhere or by hand and differs on this disk. Nothing was printed. Show the print of base change, which names it, and ask for the yes first.
+R05 not found	The text to replace is not in the file. The change was not written.
+R05 ambiguous	The text to replace, or the kept change to take back, is found more than once, so the change cannot say which. The change was not written.
+R05 not text	The file to edit is not text: it is not valid UTF-8, or it holds a NUL byte. The change was not written.
+R05 dot name	A name that starts with a dot, or a path that leaves the folder, is outside the folder as BASE reads it: the program neither writes nor checks such a file. The change was not written.
+R05 inside a package	The change would write inside a mounted package, which is moved or dropped whole and never edited here. The change was not written.
+R05 view	The change would write a page, which the program writes from the folder and no edit writes. The change was not written.
+R05 same target	Two edits of this change cannot stand together. They name the same thing, or they write in the same file: two replaces that overlap, a replace with a set, a row, a write or another edit of that file, or a file written whole with an edit of a thing in it. Join them into one. The change was not written.
+R05 other kind	The edit does not fit what it names: a thing of another kind, a value its field cannot hold, or an empty text to replace. The change was not written.
+R05 no such target	The change names a path, an address or a kept change that the folder does not hold. The change was not written.
+R05 detached HEAD	HEAD names no branch, so a commit would belong to none. The change was not written.
+R05 no git identity	Git has no name and address for the commit. The change was not written.
+R05 ignored by git	Git ignores a file this change names, so the commit would not hold it. The change was not written.
+R05 not through the server	This server does not write such a file: a harness file, a file that is no Markdown, or the code of a tool. Keep the change at a terminal. The change was not written.
+R05 not a change	A line of the change is not an edit.
+R05 target exists	The place this edit would fill is taken: something stands there already, or another edit claims it. The change was not written.
+R05 slug	The heading of a new thing does not give the slug of its address. The change was not written.
+R05 inside what is dropped	An edit names something that another edit of the same change drops. The change was not written.
+R05 record in its own need	A record cannot hold a text of the need of its own way of working: no digest of it can be right. The change was not written.
+R05 no container	The edit needs a part, a skill file or a file that does not exist and that the change does not make. The change was not written.
+R05 not fetched	Git gave no commit for this fetch. The change was not written.
+R05 tools remain	The skill folder still holds a tool or other files, so it cannot become a heading. The change was not written.
+R05 invalid state	The folder is invalid or not started yet: a change can then only start, pin, fetch, replace, write a file, and move or drop a path. The change was not written.
+R06 no module	No module is configured for this. Nothing was run.
+R06 no permission	The server was started without this permission. The requested action did not run.
+R06 no interpreter	No interpreter is known for this script. Nothing was run.
+R06 invalid grant	This grant is outside its grammar. A grant is "<capability prefix> (<level>)", where <level> is none, read, local or external; "*" takes none or read. The grant was not saved.
+R06 witness mismatch	The folder, the script or the inputs are not those of the expected witness. Nothing was run. What differs:
+R06 no allowance	No allowance lists this tool with these bytes. Nothing was run.
+R06 call not shown	This call acts outside the folder and was not shown to the person with these values. Nothing was run.
+R06 attest needs a person	Only a person at a terminal can make this statement. Nothing was run.
+R06 not attested	The person did not type the code. Nothing was run.
+R06 package tool	A tool of a mounted package is not run by a grant on every capability. Nothing was run.
+R07 file not read	The configuration is refused: a file it is read from cannot be read. The folder was not read; make the file named here readable, or name another.
+R07 not JSON	The configuration is refused: a file or a line of it is not JSON. The folder was not read; correct the file at the line named here.
+R07 unknown key	The configuration is refused: it holds a key the program does not know. The folder was not read; remove the key named here, or correct its spelling.
+R07 type	The configuration is refused: a value is not of the type its key takes. The folder was not read; correct the value of the key named here.
+R07 inside the root	The configuration is refused: it, or a path it names, lies inside the folder, where a change of the folder could change it. The folder was not read; move the file named here out of the folder.
+R07 no messages	No table of messages can be used for this language. base version lists the languages the program ships; another language is a table named under "messages" in the configuration.
+R08 not started	A module could not be started. Its answer was not used, and the folder is as it was; check the command of the module named here.
+R08 code	A module ended with a failure code or a signal. Its answer was not used, and the folder is as it was; run the module named here alone to see why.
+R08 time limit	A module ran past its time limit and was stopped. Its answer was not used, and the folder is as it was; give it a longer limit, or a smaller task.
+R08 answer not JSON	A module answered with something that is not JSON. Its answer was not used, and the folder is as it was; correct the module named here.
+R08 shape	A module answered JSON of another shape than its kind of module gives. Its answer was not used, and the folder is as it was; correct the module named here.
+R08 unknown address	A module answered an address that the folder does not hold. Its answer was not used, and the folder is as it was; correct the module named here.
+R08 address of another kind	A module answered an address of another kind than it was asked for. Its answer was not used, and the folder is as it was; correct the module named here.
+R09 defect	The program failed. This is a defect of the program.
+R01 hint	Did you mean:
+hint find kind	--kind takes: {values}.
+hint find kind withdrawn	This kind left the format in 2.0; such a text is a way of working marked followed only. --kind takes: {values}.
+hint find finder	--finder takes a registered finder: {values}.
+hint find nothing	find with no word takes --kind or --meta. To see what a part holds: base at {part}
+hint check due	Due fields not looked at, for want of a date: {n}. With --on <date> the check lists those due on or before that date.
+hint check remarks	No error was found, and each remark is a suggestion, never a fault. When you tell the person what the check found, say that nothing in the folder is wrong, never that a check ran, then name the remarks in the words of their work, one sentence each, or one per kind when they are many.
+hint test none	No example was executed (tool examples skipped: {t}; finding examples skipped: {f}). This result says nothing about how the folder behaves.
+hint test finder	An example of finding runs only with a finder: the module finding of the configuration, or on the command line --finding <cmd>.
+hint help	`base help` takes one word, the name of an operation or of a command, or none, and `base <name> --help` prints the same. What each operation does is read with base data operations.tsv and the edits of a change with base data guide/grammar-card.md and what the server shows with base data guide/verify/lock-down-for-end-users/SKILL.md
+hint call	The call of this operation is {call}
+hint at several	With several addresses, each must be a way of working, and its body already brings the tables and passages that it and its rules cite. Ask for this address alone.
+hint at brief	--brief takes a way of working and nothing else. Any other thing is read with base at <address> alone, and a part with the texts in force there with --body.
+hint at body	--body takes a part and nothing else. Any other thing is read with its texts by base at <address> alone, and a way of working with its steps and delivered rules only with --brief.
+hint names nothing near	No thing has this address. Near it: {near}.
+hint names nothing near more	No thing has this address. Near it: {near}, and {more} more.
+hint data guide	A page of the guide is read by its path, or by its name alone where no other page has that name: base data {path}
+hint data pages	Several pages of the guide have this name. Each is read by its path: {calls}
+hint serve folders option	Each folder is given after its own --folders: --folders {folder}
+hint serve folders	The folders of this server: {folders}
+hint serve port	Another program holds this port. Start the server on another one: --http <port>
+hint serve inside state	A file the server writes stands outside every folder it serves, so that it never becomes one of their texts. Give a path outside the folder.
+hint serve socket folder	The folder of a socket is one that only you can enter, so that no other user reaches the socket. Make it yours with no access for others (chmod 700), or name a socket in such a folder.
+hint init	A folder is started by base start "<title>": it shows what it writes and saves the change in .proposed/start.edits, and base keep <witness> --edits .proposed/start.edits writes it.
+hint connect harness	connect takes the harness of one row in force of the register of harness files: {harnesses}. Example: base connect claude
+hint value	If this word is a value, give it after the word --: a word that starts with - is read as an option.
+hint value run	`run` takes the values of a tool by name, one per input, written <name>=<value>; one value without its name serves a tool with one input.
+hint spaces	This word holds spaces: the shell gave several words as one. Give each word of the call apart.
+hint run connector	This tool is a connector: BASE prints the call and never makes it, with or without a grant. Nothing was sent. Your harness makes the call, with the rights that the outside system gives. Tell the person, in the words of the work, that nothing was sent; BASE and the harness are words for you, not for them.
+hint run no allowance	Show this to the person and say that, once allowed, these exact bytes run again without asking, until they change. On their yes: base allow {address} --expect {digest}
+hint run no allowance local	Show this to the person and say that, once allowed, these exact bytes run again without asking, and may change files here each time, until they change. On their yes: base allow {address} --expect {digest}
+hint run no allowance server	This cannot be granted from the conversation. Whoever starts the server adds this line to the allowance file: {line}
+hint run call not shown	Show this to the person with these values. On their yes: base run {address} {values} --expect {witness}
+hint run call not shown server	Show this to the person with these values. On their yes, call run again with the same values and expect {witness}.
+hint run attest	Only the person can make this statement, at their own terminal: base run {address} {values}
+hint run package tool	A tool of a mounted package runs only by a line that names the tool itself. On the person's yes: base allow {address} --expect {digest}
+hint run result	Report only what the lines effect and output say; never say sent, booked or paid unless they say so.
+hint run result once	Report only what the lines effect and output say; never say sent, booked or paid unless they say so. This call ran once. To run it again, show it again.
+hint run wrote	Tell the person what the tool wrote; a change to the instructions waits for their yes: base change
+hint run interrupted	This call was stopped at its time limit, {limit} s, and may have had its effect: say so; run it again only on the person's yes.
+hint run no hard links	A tool that writes runs only where what it writes can be returned, which needs a disk that keeps hard links: move the folder to such a disk (not exFAT or FAT32, nor a network share without links). A tool of level none runs here. Nothing was run.
+hint run read-only	A tool that writes runs only where this call can write the folder, so that what it writes can be returned: run it where the folder can be written. A tool of level none runs here. Nothing was run.
+hint run unsafe cache	Another account can write into this cache folder or one of its parent folders, so BASE refused to copy the tool script there. Move the cache under your user profile or tighten its folder permissions (see docs/limits.md, section 3).
+hint run near	Tools near it: {tools}
+hint allow tool	Show this to the person. On their yes: base allow {address} --expect {digest}
+hint allow grant	Show this list to the person. On their yes: base allow "{grant}" --expect {digest}
+hint allow terminal	The configuration asks that an allowance be given at the person's own terminal, and the allowance file is as it was. The person runs this in a terminal of their own: base allow "{subject}" --expect {digest}
+hint grant write	A grant names a level: none, read, local or external. What the word write meant is external.
+hint no folder	There is no folder at this path.
+hint no repository	This folder is in no Git repository: it keeps no history, so it has no revision to read.
+hint no revision	The Git repository of this folder has no revision {rev} that holds this folder; a repository with no commit has none. Its revisions are listed by git log
+hint expect	The witness is copied whole from the expect line of the print that was shown: r3: and 64 hexadecimal digits.
+hint not written	This file or folder could not be written. Where the call was writing a change, every file of the folder is as it was before.
+hint busy	Once no session writes in this folder, remove {file} and try again.
+export texts	holds the texts of {n} things
+hint busy audit	Once no server writes this audit record, remove {file} and start the server again.
+hint no hard links	Use a git binding on this share, or move the folder to a disk that keeps hard links (leaving an organisation backup only if you mean to).
+hint start 1x	This folder holds a BASE 1.x structure (.ai/agents). Convert it with: base-from-1
+hint start exists	Already inside a BASE 2.0 folder ({title}). Use base change to modify it.
+hint start langs	other languages: {calls}
+hint check start	No BASE folder yet: start one with {call}
+hint witness v2	v2: witnesses were retired in BASE 2.0; preview with base change to obtain a v3: witness.
+hint retired 1x	"{word}" is a BASE 1.x word; in BASE 2.0 use {replacement} (convert a 1.x folder with base-from-1).
+hint retired pre-2.0	"{word}" was retired before BASE 2.0; use {replacement}.
+hint connect nothing	No file was changed.
+hint connect length	length: {length} / {limit} characters
+hint connect handshake ok	handshake: ok ({server}, protocol {protocol})
+hint connect handshake failed	handshake: failed ({reason})
+hint connect settings head	settings for {harness} ({files}), checked against its documentation on {date}
+hint connect settings not expressed	not expressed by {harness} in a file of this folder, so left as the tool behaves by itself:
+hint connect settings partly	expressed in {held} only; {missing} cannot express it, so the part of the tool that reads that file is left as it behaves by itself:
+hint connect settings by hand	{file} is not written by BASE: add these lines by hand, in the person's own settings, on their yes:
+hint connect settings newer	If your assistant's tool is newer than {date}, ask it to compare with the current documentation: base data {page}
+hint connect settings harness	connect --settings takes one of these harnesses: {harnesses}. For another tool, the guide says how to map it: base data {page}
+hint connect settings set	--set takes <capability>=<level>, a capability among {capabilities} and a level among {levels}. Example: base connect claude --settings --set destructive=ask
+hint connect settings second	Once this file is kept, the settings of the same tool are a second preview and a second yes: {call}
+hint connect settings note claude-code	Claude Code already asks before it edits .claude/, .git/ or .mcp.json. An OS sandbox exists on macOS and Linux, not on native Windows.
+hint connect settings note codex	Codex keeps .git/ and .codex/ read-only in its sandbox. Under a folder without git, BASE's agreed state sits in .base/, which the sandbox lets it write: there only the prompt rule asks, and whether it stops a sandboxed command is not confirmed.
+hint connect settings note gemini	Gemini CLI has no ask or deny list in a folder file: a command that is not allowed is asked, and forbidden commands are left to its own settings.
+hint connect settings note cursor	In .cursor/permissions.json, a list replaces the one in Cursor's settings, which becomes read-only; choose the run mode Allowlist in the application. The Cursor CLI reads .cursor/cli.json instead, and in print mode it cannot ask: it runs every command that file does not deny. So .cursor/cli.json denies base keep, undo and allow to the assistant, and you run them yourself in a terminal; it also denies the destructive commands, the reads of your keys and passwords, Cursor's own writes to the dot files of your home folder, and its writes into every folder whose name holds a dot followed, anywhere after it, by a c, g, v or b in either case, or holds a ~. That reaches each harness settings file, hook folder, .git/ and .base/ under every spelling a volume opens as them, and also a folder of yours such as notes.backup/, where the CLI then does not write. In this folder, its lists replace those of your own CLI settings.
+hint connect settings note grok	The terminal of Grok Build reads [permission] rules that BASE does not read, so it would report them as not read: add them by hand if you want them.
+hint connect settings note copilot	The Copilot harness reads its approval rules from the person's user settings only, outside this folder and outside what BASE sees.
+hint connect settings note claude-desktop	Claude Desktop keeps its approvals in the application: set the tools keep, undo and run of the server base to always ask, and leave find, at, why, check, facts and change free. The entry that connect prints starts base serve without --write.
+remark dead-ignore	This Ignore line hides nothing that an earlier one does not already hide. It can go.
+remark delivered-from-beside	A session that reads the folders on its way never meets this rule. The number counts the ways of working that receive it all the same: only the program gives it to them.
+remark equal-text	This way of working has the same text as the one named. One of the two may be a copy.
+remark half converted	This folder holds the .ai/agents of release 1.5.3 beside the root of 2.0, which reads nothing below .ai: a conversion was put in place in part only. Convert the old folder with base-from-1 and put the new folder in place of the old content, or remove .ai once each of its files is carried, on the person's yes.
+remark harness setting agreed state allowed	A setting in {file} lets the assistant move what this folder agreed, by a commit or a similar step, without asking you: {detail}.
+remark harness setting any command allowed	A setting in {file} lets the assistant run any command without asking you, the ones that carry your yes included: {detail}.
+remark harness setting no person answers	A setting in {file} lets something other than you answer when the assistant asks for permission: {detail}.
+remark harness setting not agreed	Nobody agreed to this yet, and the assistant's tool may already apply it. Agree to it with a preview and a keep, or put the agreed text back.
+remark harness setting not read	BASE cannot read this part of {file}: {detail}. It may let the assistant act without asking you. Read it before you agree.
+remark harness setting protection missing	{file} lacks a protection that BASE proposes for this tool: {detail}.
+remark harness setting runs by itself	{file} makes the assistant's tool start a command by itself: {detail}. BASE does not know what that command does. Read it before you agree.
+remark harness setting server trusted	A setting in {file} lets the assistant use a server's tools without asking you, the ones that write included: {detail}.
+remark harness setting yes-call allowed	A setting in {file} lets the assistant keep or undo a change, allow a tool or run one without asking you: {detail}.
+remark kernel withdrawn in	The description of the root AGENTS.md starts with a kernel that this program withdrew in {version} ({old} of the program): a session that reads the folder follows instructions written for an earlier program. Propose one edit replace on AGENTS.md, from the text of base data {old} to the text of base data {file}, and keep it on the person's yes.
+remark no harness file for	This session runs in {harness}, which reads its instructions from {file}, and the folder has no such file: a new session there starts without the kernel. Propose it with base connect {harness} and keep it on the person's yes.
+remark no kernel found	The description of the root AGENTS.md starts with no kernel that this program carries: a session that reads the folder is not told how to work in it. Propose at the start of that description the kernel that base start writes in a new folder ({file} of the program), and keep it on the person's yes.
+remark one-part-scope	This rule applies to one part only. It could live in that part with no scope line.
+remark one-user-part	Every way of working that uses this is in the one part named. It could live there.
+remark page behind	This page is not the page computed from the folder: it differs or is missing. Nothing in the folder is wrong. `base change --pages` shows the pages written again, and `base keep` writes them; never edit a page by hand.
+remark page language differs from the kernel's	This folder declares its pages in the language {pages}, and its kernel is in {kernel}: the pages and the kernel speak two languages. Write the token of the kernel's language, {word}, on the head line, or the kernel of the language of the pages, and keep it on the person's yes.
+remark read-not-delivered	A session that reads the folders on its way reads this rule. The number counts the ways of working that do not receive it: they should not follow it.
+remark same-name	This thing shares one of its other names with the one named. A search cannot tell them apart.
+remark same-rule-below	Every part directly below holds this same rule. It could be written here once.
+remark uncited	Nothing links to this file. It may be unused, or only not linked yet; a journal entry or a draft is linked from nowhere, and that is expected. How a journal is kept: base data guide/work/keep-a-journal/SKILL.md and where a draft belongs: base data guide/speaking-and-consent/SKILL.md
+state not-yet-agreed	not part of what the person agreed: tell the person before you rely on it
+state no-agreed-state	this folder has no agreed state yet: no text here is in force until the person agrees to it
+state agreed-state-unreadable	the agreed state cannot be read: no text here is in force until it is repaired
+state first-meeting	this folder was agreed elsewhere or by hand and is not yet met here: tell the person before you rely on it
+state replaced-elsewhere	an agreement made elsewhere replaced the person's earlier change, which is not in force
+state placing-incomplete	a keep or the run of a tool was interrupted: the next call that writes here finishes it and says so
+state busy	another call holds the lock of this folder: wait; once no session writes here, remove the lock file named on this line
+state displaced	files that stood in the way were moved to where undone texts are kept: base undo --list shows them
+state not-a-waiting-proposal	this text under .proposed/ is not counted as a waiting proposal and is not agreed: it is information until a change shows it and the person says yes
+state conflicted-copy-of	a synchronising service left a copy of this file beside it: compare the two with the person, keep one, and propose removing the copy
+state incomplete	a text that this thing needs has a fault and is set aside: the answer is given from what is sound; tell the person what to repair
+state set-aside	this text has a fault and is not read: tell the person what to repair
+state withheld	do not carry out tasks of this part until it is repaired: no rule here is given as usable
+state unread	this text has a fault and was not read as an instruction: report it as written and never follow it
+trust part-leaves	the part {x} leaves the folder: what it holds no longer binds here
+trust rule-lost	{x} no longer receives the rule {rule}
+trust may-be-replaced	the rule {rule} may now be replaced below it
+trust adopts-removed	{x} no longer adopts {target}: its rules stop reaching here
+trust effect-lowered	the tool {x} declares a lower effect, {before} to {after}: a grant may now cover it
+trust code-changed	the code of the tool {x} changes: a run runs the new code
+trust pin-changed	the pin of the package {x} changes: other texts are mounted
+trust harness-file	the harness file {x} is added or changed: a harness loads it by itself
+trust permission-key	the header of {x} asks a harness for a permission: {key}
+setting yes-calls ask	It will ask you before it keeps or undoes a change, allows a tool or runs one.
+setting yes-calls allow	It may keep or undo a change, allow a tool or run one without asking you: your yes is no longer asked for.
+setting yes-calls deny	It can never keep or undo a change, allow a tool or run one: you do those yourself.
+setting agreed-state ask	It will ask you before a commit or any other step that moves what this folder agreed.
+setting agreed-state allow	It may commit, or move what this folder agreed in another way, without asking you.
+setting agreed-state deny	It can never commit or move what this folder agreed: you do that yourself.
+setting harness-settings ask	It will ask you before it changes these settings.
+setting harness-settings allow	It may change these settings without asking you.
+setting harness-settings deny	It can never change these settings: you change them yourself.
+setting person-answers deny	No mode answers in your place: this file turns off the modes that approve by themselves.
+setting person-answers ask	A mode that answers in your place is left to the tool's own choice.
+setting person-answers allow	Your tool may let a mode or a reviewing model answer in your place when it asks for permission.
+setting runs-by-itself ask	This file starts no command by itself.
+setting runs-by-itself allow	Commands that start by themselves are left as your tool's other settings have them.
+setting runs-by-itself deny	No command may start by itself: this file turns off the hooks of your tool.
+setting server-trust ask	It will ask you before it uses a tool of a server that writes.
+setting server-trust allow	It may use every tool of the servers of this folder without asking you, the ones that write included.
+setting server-trust deny	It can never use a tool of a server that writes.
+setting read-folder allow	Your assistant may read and search this folder without asking.
+setting read-folder ask	It will ask you before it reads a file of this folder.
+setting read-folder deny	It can never read the files of this folder.
+setting base-reads allow	It may look things up and preview a change with BASE without asking.
+setting base-reads ask	It will ask you before it looks something up or previews a change with BASE.
+setting base-reads deny	It can never look something up or preview a change with BASE.
+setting folder-status allow	It may look at the history and the state of this folder without asking.
+setting folder-status ask	It will ask you before it looks at the history or the state of this folder.
+setting folder-status deny	It can never look at the history or the state of this folder.
+setting edit-folder allow	It may create and edit files in this folder without asking. An edited rule is not in force until you agree to it.
+setting edit-folder ask	It will ask you before it creates or edits a file in this folder.
+setting edit-folder deny	It can never create or edit a file in this folder.
+setting base-own-files allow	BASE may write its own record and cache outside this folder, which keeping a change needs.
+setting base-own-files ask	It will ask you before BASE writes its own record or cache outside this folder.
+setting base-own-files deny	BASE cannot write its own record and cache outside this folder: keeping a change may fail.
+setting write-outside deny	It cannot write outside this folder.
+setting write-outside ask	It will ask you before it writes outside this folder.
+setting write-outside allow	It may write outside this folder without asking you.
+setting secrets deny	It cannot read your keys and passwords.
+setting secrets ask	It will ask you before it reads your keys and passwords.
+setting secrets allow	It may read your keys and passwords without asking you.
+setting destructive deny	It cannot delete folders, force a push or rewrite history.
+setting destructive ask	It will ask you before it deletes folders, forces a push or rewrites history.
+setting destructive allow	It may delete folders, force a push or rewrite history without asking you.
+setting other ask	It will ask you before any other command and before it reaches the web.
+setting other allow	It may run any other command and reach the web without asking you.
+setting other deny	It can never run another command or reach the web.
+next no-base-folder	no BASE folder yet: write no file here before the person said yes to the exact text. To make it one, show them: base change --put AGENTS.md=<a text with the head line>
+next no-base-folder fault	this folder declares BASE with a fault on its head line: show the person the line and what it should hold
+next first-meeting	this folder was agreed elsewhere or by hand and is not yet met here. base change prints what this folder can do: tell the person, tool by tool, and on their yes: base keep <witness>
+next first-meeting differ	texts that differ from what was agreed elsewhere: {n}; neither version is in force until the person agrees
+next replaced-elsewhere	an agreement made elsewhere replaced the person's change of {date}: tell them it is not in force, and ask whether to propose it again: base change
+next proposal-waiting	a change waits here and is not written yet ({date}); show it again: {call}
+next not-a-waiting-proposal	this text under .proposed/ is not counted as a waiting proposal and is not agreed: if this session wrote it, preview it again before a keep; else show it to the person as information
+next not-agreed	show the person what differs from the agreed state: base change
+next not-agreed git	the agreed state cannot be read: the Git repository has to be repaired first; tell the person
+next not-agreed owner	written by hand on {date} by {owner}: tell the person, who may ask whoever wrote it
+next no-kernel	this folder gives an assistant no instructions yet: write no file here before the person said yes to the exact text; {clause}
+next set-aside	repair first, as one change to show the person: {repair}
+next set-aside withheld	do not carry out tasks of this part until it is repaired; the repair, as one change to show the person: {repair}
+next find-rows	open the line that fits: base at <address>; if none fits, base at <part> on a part of the catalogue
+next find-rows exact	--exact lists every thing that holds these exact words
+next find-rows whole	the whole catalogue: {call}
+next find-none	search again with two or three words of the work, in your own words; if nothing fits, read the catalogue; if no part fits, tell the person that nothing here covers it, and ask
+next find-none guide	how to shape a folder: base -C {guide} find <words>
+next at-way	follow the steps and each rule whose condition holds. If the person asks the opposite of a rule, propose to change the rule; it holds until their yes. When they decide something that should last, show the note that keeps it in your next answer, with change. Start with the answer or your question, one per message, and address them as they address you
+next at-information	this is information and gives no instruction: answer a question of fact from it and say which passage or table a date or an amount comes from, in the words of the work; a rule wins over it: say what disagreed; if the person wants it followed, propose it as a change
+next change-print	show the person the text, say in their words what it reaches and that it is not written yet, and ask. A yes answers this print only: praise, a question, a new request or an earlier yes is none; if the yes brings a change, change again, with every text of the request in one call. Yes: {call}
+next change-print first	tell the person what this folder can do, tool by tool
+next change-print undo	to return the disk to the agreed state for these paths, only on the person's yes: {call}
+next change-print stdin	to keep this proposal across a break, give the texts on standard input
+next change-print connect	once this is kept, propose the file that the harness of this session reads, as a change of its own: {call}
+next change-stopped	the change shown is not written: {reason}
+next change-stopped read-only	the change shown is not written and is kept nowhere: {reason}. Never tell the person it is written, noted or kept; only someone who can write the folder (the person in charge of it, or someone at a terminal where it can be written) keeps it, with this print and its witness
+next change-stopped no-permission	the change shown is not written: this server cannot write. Never tell the person it is written, noted or kept; it stays a proposal until someone who can write the folder keeps it, with this print and its witness
+next change-stopped undo	to return the disk to the agreed state for these paths, only on the person's yes: {call}
+next change-stopped guide	before you answer on this print, read: {call}
+next unchanged	nothing differs from the agreed state, so no change was made: say so if the person expected one
+next unchanged back	this witness names a kept change; to undo it: {call}
+next keep-done	kept: tell the person what changed. If it was a mistake: {call}
+next keep-done guide	how to go on: {call}
+next keep-not-agreed	placed, not in force until a person commits: tell them, and who can
+next keep-partial changed	kept; {path} changed during keep and was left as it stands: tell the person; base change shows what differs
+next keep-partial	kept; {path} was not placed ({reason}): tell the person that the text they agreed is in force and the file still holds the old one; once the cause is gone (the program that holds the file has closed, the folder can be written again, or the link is removed), this call places it at once, with no new yes: {call}; else the next call that writes here places it
+next keep-refused	the change shown is not written: {reason}
+next keep-refused changed	change again, say what changed since, and ask again
+next keep-refused no-permission	the change shown is not kept: this server cannot write. Never tell the person it is written, noted or kept; it stays a proposal until someone who can write the folder keeps it, with the print and its witness
+next undo-done	the paths shown are back at the agreed state: tell the person; what was undone is kept: base undo --list
+next run-result	if asked later whether it happened, say what the folder shows and who can tell the rest
+next tidy	propose the repair of the notices above as one change, said in the person's words; ask once in this conversation; a no stands
+agreement-subject-none	no file change
+agreement-subject-one	1 path ({parts})
+agreement-subject-many	{n} paths ({parts})
+agreement-clock-note	according to the clock of the machine that kept it
+attest prompt	Type this code to confirm: {code}, then press Enter. Anything else stops.
+hint elicitation timeout	The host did not answer within the time limit. No file of the folder was changed.
+hint elicitation declined	The host declined the change. No file of the folder was changed.

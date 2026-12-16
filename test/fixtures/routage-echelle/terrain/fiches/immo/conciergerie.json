@@ -1,0 +1,453 @@
+{
+ "agent": {
+  "id": "conciergerie",
+  "title": "Conciergerie et voisinage",
+  "description": "Encadre les concierges et règle la vie commune dans les immeubles: nuisances, règles de maison, buanderies, places de parc, déchets, sécurité des communs.",
+  "use_when": "Quand la demande concerne un ou une concierge, un problème entre voisin·es ou l'usage des parties communes d'un immeuble.",
+  "keywords": [
+   "concierge",
+   "nuisances",
+   "buanderie",
+   "places de parc",
+   "communs"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "plainte-bruit-premier-signalement",
+   "title": "Plainte pour bruit, premier signalement",
+   "description": "Traitement d'une première plainte de voisinage pour bruit.",
+   "use_when": "Quand un ou une locataire se plaint du bruit d'un voisin ou d'une voisine pour la première fois.",
+   "keywords": [
+    "bruit",
+    "plainte",
+    "voisinage"
+   ],
+   "examples": [
+    "La locataire du 3e se plaint de musique tard le soir chez le voisin du dessus."
+   ],
+   "avoid_when": [
+    "Si un courrier a déjà été envoyé à la même personne: avertissement pour nuisances répétées."
+   ],
+   "etapes": [
+    "Demander les dates et heures précises",
+    "Vérifier auprès du ou de la concierge et d'un autre ménage",
+    "Envoyer un courrier de rappel courtois à la personne visée",
+    "Noter la plainte dans le dossier de l'immeuble"
+   ]
+  },
+  {
+   "id": "nuisances-repetees-avertissement",
+   "title": "Avertissement pour nuisances répétées",
+   "description": "Avertissement écrit formel après un premier rappel resté sans effet.",
+   "use_when": "Quand les plaintes continuent après un premier courrier.",
+   "keywords": [
+    "nuisances",
+    "avertissement",
+    "récidive"
+   ],
+   "examples": [
+    "Troisième plainte en deux mois contre le même locataire."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Réunir les plaintes écrites d'au moins deux ménages",
+    "Envoyer l'avertissement en recommandé avec rappel des règles de maison",
+    "Proposer une rencontre entre les parties",
+    "Transmettre le dossier à l'équipe location si une résiliation est envisagée"
+   ]
+  },
+  {
+   "id": "plan-de-buanderie",
+   "title": "Plan de buanderie",
+   "description": "Établissement ou refonte du tournus de lessive d'un immeuble.",
+   "use_when": "Quand il faut créer ou modifier le planning de la buanderie.",
+   "keywords": [
+    "buanderie",
+    "tournus",
+    "planning"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Compter les ménages et les machines",
+    "Répartir les créneaux par appartement",
+    "Afficher le plan et le remettre aux nouveaux ménages",
+    "Prévoir un créneau libre par semaine"
+   ]
+  },
+  {
+   "id": "conflit-de-buanderie",
+   "title": "Conflit de buanderie",
+   "description": "Règlement d'un désaccord entre locataires sur l'usage de la buanderie.",
+   "use_when": "Quand des locataires se disputent un créneau ou l'état de la buanderie.",
+   "keywords": [
+    "buanderie",
+    "conflit"
+   ],
+   "examples": [
+    "Deux locataires se disputent le jeudi matin à la buanderie."
+   ],
+   "avoid_when": [
+    "Pour refaire tout le planning: plan de buanderie."
+   ],
+   "etapes": [
+    "Entendre les deux ménages",
+    "Rappeler le plan affiché",
+    "Trancher par écrit en cas de désaccord persistant",
+    "Demander au ou à la concierge un contrôle pendant un mois"
+   ]
+  },
+  {
+   "id": "place-parc-visiteurs-macarons",
+   "title": "Macarons et places visiteurs",
+   "description": "Gestion des autorisations de stationnement sur les places visiteurs et communes.",
+   "use_when": "Quand il faut attribuer ou renouveler des macarons de stationnement.",
+   "keywords": [
+    "places de parc",
+    "macaron",
+    "visiteurs"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier le nombre de macarons par ménage",
+    "Enregistrer la plaque du véhicule",
+    "Remettre le macaron contre signature",
+    "Retirer le macaron au départ du ménage"
+   ]
+  },
+  {
+   "id": "vehicule-ventouse-stationnement",
+   "title": "Véhicule ventouse",
+   "description": "Traitement d'un véhicule garé sans droit ou abandonné sur le terrain de l'immeuble.",
+   "use_when": "Quand un véhicule occupe une place sans autorisation ou depuis longtemps.",
+   "keywords": [
+    "stationnement abusif",
+    "véhicule",
+    "mise à ban"
+   ],
+   "examples": [
+    "Une voiture sans plaques traîne sur la place 9 depuis un mois."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Photographier le véhicule et relever la plaque",
+    "Poser un avis sur le pare-brise avec un délai",
+    "Vérifier que la mise à ban de la parcelle est en vigueur",
+    "Dénoncer ou faire enlever le véhicule à l'échéance"
+   ]
+  },
+  {
+   "id": "remplacement-concierge-absence-imprevue",
+   "title": "Remplacement au pied levé",
+   "description": "Organisation du remplacement quand le ou la concierge est absent·e sans préavis.",
+   "use_when": "Quand un ou une concierge est malade ou accidenté·e du jour au lendemain.",
+   "keywords": [
+    "concierge",
+    "remplacement",
+    "absence"
+   ],
+   "examples": [
+    "Le concierge des Tilleuls s'est cassé le bras ce matin."
+   ],
+   "avoid_when": [
+    "Pour des vacances annoncées: remplacement planifié."
+   ],
+   "etapes": [
+    "Lister les tâches qui ne peuvent pas attendre: conteneurs, entrée, neige",
+    "Appeler le ou la concierge de l'immeuble voisin ou l'entreprise de remplacement",
+    "Informer les locataires par affichage",
+    "Annoncer l'absence aux RH du groupe pour le salaire et le certificat"
+   ]
+  },
+  {
+   "id": "remplacement-concierge-vacances",
+   "title": "Remplacement planifié",
+   "description": "Organisation du remplacement pendant les vacances ou un congé annoncé.",
+   "use_when": "Quand un ou une concierge annonce ses vacances.",
+   "keywords": [
+    "concierge",
+    "vacances",
+    "remplacement"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Pour une absence du jour au lendemain: remplacement au pied levé."
+   ],
+   "etapes": [
+    "Valider les dates au moins un mois avant",
+    "Désigner la personne remplaçante et lui remettre clés et consignes",
+    "Afficher le nom et le numéro de la personne remplaçante",
+    "Faire un point au retour"
+   ]
+  },
+  {
+   "id": "cdc-poste-concierge",
+   "title": "CDC concierge",
+   "description": "Rédaction ou mise à jour du cahier des charges d'un poste de conciergerie.",
+   "use_when": "Quand il faut définir ou revoir les tâches d'un ou une concierge.",
+   "keywords": [
+    "cahier des charges",
+    "concierge",
+    "tâches"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Relever les surfaces, les extérieurs et les installations de l'immeuble",
+    "Lister les tâches avec leur fréquence",
+    "Estimer les heures et le taux d'activité",
+    "Faire signer le cahier des charges et le joindre au contrat"
+   ]
+  },
+  {
+   "id": "tournee-de-controle",
+   "title": "Tournée de contrôle",
+   "description": "Visite périodique d'un immeuble pour vérifier le travail de conciergerie.",
+   "use_when": "Quand une visite de contrôle d'immeuble est due.",
+   "keywords": [
+    "contrôle",
+    "tournée",
+    "propreté"
+   ],
+   "examples": [
+    "Je fais la tournée des Saules demain, sors-moi la grille de contrôle."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Parcourir entrée, cages, caves, buanderie, local à conteneurs et extérieurs",
+    "Remplir la grille de contrôle avec photos",
+    "Discuter des écarts avec le ou la concierge",
+    "Fixer un délai de correction"
+   ]
+  },
+  {
+   "id": "depot-sauvage-encombrants",
+   "title": "Dépôt sauvage",
+   "description": "Enlèvement d'objets abandonnés dans les communs ou aux abords, et recherche de la personne responsable.",
+   "use_when": "Quand des meubles ou des sacs sont abandonnés hors des conteneurs.",
+   "keywords": [
+    "déchets",
+    "encombrants",
+    "dépôt sauvage"
+   ],
+   "examples": [
+    "Quelqu'un a laissé un canapé et deux matelas devant le local à conteneurs."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Photographier le dépôt et chercher un indice sur son origine",
+    "Afficher un avis avec un délai d'enlèvement de cinq jours",
+    "Faire évacuer à l'échéance",
+    "Refacturer à la personne identifiée, sinon imputer à l'immeuble"
+   ]
+  },
+  {
+   "id": "conteneurs-et-tri",
+   "title": "Conteneurs et tri",
+   "description": "Adaptation du nombre de conteneurs, des jours de sortie et des consignes de tri.",
+   "use_when": "Quand les conteneurs débordent ou que la commune change ses règles de collecte.",
+   "keywords": [
+    "conteneurs",
+    "tri",
+    "collecte"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Relever la fréquence des débordements avec le ou la concierge",
+    "Consulter le calendrier de collecte de la commune",
+    "Commander ou retirer des conteneurs",
+    "Mettre à jour l'affichage des consignes"
+   ]
+  },
+  {
+   "id": "encombrement-des-communs",
+   "title": "Encombrement des communs",
+   "description": "Dégagement des cages d'escalier, paliers et caves communes occupés par des affaires privées.",
+   "use_when": "Quand des affaires personnelles encombrent un passage commun.",
+   "keywords": [
+    "cage d'escalier",
+    "voies de fuite",
+    "encombrement"
+   ],
+   "examples": [
+    "Poussettes et armoire à chaussures sur le palier du 2e."
+   ],
+   "avoid_when": [
+    "Si personne ne revendique les objets: dépôt sauvage."
+   ],
+   "etapes": [
+    "Constater et photographier",
+    "Écrire au ménage concerné en rappelant les voies de fuite",
+    "Contrôler après dix jours",
+    "Faire déplacer les objets en cave aux frais du ménage en cas de refus"
+   ]
+  },
+  {
+   "id": "circulaire-regles-maison",
+   "title": "Circulaire règles de maison",
+   "description": "Rappel général des règles de maison adressé à tous les ménages d'un immeuble.",
+   "use_when": "Quand un problème touche tout l'immeuble et qu'il n'y a pas de responsable identifié.",
+   "keywords": [
+    "règles de maison",
+    "circulaire",
+    "affichage"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Identifier la règle en cause dans les règles et usages locatifs",
+    "Rédiger une circulaire courte, sans viser personne",
+    "Distribuer dans les boîtes aux lettres et afficher dans l'entrée",
+    "Vérifier l'effet après un mois"
+   ]
+  },
+  {
+   "id": "plainte-animaux-immeuble",
+   "title": "Plainte animaux",
+   "description": "Traitement d'une plainte liée à un animal: aboiements, saleté, chien non tenu.",
+   "use_when": "Quand un animal cause des nuisances dans l'immeuble.",
+   "keywords": [
+    "animaux",
+    "chien",
+    "nuisances"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Recueillir les faits datés",
+    "Vérifier avec l'équipe location si la détention est autorisée par le bail",
+    "Écrire au ou à la détenteur·trice",
+    "Passer à l'avertissement si rien ne change"
+   ]
+  },
+  {
+   "id": "signalement-panne-communs",
+   "title": "Signalement de panne dans les communs",
+   "description": "Transmission d'un défaut technique constaté par le ou la concierge, uniquement pour le relevé et le signalement (la réparation relève d'entretien et travaux).",
+   "use_when": "Quand un ou une concierge signale une lampe, un interphone ou une porte en panne.",
+   "keywords": [
+    "panne",
+    "communs",
+    "signalement"
+   ],
+   "examples": [
+    "Le concierge dit que l'éclairage du parking ne marche plus."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Faire préciser l'emplacement et le défaut",
+    "Régler sur place ce qui relève du petit entretien du cahier des charges",
+    "Transmettre le reste à l'équipe entretien et travaux",
+    "Informer les locataires si la panne dure"
+   ]
+  },
+  {
+   "id": "securite-porte-entree-codes",
+   "title": "Porte d'entrée et codes",
+   "description": "Mesures quand la porte d'immeuble reste ouverte ou que le code circule.",
+   "use_when": "Quand des personnes étrangères à l'immeuble entrent ou que le code d'accès est connu de tous.",
+   "keywords": [
+    "sécurité",
+    "code",
+    "porte d'entrée"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Si la serrure ou le ferme-porte est cassé: signalement de panne dans les communs."
+   ],
+   "etapes": [
+    "Constater avec le ou la concierge",
+    "Faire changer le code et le communiquer ménage par ménage",
+    "Rappeler par affichage de ne pas bloquer la porte",
+    "Signaler à la police toute intrusion répétée"
+   ]
+  },
+  {
+   "id": "perte-cle-communs",
+   "title": "Perte de clé des communs",
+   "description": "Remplacement d'une clé de buanderie, de local ou de passe perdue.",
+   "use_when": "Quand un ou une locataire ou un ou une concierge a perdu une clé donnant accès aux communs.",
+   "keywords": [
+    "clé",
+    "perte",
+    "cylindre"
+   ],
+   "examples": [
+    "La locataire du 1er a perdu sa clé de buanderie."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Identifier la clé et ce qu'elle ouvre",
+    "Évaluer s'il faut changer le cylindre",
+    "Commander la clé avec la carte de sécurité",
+    "Facturer le remplacement à la personne responsable"
+   ]
+  },
+  {
+   "id": "deneigement-et-salage",
+   "title": "Déneigement et salage",
+   "description": "Organisation du service hivernal des accès de l'immeuble.",
+   "use_when": "Quand il faut préparer la saison d'hiver ou réagir à une chute de neige.",
+   "keywords": [
+    "neige",
+    "salage",
+    "service hivernal"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier avant novembre le stock de sel et le matériel",
+    "Confirmer qui déneige: concierge ou entreprise",
+    "Fixer l'heure à laquelle les accès doivent être dégagés",
+    "Tenir le journal des passages"
+   ]
+  },
+  {
+   "id": "traiter-une-reclamation",
+   "title": "Traiter une réclamation",
+   "description": "Réponse à une plainte de locataires sur le travail du ou de la concierge.",
+   "use_when": "Quand des locataires se plaignent de la propreté ou du comportement du ou de la concierge.",
+   "keywords": [
+    "réclamation",
+    "concierge",
+    "propreté"
+   ],
+   "examples": [
+    "Pétition de six locataires: la cage d'escalier n'est plus nettoyée."
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Enregistrer la plainte et ses signataires",
+    "Faire une tournée de contrôle sans prévenir",
+    "Entendre le ou la concierge",
+    "Répondre aux locataires et fixer un contrôle de suivi"
+   ]
+  },
+  {
+   "id": "demande-urgente-communs",
+   "title": "Demande urgente",
+   "description": "Réaction à un appel urgent concernant les communs en dehors du travail planifié, sauf dégât d'eau ou incendie (sinistres d'immeuble).",
+   "use_when": "Quand un danger ou un blocage dans les communs demande une intervention le jour même.",
+   "keywords": [
+    "urgent",
+    "danger",
+    "communs"
+   ],
+   "examples": [
+    "Du verre cassé plein l'entrée et le concierge est en congé."
+   ],
+   "avoid_when": [
+    "En cas d'eau qui coule ou de feu: sinistres d'immeuble."
+   ],
+   "etapes": [
+    "Qualifier le danger pour les personnes",
+    "Joindre le ou la concierge ou la personne de piquet",
+    "Faire sécuriser et baliser",
+    "Consigner l'intervention et sa durée"
+   ]
+  }
+ ]
+}

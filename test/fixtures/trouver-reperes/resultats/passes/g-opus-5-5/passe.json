@@ -1,0 +1,11 @@
+{
+ "bras": "dix",
+ "variante": "reperes-corps",
+ "cartes": "reperes",
+ "requetes": "requetes-opus-5-5",
+ "taille": 28,
+ "n": 112,
+ "lots": 4,
+ "octets_candidats_moyenne": 5132,
+ "octets_candidats_max": 6385
+}

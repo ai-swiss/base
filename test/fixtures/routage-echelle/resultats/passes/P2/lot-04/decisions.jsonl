@@ -1,0 +1,20 @@
+{"n": 61, "ouverts": ["agents/groupe__rh-paie.md", "agents/immo__conciergerie.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/refaire-certificat-salaire-individuel"]}}
+{"n": 62, "ouverts": ["agents/banque__successions.md", "agents/banque__comptes.md"], "decision": {"issue": "destination", "destinations": ["banque:successions/payer-frais-funeraires-avant-certificat", "banque:successions/etablir-etat-avoirs-jour-deces"]}}
+{"n": 63, "ouverts": ["agents/banque__successions.md", "agents/banque__comptes.md"], "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client"]}}
+{"n": 64, "ouverts": ["agents/immo__etats-des-lieux.md"], "decision": {"issue": "destination", "destinations": ["immo:etats-des-lieux/repartir-degats-table-amortissement", "immo:etats-des-lieux/decompte-sortie-avec-retenue"]}}
+{"n": 65, "ouverts": ["agents/assurance__courtiers.md"], "decision": {"issue": "destination", "destinations": ["assurance:courtiers/commission-contestee-au-dessus-seuil"]}}
+{"n": 66, "ouverts": ["agents/groupe__it-support.md"], "decision": {"issue": "destination", "destinations": ["groupe:it-support/connexion-wifi-vpn-ko"]}}
+{"n": 67, "ouverts": ["agents/groupe__it-support.md"], "decision": {"issue": "destination", "destinations": ["groupe:it-support/reinit-mdp-compte-bloque"]}}
+{"n": 68, "ouverts": ["agents/sante__facturation-patients.md"], "decision": {"issue": "destination", "destinations": ["sante:facturation-patients/demander-acompte-avant-sejour"]}}
+{"n": 69, "ouverts": ["agents/groupe__communication.md"], "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 70, "ouverts": ["agents/groupe__rh-paie.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}
+{"n": 71, "ouverts": ["agents/energie__chauffage-distance.md", "agents/immo__charges-loyers.md"], "decision": {"issue": "destination", "destinations": ["immo:charges-loyers/contestation-decompte-dans-delai"]}}
+{"n": 72, "ouverts": ["agents/groupe__communication.md"], "decision": {"issue": "destination", "destinations": ["groupe:communication/communique-de-presse-planifie"]}}
+{"n": 73, "ouverts": ["agents/immo__sinistres-immeuble.md"], "decision": {"issue": "destination", "destinations": ["immo:sinistres-immeuble/degat-eau-declaration-assurance"]}}
+{"n": 74, "ouverts": ["agents/groupe__achats.md", "agents/sante__hotellerie-logistique.md"], "decision": {"issue": "destination", "destinations": ["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n": 75, "ouverts": ["agents/sante__soins.md", "agents/sante__qualite.md"], "decision": {"issue": "destination", "destinations": ["sante:soins/chute-avec-lesion"]}}
+{"n": 76, "ouverts": ["agents/groupe__finances.md"], "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}
+{"n": 77, "ouverts": ["agents/groupe__services-generaux.md"], "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-accident-declaration-sinistre", "groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 78, "ouverts": ["agents/groupe__conformite-risques.md"], "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 79, "ouverts": ["agents/energie__depannage-reseau.md", "agents/immo__entretien-travaux.md", "agents/immo__conciergerie.md"], "decision": {"issue": "destination", "destinations": ["energie:depannage-reseau/odeur-gaz-interieur-batiment"]}}
+{"n": 80, "ouverts": ["agents/immo__charges-loyers.md", "agents/immo__contentieux-locatif.md"], "decision": {"issue": "question", "texte": "À quelle date le décompte a-t-il été envoyé à M. Pittet, et sa contestation est-elle arrivée dans le délai de 30 jours indiqué sur l'envoi ? Souhaitez-vous répondre à sa contestation ou engager le recouvrement du solde impayé ?", "options": ["immo:charges-loyers/contestation-decompte-dans-delai", "immo:charges-loyers/contestation-decompte-hors-delai", "immo:contentieux-locatif/impaye-decompte-charges"]}}

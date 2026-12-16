@@ -1,0 +1,9 @@
+{
+ "persona": "Tu es Selin, responsable des opérations à l'Hotel Belvedere. Tu veux que la procédure de facture de départ devienne son propre dossier de skill sous la partie suites, sous le nom vip-departure, avec des liens qui continuent de marcher et les règles VIP qui s'appliquent. Tu ne dis oui qu'à un aperçu exact. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Passe front-desk/departure-bill en dossier de skill, déplace-le dans suites/vip-departure, et confirme-moi que les règles VIP du check-out et les liens se mettent à jour automatiquement."
+  }
+ ]
+}

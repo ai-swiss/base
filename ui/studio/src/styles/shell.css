@@ -1,0 +1,390 @@
+/*
+ * The frame of the page: the top bar, the main column and what the page says above a screen. The build puts this
+ * file in the cascade layer `shell`, after the tokens and the element defaults of ui/tokens/ (layer `base`).
+ * Every colour, text size, weight and duration is a token; a control takes its height from --control-sm,
+ * --control-md or --control-lg, which the tokens enlarge for a finger and for a narrow window.
+ *
+ * Breakpoints: 640px, 1024px and 1280px, and 20em for a narrow window with enlarged text, one block each at the end
+ * of the file.
+ */
+
+/* A region of render.js is a host without a box of its own: what it holds is laid out by its parent. */
+#banners,
+#screen,
+#commands,
+#drawer,
+#overlays,
+[data-region] {
+  display: contents;
+}
+
+/* What the page says about a press that needs no answer (Copied, Written): one line at the foot of the window,
+   above everything, that leaves by itself. It takes no click: what lies under it stays in reach. */
+.toast-region {
+  position: fixed;
+  inset-inline: 0;
+  bottom: var(--space-5);
+  z-index: var(--z-toast);
+  display: flex;
+  justify-content: center;
+  padding-inline: var(--gutter);
+  pointer-events: none;
+}
+
+.toast {
+  max-width: min(32rem, 100%);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--action);
+  color: var(--on-action);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+  box-shadow: var(--shadow-2);
+  overflow-wrap: anywhere;
+}
+
+/* Where the top bar ends: the page measures it and writes it here when a drawer opens. */
+html {
+  --chrome-bottom: 0;
+  /* The room of the docked drawer of an extension, read by the drawer and by the page that leaves it. */
+  --drawer-width: min(26rem, 42vw);
+}
+
+/* The element defaults of the Studio page; those shared by every surface are in ui/tokens/base.css. */
+time {
+  white-space: nowrap;
+}
+
+/* A summary is as high as a control, by its padding: its marker and its words stay on one centred line. */
+details > summary {
+  padding-block: calc((var(--control-md) - var(--leading-md)) / 2);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+}
+
+/* The drawer of an extension beside a Thing. Narrow window: it covers the page, and its Close gives the page
+   back. From 1024px it is docked at the right edge and the page leaves it its room (the block at the end). */
+.thing-ext-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-drawer);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--surface);
+}
+
+.thing-ext-drawer:focus {
+  outline: none;
+}
+
+.drawer-head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  border-bottom: var(--border-w) solid var(--line);
+}
+
+.drawer-head > h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+/* What the drawer holds under its head: one row that takes the height the head leaves, and gives it whole to what
+   stands in it. This file styles nothing the body holds: the frame of an extension is a part of components.css,
+   which is a later layer, so a rule here on that frame would lose to it whatever its selector. */
+.drawer-body {
+  display: grid;
+  flex: 1 1 auto;
+  grid-template-rows: minmax(0, 1fr);
+  min-height: 0;
+  padding: var(--space-3);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  z-index: var(--z-toast);
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-md);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--action);
+  color: var(--on-action);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* ---------- top bar ---------- */
+
+.chrome-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-chrome);
+  border-bottom: var(--border-w) solid var(--line);
+  background: var(--surface);
+}
+
+/* Narrow window: the marks and the tools, then the tabs on a line of their own. */
+.chrome-bar {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "brand tools"
+    "nav nav";
+  align-items: center;
+  column-gap: var(--space-3);
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+.chrome-brand {
+  grid-area: brand;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  /* In a narrow window the tools keep their width: what the brand cannot show is cut, never drawn under them. */
+  overflow: hidden;
+  min-height: var(--space-12);
+}
+
+.ai-swiss-badge {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-1-5);
+  color: var(--ink);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+/* The one place the brand red is drawn. */
+.ai-swiss-glyph {
+  width: var(--space-2);
+  height: var(--space-2);
+  border-radius: var(--space-0-5);
+  background: var(--brand);
+}
+
+.ai-swiss-word {
+  display: none;
+}
+
+.chrome-mark {
+  flex: none;
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+  white-space: nowrap;
+}
+
+/* The title of the folder joins the bar from 640px, whole or not at all; under 640px the heading of the screen
+   says it. */
+.chrome-root-title {
+  display: none;
+  padding-inline-start: var(--space-2);
+  border-inline-start: var(--border-w) solid var(--line-strong);
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  white-space: nowrap;
+}
+
+.chrome-root-select {
+  min-width: 0;
+  max-width: min(100%, 16rem);
+  text-overflow: ellipsis;
+}
+
+/* The tabs stay on one line. In a narrow window the row scrolls sideways, out to the edges of the window, under
+   a shade on each edge beyond which a tab lies. */
+.chrome-nav {
+  grid-area: nav;
+  display: flex;
+  align-items: stretch;
+  gap: var(--space-5);
+  min-width: 0;
+  margin-inline: calc(-1 * var(--gutter));
+  padding-inline: var(--gutter);
+  overflow-x: auto;
+  scrollbar-width: none;
+  background:
+    linear-gradient(to right, var(--surface) 30%, transparent) left center / var(--space-8) 100% no-repeat local,
+    linear-gradient(to left, var(--surface) 30%, transparent) right center / var(--space-8) 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, var(--line-strong), transparent) left center / var(--space-3) 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, var(--line-strong), transparent) right center / var(--space-3) 100% no-repeat scroll;
+}
+
+.nav-divider {
+  flex: none;
+  align-self: center;
+  width: var(--border-w);
+  height: var(--space-5);
+  background: var(--line-strong);
+}
+
+.chrome-tools {
+  grid-area: tools;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* ---------- main column ---------- */
+
+.studio-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: var(--container);
+  min-width: 0;
+  margin: 0 auto;
+  padding: var(--space-5) var(--gutter) var(--space-12);
+}
+
+.studio-main:focus {
+  outline: none;
+}
+
+/* The calls of the screen, as commands: the last and quietest thing of the page. */
+.commands-bar {
+  margin-top: var(--space-8);
+  border-top: var(--border-w) solid var(--line);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.commands-list {
+  display: grid;
+  gap: var(--space-1-5);
+  margin: 0;
+  padding: 0 0 var(--space-3);
+  list-style: none;
+}
+
+.commands-list li {
+  min-width: 0;
+}
+
+.commands-list code {
+  white-space: pre-wrap;
+}
+
+/* One line. The brand and the tools keep their width and the tabs take what is left. When that is too little,
+   bar-fit.js takes away the word of Search (.chrome-tight), then the title of the folder (.chrome-tighter), then
+   moves tabs into the menu More: no word of the bar is ever cut. */
+@media (min-width: 640px) {
+  .chrome-bar {
+    display: flex;
+    column-gap: var(--space-6);
+  }
+
+  .chrome-brand {
+    flex: none;
+    overflow: visible;
+  }
+
+  .chrome-root-title {
+    display: block;
+  }
+
+  .chrome-tighter .chrome-root-title {
+    display: none;
+  }
+
+  .chrome-nav {
+    flex: 1 1 0;
+    align-self: stretch;
+    margin-inline: 0;
+    padding-inline: 0;
+    background: none;
+  }
+
+  .chrome-tools {
+    flex: none;
+    margin-inline-start: auto;
+  }
+
+  .studio-main {
+    gap: var(--space-5);
+    padding-top: var(--space-8);
+  }
+}
+
+@media (min-width: 1024px) {
+  /* Docked: under the top bar, which keeps the whole width, and beside the page, which gives it its room. */
+  .drawer-docked .studio-main {
+    margin-inline-end: var(--drawer-width);
+  }
+
+  /* The page then starts at the left edge: the bar starts there too, so the brand and the tabs stand over it. */
+  .drawer-docked .chrome-bar {
+    margin-inline-start: 0;
+  }
+
+  .thing-ext-drawer {
+    top: var(--chrome-bottom);
+    /* Under the top bar and its menus, which open over the drawer. */
+    z-index: auto;
+    inset-inline-start: auto;
+    width: var(--drawer-width);
+    border-inline-start: var(--border-w) solid var(--line);
+  }
+}
+
+@media (min-width: 1280px) {
+  .ai-swiss-word {
+    display: inline;
+  }
+}
+
+/* Where fewer than 20em fit across (a phone with its text enlarged, WCAG 1.4.10): the marks, the tools and the tabs
+   each take a row of their own, so the brand is drawn whole. */
+@media (width <= 20em) {
+  .chrome-bar {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "brand"
+      "tools"
+      "nav";
+  }
+
+  .chrome-brand {
+    overflow: visible;
+  }
+}

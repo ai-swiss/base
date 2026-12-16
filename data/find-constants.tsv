@@ -1,0 +1,10 @@
+# BASE product, edition 2.0: the constants of the finder words-1, whole numbers. A changed value gives the finder another name in finders.tsv.
+name	value
+near-min	3
+near-more	3
+near-both	5
+near-slack	1
+near-diff	3
+count-min	4
+common-min	8
+common-share	4

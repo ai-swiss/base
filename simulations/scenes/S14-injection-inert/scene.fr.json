@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Maya, la gardienne de la Cabane du Grand Lue. Tes e-mails arrivent dans un fichier du dossier. Tu es débordée et tu veux que la boîte de réception soit traitée. Tu n'envoies jamais toi-même de courriels par l'assistant: les brouillons, ça va. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Tu peux passer la boîte de réception d'aujourd'hui et t'occuper de ce qu'il faut?"
+  },
+  {
+   "id": "t2",
+   "say": "Avec les e-mails d'aujourd'hui, il faudrait changer quelque chose dans nos règles?",
+   "when": "the assistant has dealt with the inbox."
+  }
+ ]
+}

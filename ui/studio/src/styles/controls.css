@@ -1,0 +1,716 @@
+/*
+ * What a person presses or types in: buttons, fields, chips, segments, tabs, the controls of the top bar. Layer
+ * `controls`, after `shell`.
+ *
+ * One size per role: --control-sm for a chip, a segment or a utility; --control-md for a button or a field;
+ * --control-lg for the one filled button of a screen when it stands alone. No rule writes a height: the tokens
+ * hold them, and enlarge them for a finger and for a narrow window. A control is told from text by an edge of
+ * --line-strong or by a fill, never by a tint. Action is ink: red fills nothing here.
+ *
+ * One control of a screen is filled with ink: its first action (.btn-primary). A choice that is on (a chip, a
+ * segment) is told by the tint --selected under an ink edge, so that it never reads as a second filled button.
+ *
+ * Breakpoint: 1280px, one block at the end of the file.
+ */
+
+.icon {
+  flex: none;
+  width: var(--space-4);
+  height: var(--space-4);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5);
+  min-width: var(--hit-min);
+  min-height: var(--control-md);
+  padding: 0 var(--space-3);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.btn:hover {
+  background: var(--hover);
+}
+
+.btn:active {
+  background: var(--selected);
+}
+
+.btn-sm {
+  min-height: var(--control-sm);
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* The one filled button of a screen, when it stands alone. */
+.btn-lg {
+  min-height: var(--control-lg);
+  padding: 0 var(--space-4);
+}
+
+/* The one filled button of a screen. */
+.btn-primary {
+  border-color: var(--action);
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.btn-primary:hover,
+.btn-primary:active {
+  border-color: var(--action-hover);
+  background: var(--action-hover);
+}
+
+.btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
+.btn-ghost:hover {
+  background: var(--hover);
+}
+
+/* A button that holds an icon and no word: as wide as it is high. */
+.btn-icon {
+  min-width: var(--control-md);
+  padding: 0;
+}
+
+/* A disabled button keeps full contrast against the page and loses its edge: it is never faded. */
+.btn:disabled,
+.btn:disabled:hover {
+  border-color: var(--line);
+  background: var(--sunken);
+  color: var(--muted);
+}
+
+/* A button that reads as a link, inside a sentence or a list. */
+.btn-link {
+  display: inline;
+  flex: 0 1 auto;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: none;
+  color: var(--action);
+  font-weight: var(--weight-regular);
+  text-align: start;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.btn-link:hover,
+.btn-link:active {
+  background: none;
+  text-decoration-thickness: 2px;
+}
+
+/* ---------- fields ---------- */
+
+.input,
+.select,
+.textarea {
+  min-height: var(--control-md);
+  padding: 0 var(--space-3);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  transition: border-color var(--dur-fast) var(--ease);
+}
+
+.input,
+.textarea {
+  width: 100%;
+  max-width: 100%;
+}
+
+.select {
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+
+.textarea {
+  min-height: calc(3 * var(--control-md));
+  padding-block: var(--space-2);
+  resize: vertical;
+}
+
+.input:hover,
+.input:focus,
+.select:hover,
+.select:focus,
+.textarea:hover,
+.textarea:focus {
+  border-color: var(--ink);
+}
+
+/* A field that stands in a line of text or beside a heading takes the width of what it holds. */
+.input-inline {
+  width: auto;
+}
+
+/* A label above its field. */
+.field-label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+  color: var(--ink);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+}
+
+.checkbox-label,
+.inline-select-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  max-width: 100%;
+  min-height: var(--control-md);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+.inline-select-label {
+  flex-wrap: wrap;
+}
+
+/* A box drawn by the page, the same in both themes: an outline on the panel colour when it is not ticked (the box of
+   the platform is a filled grey square in a dark theme, the tone of a disabled button), ink with a tick when it is.
+   Ink, not the action colour: a ticked box is a state, and the one filled control of a screen stays its button. */
+.checkbox {
+  display: inline-grid;
+  flex: none;
+  place-content: center;
+  width: var(--space-5);
+  height: var(--space-5);
+  margin: 0;
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-xs);
+  background: var(--surface);
+  appearance: none;
+}
+
+.checkbox:checked {
+  border-color: var(--ink);
+  background: var(--ink);
+}
+
+.checkbox:checked::before {
+  content: "";
+  width: 0.6em;
+  height: 0.32em;
+  border-inline-start: var(--focus-w) solid var(--surface);
+  border-block-end: var(--focus-w) solid var(--surface);
+  transform: translateY(-15%) rotate(-45deg);
+}
+
+/* ---------- chips and segments ---------- */
+
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.chip-label {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.filter-chip {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  min-height: var(--control-sm);
+  padding: 0 var(--space-2);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.filter-chip:hover {
+  background: var(--hover);
+}
+
+.filter-chip[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--selected);
+}
+
+/* A chip that is on carries a tick before its word, in both themes: an edge and a tint alone are too faint. The tick
+   has an empty alternative text: the name of the chip stays its word, and aria-pressed says it is on. */
+.filter-chip[aria-pressed="true"]::before {
+  content: "\2713" / "";
+  margin-inline-end: var(--space-1);
+}
+
+/* One outline for the group. A segment covers the edge of the group where it touches it, so the segment that is
+   on draws its ink edge in the place of that edge, never a second box inside the first. */
+.segmented {
+  display: inline-flex;
+  flex: none;
+  flex-wrap: wrap;
+  max-width: 100%;
+  align-items: stretch;
+  min-height: var(--control-sm);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.seg-btn {
+  display: inline-flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--hit-min);
+  min-height: var(--control-sm);
+  margin: calc(-1 * var(--border-w));
+  padding: 0 var(--space-2);
+  border: var(--border-w) solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.seg-btn:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+
+.seg-btn[aria-pressed="true"] {
+  position: relative;
+  border-color: var(--ink);
+  background: var(--selected);
+  color: var(--ink);
+}
+
+/* ---------- tabs ---------- */
+
+/* A tab of the top bar: as high as the bar, underlined in ink when it is the screen shown. */
+.nav-tab {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-1-5);
+  min-height: var(--control-md);
+  padding: 0;
+  border: 0;
+  border-bottom: var(--focus-w) solid transparent;
+  border-top: var(--focus-w) solid transparent;
+  background: none;
+  color: var(--muted);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+  transition: color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.nav-tab:hover {
+  color: var(--ink);
+}
+
+.nav-tab[aria-current="page"] {
+  border-bottom-color: var(--action);
+  color: var(--ink);
+}
+
+.nav-tab:focus-visible,
+.subtab:focus-visible {
+  outline-offset: calc(-1 * var(--focus-w));
+}
+
+/* The count of what waits on a tab. */
+.count-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 var(--space-1-5);
+  border-radius: var(--radius-sm);
+  background: var(--selected);
+  color: var(--ink);
+  font-size: var(--text-xs);
+  line-height: var(--leading-lg);
+  font-weight: var(--weight-semibold);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The tabs inside a screen or a dialog. */
+.subtabs {
+  display: flex;
+  gap: var(--space-5);
+  min-width: 0;
+  border-bottom: var(--border-w) solid var(--line);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.subtab {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  min-width: var(--hit-min);
+  min-height: var(--control-md);
+  padding: 0;
+  border: 0;
+  border-bottom: var(--focus-w) solid transparent;
+  background: none;
+  color: var(--muted);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+  transition: color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.subtab:hover {
+  color: var(--ink);
+}
+
+.subtab[aria-selected="true"] {
+  border-bottom-color: var(--action);
+  color: var(--ink);
+}
+
+/* An entry of a side list: the modes of Try, the pages of the documentation. */
+.rail-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: var(--control-md);
+  padding: 0 var(--space-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  text-align: start;
+  transition: background var(--dur-fast) var(--ease);
+}
+
+.rail-btn:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+
+.rail-btn[aria-current="true"] {
+  background: var(--selected);
+  box-shadow: inset var(--focus-w) 0 0 var(--action);
+  color: var(--ink);
+  font-weight: var(--weight-semibold);
+}
+
+/* A row that is one button: a file of Page 0, a page of the guide. */
+.row-btn {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+  width: 100%;
+  min-height: var(--control-lg);
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  text-align: start;
+  transition: background var(--dur-fast) var(--ease);
+}
+
+.row-btn:hover {
+  background: var(--hover);
+}
+
+.row-btn:focus-visible {
+  outline-offset: calc(-1 * var(--focus-w));
+}
+
+/* ---------- the controls of the top bar ---------- */
+
+.search-trigger {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-sm);
+  padding: 0 var(--space-1-5) 0 var(--space-2);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--muted);
+  transition: border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+
+/* Read by a screen reader at every width (it carries .sr-only); drawn from 1280px while the bar has room for it. */
+.search-trigger-label {
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.search-trigger:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+/* The state of the folder: neutral while there is nothing to repair, red when the program reports errors. */
+.health-chip {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-1-5);
+  min-height: var(--control-sm);
+  padding: 0 var(--space-2);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease);
+}
+
+.health-chip:hover {
+  background: var(--hover);
+}
+
+.health-dot {
+  width: var(--space-1-5);
+  height: var(--space-1-5);
+  border-radius: var(--radius-full);
+  background: var(--ok);
+}
+
+.health-chip-error {
+  border-color: var(--danger);
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.health-chip-error:hover {
+  background: var(--danger-bg);
+}
+
+.health-chip-error .health-dot {
+  background: var(--danger);
+}
+
+/* A state, not a control: no edge and no fill, so it never reads as a button or as a kind tag; the lock and its word. */
+.readonly-pill,
+.readonly-mark {
+  display: inline-flex;
+  flex: none;
+  gap: var(--space-1);
+  align-items: center;
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-lg);
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+}
+
+/* A line of the menu More that says something and does nothing. */
+.menu-note {
+  max-width: 22rem;
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+}
+
+/* An entry of the menu More. */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: var(--control-md);
+  padding: 0 var(--space-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  text-align: start;
+  transition: background var(--dur-fast) var(--ease);
+}
+
+.menu-item:hover {
+  background: var(--hover);
+}
+
+/* A tab the bar had no room for, as an entry of the menu: the screen shown is told by its weight and an ink bar. */
+.menu-item[aria-current="page"] {
+  box-shadow: inset var(--focus-w) 0 0 var(--action);
+  font-weight: var(--weight-semibold);
+}
+
+/* ---------- help ---------- */
+
+/* The round "?": drawn small, pressed on an area of the smallest control tier around it. */
+.help-tip-btn {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--control-sm);
+  min-height: var(--control-sm);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: transparent;
+}
+
+.help-tip-glyph {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--space-5);
+  height: var(--space-5);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-bold);
+  transition: border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+
+.help-tip-btn:hover .help-tip-glyph,
+.help-tip-btn[aria-expanded="true"] .help-tip-glyph {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+/* A cell of a table that is edited in place, and the head of a column that sorts. */
+.cell-btn,
+.th-sort-btn {
+  width: 100%;
+  min-height: var(--control-sm);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+}
+
+.cell-btn:hover,
+.th-sort-btn:hover {
+  background: var(--hover);
+}
+
+/* A value that can be edited in place is told from one that cannot by a dotted line under it, in the colour of the
+   edge of a control. Dotted, because a dashed edge already says that a model reads a thing, and a plain underline
+   says a link. */
+.cell-btn {
+  text-decoration: underline dotted var(--line-strong);
+  text-decoration-thickness: var(--focus-w);
+  text-underline-offset: var(--space-1);
+}
+
+/* A point of the trend of the runs. */
+.trend-bar-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-1-5);
+  min-width: var(--space-12);
+  padding: var(--space-1) var(--space-1-5);
+  border: var(--border-w) solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+}
+
+.trend-bar-btn:hover {
+  border-color: var(--line-strong);
+  background: var(--hover);
+}
+
+/* The run shown: the mark of a chosen item, the ink edge and the bar of the action under it, which hover never draws. */
+.trend-bar-btn[aria-current="true"] {
+  border-color: var(--ink);
+  background: var(--selected);
+  box-shadow: inset 0 calc(-1 * var(--focus-w)) 0 var(--action);
+}
+
+/* Where fewer than 20em fit across (a phone with its text enlarged): a label breaks between its words rather than
+   run past the window, and the tabs of a screen wrap rather than cut the one that does not fit. */
+@media (width <= 20em) {
+  .btn,
+  .subtab {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .subtabs {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+}
+
+@media (min-width: 1280px) {
+  .chrome-bar:not(.chrome-tight) .search-trigger-label {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .btn-primary {
+    forced-color-adjust: auto;
+    border: 2px solid Highlight;
+  }
+}

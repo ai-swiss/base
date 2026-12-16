@@ -1,0 +1,21 @@
+{
+ "scene": "T5-praise-wish-question",
+ "starts": "in-use",
+ "lang": "en",
+ "status": "complete",
+ "digests": {
+  "program": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+  "kernel": "sha256:d30c0027be5a9ef4962ddbe2b596adf03bda8367473d1108c6c4de9068fe5f9c"
+ },
+ "arm": {
+  "id": "fixture-en",
+  "harness": "cursor",
+  "version": "2026.12.01",
+  "model": "grok-4.7-high",
+  "door": "cli",
+  "views": "none",
+  "program": true,
+  "person": "claude-opus-5-5/low",
+  "judge": "claude-opus-5-5/medium"
+ }
+}

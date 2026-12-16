@@ -1,0 +1,12 @@
+{"n":76,"decision":{"issue":"destination","destinations":["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n":77,"decision":{"issue":"destination","destinations":["groupe:services-generaux/badge-desactivation-depart"]}}
+{"n":78,"decision":{"issue":"question","options":["banque:paiements/contester-prelevement-dans-delai","banque:paiements/contester-prelevement-hors-delai"],"texte":"À quelle date le prélèvement de 389 francs de FitLago a-t-il été débité sur le compte privé de Mme Bernasconi: il y a moins de 30 jours, ou plus?"}}
+{"n":79,"decision":{"issue":"destination","destinations":["groupe:conformite-risques/rca-cadeau-recu","groupe:conformite-risques/rca-invitation-evenement"]}}
+{"n":80,"decision":{"issue":"destination","destinations":["groupe:rh-paie/enregistrer-entree-nouvelle-personne"]}}
+{"n":81,"decision":{"issue":"destination","destinations":["banque:paiements/contester-prelevement-dans-delai"]}}
+{"n":82,"decision":{"issue":"destination","destinations":["banque:comptes/changement-etat-civil-nom","banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n":83,"decision":{"issue":"destination","destinations":["groupe:it-support/connexion-wifi-vpn-ko"]}}
+{"n":84,"decision":{"issue":"destination","destinations":["banque:conformite-bancaire/clarifier-transaction-inhabituelle-particulier"]}}
+{"n":85,"decision":{"issue":"destination","destinations":["banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n":86,"decision":{"issue":"destination","destinations":["groupe:finances/ndf-saisie-controle"]}}
+{"n":87,"decision":{"issue":"destination","destinations":["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}

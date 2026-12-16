@@ -1,0 +1,12 @@
+{"n":88,"decision":{"issue":"destination","destinations":["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n":89,"decision":{"issue":"destination","destinations":["banque:cartes/opc-fraude-non-reconnue"]}}
+{"n":90,"decision":{"issue":"destination","destinations":["banque:guichets/versement-especes-important-origine"]}}
+{"n":91,"decision":{"issue":"question","options":["groupe:rh-developpement/ouvrir-poste-nouvelle-creation","groupe:rh-developpement/preparer-offre-engagement"],"texte":"Ce poste de rédaction et vidéo à 60 % de décembre à fin mai a-t-il déjà été validé et ouvert comme poste supplémentaire de votre équipe, ou faut-il encore le faire créer avant de préparer l'offre à M. Lugon?"}}
+{"n":92,"decision":{"issue":"destination","destinations":["banque:conformite-bancaire/identifier-pep-entree-relation"]}}
+{"n":93,"decision":{"issue":"destination","destinations":["groupe:rh-paie/traiter-conge-maternite"]}}
+{"n":94,"decision":{"issue":"destination","destinations":["groupe:finances/rie-refacturation-trimestrielle","groupe:finances/rie-contestation-entite"]}}
+{"n":95,"decision":{"issue":"destination","destinations":["groupe:rh-developpement/inscrire-formation-catalogue-interne"]}}
+{"n":96,"decision":{"issue":"destination","destinations":["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n":97,"decision":{"issue":"destination","destinations":["groupe:rh-developpement/ouvrir-poste-nouvelle-creation"]}}
+{"n":98,"decision":{"issue":"abstention"}}
+{"n":99,"decision":{"issue":"abstention"}}

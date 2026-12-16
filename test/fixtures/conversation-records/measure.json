@@ -1,0 +1,8 @@
+{
+ "schema": "base.measure.v1",
+ "preregistration": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+ "run": "python3 mlrun_add.py play --batch fixture-en",
+ "date": "2026-12-11",
+ "decides": {},
+ "units": {}
+}

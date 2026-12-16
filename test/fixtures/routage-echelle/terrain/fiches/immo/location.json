@@ -1,0 +1,322 @@
+{
+  "agent": {
+    "id": "location",
+    "title": "Location",
+    "description": "Tout ce qui touche aux baux.",
+    "use_when": "Quand la demande concerne la location.",
+    "keywords": ["bail", "location"]
+  },
+  "fiches": [
+    {
+      "id": "candidature-personne-physique",
+      "title": "DCL PP",
+      "description": "Contrôle d'un dossier de candidature déposé par un ménage.",
+      "use_when": "Pour les questions de candidature.",
+      "keywords": ["candidature"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que le DCL contient pièce d'identité, trois fiches de salaire et extrait des poursuites de moins de trois mois",
+        "Calculer le ratio loyer brut sur revenu et le noter dans la grille SOLV (limite: un tiers)",
+        "Appeler la gérance précédente pour la référence",
+        "Classer le dossier A, B ou C et le transmettre à la personne responsable de l'immeuble"
+      ]
+    },
+    {
+      "id": "candidature-personne-morale",
+      "title": "DCL PM",
+      "description": "Contrôle d'un dossier de candidature déposé par une société.",
+      "use_when": "Pour les questions de candidature.",
+      "keywords": ["candidature", "société"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander l'extrait du registre du commerce et les deux derniers bilans",
+        "Vérifier qui signe pour la société et avec quel pouvoir",
+        "Remplir la grille SOLV version PM et proposer une garantie de six mois si la société a moins de deux ans",
+        "Transmettre l'avis au ou à la propriétaire pour accord écrit"
+      ]
+    },
+    {
+      "id": "bail-habitation-etablir",
+      "title": "Bail hab.",
+      "description": "Préparer et faire signer un bail pour un logement.",
+      "use_when": "Pour faire un bail.",
+      "keywords": ["bail"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Reprendre le loyer et les acomptes de la fiche F12 de l'objet",
+        "Générer le bail avec le modèle BH et joindre la formule de loyer initial",
+        "Envoyer en deux exemplaires pour signature, délai de retour dix jours",
+        "Contrôler les signatures et la garantie avant d'annoncer l'entrée à l'équipe des états des lieux"
+      ]
+    },
+    {
+      "id": "bail-commercial-etablir",
+      "title": "Bail com.",
+      "description": "Préparer et faire signer un bail pour une surface commerciale ou un bureau.",
+      "use_when": "Pour faire un bail.",
+      "keywords": ["bail", "commercial"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Fixer avec le ou la propriétaire la durée, l'option de renouvellement et la clause d'indexation",
+        "Générer le bail avec le modèle BC et décrire l'affectation exacte des locaux",
+        "Lister les aménagements à charge du ou de la locataire dans l'annexe AM",
+        "Faire relire par le juridique du groupe si le loyer annuel dépasse 120 000 francs, puis faire signer"
+      ]
+    },
+    {
+      "id": "garantie-loyer-depot-bancaire",
+      "title": "GL dépôt",
+      "description": "Constitution d'une garantie de loyer par dépôt bloqué en banque.",
+      "use_when": "Pour les questions de garantie.",
+      "keywords": ["garantie"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Envoyer au ou à la locataire le formulaire d'ouverture de compte de garantie",
+        "Contrôler que le montant ne dépasse pas trois mois de loyer net pour un logement",
+        "Attendre le certificat de dépôt et le saisir dans la FRS avant la remise des clés"
+      ]
+    },
+    {
+      "id": "garantie-loyer-cautionnement",
+      "title": "GL caution",
+      "description": "Garantie de loyer fournie par une société de cautionnement plutôt que par un dépôt.",
+      "use_when": "Pour les questions de garantie.",
+      "keywords": ["garantie", "caution"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que l'organisme figure sur la liste LC admise par le ou la propriétaire",
+        "Contrôler le certificat de cautionnement: montant, objet, nom de tous les titulaires",
+        "Saisir le certificat dans la FRS avec sa date d'échéance annuelle",
+        "Poser un rappel pour vérifier que la prime annuelle reste payée"
+      ]
+    },
+    {
+      "id": "garantie-loyer-liberation",
+      "title": "Libé GL",
+      "description": "Libérer la garantie de loyer en fin de bail.",
+      "use_when": "Pour les questions de garantie en fin de bail.",
+      "keywords": ["garantie"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que le décompte de sortie est clos; uniquement dans ce cas, sinon renvoyer aux états des lieux",
+        "Vérifier auprès du contentieux locatif qu'aucun loyer n'est ouvert",
+        "Établir l'ordre de libération signé des deux parties et l'envoyer à la banque ou à l'organisme de cautionnement",
+        "Clore la FRS"
+      ]
+    },
+    {
+      "id": "sous-location-demande-accord",
+      "title": "Sous-loc",
+      "description": "Traiter une demande d'accord pour sous-louer.",
+      "use_when": "Pour les questions de sous-location.",
+      "keywords": ["sous-location"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander le projet de contrat de sous-location, la durée et le motif",
+        "Comparer le loyer de sous-location au loyer principal (majoration admise pour le mobilier: SL-M)",
+        "Répondre par écrit dans les 30 jours: accord avec durée limitée ou refus motivé",
+        "Noter l'occupant·e dans la fiche de l'objet"
+      ]
+    },
+    {
+      "id": "sous-location-non-annoncee",
+      "title": "Sous-loc NA",
+      "description": "Réagir à une sous-location découverte sans accord, souvent sur une plateforme de courte durée.",
+      "use_when": "Pour les questions de sous-location.",
+      "keywords": ["sous-location"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Rassembler les indices: annonce, signalement du ou de la concierge, nom sur la boîte aux lettres",
+        "Envoyer la sommation SL-2 demandant les conditions de la sous-location sous 15 jours",
+        "Sans réponse ou si les conditions sont abusives, proposer au ou à la propriétaire une résiliation et passer le dossier au juridique"
+      ]
+    },
+    {
+      "id": "transfert-bail-habitation",
+      "title": "TB hab.",
+      "description": "Reprise d'un bail de logement par une autre personne.",
+      "use_when": "Pour un transfert de bail.",
+      "keywords": ["transfert"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Expliquer que le transfert d'un logement demande l'accord du ou de la propriétaire et passe par un nouveau DCL",
+        "Contrôler le dossier de la personne reprenante comme une candidature",
+        "Établir l'avenant TB et faire transférer ou reconstituer la garantie",
+        "Annoncer le changement aux états des lieux pour un constat entre les deux parties"
+      ]
+    },
+    {
+      "id": "transfert-bail-commercial",
+      "title": "TB com.",
+      "description": "Reprise d'un bail commercial lors d'une remise de commerce.",
+      "use_when": "Pour un transfert de bail.",
+      "keywords": ["transfert", "commerce"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Recevoir la demande écrite du ou de la locataire avec le dossier de la société reprenante",
+        "Examiner la solvabilité et l'activité prévue; un refus n'est possible que pour justes motifs",
+        "Établir l'avenant TB et rappeler que la partie cédante reste solidaire deux ans au plus",
+        "Mettre à jour la garantie et l'enseigne dans la fiche de l'objet"
+      ]
+    },
+    {
+      "id": "resiliation-ordinaire-locataire",
+      "title": "Résil. ord.",
+      "description": "Enregistrer un congé donné par le ou la locataire pour le terme prévu.",
+      "use_when": "Pour les résiliations.",
+      "keywords": ["résiliation"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Contrôler la forme: écrit, signé par tous les titulaires, et par le ou la conjoint·e pour un logement familial",
+        "Contrôler le préavis et le terme du bail, et calculer la date de fin",
+        "Envoyer l'accusé de réception avec la date de fin",
+        "Annoncer l'objet à la commercialisation et aux états des lieux"
+      ]
+    },
+    {
+      "id": "resiliation-anticipee-remplacement",
+      "title": "RA",
+      "description": "Départ hors terme avec présentation d'une personne de remplacement.",
+      "use_when": "Pour les résiliations.",
+      "keywords": ["résiliation", "anticipée"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Confirmer par écrit que le ou la locataire reste redevable jusqu'au terme, sauf reprise par une personne solvable",
+        "Examiner le dossier présenté dans les dix jours ouvrables",
+        "Si le dossier est accepté, fixer la date de libération et lancer un nouveau bail",
+        "Si le dossier est refusé, motiver et rappeler la date jusqu'à laquelle le loyer est dû"
+      ]
+    },
+    {
+      "id": "resiliation-par-bailleur",
+      "title": "Résil. bailleur",
+      "description": "Congé donné par le ou la propriétaire, sauf pour défaut de paiement qui part au contentieux locatif.",
+      "use_when": "Pour les résiliations côté propriétaire.",
+      "keywords": ["résiliation", "congé"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Obtenir le motif par écrit du ou de la propriétaire (besoin propre, vente, travaux lourds)",
+        "Remplir la formule officielle de congé, un pli séparé par conjoint·e",
+        "Envoyer en recommandé assez tôt pour respecter préavis et terme",
+        "Suivre le délai de contestation de 30 jours et transmettre au juridique toute saisine de la conciliation"
+      ]
+    },
+    {
+      "id": "colocation-entree-colocataire",
+      "title": "Coloc +",
+      "description": "Ajouter une personne à un bail de colocation existant.",
+      "use_when": "Pour les colocations.",
+      "keywords": ["colocation"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Recevoir la demande signée par tous les titulaires actuels",
+        "Contrôler le dossier de la personne entrante",
+        "Établir l'avenant COL avec la clause de solidarité",
+        "Faire adapter la garantie au nom de tous les titulaires"
+      ]
+    },
+    {
+      "id": "colocation-sortie-colocataire",
+      "title": "Coloc -",
+      "description": "Retirer du bail une personne qui quitte la colocation alors que les autres restent.",
+      "use_when": "Pour les colocations.",
+      "keywords": ["colocation"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Recevoir la demande de sortie signée par la personne sortante et par celles qui restent",
+        "Vérifier que les personnes restantes supportent le loyer seules (grille SOLV)",
+        "Établir l'avenant COL de libération et régler la part de garantie de la personne sortante",
+        "Informer les états des lieux si un constat intermédiaire est souhaité"
+      ]
+    },
+    {
+      "id": "changement-titulaire-deces-separation",
+      "title": "Chgt titulaire",
+      "description": "Adapter le bail après un décès, un divorce ou une séparation.",
+      "use_when": "Pour un changement dans le bail.",
+      "keywords": ["titulaire"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander la pièce qui fonde le changement: acte de décès, jugement ou convention de séparation",
+        "En cas de décès, identifier les héritier·ères et leur rappeler leur droit de résilier pour le prochain terme légal",
+        "En cas de séparation, établir l'avenant au nom de la personne qui garde le logement",
+        "Mettre à jour la garantie et la fiche de l'objet"
+      ]
+    },
+    {
+      "id": "avenant-objet-annexe",
+      "title": "Avenant annexe",
+      "description": "Ajouter ou retirer une place de parc, une cave ou un dépôt lié à un bail.",
+      "use_when": "Pour un changement dans le bail.",
+      "keywords": ["avenant", "parking"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier la disponibilité de l'objet annexe dans la liste OA de l'immeuble",
+        "Décider avec le ou la locataire: bail séparé ou avenant lié au bail principal",
+        "Établir le document, avec la formule officielle si la modification revient à une hausse",
+        "Demander le badge ou la télécommande à la conciergerie"
+      ]
+    },
+    {
+      "id": "changement-adresse-correspondance",
+      "title": "Changement d'adresse",
+      "description": "Enregistrer une nouvelle adresse de correspondance pour un ou une locataire en cours de bail.",
+      "use_when": "Pour un changement d'adresse.",
+      "keywords": ["adresse"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Demander une confirmation écrite signée par le ou la titulaire",
+        "Vérifier si le logement reste occupé; une absence longue peut cacher une sous-location",
+        "Modifier l'adresse d'envoi dans la fiche locataire et prévenir l'équipe charges et loyers pour les décomptes"
+      ]
+    },
+    {
+      "id": "demande-urgente-bail-express",
+      "title": "Demande urgente",
+      "description": "Bail à faire signer en moins de 48 heures pour une entrée imminente.",
+      "use_when": "Pour les urgences.",
+      "keywords": ["urgent"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Obtenir l'accord oral du ou de la propriétaire et le confirmer par courriel le jour même",
+        "Faire signer le bail au guichet avec la procédure FUR",
+        "Exiger la preuve de la garantie ou un versement provisoire avant toute remise de clés",
+        "Compléter le DCL dans les cinq jours"
+      ]
+    },
+    {
+      "id": "attestation-de-bail",
+      "title": "Attestation",
+      "description": "Délivrer une attestation de bail ou de bon paiement à un ou une locataire.",
+      "use_when": "Pour les attestations.",
+      "keywords": ["attestation"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier l'identité de la personne qui demande et sa qualité de titulaire",
+        "Pour une attestation de bon paiement, demander l'état du compte au contentieux locatif",
+        "Générer le modèle ATT, le faire signer par la personne responsable de l'immeuble et l'envoyer"
+      ]
+    }
+  ]
+}

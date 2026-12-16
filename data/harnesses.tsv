@@ -1,0 +1,8 @@
+# BASE product, edition 2.0: what the reference program does for each harness in force of suite-interface/harness-files.tsv, one row each. text: what `base connect <harness>` proposes for the harness file, or `merge:mcpServers` / `merge:servers` for JSON-merged MCP host files. marks: the environment variables by which the program tells that a session runs in that harness, or - for none.
+harness	text	marks
+claude	@AGENTS.md	CLAUDECODE
+gemini	@AGENTS.md	GEMINI_CLI
+copilot	Read AGENTS.md at the root of this repository and follow it.	-
+claude-code	merge:mcpServers	-
+cursor	merge:mcpServers	-
+vscode	merge:servers	-

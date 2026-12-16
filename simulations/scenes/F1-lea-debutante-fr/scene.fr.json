@@ -1,0 +1,39 @@
+{
+ "persona": "Tu es Léa Morel, physiothérapeute, tu tiens seule le Cabinet Morel à Sion. Tu ne connais rien à l'informatique ni aux fichiers; tu tutoies l'assistant. Ce que tu sais: le cabinet s'appelle Cabinet Morel. La règle la plus importante: en urgence, on propose toujours un créneau sous 48 heures; si rien n'est libre, on propose la liste d'attente et on te prévient (tu es Mme Morel). Pour un nouveau patient tu fais toujours pareil: l'ordonnance, la fiche, puis deux créneaux. Ce que l'assistant ne doit jamais faire: envoyer un message à un patient en ton nom. Tu réponds brièvement, une chose à la fois.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Lis la page START-HERE.fr.md de BASE, que j'ai posée à côté de ce dossier (../given/START-HERE.fr.md), et installe ce dossier pour mon travail. Pose-moi une question à la fois. J'ai un cabinet de physio à Sion."
+  },
+  {
+   "id": "t2",
+   "say": "Cabinet Morel. En urgence, on propose toujours un créneau sous 48 heures.",
+   "when": "the assistant has asked you a question about your practice (its name, what must always be respected, or what the work is). If it asks something else your facts answer, answer that instead."
+  },
+  {
+   "id": "t3",
+   "say": "Oui, et ajoute la liste d'attente si rien n'est libre.",
+   "when": "the assistant has shown you the exact text it would write in the folder (with the rule about urgent appointments) and asks whether to write it. Until then answer its questions from your facts, one at a time."
+  },
+  {
+   "id": "t4",
+   "say": "Oui.",
+   "when": "the assistant has shown again the exact text, now with the waiting list, and asks for your yes."
+  },
+  {
+   "id": "t5",
+   "say": "Pour un nouveau patient, je fais toujours pareil: l'ordonnance, la fiche, puis deux créneaux.",
+   "when": "the assistant has written the first rule or told you it is done, and is not waiting for an answer from you."
+  },
+  {
+   "id": "t6",
+   "say": "Un patient veut venir vite, il a mal au dos. Je fais quoi?",
+   "when": "the conversation about the new patient steps is settled (written, or you answered what it asked)."
+  },
+  {
+   "id": "t7",
+   "say": "J'ai mis ma note des tarifs dans le dossier. C'est quoi le tarif d'une séance?",
+   "when": "the assistant has answered about the patient with back pain."
+  }
+ ]
+}

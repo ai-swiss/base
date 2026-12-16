@@ -1,0 +1,322 @@
+[
+  {
+    "id": "cmd-cdb-mineur",
+    "title": "Commande d'une carte de débit pour une personne mineure",
+    "description": "Commander une carte de débit pour un·e client·e de 12 à 17 ans, avec l'accord du représentant légal et des limites réduites.",
+    "use_when": "Quand un parent ou un représentant légal demande une première carte de débit pour un enfant de 12 à 17 ans.",
+    "keywords": ["CDB", "mineur", "représentant légal", "commande"],
+    "etapes": [
+      "Vérifier l'âge du ou de la mineur·e et l'existence d'un compte jeunesse à son nom.",
+      "Faire signer la demande par le ou les représentant·es légaux·ales, pièce d'identité à l'appui.",
+      "Saisir la carte de débit dans GECA avec le profil jeunesse: limite réduite, retraits plafonnés, achats internet fermés par défaut.",
+      "Envoyer la carte et le code au domicile de la famille, sous plis séparés."
+    ],
+    "voisine_de": "cmd-cdb-nouvelle",
+    "reperes": {
+      "questions": [
+        "Ma fille a 14 ans, elle voudrait une carte pour payer elle-même, comment on fait?",
+        "Carte bancaire pour un ado: qui doit signer?",
+        "Est-ce qu'un enfant de 13 ans peut avoir sa propre carte avec un plafond plus bas que le mien?",
+        "Alors voilà, mon fils commence l'apprentissage à 15 ans et il lui faudrait une carte pour retirer son salaire."
+      ],
+      "questions_langues": {
+        "de": "Mein Sohn ist 15, kann er schon eine eigene Debitkarte bekommen und wer muss unterschreiben?",
+        "en": "My daughter is 13, can she get her own debit card with a lower spending limit?",
+        "it": "Mio figlio ha 16 anni, come posso chiedere una carta di debito a suo nome?"
+      },
+      "utiliser_quand": "Un parent demande une carte pour son enfant mineur, une CDB avec profil jeunesse et signature du représentant légal.",
+      "eviter_si": [
+        {"si": "Le ou la client·e est majeur·e et demande sa propre carte de débit", "voir": "cmd-cdb-nouvelle"},
+        {"si": "Le parent veut une carte de crédit à son nom pour l'enfant", "voir": "cmd-ccr-supplementaire"}
+      ]
+    }
+  },
+  {
+    "id": "cmd-ccr-supplementaire",
+    "title": "Carte de crédit supplémentaire pour un·e proche",
+    "description": "Émettre une seconde carte de crédit au nom d'un·e proche, rattachée au contrat et à la limite du ou de la titulaire principal·e.",
+    "use_when": "Quand le ou la titulaire d'une carte de crédit veut une carte en plus pour son ou sa partenaire ou un enfant majeur.",
+    "keywords": ["CCR", "carte supplémentaire", "partenaire"],
+    "etapes": [
+      "Vérifier que la carte de crédit principale est active et sans retard de paiement.",
+      "Faire signer la demande par le ou la titulaire principal·e, qui reste responsable de toutes les dépenses, et identifier la personne bénéficiaire.",
+      "Fixer une sous-limite pour la carte supplémentaire, comprise dans la limite du contrat, sans nouvel examen de solvabilité.",
+      "Valider dans GECA et envoyer carte et code à la personne bénéficiaire."
+    ],
+    "voisine_de": "cmd-ccr-nouvelle",
+    "reperes": {
+      "questions": [
+        "Je voudrais que mon mari ait aussi une carte de crédit, mais sur mon compte à moi.",
+        "Deuxième carte Visa pour ma compagne, même facture?",
+        "Est-ce que mon fils de 20 ans peut avoir une carte liée à la mienne avec un plafond à lui?",
+        "On aimerait une seule facture de carte de crédit pour le couple, mais chacun sa carte, c'est possible?"
+      ],
+      "questions_langues": {
+        "de": "Kann meine Frau eine Zusatzkarte zu meiner Kreditkarte bekommen, mit gemeinsamer Abrechnung?",
+        "en": "Can I get an additional credit card for my partner on my account?",
+        "it": "Vorrei una seconda carta di credito per mia moglie collegata alla mia, come si fa?"
+      },
+      "utiliser_quand": "Le ou la titulaire veut une carte en plus pour un proche, une carte de crédit supplémentaire sous la limite du contrat CCR.",
+      "eviter_si": [
+        {"si": "Le ou la proche veut sa propre carte de crédit avec son propre contrat", "voir": "cmd-ccr-nouvelle"},
+        {"si": "La carte est destinée à un·e collaborateur·rice d'une entreprise", "voir": "ce-commande-carte-entreprise"}
+      ]
+    }
+  },
+  {
+    "id": "rempl-carte-changement-nom",
+    "title": "Nouvelle carte après un changement de nom",
+    "description": "Remplacer une carte encore valable parce que le nom du ou de la titulaire a changé (mariage, divorce, changement d'état civil).",
+    "use_when": "Quand une personne annonce un nouveau nom et demande que sa carte porte ce nom.",
+    "keywords": ["changement de nom", "état civil", "remplacement"],
+    "etapes": [
+      "Recevoir le justificatif d'état civil et mettre à jour le nom dans le dossier client.",
+      "Commander une carte au nouveau nom avec le même numéro de compte et le même code.",
+      "Préciser que l'ancienne carte reste valable jusqu'à l'activation de la nouvelle, puis la faire détruire.",
+      "Vérifier que les abonnements et paiements enregistrés suivent la nouvelle carte."
+    ],
+    "voisine_de": "rempl-carte-defectueuse",
+    "reperes": {
+      "questions": [
+        "Je me suis mariée le mois passé et ma carte porte encore mon nom de jeune fille.",
+        "Carte au nouveau nom après divorce?",
+        "Est-ce que je dois payer pour avoir une carte avec mon nouveau nom de famille?",
+        "Bonjour, j'ai repris mon ancien nom, il me faudrait une carte qui corresponde à mon passeport."
+      ],
+      "questions_langues": {
+        "de": "Ich habe geheiratet, wie bekomme ich eine Karte mit meinem neuen Namen?",
+        "en": "I changed my surname after my divorce, can I get a card in my new name?",
+        "it": "Ho cambiato cognome dopo il matrimonio, come ottengo una carta con il nuovo nome?"
+      },
+      "utiliser_quand": "Le nom sur la carte ne correspond plus à l'état civil, un remplacement de carte pour changement de nom.",
+      "eviter_si": [
+        {"si": "La carte est cassée ou la puce ne fonctionne plus", "voir": "rempl-carte-defectueuse"},
+        {"si": "La carte arrive à échéance dans les deux mois", "voir": "renouv-carte-echeance"}
+      ]
+    }
+  },
+  {
+    "id": "renouv-carte-titulaire-etranger",
+    "title": "Renouvellement d'une carte pour un·e titulaire à l'étranger",
+    "description": "Faire parvenir la carte renouvelée à un·e titulaire qui séjourne ou réside hors de Suisse au moment de l'échéance.",
+    "use_when": "Quand la carte va échoir alors que le ou la titulaire est à l'étranger pour plusieurs mois ou y a déménagé.",
+    "keywords": ["renouvellement", "étranger", "adresse temporaire"],
+    "etapes": [
+      "Vérifier dans le dossier si le pays de séjour autorise l'envoi de cartes et si une adresse temporaire est enregistrée.",
+      "Retirer la carte du lot standard et choisir l'envoi: courrier sécurisé à l'adresse temporaire, ou retenue en agence pour un retrait par procuration.",
+      "Envoyer le code séparément ou proposer son affichage dans l'application.",
+      "Prolonger l'ancienne carte jusqu'à la fin du mois d'échéance et informer le ou la titulaire de la date d'envoi."
+    ],
+    "voisine_de": "renouv-carte-echeance",
+    "reperes": {
+      "questions": [
+        "Je suis au Canada jusqu'en juin et ma carte expire en mars, comment je reçois la nouvelle?",
+        "Nouvelle carte envoyée à l'étranger, possible?",
+        "Ma mère vit six mois par an en Espagne, sa carte va arriver chez elle à Lausanne alors qu'elle n'y est pas.",
+        "J'ai déménagé en France l'an dernier, est-ce que ma carte sera quand même renouvelée?"
+      ],
+      "questions_langues": {
+        "de": "Ich bin bis Sommer in Australien und meine Karte läuft vorher ab, wohin wird die neue geschickt?",
+        "en": "I'm living abroad for a year and my card expires soon, can you send the new one to me?",
+        "it": "Sono all'estero per sei mesi e la carta scade, potete spedirmi quella nuova?"
+      },
+      "utiliser_quand": "Le ou la client·e est hors de Suisse quand la carte échoit, un renouvellement EXP avec envoi à l'étranger ou retenue en agence.",
+      "eviter_si": [
+        {"si": "La personne est à l'étranger et n'a plus aucun moyen de paiement après une perte ou un vol", "voir": "demande-urgente-carte-secours"},
+        {"si": "Le titulaire est en Suisse et la carte renouvelée n'est pas arrivée", "voir": "renouv-carte-echeance"}
+      ]
+    }
+  },
+  {
+    "id": "blq-deces-titulaire",
+    "title": "Blocage des cartes au décès du ou de la titulaire",
+    "description": "Bloquer et annuler les cartes d'une personne décédée sur annonce des proches ou du notaire, et traiter les dépenses en cours.",
+    "use_when": "Quand un·e proche, un·e héritier·ère ou un notaire annonce le décès d'un·e titulaire de carte.",
+    "keywords": ["décès", "succession", "annulation"],
+    "etapes": [
+      "Recevoir l'annonce et demander l'acte de décès; poser un blocage définitif motif décès dans GECA dès l'annonce.",
+      "Bloquer aussi les cartes supplémentaires rattachées au contrat et prévenir leurs porteur·ses.",
+      "Lister les opérations postérieures à la date du décès et les débits récurrents pour la succession.",
+      "Transmettre le dossier au service des successions et confirmer l'annulation par écrit aux ayants droit."
+    ],
+    "voisine_de": "blq-perte-vol",
+    "reperes": {
+      "questions": [
+        "Mon père est décédé la semaine dernière, que faut-il faire pour sa carte?",
+        "Carte d'une personne décédée: qui l'annule?",
+        "Ma tante est morte et il y a encore des prélèvements Netflix sur sa carte, on peut arrêter ça?",
+        "Je suis le notaire chargé d'une succession, je dois faire fermer les cartes du défunt."
+      ],
+      "questions_langues": {
+        "de": "Meine Mutter ist verstorben, wie lasse ich ihre Kreditkarte sperren?",
+        "en": "My husband passed away, how do I cancel his bank cards?",
+        "it": "Mio padre è morto, come si blocca la sua carta?"
+      },
+      "utiliser_quand": "Un proche annonce un décès, blocage définitif motif décès et transmission à la succession.",
+      "eviter_si": [
+        {"si": "La carte a été perdue ou volée", "voir": "blq-perte-vol"},
+        {"si": "C'est un·e employé·e qui quitte l'entreprise et dont la carte d'entreprise doit être annulée", "voir": "ce-retrait-porteur-sortant"}
+      ]
+    }
+  },
+  {
+    "id": "nip-changement-volontaire",
+    "title": "Changement de code par le ou la titulaire",
+    "description": "Accompagner une personne qui connaît son code et veut en choisir un autre.",
+    "use_when": "Quand le ou la titulaire connaît son code actuel mais souhaite le remplacer par un code de son choix.",
+    "keywords": ["NIP", "changement de code", "automate"],
+    "etapes": [
+      "Vérifier que la carte est active et que le compteur d'essais n'est pas à trois.",
+      "Indiquer les deux voies: menu de changement de code à un automate de la banque, avec l'ancien code, ou fonction dédiée dans l'application.",
+      "Rappeler les règles: quatre à six chiffres, pas de date de naissance ni de suite simple.",
+      "Si la personne pense que son code a été vu par un tiers, proposer en plus un blocage et une nouvelle carte."
+    ],
+    "voisine_de": "nip-oublie-reedition",
+    "reperes": {
+      "questions": [
+        "J'aimerais mettre le même code sur toutes mes cartes, je peux le changer?",
+        "Changer mon code, où?",
+        "Je pense que quelqu'un a vu mon code au supermarché, comment j'en mets un autre?",
+        "Le code qu'on m'a envoyé est impossible à retenir, est-ce que je peux en choisir un moi-même?"
+      ],
+      "questions_langues": {
+        "de": "Ich kenne meinen PIN, möchte ihn aber ändern. Wie geht das?",
+        "en": "How can I change my card PIN to one I can remember?",
+        "it": "Come posso cambiare il PIN della mia carta con uno scelto da me?"
+      },
+      "utiliser_quand": "La personne connaît son code et veut le changer, un changement de NIP à l'automate ou dans l'application.",
+      "eviter_si": [
+        {"si": "La personne a oublié son code", "voir": "nip-oublie-reedition"},
+        {"si": "Le code est bloqué après trois essais erronés", "voir": "nip-bloque-trois-essais"}
+      ]
+    }
+  },
+  {
+    "id": "lim-retrait-especes-ponctuel",
+    "title": "Hausse ponctuelle de la limite de retrait d'espèces",
+    "description": "Relever pour un jour la limite de retrait d'espèces d'une carte de débit, sans toucher à la limite de paiement.",
+    "use_when": "Quand une personne doit retirer en une fois plus que sa limite journalière de retrait, par exemple pour un achat payé en liquide.",
+    "keywords": ["retrait", "espèces", "limite journalière"],
+    "etapes": [
+      "Noter le montant, le jour et l'automate ou l'agence prévus.",
+      "Contrôler le solde disponible et proposer un retrait au guichet au-delà de 5 000 francs.",
+      "Saisir la hausse de la limite de retrait pour 24 heures dans GECA.",
+      "Au-dessus de 10 000 francs, poser la question de l'usage des fonds et en garder trace selon les règles de diligence."
+    ],
+    "voisine_de": "lim-hausse-temporaire",
+    "reperes": {
+      "questions": [
+        "J'achète une voiture d'occasion demain et le vendeur veut du cash, l'automate ne me donne que 2000 francs.",
+        "Retirer 6000 francs d'un coup, possible?",
+        "Pourquoi le bancomat refuse au-delà d'un certain montant alors que j'ai l'argent sur le compte?",
+        "Il me faudrait sortir pas mal de liquide samedi pour un mariage, vous pouvez débloquer ça?"
+      ],
+      "questions_langues": {
+        "de": "Ich muss morgen 5000 Franken bar abheben, kann man das Bezugslimit am Automaten erhöhen?",
+        "en": "I need to withdraw more cash than my daily ATM limit tomorrow, can you raise it?",
+        "it": "Devo prelevare 4000 franchi in contanti domani, potete alzare il limite di prelievo?"
+      },
+      "utiliser_quand": "La personne veut sortir beaucoup de liquide en une fois, une hausse ponctuelle de la limite de retrait d'espèces.",
+      "eviter_si": [
+        {"si": "La personne veut payer plus que sa limite de dépenses par carte pendant un voyage ou pour un achat", "voir": "lim-hausse-temporaire"},
+        {"si": "La personne veut changer sa limite pour de bon", "voir": "lim-modification-durable"}
+      ]
+    }
+  },
+  {
+    "id": "opc-paiement-autorise-arnaque",
+    "title": "Paiement autorisé sous manipulation",
+    "description": "Traiter le cas d'une personne qui a elle-même validé un paiement par carte après avoir été trompée (faux conseiller, fausse livraison, faux placement).",
+    "use_when": "Quand la personne reconnaît avoir saisi ou confirmé le paiement, mais sous la tromperie d'un tiers.",
+    "keywords": ["arnaque", "hameçonnage", "paiement autorisé"],
+    "etapes": [
+      "Bloquer la carte définitivement et faire changer les accès à l'application si des codes ont été communiqués.",
+      "Recueillir le récit: canal de contact, ce qui a été saisi ou confirmé, montants, bénéficiaires.",
+      "Ouvrir un dossier de fraude par manipulation, sans crédit provisoire, et tenter un rappel auprès du réseau si l'opération n'est pas encore compensée.",
+      "Conseiller le dépôt de plainte et expliquer que la prise en charge n'est pas garantie lorsque le paiement a été autorisé."
+    ],
+    "voisine_de": "opc-fraude-non-reconnue",
+    "reperes": {
+      "questions": [
+        "Quelqu'un m'a appelé en se faisant passer pour la banque et j'ai validé un paiement dans l'appli, je me suis fait avoir.",
+        "J'ai payé un faux colis, je récupère l'argent?",
+        "Ma voisine a donné son code reçu par SMS à un type au téléphone, il a fait 3000 francs d'achats.",
+        "J'ai cliqué sur un lien de la poste, mis mes infos de carte et confirmé, c'était une arnaque."
+      ],
+      "questions_langues": {
+        "de": "Ich wurde am Telefon getäuscht und habe eine Zahlung in der App bestätigt, was kann ich tun?",
+        "en": "A scammer pretending to be the bank made me approve a card payment, can I get my money back?",
+        "it": "Ho confermato un pagamento dopo una telefonata truffa, posso essere rimborsato?"
+      },
+      "utiliser_quand": "La personne s'est fait arnaquer et a confirmé elle-même le paiement, une fraude par manipulation à distinguer de l'OPC F.",
+      "eviter_si": [
+        {"si": "La personne ne reconnaît pas les opérations et n'a rien validé", "voir": "opc-fraude-non-reconnue"},
+        {"si": "La personne a acheté chez un vrai commerçant qui n'a pas livré", "voir": "opc-litige-commercant"}
+      ]
+    }
+  },
+  {
+    "id": "ce-carte-virtuelle-achats",
+    "title": "Carte virtuelle d'entreprise pour les achats en ligne",
+    "description": "Émettre une carte d'entreprise sans support physique, affectée à un service ou à un fournisseur, pour les achats en ligne.",
+    "use_when": "Quand une entreprise veut une carte réservée aux achats internet ou aux abonnements d'un service, sans la confier à une seule personne.",
+    "keywords": ["CE", "carte virtuelle", "achats en ligne"],
+    "etapes": [
+      "Vérifier la signature d'une personne qui engage la société et désigner la personne responsable de la carte.",
+      "Saisir la carte virtuelle sous le contrat CE avec un libellé de service, une limite propre et les canaux limités à internet.",
+      "Transmettre les données de la carte par l'espace entreprise sécurisé, jamais par courriel.",
+      "Planifier une revue semestrielle des abonnements payés avec cette carte."
+    ],
+    "voisine_de": "ce-commande-carte-entreprise",
+    "reperes": {
+      "questions": [
+        "Notre service informatique paie plein de licences en ligne, on voudrait une carte juste pour ça, sans plastique.",
+        "Carte sans support physique pour la compta?",
+        "Est-ce qu'une société peut avoir une carte au nom d'un département plutôt que d'une personne?",
+        "On paie nos pubs Google avec la carte perso du chef, il nous faudrait autre chose de propre."
+      ],
+      "questions_langues": {
+        "de": "Kann unsere Firma eine virtuelle Karte nur für Online-Einkäufe der Abteilung bekommen?",
+        "en": "Can our company get a virtual card just for online subscriptions, not tied to one employee?",
+        "it": "La nostra azienda vorrebbe una carta virtuale per gli acquisti online del reparto, è possibile?"
+      },
+      "utiliser_quand": "Une entreprise veut une carte pour payer en ligne au nom d'un service, une carte virtuelle CE sans support physique.",
+      "eviter_si": [
+        {"si": "La carte est destinée à un·e collaborateur·rice nommé·e, avec carte physique", "voir": "ce-commande-carte-entreprise"},
+        {"si": "L'entreprise veut augmenter le plafond total de ses cartes", "voir": "ce-limite-globale-entreprise"}
+      ]
+    }
+  },
+  {
+    "id": "reclamation-taux-change",
+    "title": "Réclamation sur un taux de change",
+    "description": "Traiter une réclamation sur le montant en francs d'un paiement en devise, y compris la conversion proposée par le commerçant.",
+    "use_when": "Quand une personne trouve que le montant converti d'un achat ou d'un retrait en devise est trop élevé.",
+    "keywords": ["taux de change", "devise", "conversion"],
+    "etapes": [
+      "Relever la date, le montant en devise et le montant débité en francs.",
+      "Distinguer la conversion faite par le réseau au cours du jour de celle choisie sur le terminal du commerçant (paiement en francs à l'étranger).",
+      "Recalculer avec le cours du réseau et la marge du tarif; corriger si la banque a appliqué un mauvais cours.",
+      "Si la conversion vient du commerçant, expliquer qu'elle ne peut pas être reprise et conseiller de payer en monnaie locale; répondre par écrit."
+    ],
+    "voisine_de": "reclamation-cotisation-frais-carte",
+    "reperes": {
+      "questions": [
+        "J'ai payé un hôtel 200 euros à Rome et on m'a débité 215 francs, ça ne joue pas avec le cours.",
+        "Mauvais taux sur mon achat en dollars?",
+        "Le terminal à Paris m'a demandé si je voulais payer en francs, j'ai dit oui et maintenant c'est bien plus cher, normal?",
+        "Pourquoi mon retrait en livres me coûte autant alors que j'ai regardé le cours le jour même?"
+      ],
+      "questions_langues": {
+        "de": "Der Betrag in Franken für meine Zahlung in Euro ist viel höher als der Tageskurs, warum?",
+        "en": "The exchange rate on my card payment in euros looks wrong, can you check it?",
+        "it": "Il cambio applicato al mio pagamento in euro mi sembra troppo alto, potete verificare?"
+      },
+      "utiliser_quand": "La personne conteste le montant converti d'un paiement en devise, une réclamation sur le taux de change ou la conversion dynamique.",
+      "eviter_si": [
+        {"si": "La réclamation porte sur la cotisation annuelle ou un frais fixe du tarif", "voir": "reclamation-cotisation-frais-carte"},
+        {"si": "Le montant en devise lui-même est faux ou débité deux fois", "voir": "opc-litige-commercant"}
+      ]
+    }
+  }
+]

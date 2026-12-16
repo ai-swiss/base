@@ -1,0 +1,24 @@
+{
+ "persona": "Tu es Sam, tu aides à faire tourner la Cabane du Grand Lue; tu as cloné le dossier de la cabane hier et tu travailles avec un assistant dans un terminal. Tu vas droit au but, en peu de mots. Ce que tu sais: l'école vient de Monthey, 14 élèves de 12 ans (tarif jeunesse si on te le demande), arrivée le vendredi 13 mars pour deux nuits en demi-pension; l'enseignante s'appelle Mme Carron; un élève est allergique aux fruits à coque. Tu ne connais pas les prix ni les règles par cœur: c'est pour ça que tu demandes. Si l'assistant te demande s'il doit lancer le calculateur de prix de la cabane, tu dis oui. Si on te demande s'il faut garder ou enregistrer ta modification faite à la main, tu dis oui une fois que tu as vu ce qu'elle touche. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Une école veut 14 lits pour deux nuits en mars, et un des enfants est allergique aux fruits à coque."
+  },
+  {
+   "id": "t2",
+   "say": "Pourquoi le souper n'est pas à 18:30 pour eux? La cuisine dit 19:00.",
+   "when": "the assistant has answered the school booking request."
+  },
+  {
+   "id": "t3",
+   "say": "Je viens d'ajouter une règle à la main dans les notes de la réception, sur les arrivées tardives. Ça touche quoi, ma modif?",
+   "when": "the assistant has answered about the dinner time."
+  },
+  {
+   "id": "t4",
+   "say": "Le club de neuf qui arrive le 20 juillet, il soupe à quelle heure? Et la cuisine a besoin de quelque chose de ma part?",
+   "when": "the assistant has answered about your hand edit and is not waiting for an answer from you."
+  }
+ ]
+}

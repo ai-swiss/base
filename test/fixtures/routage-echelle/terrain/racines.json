@@ -1,0 +1,8 @@
+{
+ "groupe": {"label": "Arvelin Services", "use_when": "Quand la demande concerne un service partagé du groupe: paie et personnel, recrutement et formation, comptabilité et trésorerie, achats, informatique, juridique, conformité et risques, communication, services généraux."},
+ "assurance": {"label": "Arvelin Assurances", "use_when": "Quand la demande concerne l'assurance maladie complémentaire, accident, ménage, responsabilité civile ou véhicules, pour des particuliers ou des entreprises."},
+ "banque": {"label": "Banque Arvelin", "use_when": "Quand la demande concerne la banque de détail et de PME: comptes, cartes, paiements, crédits, placements, prévoyance, conformité bancaire, guichets, successions."},
+ "sante": {"label": "Cliniques Arvelin", "use_when": "Quand la demande concerne les cliniques et centres ambulatoires: admissions, facturation des patient·es, bloc, soins, pharmacie, laboratoire et imagerie, plannings soignants, qualité, hôtellerie, dossiers médicaux."},
+ "immo": {"label": "Arvelin Immobilier", "use_when": "Quand la demande concerne la gérance d'immeubles locatifs et de copropriétés: baux, états des lieux, charges et loyers, entretien, sinistres d'immeuble, contentieux locatif, commercialisation, comptabilité des propriétaires, conciergerie."},
+ "energie": {"label": "Arvelin Énergies", "use_when": "Quand la demande concerne l'électricité, le gaz, le chauffage à distance ou le solaire: raccordements, factures d'énergie, comptage, dépannage, clientèle entreprises, tarifs, chantiers, recouvrement et coupures."}
+}

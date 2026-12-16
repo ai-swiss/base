@@ -1,51 +1,223 @@
-# Attach distributable assets to a GitHub Release, so "1.0.0" is something a user can actually
-# hold: a source snapshot with a STABLE name and top folder (base.zip, folder `base/` whatever the
-# version — docs link https://github.com/ai-swiss/base/releases/latest/download/base.zip forever,
-# no rot at the next release), plus the browser packs (one agent bundled into one Markdown file,
-# the "no tool, just a browser" path made one-click). Runs when a release is published; the
-# dispatch input backfills an existing tag (e.g. v1.0.0).
+# Prepares the GitHub Release of a tag with its files: the two programs, their checksums, and a
+# source snapshot whose name and top folder never change (base.zip, folder base/), so that
+# https://github.com/ai-swiss/base/releases/latest/download/base.zip always gives the latest release.
+#
+# It runs when a tag v* is pushed, before any release of that tag is public. It first checks that the
+# tag names a commit of main, that the CI workflow passed on that commit, and that the committed
+# programs are the reproducible build of the tag; then it attaches the eight files (the two programs, base.zip,
+# SHA256SUMS, NOTICE and the three licence texts the programs embed) to a draft release,
+# and the maintainer publishes the draft. A release therefore becomes the latest one only with its eight
+# files. When a check fails, nothing is created or attached, and the release before stays the latest,
+# with its files.
+# The dispatch input runs the same steps for a tag that exists: a draft is completed (its files are
+# replaced), and a published release only receives the files it lacks. A file of a published release
+# is never replaced: when it differs from what this run built, the run fails and attaches nothing.
 name: Release assets
 
 on:
-  release:
-    types: [published]
+  push:
+    tags: ['v*']
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Existing release tag to attach assets to (e.g. v1.0.0)'
+        description: 'Existing tag to prepare or complete the release of (e.g. v2.0.0)'
         required: true
 
-permissions:
-  contents: write # gh release upload
+# No token right at the level of the workflow; the job below asks for what it uses.
+permissions: {}
 
+# A push of the tag and a dispatch for the same tag never run at the same time, so they cannot both see
+# no release and both create one.
+concurrency:
+  group: release-assets-${{ github.event_name == 'push' && github.ref_name || inputs.tag }}
+  cancel-in-progress: false
+
+# Every action is pinned by the full SHA of a commit, with its release in a comment; Dependabot moves both together.
+# The token reaches only the steps that call gh (env GH_TOKEN on each of them): the checkout keeps no
+# credential, and the build and archive steps run without one.
 jobs:
   assets:
+    name: Release files of the tag
     runs-on: ubuntu-latest
+    # The wait for CI below may take CI_WAIT_SECONDS; the build, the checks and the uploads take a few more.
+    timeout-minutes: 265
+    permissions:
+      contents: write # gh release create, upload and download
+      actions: read # gh api: the runs of the CI workflow on the tagged commit
+    env:
+      TAG: ${{ github.event_name == 'push' && github.ref_name || inputs.tag }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
-          ref: ${{ github.event_name == 'release' && github.event.release.tag_name || inputs.tag }}
-      - uses: actions/setup-node@v7
+          ref: ${{ env.TAG }}
+          # Every branch and tag, so that the next step can find the tagged commit in the history of main.
+          fetch-depth: 0
+          # The release is written through GH_TOKEN, never through git: the checkout keeps no credential.
+          persist-credentials: false
+      - name: The tag names a commit of main
+        shell: bash
+        run: |
+          case "$TAG" in
+            v*) ;;
+            *) echo "::error::'$TAG' is not a release tag: release tags are written v<version> (v2.0.0)."; exit 1 ;;
+          esac
+          if ! tagged=$(git rev-parse --verify --quiet "refs/tags/${TAG}^{commit}"); then
+            echo "::error::There is no tag $TAG in the repository. Push the tag first (RELEASING.md, step 6)."
+            exit 1
+          fi
+          head=$(git rev-parse HEAD)
+          if [ "$tagged" != "$head" ]; then
+            echo "::error::The checkout is at $head and the tag $TAG names $tagged: the input names something other than a tag."
+            exit 1
+          fi
+          if ! git rev-parse --verify --quiet "refs/remotes/origin/main^{commit}" > /dev/null; then
+            echo "::error::The branch main is not in the checkout, so the tag cannot be checked against it. The checkout step must keep fetch-depth: 0."
+            exit 1
+          fi
+          if ! git merge-base --is-ancestor "$head" refs/remotes/origin/main; then
+            echo "::error::The tag $TAG names $head, which is not a commit of main. Tag the merge commit on main (RELEASING.md, step 6)."
+            exit 1
+          fi
+          echo "The tag $TAG names $head, a commit of main."
+      # The tag is usually pushed with main, so the CI run of the commit may still be running: the step waits for
+      # it, up to CI_WAIT_SECONDS, and then requires a successful run of ci.yml for this commit, pushed to main.
+      # CI runs on the head commit of each push to main only, so when no run of the commit has started within
+      # CI_START_SECONDS, none will: the step fails then, without waiting to the end. CI_WAIT_SECONDS is longer than the
+      # longest job of ci.yml may take, with room for a runner that comes late.
+      - name: The CI workflow passed on the tagged commit
+        shell: bash
+        timeout-minutes: 245
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CI_WAIT_SECONDS: '14400'
+          CI_START_SECONDS: '600'
+          CI_POLL_SECONDS: '30'
+        run: |
+          sha=$(git rev-parse HEAD)
+          started=$(date +%s)
+          deadline=$(( started + CI_WAIT_SECONDS ))
+          while :; do
+            if ! runs=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/ci.yml/runs?head_sha=${sha}&event=push&branch=main&per_page=100" \
+              --jq '.workflow_runs[] | "\(.status) \(.conclusion // "none")"'); then
+              echo "::error::The runs of the CI workflow on $sha could not be read (gh api failed, message above). Nothing was created or attached."
+              exit 1
+            fi
+            if grep -qx 'completed success' <<< "$runs"; then
+              echo "The CI workflow passed on $sha."
+              break
+            fi
+            if [ -n "$runs" ] && ! grep -qv '^completed ' <<< "$runs"; then
+              echo "::error::The CI workflow ended without success on $sha (runs: $(tr '\n' ',' <<< "$runs")). Fix main, tag a new commit, or re-run CI until it passes, then run this workflow again (input tag $TAG)."
+              exit 1
+            fi
+            if [ -z "$runs" ] && [ "$(date +%s)" -ge $(( started + CI_START_SECONDS )) ]; then
+              echo "::error::No run of the CI workflow has started on $sha (pushed to main) within ${CI_START_SECONDS} s. CI runs on the head commit of each push to main: tag the commit that main pointed to after a push, then run this workflow again (input tag)."
+              exit 1
+            fi
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::No successful run of the CI workflow on $sha (pushed to main) within ${CI_WAIT_SECONDS} s (runs: ${runs:-none}). Run this workflow again (input tag $TAG) once CI has passed on that commit."
+              exit 1
+            fi
+            sleep "$CI_POLL_SECONDS"
+          done
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
-      # git archive respects the tree at the checked-out ref; --prefix pins the folder name users
-      # see after unzip, so the novice docs can say «le dossier base/» once and stay true.
-      - name: Source snapshot with a stable folder name
-        run: git archive --format=zip --prefix=base/ -o base.zip HEAD
-      # Zero-dependency: browser-pack runs on bare node against the checked-out tree.
-      - name: Browser packs (flagship examples)
+          # The release job restores nothing from a cache that another run could have written.
+          package-manager-cache: false
+      # The files attached are the committed ones: this step fails unless two builds of the tag give
+      # the same bytes and those bytes are the ones committed in dist/, data/ and docs/.
+      - name: The committed programs are the reproducible build of the tag
+        run: npm run build:repro -- --check-committed
+      # git archive takes the committed tree of the checked-out tag, never the working tree; --prefix
+      # fixes the folder that a person sees after unzipping.
+      - name: Source snapshot with a stable name and folder
+        run: git archive --format=zip --prefix=base/ -o "$RUNNER_TEMP/base.zip" HEAD
+      # The SHA256SUMS of the release is the committed dist/SHA256SUMS (the two programs) with lines for base.zip,
+      # NOTICE and the three embedded licence texts (Apache-2.0, OFL-1.1, Unicode-3.0). The eight files are gathered in
+      # one folder and checked against it before anything is attached.
+      - name: The eight files and their checksums in one folder
+        shell: bash
         run: |
-          node tools/browser-pack.mjs --root exemples/veytaux-tourisme --out veytaux-tourisme.pack.md
-          node tools/browser-pack.mjs --root exemples/assistant-devis-demo --out assistant-devis-demo.pack.md
-          node tools/browser-pack.mjs --root exemples/assistant-courrier --out assistant-courrier.pack.md
-      - name: Upload to the release
+          dir="$RUNNER_TEMP/release"
+          mkdir -p "$dir"
+          cp dist/base.mjs dist/base-from-1.mjs "$RUNNER_TEMP/base.zip" NOTICE LICENSES/Apache-2.0.txt LICENSES/OFL-1.1.txt LICENSES/Unicode-3.0.txt "$dir/"
+          cp dist/SHA256SUMS "$dir/SHA256SUMS"
+          (cd "$dir" && sha256sum base.zip NOTICE Apache-2.0.txt OFL-1.1.txt Unicode-3.0.txt) >> "$dir/SHA256SUMS"
+          (cd "$dir" && sha256sum -c SHA256SUMS)
+      # A new release is a draft: it is not the latest release, and no address of download leads to it, until the
+      # maintainer publishes it. A draft is not public, so its files are replaced. A published release keeps every
+      # file it holds: the run checks that each one is byte for byte the file it built, attaches only the missing
+      # ones, never with --clobber, and fails without attaching anything when one differs.
+      - name: Attach the eight files without changing a published file
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="${{ github.event_name == 'release' && github.event.release.tag_name || inputs.tag }}"
-          gh release upload "$TAG" \
-            base.zip \
-            veytaux-tourisme.pack.md \
-            assistant-devis-demo.pack.md \
-            assistant-courrier.pack.md \
-            --clobber -R "${{ github.repository }}"
+          dir="$RUNNER_TEMP/release"
+          files=(Apache-2.0.txt NOTICE OFL-1.1.txt SHA256SUMS Unicode-3.0.txt base-from-1.mjs base.mjs base.zip)
+          paths=()
+          for f in "${files[@]}"; do paths+=("$dir/$f"); done
+          if state=$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft 2>&1); then
+            :
+          elif grep -q 'release not found' <<< "$state"; then
+            state=none
+          else
+            echo "::error::The release of $TAG could not be read (an error other than a missing release), so nothing was created or attached: $state"
+            exit 1
+          fi
+          case "$state" in
+            none)
+              gh release create "$TAG" --draft --verify-tag --title "BASE ${TAG#v}" \
+                --notes "Release notes: CHANGELOG.md (English) and CHANGELOG.fr.md (French) of this tag." \
+                -R "$GITHUB_REPOSITORY"
+              gh release upload "$TAG" "${paths[@]}" --clobber -R "$GITHUB_REPOSITORY"
+              echo "Draft release of $TAG created with its eight files."
+              ;;
+            true)
+              gh release upload "$TAG" "${paths[@]}" --clobber -R "$GITHUB_REPOSITORY"
+              echo "The draft release of $TAG holds the eight files of this run."
+              ;;
+            false)
+              present=$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')
+              published=$(mktemp -d "$RUNNER_TEMP/published.XXXXXX")
+              missing=()
+              differ=()
+              for f in "${files[@]}"; do
+                if grep -qxF "$f" <<< "$present"; then
+                  gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p "$f" -D "$published"
+                  cmp -s "$published/$f" "$dir/$f" || differ+=("$f")
+                else
+                  missing+=("$dir/$f")
+                fi
+              done
+              if [ "${#differ[@]}" -gt 0 ]; then
+                echo "::error::The published release of $TAG holds ${differ[*]} with other bytes than this run built from the tag. Nothing was attached: a published file is never replaced by this workflow. Compare them by hand (gh release download $TAG -p <file>) and decide."
+                exit 1
+              fi
+              if [ "${#missing[@]}" -eq 0 ]; then
+                echo "The published release of $TAG holds its eight files, identical to this run's. Nothing was attached."
+              else
+                gh release upload "$TAG" "${missing[@]}" -R "$GITHUB_REPOSITORY"
+                echo "The published release of $TAG received ${#missing[@]} missing files, without replacing any file."
+              fi
+              ;;
+            *)
+              echo "::error::gh release view answered '$state' for isDraft of $TAG, neither true nor false. Nothing was attached."
+              exit 1
+              ;;
+          esac
+      # The step that makes a missing file a failure of the run, where the maintainer sees it before publishing.
+      # The names are sorted in the C locale, the order of the expected list, whatever the locale of the runner.
+      - name: The release holds its eight files
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          names=$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' | LC_ALL=C sort | tr '\n' ' ')
+          want="Apache-2.0.txt NOTICE OFL-1.1.txt SHA256SUMS Unicode-3.0.txt base-from-1.mjs base.mjs base.zip "
+          if [ "$names" != "$want" ]; then
+            echo "::error::The release of $TAG holds [$names] and should hold [$want]. Run this workflow again for the tag (input tag) before publishing the draft."
+            exit 1
+          fi
+          echo "The release of $TAG holds its eight files. Publish the draft when the go-ahead is given."

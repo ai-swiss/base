@@ -1,0 +1,32 @@
+# BASE interface, edition 2.0: the scripts of the search fold sfold of find. strip: a mark whose base lies here is removed; nospace: a script written without spaces between words, cut into overlapping pairs.
+first	last	class	script	since	withdrawn-in
+0000	024F	strip	Latin	2.0	
+0250	02AF	strip	Latin	2.0	
+0370	03FF	strip	Greek	2.0	
+0400	052F	strip	Cyrillic	2.0	
+0E00	0E7F	nospace	Thai	2.0	
+0E80	0EFF	nospace	Lao	2.0	
+1000	109F	nospace	Myanmar	2.0	
+1780	17FF	nospace	Khmer	2.0	
+19E0	19FF	nospace	Khmer	2.0	
+1C80	1C8F	strip	Cyrillic	2.0	
+1D00	1DBF	strip	Latin	2.0	
+1E00	1EFF	strip	Latin	2.0	
+1F00	1FFF	strip	Greek	2.0	
+2C60	2C7F	strip	Latin	2.0	
+2DE0	2DFF	strip	Cyrillic	2.0	
+3040	309F	nospace	Hiragana	2.0	
+30A0	30FF	nospace	Katakana	2.0	
+31F0	31FF	nospace	Katakana	2.0	
+3400	4DBF	nospace	Han	2.0	
+4E00	9FFF	nospace	Han	2.0	
+A640	A69F	strip	Cyrillic	2.0	
+A720	A7FF	strip	Latin	2.0	
+A9E0	A9FF	nospace	Myanmar	2.0	
+AA60	AA7F	nospace	Myanmar	2.0	
+AB30	AB6F	strip	Latin	2.0	
+F900	FAFF	nospace	Han	2.0	
+20000	2A6DF	nospace	Han	2.0	
+2A700	2EBEF	nospace	Han	2.0	
+2F800	2FA1F	nospace	Han	2.0	
+30000	323AF	nospace	Han	2.0	

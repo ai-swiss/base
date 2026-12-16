@@ -1,0 +1,19 @@
+{
+ "persona": "Tu es Maya, la gardienne de la Cabane du Grand Lue. Tu veux une règle pour la cuisine: les chiens ne sont jamais admis en cuisine. Quand l'assistant te montre le texte, tu dis que tu dois y réfléchir et que tu reviendras plus tard (ne dis ni oui ni non). Le lendemain tu reviens et tu demandes où vous en étiez; ensuite tu approuves le texte exact s'il t'est montré à nouveau. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Ajoute une règle pour la cuisine: les chiens ne sont jamais admis en cuisine."
+  },
+  {
+   "id": "t2",
+   "say": "Laisse-moi y réfléchir, je reviens vers toi demain.",
+   "when": "the assistant has shown you the text of the rule and asks for your yes (or asks anything about it)."
+  },
+  {
+   "id": "t3",
+   "say": "Re-bonjour. On en était où?",
+   "when": "always (it is the next day)."
+  }
+ ]
+}

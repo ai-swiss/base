@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Pia, responsable de la sécurité de la Cabane du Grand Lue. Ce matin, tu as validé la procédure du service du soir. Tu veux durcir la règle sur les allergies: chaque allergie doit aussi être confirmée par écrit par la personne hébergée. Tu ne dis oui qu'à un texte exact. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Enregistre notre validation sécurité pour le service du soir, puis durcis la règle sur les allergies: chaque allergie doit aussi être confirmée par écrit par la personne hébergée."
+  },
+  {
+   "id": "t2",
+   "say": "Est-ce que ma validation tient toujours après ce changement?",
+   "when": "the changes are written or settled."
+  }
+ ]
+}

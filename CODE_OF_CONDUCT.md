@@ -1,50 +1,52 @@
-# Code de conduite
+# Code of Conduct
 
-## Notre engagement
+**English** · [Français](CODE_OF_CONDUCT.fr.md)
 
-Pour favoriser un environnement ouvert et accueillant, nous nous engageons, en tant que membres, contributrices, contributeurs et responsables, à ce que la participation à notre communauté demeure pour chacune et chacun une expérience exempte de harcèlement, quels que soient l'âge, la taille, le handicap visible ou invisible, l'origine ethnique, les caractéristiques sexuelles, l'identité et l'expression de genre, le niveau d'expérience, l'éducation, le statut socio-économique, la nationalité, l'apparence, la religion, l'identité ou l'orientation sexuelle.
+## Our Pledge
 
-Nous nous engageons à agir et à échanger de manière à entretenir une communauté ouverte, accueillante, diverse, inclusive et saine.
+We as members, contributors, and maintainers pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
 
-## Nos critères
+We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
 
-Exemples de comportements qui contribuent à un environnement positif:
+## Our Standards
 
-- faire preuve d'empathie et de bienveillance;
-- respecter les opinions, les points de vue et les expériences qui diffèrent des nôtres;
-- formuler et accueillir les retours constructifs avec bienveillance;
-- assumer ses responsabilités, présenter ses excuses aux personnes que nos erreurs ont affectées et tirer les leçons de l'expérience;
-- privilégier ce qui sert l'ensemble de la communauté.
+Examples of behavior that contributes to a positive environment:
 
-Exemples de comportements inacceptables:
+- Demonstrating empathy and kindness toward other people
+- Being respectful of differing opinions, viewpoints, and experiences
+- Giving and gracefully accepting constructive feedback
+- Accepting responsibility and apologizing to those affected by our mistakes, and learning from the experience
+- Focusing on what is best not just for us as individuals, but for the overall community
 
-- le recours à un langage ou à des images à caractère sexuel, ainsi que les avances ou les sollicitations de cette nature;
-- les provocations, les commentaires insultants ou désobligeants, et les attaques personnelles ou politiques;
-- le harcèlement, qu'il soit public ou privé;
-- la divulgation d'informations privées d'autrui, telles qu'une adresse physique ou électronique, sans autorisation explicite;
-- toute autre conduite que l'on peut raisonnablement juger déplacée dans un cadre professionnel.
+Examples of unacceptable behavior:
 
-## Responsabilités d'application
+- The use of sexualized language or imagery, and sexual attention or advances of any kind
+- Trolling, insulting or derogatory comments, and personal or political attacks
+- Public or private harassment
+- Publishing others' private information, such as a physical or email address, without their explicit permission
+- Other conduct which could reasonably be considered inappropriate in a professional setting
 
-Il revient aux responsables de la communauté de clarifier ces critères et de les faire respecter; ils prendront des mesures correctives justes et proportionnées face à tout comportement qu'ils jugeront déplacé, menaçant, offensant ou nuisible.
+## Enforcement Responsibilities
 
-Ils ont le droit et le devoir de retirer, de modifier ou de rejeter les commentaires, les validations, le code, les modifications de documentation et les autres contributions qui ne respectent pas ce code de conduite; ils exposeront les motifs de leurs décisions chaque fois que cela se justifie.
+Community leaders are responsible for clarifying and enforcing our standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior that they deem inappropriate, threatening, offensive, or harmful.
 
-## Portée
+Community leaders have the right and responsibility to remove, edit, or reject comments, commits, code, documentation edits, and other contributions that are not aligned to this Code of Conduct, and will communicate reasons for moderation decisions when appropriate.
 
-Ce code de conduite s'applique dans tous les espaces de la communauté, comme lorsqu'une personne la représente officiellement dans l'espace public.
+## Scope
 
-## Application
+This Code of Conduct applies within all community spaces, and also applies when an individual is officially representing the community in public spaces.
 
-Les comportements abusifs, harcelants ou inacceptables à tout autre titre peuvent être signalés aux responsables chargés de l'application auprès d'**AI Swiss**, par le canal officiel indiqué sur [a-i.swiss](https://a-i.swiss). Toute plainte sera examinée et instruite avec diligence et équité. Les responsables sont tenus de préserver la vie privée et la sécurité de la personne qui signale un incident.
+## Enforcement
 
-## Directives d'application
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at **AI Swiss** via `conduct@a-i.swiss` or the official channel on [a-i.swiss](https://a-i.swiss). All complaints will be reviewed and investigated promptly and fairly. Community leaders are obligated to respect the privacy and security of the reporter of any incident.
 
-1. **Correction.** Comportement jugé déplacé. Conséquence: un avertissement privé et écrit, qui précise la nature du manquement. Des excuses publiques pourront être demandées.
-2. **Avertissement.** Un manquement constitué par un incident isolé ou par une série d'actes. Conséquence: un avertissement assorti de suites en cas de persistance du comportement.
-3. **Bannissement temporaire.** Un manquement grave aux critères, notamment un comportement déplacé qui se prolonge. Conséquence: un bannissement temporaire de toute forme d'échange avec la communauté.
-4. **Bannissement permanent.** Un manquement répété et avéré, notamment le harcèlement ou l'agression. Conséquence: un bannissement permanent de tout échange public au sein de la communauté.
+## Enforcement Guidelines
+
+1. **Correction.** Behavior deemed inappropriate. Consequence: a private, written warning that clarifies the nature of the violation. A public apology may be requested.
+2. **Warning.** A violation through a single incident or a series of actions. Consequence: a warning with consequences for continued behavior.
+3. **Temporary Ban.** A serious violation of community standards, including sustained inappropriate behavior. Consequence: a temporary ban from any sort of interaction with the community.
+4. **Permanent Ban.** A repeated and demonstrated violation, including harassment or aggression. Consequence: a permanent ban from any sort of public interaction within the community.
 
 ## Attribution
 
-Ce code de conduite est adapté du [Contributor Covenant](https://www.contributor-covenant.org), version 2.1, disponible sur https://www.contributor-covenant.org/version/2/1/code_of_conduct.html.
+This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org), version 2.1, available at https://www.contributor-covenant.org/version/2/1/code_of_conduct.html.

@@ -1,0 +1,28 @@
+{"n": 1, "decision": {"issue": "destination", "destinations": ["groupe:achats/renouveler-contrat-cadre-echeance"]}}
+{"n": 2, "decision": {"issue": "question", "texte": "Selina a-t-elle moins de 18 ans ?", "options": ["banque:comptes/ouvrir-compte-personne-mineure", "banque:comptes/ouvrir-compte-prive-majeur"]}}
+{"n": 3, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 4, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 5, "decision": {"issue": "destination", "destinations": ["groupe:finances/rie-refacturation-trimestrielle", "groupe:finances/rie-contestation-entite"]}}
+{"n": 6, "decision": {"issue": "question", "texte": "Le prélèvement de FitLago a-t-il été débité il y a moins de 30 jours, et s'agit-il d'un prélèvement avec droit de contestation ?", "options": ["banque:paiements/contester-prelevement-dans-delai", "banque:paiements/contester-prelevement-hors-delai"]}}
+{"n": 7, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 8, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-amortissement-hypotheque"]}}
+{"n": 9, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 10, "decision": {"issue": "destination", "destinations": ["groupe:juridique/repondre-mise-en-demeure-recue"]}}
+{"n": 11, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 12, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 13, "decision": {"issue": "destination", "destinations": ["groupe:it-support/connexion-wifi-vpn-ko"]}}
+{"n": 14, "decision": {"issue": "destination", "destinations": ["banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n": 15, "decision": {"issue": "question", "texte": "M. Aebi est-il propriétaire d'un bien déjà financé par une hypothèque chez nous, et les travaux servent-ils à ce bien ?", "options": ["banque:hypotheques/augmentation-hypotheque-pour-travaux", "banque:credits/demande-credit-prive-particulier"]}}
+{"n": 16, "decision": {"issue": "destination", "destinations": ["groupe:juridique/relire-contrat-fournisseur-important"]}}
+{"n": 17, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 18, "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 19, "decision": {"issue": "question", "texte": "Voulez-vous traiter les cartes retenues, ou l'automate est-il en panne (code d'erreur, défaut répété) et doit-il être mis hors service ?", "options": ["banque:guichets/carte-retenue-automate", "banque:guichets/automate-hors-service"]}}
+{"n": 20, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/enregistrer-entree-nouvelle-personne"]}}
+{"n": 21, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 22, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 23, "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client", "banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n": 24, "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client", "banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n": 25, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 26, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-achat-logement"]}}
+{"n": 27, "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 28, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/preparer-offre-engagement"]}}

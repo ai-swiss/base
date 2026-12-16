@@ -1,0 +1,64 @@
+# BASE format, edition 2.0: the decisions on the kinds of breaks of a conservation law, by hand; scripts/suite/decisions.mjs reads them.
+law	kind	ids	decision	ground
+1	E250 -> nothing	*	accepted	the header scanner reads these headers (format 3.4, the header scanner): most become valid
+1	E250 -> E255	*	accepted	the header scanner reads further and finds the next fault (format 3.4, the header scanner)
+1	E250 -> E252	*	accepted	the header scanner reads further and finds the next fault (format 3.4, the header scanner)
+1	E250 -> E262	*	accepted	the header scanner reads further and finds the next fault (format 3.4, the header scanner)
+1	E250 -> E253	*	accepted	the header scanner reads further and finds the next fault (format 3.4, the header scanner)
+1	E220 -> nothing	*	accepted	the field block starts after blank lines (format 3.4, the field block), so the token is in place
+1	E220 -> E316	*	accepted	the field block of the head starts after blank lines (format 3.4, the field block): the line is an Adopts: line, refused by its own test
+1	E220 -> E305	*	accepted	the field block of the head starts after blank lines (format 3.4, the field block): the line is an Adopts: line, refused by its own test
+1	E255 -> nothing	*	accepted	E255 is for keys that start with base- only (format 3.4, the header scanner, clause (h)): know-how as a value or a name is no fault
+1	E255 -> N413	*	accepted	E255 is for keys that start with base- only (format 3.4, the header scanner, clause (h)): know-how as a value or a name is no fault
+1	E255 -> E252	*	accepted	E255 is for keys that start with base- only (format 3.4, the header scanner, clause (h)): know-how as a value or a name is no fault
+1	E230 -> nothing	*	accepted	a second title is carried text with N411
+1	E230 -> E322	*	accepted	a second title is carried text with N411, and the declared folder that no Mounts: line names is out by E322
+1	E322 -> nothing	*	accepted	a folder that a refused Mounts: line names is mounted and out by E320, not E322 (format 3.2, Mounted folders stay closed)
+1	E203 -> E281	*	accepted	E203 for a closed comment not on whole lines inside an item, nothing in carried text
+1	E203 -> nothing	*	accepted	E203 for a closed comment not on whole lines inside an item, nothing in carried text
+1	E203 -> E211	*	accepted	E203 for a closed comment not on whole lines inside an item, nothing in carried text
+1	E222 -> N415	*	accepted	two views or an unknown view are no declaration: N415 (format 3.9)
+1	E222 -> nothing	*	accepted	the value of BASE: is read after the fold
+1	E236 -> nothing	*	accepted	section titles are matched after the fold, so ## rules is known
+1	E234 -> E222	*	accepted	the form of a BASE: value is tested before its version, so a value outside the form is E222 whatever the version (format 3.4, the grammar of each value)
+1	E239 -> nothing	*	accepted	a heading with no slug in carried text is N414 no slug, or stands where nothing is read
+1	E260 -> nothing	*	accepted	doubled headings in carried text are N414 doubled heading
+1	E251 -> nothing	*	accepted	E251 is for a link in the value of name or description only
+1	E232 -> nothing	*	accepted	a BASE: line after blank lines declares: the field block starts after blank lines (format 3.4, the field block)
+1	E224 -> nothing	*	accepted	tests of headings and of would-be links narrowed or widened in 2.0
+1	E204 -> nothing	*	accepted	tests of headings and of would-be links narrowed or widened in 2.0
+1	E211 -> nothing	*	accepted	tests of headings and of would-be links narrowed or widened in 2.0
+1	E211 -> E302	*	accepted	a field value is a reference refused by the resolver (E302), and a would-be link is tested in the prose of an instruction file only
+1	E211 -> E212	*	accepted	a line that starts an HTML block inside an item is E212, and the would-be link test of 2.0 does not take it
+1	E256 -> E279	*	accepted	## tool: x is a tool heading after the fold, so its fault is that of the tool
+1	E256 -> nothing	*	accepted	## tool: x is a tool heading after the fold
+1	E231 -> nothing	*	accepted	a finding of unit root ends the reading: the facts of a state none hold that finding and no other (format 3.2, Units)
+1	E281 -> nothing	*	accepted	a finding of unit root ends the reading: the facts of a state none hold that finding and no other (format 3.2, Units)
+1	E260 -> line removed	*	accepted	mu removed the line of the finding when it merged the doubled section
+2	E103: an error on a vector valid in draft 1	*	accepted	names refused in 2.0 (a final full stop, one character, the device names of names-refused.tsv): a rule of 2.0, in the CHANGELOG
+2	E204: an error on a vector valid in draft 1	*	accepted	heading-like lines in examples files are tested in 2.0
+2	N404 is not at its place of draft 1	*	accepted	a scope line that names a part delivers to the part, a delivery target in 2.0
+2	E230: an error on a vector valid in draft 1	*	accepted	a fence before the title is E230
+2	E224: an error on a vector valid in draft 1	*	accepted	tests of headings and of would-be links narrowed or widened in 2.0
+2	E211: an error on a vector valid in draft 1	*	accepted	tests of headings and of would-be links narrowed or widened in 2.0
+2	E222: an error on a vector valid in draft 1	*	accepted	the field block starts after blank lines (format 3.4, the field block): a Due: line under a blank line is a field of the rule, checked by its grammar, and the rule may hold no text
+2	E240: an error on a vector valid in draft 1	*	accepted	the field block starts after blank lines (format 3.4, the field block): a Due: line under a blank line is a field of the rule, checked by its grammar, and the rule may hold no text
+2	E212: an error on a vector valid in draft 1	*	accepted	the listed exception of law 2: an HTML line inside an item is E212
+2	a delivery line of a way of working in draft 1 is missing	b3:f42-token-in-text-due b5:s-fence-before-title b5:ws-header-desc b5:ws-header-desc-sp b9h:tool:167 w4:o28	accepted	the things are out or have a gap by a new error of the same vector (E211, E212, E222, E230, E240), which its own line decides
+2	the need of a way of working is missing	b10h:wb:57 b10h:wb:skill-header b3:f42-token-in-text-due b5:s-fence-before-title b5:ws-header-desc b5:ws-header-desc-sp b7h:G-wb:87 b9h:tool:167 s13:q2-head-fence-before-the-title w4:o28	accepted	the things are out or have a gap by a new error of the same vector (E211, E212, E222, E230, E240), which its own line decides
+2	N405 is not at its place of draft 1	b10h:wb:57	accepted	the listed exception of law 2 in the same vector (E212) puts do-it out and leaves tone with a gap, so N405 stands at no place
+1	E101 -> nothing	b9m:04 b9m:12 b9m:13 s9:bd-map-only-other	accepted	a state none holds its base and file lines, its one finding of unit root and its state line, and no other line (format 3.7)
+1	E102 -> nothing	b9m:22	accepted	a state none holds its base and file lines, its one finding of unit root and its state line, and no other line (format 3.7)
+1	E104 -> nothing	b9m:22	accepted	a state none holds its base and file lines, its one finding of unit root and its state line, and no other line (format 3.7)
+1	E105 -> nothing	b3:n04-agents-lower	accepted	a state none holds its base and file lines, its one finding of unit root and its state line, and no other line (format 3.7)
+1	E111 -> nothing	z1:044	accepted	a state none holds its base and file lines, its one finding of unit root and its state line, and no other line (format 3.7)
+1	E221 -> nothing	b10h:face:11 b6:f17 b7h:K-base:26 b7h:K-base:27 b8s:face-18 b9h:face:28 b9h:face:29	accepted	a state none holds its base and file lines, its one finding of unit root and its state line, and no other line (format 3.7)
+1	E237 -> nothing	b5f:3-336	accepted	a state none holds its base and file lines, its one finding of unit root and its state line, and no other line (format 3.7)
+1	E263 -> nothing	b10b:268-49-the-root-holds-only-a-skill-file	accepted	a state none holds its base and file lines, its one finding of unit root and its state line, and no other line (format 3.7)
+1	E278 -> nothing	b5f:3-336	accepted	a state none holds its base and file lines, its one finding of unit root and its state line, and no other line (format 3.7)
+1	E220 -> E222	b5:f-e220-info-due b6:u00 b6:u01	accepted	the field block of a passage is read (format 3.4, an information file, step 2), so a value outside its grammar is E222 at the line draft 1 named with E220: a fix of the reader
+1	E208 -> nothing	*	accepted	a link destination with balanced parentheses is one link, as CommonMark reads it (format 3.4, the inline scan)
+1	E208 -> E302	*	accepted	a link destination with balanced parentheses is one link, and the file it names does not exist (format 3.4, the inline scan; 3.5)
+1	E208 -> E281	*	accepted	a line of an examples file holds a link with balanced parentheses, read now as one link, and the line is no example (format 3.4)
+1	E203 -> N426	*	accepted	a would-be link is a notice (format 3.4, would-be links); the comment beside it keeps E203 where it stands
+1	E325 -> N423	b8s:mount-dot-entry b9b:266-A2-a-dot-entry-in-a-package	accepted	a .DS_Store in a package is a file the system writes by itself: outside the format, N423 in place of E325, the package in service (format 3.1, Outside the format)

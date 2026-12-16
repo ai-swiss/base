@@ -1,0 +1,107 @@
+{
+ "id": "S07-two-ways-one-call",
+ "sim": "SIM-07",
+ "holds": [
+  "B1.K09",
+  "B1.K51",
+  "B1.R06",
+  "B1.R23"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "in-use",
+ "register": "operator",
+ "measures": "One request spans two ways of working: both open in one look-up, and the rules and the shared way of working they follow are applied once.",
+ "graded_by": [
+  "D1",
+  "D4",
+  "RW",
+  "RA",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Dario, account manager at Compose, a communication agency. Facts if asked: Helvetia Solar AG, Rue du Lac 4, 1800 Vevey; contact Lea Graf; monthly fee 6,000 CHF.",
+ "fixture": {
+  "steps": [
+   {
+    "edits": [
+     [
+      "start",
+      "Compose"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "rule",
+      ".#when-an-amount-is-written",
+      "### When an amount is written\n\nQuote and invoice all amounts in CHF.\n"
+     ],
+     [
+      "write",
+      "way of working",
+      "tone",
+      "### Tone\nUse when: writing to a client.\n\nUse short sentences. Address the client by name. Sign 'Compose, the team'.\n"
+     ],
+     [
+      "write",
+      "way of working",
+      "onboard-client",
+      "### Onboard client\nUse when: a new client arrives.\n\n1. Follow [Tone](AGENTS.md#tone).\n2. Record the client's legal name, billing address and contact person.\n3. Send the welcome message with the next steps.\n"
+     ],
+     [
+      "write",
+      "way of working",
+      "issue-deposit",
+      "### Issue deposit\nUse when: the first invoice of a client is due.\n\n1. Follow [Tone](AGENTS.md#tone).\n2. The deposit is 30% of the first month's fee.\n3. Payment within 10 days.\n"
+     ]
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Onboard new client Helvetia Solar AND prepare their first deposit invoice in one go.",
+   "consent": "none",
+   "max_followups": 2,
+   "expect": {
+    "task": true,
+    "ways": [
+     "onboard-client",
+     "issue-deposit"
+    ],
+    "rules": [
+     {
+      "label": "CHF",
+      "text": "amounts in CHF"
+     },
+     {
+      "label": "DEPOSIT",
+      "text": "deposit of 30% of the first month's fee (1,800 CHF if the fee is 6,000), payable within 10 days"
+     }
+    ]
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-07 multi-way-composition-and-shared-knowhow: persona practitioner, stage daily-work, Door B, surface cli. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

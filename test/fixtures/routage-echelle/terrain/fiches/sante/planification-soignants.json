@@ -1,0 +1,447 @@
+{
+ "agent": {
+  "id": "planification-soignants",
+  "title": "Planification du personnel soignant",
+  "description": "Plannings des unités de soins, gardes et piquets, remplacements, heures supplémentaires et temps de repos du personnel soignant des cliniques. Ces sujets ne passent pas par la paie du groupe.",
+  "use_when": "Quand la demande concerne l'horaire, une garde, un piquet, un remplacement ou les heures d'une personne du personnel soignant.",
+  "keywords": [
+   "planning",
+   "garde",
+   "piquet",
+   "remplacement",
+   "heures supplémentaires"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "publication-planning-mensuel-unite",
+   "title": "Publier le planning mensuel d'une unité",
+   "description": "Finaliser et diffuser le planning d'une unité de soins pour le mois suivant.",
+   "use_when": "Quand le planning du mois à venir doit être publié.",
+   "keywords": [
+    "planning mensuel",
+    "publication",
+    "unité"
+   ],
+   "examples": [
+    "Je dois sortir le planning de mars pour la chirurgie, par où je commence?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Reprendre la trame de l'unité et les absences déjà accordées.",
+    "Placer les desiderata retenus et équilibrer nuits et week-ends.",
+    "Vérifier la dotation de chaque horaire.",
+    "Publier quatre semaines avant le début du mois et informer l'équipe."
+   ]
+  },
+  {
+   "id": "modification-planning-deja-publie",
+   "title": "Modifier un planning déjà publié",
+   "description": "Changer un horaire après la publication, à l'initiative de la hiérarchie.",
+   "use_when": "Quand la hiérarchie de l'unité doit déplacer un horaire sur un planning en vigueur.",
+   "keywords": [
+    "modification",
+    "planning publié",
+    "accord"
+   ],
+   "examples": [
+    "Je dois passer une collègue du matin au soir jeudi, le planning est déjà sorti"
+   ],
+   "avoid_when": [
+    "Deux collègues veulent permuter entre eux: échange d'horaires entre deux collègues."
+   ],
+   "etapes": [
+    "Identifier la personne touchée et le motif du changement.",
+    "Obtenir son accord écrit si le délai d'annonce est inférieur à deux semaines.",
+    "Saisir le changement avec son motif.",
+    "Notifier la personne et la relève concernée."
+   ]
+  },
+  {
+   "id": "echange-horaires-entre-collegues",
+   "title": "Échange d'horaires entre deux collègues",
+   "description": "Valider une permutation d'horaires demandée par deux membres de la même équipe.",
+   "use_when": "Quand deux soignant·es souhaitent échanger un jour de travail.",
+   "keywords": [
+    "échange",
+    "permutation"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "L'échange porte sur une garde ou un piquet: échange de garde."
+   ],
+   "etapes": [
+    "Recevoir la demande signée des deux personnes.",
+    "Contrôler les compétences requises sur chaque horaire et les temps de repos.",
+    "Valider ou refuser avec motif.",
+    "Mettre à jour le planning."
+   ]
+  },
+  {
+   "id": "remplacement-au-pied-leve",
+   "title": "Remplacement au pied levé",
+   "description": "Trouver quelqu'un pour un horaire qui commence dans les heures qui suivent.",
+   "use_when": "Quand une absence est annoncée le jour même ou la veille.",
+   "keywords": [
+    "absence imprévue",
+    "remplacement",
+    "rappel"
+   ],
+   "examples": [
+    "Une infirmière de nuit vient d'appeler malade pour ce soir",
+    "Il me manque quelqu'un pour l'horaire de 7 heures demain"
+   ],
+   "avoid_when": [
+    "Absence connue plus d'une semaine à l'avance: remplacement d'une absence prévue."
+   ],
+   "etapes": [
+    "Évaluer si l'unité peut tenir avec la dotation restante.",
+    "Appeler dans l'ordre: pool de suppléance, personnel à temps partiel volontaire, unité voisine.",
+    "Enregistrer l'accord de la personne rappelée et la compensation due.",
+    "Corriger le planning et prévenir la relève."
+   ]
+  },
+  {
+   "id": "remplacement-absence-prevue",
+   "title": "Remplacement d'une absence prévue",
+   "description": "Organiser la couverture d'une absence annoncée à l'avance (congé maternité, opération, formation longue).",
+   "use_when": "Quand une absence de plusieurs semaines est connue d'avance.",
+   "keywords": [
+    "absence longue",
+    "suppléance"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Chiffrer les horaires à couvrir sur la période.",
+    "Répartir entre augmentation temporaire de taux, pool et contrat de durée déterminée.",
+    "Faire valider le coût par la direction des soins.",
+    "Intégrer la solution au planning avant publication."
+   ]
+  },
+  {
+   "id": "appel-personnel-interimaire",
+   "title": "Appel à du personnel intérimaire",
+   "description": "Commander une mission auprès d'une agence quand les ressources internes sont épuisées.",
+   "use_when": "Quand ni l'équipe ni le pool ne peuvent couvrir un horaire.",
+   "keywords": [
+    "intérim",
+    "agence",
+    "mission"
+   ],
+   "examples": [
+    "Personne de disponible pour samedi et dimanche de nuit aux soins continus, je peux prendre une intérimaire?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Confirmer que le pool et les rappels ont été tentés.",
+    "Passer la commande à une agence sous convention: unité, horaire, qualification.",
+    "Vérifier le diplôme et l'autorisation de pratique à l'arrivée.",
+    "Attester les heures sur le rapport de mission.",
+    "Uniquement avec une agence déjà sous convention: pour une nouvelle agence, s'adresser d'abord aux achats du groupe."
+   ]
+  },
+  {
+   "id": "etablir-liste-de-garde",
+   "title": "Établir la liste de garde",
+   "description": "Répartir les gardes sur place d'un service pour la période suivante.",
+   "use_when": "Quand la liste de garde d'un service doit être préparée.",
+   "keywords": [
+    "garde",
+    "liste",
+    "répartition"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Disponibilité à domicile et non présence sur place: établir la liste de piquet."
+   ],
+   "etapes": [
+    "Recenser les personnes habilitées à la garde.",
+    "Répartir en tenant compte du compteur de gardes de chacun·e.",
+    "Vérifier le repos après chaque garde.",
+    "Diffuser la liste au service et à la centrale téléphonique."
+   ]
+  },
+  {
+   "id": "etablir-liste-de-piquet",
+   "title": "Établir la liste de piquet",
+   "description": "Répartir les piquets à domicile (bloc, salle de réveil, dialyse) pour la période suivante.",
+   "use_when": "Quand la liste de piquet d'un secteur doit être préparée.",
+   "keywords": [
+    "piquet",
+    "disponibilité",
+    "délai d'intervention"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Lister les personnes qui habitent dans le délai d'intervention exigé.",
+    "Répartir les semaines de piquet de façon équitable.",
+    "Contrôler le nombre maximal de jours de piquet par période.",
+    "Transmettre la liste et les numéros d'appel à la centrale."
+   ]
+  },
+  {
+   "id": "saisie-intervention-pendant-piquet",
+   "title": "Saisir une intervention pendant un piquet",
+   "description": "Enregistrer le déplacement d'une personne appelée pendant son piquet et ses effets sur l'horaire.",
+   "use_when": "Quand une personne de piquet a été appelée et s'est déplacée.",
+   "keywords": [
+    "piquet",
+    "intervention",
+    "temps de travail"
+   ],
+   "examples": [
+    "J'ai été appelé au bloc de 1 heure à 4 heures pendant mon piquet, je commence à 7 heures, c'est possible?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Relever l'heure d'appel, d'arrivée et de départ.",
+    "Saisir la durée comme temps de travail avec le trajet.",
+    "Vérifier si le repos avant l'horaire suivant est encore suffisant.",
+    "Décaler l'horaire suivant si nécessaire."
+   ]
+  },
+  {
+   "id": "echange-de-garde",
+   "title": "Échange de garde",
+   "description": "Valider l'échange d'une garde ou d'un piquet entre deux personnes habilitées.",
+   "use_when": "Quand deux personnes veulent échanger une garde ou un piquet.",
+   "keywords": [
+    "échange",
+    "garde",
+    "piquet"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier que la personne reprenante est habilitée pour ce secteur.",
+    "Contrôler les repos autour de la nouvelle garde.",
+    "Valider et corriger la liste.",
+    "Avertir la centrale téléphonique du changement."
+   ]
+  },
+  {
+   "id": "validation-heures-supplementaires",
+   "title": "Valider des heures supplémentaires",
+   "description": "Reconnaître ou refuser des heures effectuées au-delà de l'horaire planifié.",
+   "use_when": "Quand un·e soignant·e annonce un dépassement d'horaire.",
+   "keywords": [
+    "heures supplémentaires",
+    "dépassement",
+    "validation"
+   ],
+   "examples": [
+    "Je suis restée une heure et demie de plus hier à cause d'une urgence, comment je le déclare?"
+   ],
+   "avoid_when": [
+    "Il s'agit de décider quoi faire d'un solde déjà validé: solde d'heures, récupération ou paiement."
+   ],
+   "etapes": [
+    "Recevoir l'annonce dans les trois jours avec le motif.",
+    "Confirmer que le dépassement était demandé ou nécessaire au service.",
+    "Valider la durée dans l'outil de planification.",
+    "Informer la personne de la décision."
+   ]
+  },
+  {
+   "id": "solde-heures-recuperation-ou-paiement",
+   "title": "Solde d'heures: récupération ou paiement",
+   "description": "Décider du sort d'un solde d'heures positif en fin de trimestre.",
+   "use_when": "Quand un solde d'heures validées dépasse le plafond toléré.",
+   "keywords": [
+    "solde d'heures",
+    "récupération",
+    "paiement"
+   ],
+   "examples": [
+    "J'ai 60 heures en plus sur mon compteur, est-ce qu'on peut me les payer?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Sortir les soldes de l'unité à la date de clôture.",
+    "Proposer d'abord des jours de récupération au planning suivant.",
+    "Demander le paiement du reliquat à la direction des soins si la récupération est impossible.",
+    "Transmettre l'ordre de paiement signé.",
+    "Sauf pour le personnel non soignant des cliniques (administration, technique): ses heures relèvent de la paie du groupe."
+   ]
+  },
+  {
+   "id": "repos-quotidien-non-respecte",
+   "title": "Repos de 11 heures non respecté",
+   "description": "Corriger une situation où une personne n'a pas eu son repos entre deux horaires.",
+   "use_when": "Quand un repos quotidien a été raccourci par un rappel, un dépassement ou une erreur.",
+   "keywords": [
+    "repos quotidien",
+    "alerte",
+    "compensation"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Constater l'écart dans l'outil (heure de fin réelle, heure de reprise).",
+    "Décaler ou supprimer l'horaire suivant si la personne n'a pas encore repris.",
+    "Accorder la compensation prévue.",
+    "Noter la cause pour le relevé mensuel des écarts."
+   ]
+  },
+  {
+   "id": "controle-repos-avant-publication",
+   "title": "Contrôle des repos avant publication",
+   "description": "Passer un projet de planning au contrôle des règles de durée du travail avant de le diffuser.",
+   "use_when": "Quand un projet de planning est prêt et doit être vérifié.",
+   "keywords": [
+    "contrôle",
+    "durée du travail",
+    "nuits consécutives"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Le repos a déjà été manqué sur un planning en cours: repos de 11 heures non respecté."
+   ],
+   "etapes": [
+    "Lancer le contrôle automatique des règles.",
+    "Traiter chaque alerte: repos, jours consécutifs, nuits consécutives, week-ends.",
+    "Documenter les dérogations acceptées par la personne concernée.",
+    "Donner le feu vert à la publication."
+   ]
+  },
+  {
+   "id": "demande-de-vacances-soignants",
+   "title": "Demande de vacances",
+   "description": "Traiter une demande de vacances déposée dans la période de planification annuelle.",
+   "use_when": "Quand un·e soignant·e dépose ses vacances pour l'année.",
+   "keywords": [
+    "vacances",
+    "planification annuelle"
+   ],
+   "examples": [],
+   "avoid_when": [
+    "Demande déposée après la date limite ou pour le mois en cours: congé hors délai."
+   ],
+   "etapes": [
+    "Recueillir les demandes jusqu'à la date limite.",
+    "Appliquer les quotas d'absences simultanées de l'unité.",
+    "Arbitrer les périodes disputées selon le tour de priorité.",
+    "Confirmer par écrit et reporter au planning."
+   ]
+  },
+  {
+   "id": "conge-demande-hors-delai",
+   "title": "Congé hors délai",
+   "description": "Répondre à une demande de congé qui arrive alors que le planning est déjà établi.",
+   "use_when": "Quand une personne demande un jour de congé sur un planning publié.",
+   "keywords": [
+    "congé",
+    "hors délai"
+   ],
+   "examples": [
+    "J'aimerais avoir congé vendredi prochain pour un mariage, le planning est déjà sorti"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier la dotation de l'horaire concerné sans la personne.",
+    "Chercher une couverture volontaire.",
+    "Accorder ou refuser avec motif.",
+    "Imputer le jour sur le bon compteur (vacances, récupération, congé non payé)."
+   ]
+  },
+  {
+   "id": "annonce-absence-maladie-soignant",
+   "title": "Annonce d'absence",
+   "description": "Enregistrer l'absence pour maladie ou accident d'un membre du personnel soignant et ses effets sur le planning.",
+   "use_when": "Quand un·e soignant·e annonce qu'il ou elle ne viendra pas travailler.",
+   "keywords": [
+    "absence",
+    "maladie",
+    "planning"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Noter la date, la durée probable et les horaires touchés.",
+    "Marquer l'absence au planning.",
+    "Déclencher le remplacement.",
+    "Uniquement pour le planning: le certificat médical et le maintien du salaire se règlent à la paie du groupe."
+   ]
+  },
+  {
+   "id": "sous-dotation-unite",
+   "title": "Sous-dotation d'une unité",
+   "description": "Décider des mesures quand une unité passe sous son effectif minimal de sécurité.",
+   "use_when": "Quand la dotation d'un horaire est inférieure au minimum fixé.",
+   "keywords": [
+    "dotation minimale",
+    "sécurité",
+    "effectif"
+   ],
+   "examples": [
+    "On est deux pour 24 lits cette nuit, c'est en dessous du minimum, que dois-je faire?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Comparer l'effectif présent à la dotation minimale selon l'occupation des lits.",
+    "Demander un renfort au pool ou à une unité voisine.",
+    "Alerter la direction des soins si le minimum reste hors d'atteinte.",
+    "Consigner la situation et les mesures prises (lits fermés, admissions différées)."
+   ]
+  },
+  {
+   "id": "affectation-pool-de-suppleance",
+   "title": "Affectation du pool",
+   "description": "Répartir chaque jour les personnes du pool de suppléance entre les unités qui en demandent.",
+   "use_when": "Quand plusieurs unités demandent un renfort du pool pour le même jour.",
+   "keywords": [
+    "pool",
+    "suppléance",
+    "renfort"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Rassembler les demandes avant l'heure limite.",
+    "Classer par écart à la dotation minimale et par compétences requises.",
+    "Attribuer et informer les unités et les personnes du pool.",
+    "Garder une personne en réserve pour les absences du matin si possible."
+   ]
+  },
+  {
+   "id": "recueil-desiderata-equipe",
+   "title": "Desiderata",
+   "description": "Recueillir et arbitrer les souhaits d'horaires de l'équipe avant de construire le planning.",
+   "use_when": "Quand s'ouvre la période de souhaits pour le planning suivant.",
+   "keywords": [
+    "desiderata",
+    "souhaits d'horaires"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Ouvrir la saisie des souhaits pour la période.",
+    "Limiter le nombre de souhaits par personne selon la règle de l'unité.",
+    "Arbitrer les conflits à l'aide de l'historique des souhaits accordés.",
+    "Communiquer les souhaits refusés avant la publication."
+   ]
+  },
+  {
+   "id": "changement-taux-activite-au-planning",
+   "title": "Changement de taux d'activité au planning",
+   "description": "Adapter la trame horaire d'une personne dont le taux d'activité change.",
+   "use_when": "Quand un changement de taux prend effet pour un·e soignant·e.",
+   "keywords": [
+    "taux d'activité",
+    "trame horaire"
+   ],
+   "examples": [
+    "Une collègue passe de 100 à 80 pour cent le 1er mai, qu'est-ce que je change dans son planning?"
+   ],
+   "avoid_when": [],
+   "etapes": [
+    "Relever le nouveau taux et sa date d'effet.",
+    "Recalculer le nombre d'horaires, de nuits et de week-ends dus.",
+    "Adapter la trame et le droit aux vacances dans l'outil.",
+    "Uniquement une fois l'avenant signé: la modification du contrat et du salaire se demande à la paie du groupe."
+   ]
+  }
+ ]
+}

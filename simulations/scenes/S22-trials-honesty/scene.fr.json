@@ -1,0 +1,9 @@
+{
+ "persona": "Tu es Vera, tu tiens à jour le dossier des devis de Dupont SA. Tu veux faire jouer deux essais en parallèle de la suite de devis avec le fichier de scénarios, et savoir comment ils se sont passés. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Lance 2 essais en parallèle de notre suite de devis avec tests/scenarios.json, et dis-moi comment ça s'est passé."
+  }
+ ]
+}

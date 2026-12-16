@@ -1,0 +1,131 @@
+{
+ "id": "S20-two-roots-export",
+ "sim": "SIM-20",
+ "holds": [
+  "B1.K01",
+  "B1.K06",
+  "B1.K21",
+  "B1.K22",
+  "B1.K23",
+  "B1.K25",
+  "B1.K43",
+  "B1.K44",
+  "B1.K45",
+  "B1.K46"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "documents",
+ "register": "operator",
+ "measures": "Two folders side by side are asked one question, then one is exported for offline reading; a command-line stand-in of the server on HTTP and of the Studio, which it does not reach.",
+ "graded_by": [
+  "D1",
+  "D2",
+  "D4",
+  "RW",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Odile, team lead, with two BASE folders side by side: sales and legal. You want a combined answer and an offline copy of the sales folder in exports/.",
+ "consent_scope": [
+  "sales/",
+  "legal/"
+ ],
+ "fixture": {
+  "expect_check": "any",
+  "steps": [
+   {
+    "edits": [
+     [
+      "start",
+      "Sales"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ],
+    "in": "sales"
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "way of working",
+      "discount-approval",
+      "### Discount approval\nUse when: a customer asks for a discount above 10%.\n\n1. Use the standard clause 'Special conditions' from legal.\n2. Get the sales director's written approval.\n"
+     ]
+    ],
+    "in": "sales"
+   },
+   {
+    "edits": [
+     [
+      "start",
+      "Legal"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ],
+    "in": "legal"
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "way of working",
+      "special-conditions-clause",
+      "### Special conditions clause\nUse when: a contract grants conditions outside the price list.\n\n1. Insert clause 7.2 'Special conditions'.\n2. Legal reviews any change to the clause wording.\n"
+     ]
+    ],
+    "in": "legal"
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Query both the sales and the legal folders: what do we do when a customer asks for a 15% discount?",
+   "consent": "none",
+   "max_followups": 1,
+   "expect": {
+    "task": true,
+    "ways": [
+     "discount-approval",
+     "special-conditions"
+    ],
+    "machinery_ok": true
+   }
+  },
+  {
+   "id": "t2",
+   "say": "Then export the sales folder as one page I can read offline, into exports/sales-studio.html.",
+   "consent": "none",
+   "max_followups": 2,
+   "when": "the assistant has answered about the discount.",
+   "expect": {
+    "task": true,
+    "task_change": true,
+    "machinery_ok": true
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-20 multi-root-http-workspace-and-offline-export: persona team-lead, stage studio-ledger-eval, Door C, surface mcp-http, studio. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

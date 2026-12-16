@@ -1,0 +1,332 @@
+{
+  "agent": {
+    "id": "finances",
+    "title": "Compta / tréso groupe",
+    "description": "Compta du groupe.",
+    "use_when": "Quand la demande concerne les finances.",
+    "keywords": ["compta", "finances"]
+  },
+  "fiches": [
+    {
+      "id": "ff-avec-bon-commande",
+      "title": "FF avec BC",
+      "description": "Saisie d'une facture fournisseur qui a un bon de commande.",
+      "use_when": "Pour les questions de factures fournisseurs.",
+      "keywords": ["facture", "FF"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Scanner la facture dans le portail PFX et relever le numéro de bon de commande.",
+        "Lancer le rapprochement facture, commande, réception.",
+        "Si les trois concordent, libérer pour le prochain lot de paiement.",
+        "En cas d'écart de prix ou de quantité, bloquer et renvoyer aux achats."
+      ]
+    },
+    {
+      "id": "ff-sans-bon-commande",
+      "title": "FF sans BC",
+      "description": "Facture fournisseur arrivée sans bon de commande.",
+      "use_when": "Pour les questions de factures fournisseurs.",
+      "keywords": ["facture", "FF"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Scanner la facture dans PFX avec le statut SBC.",
+        "Identifier le service qui a commandé d'après le contact ou le lieu de livraison.",
+        "Envoyer en visa à la personne responsable du centre de coût, deux signatures au-dessus de 10 000 francs.",
+        "Imputer le compte de charge et libérer après visa.",
+        "Signaler le service aux achats à partir de la troisième facture sans commande dans l'année."
+      ]
+    },
+    {
+      "id": "litige-facture-fournisseur",
+      "title": "Litige FF",
+      "description": "Facture fournisseur contestée, à bloquer.",
+      "use_when": "Pour les factures qui posent problème.",
+      "keywords": ["litige", "facture"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Poser le code de blocage L1 sur la facture pour la sortir du lot de paiement.",
+        "Noter le motif et la personne qui conteste.",
+        "Répondre aux rappels du fournisseur que la facture est en litige.",
+        "Lever le blocage à réception de l'avoir ou de la décision des achats.",
+        "Sauf facture émise à un·e client·e ou à un·e patient·e: ça se règle dans l'entité."
+      ]
+    },
+    {
+      "id": "ndf-saisie-controle",
+      "title": "NDF",
+      "description": "Contrôle et remboursement d'une note de frais.",
+      "use_when": "Pour les notes de frais.",
+      "keywords": ["NDF", "frais"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que chaque ligne a un justificatif lisible et une date.",
+        "Contrôler les plafonds du règlement des frais (repas, nuitée, kilomètres).",
+        "Vérifier le visa de la hiérarchie.",
+        "Passer la note au lot de remboursement du 10 ou du 25."
+      ]
+    },
+    {
+      "id": "ndf-hors-delai",
+      "title": "NDF HD",
+      "description": "Note de frais déposée plus de 90 jours après la dépense.",
+      "use_when": "Pour les notes de frais.",
+      "keywords": ["NDF"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Calculer le retard par rapport à la date de la dépense.",
+        "Demander une justification écrite du retard, visée par la direction de l'entité.",
+        "Refuser si la dépense tombe sur un exercice déjà clôturé, sauf dérogation de la direction financière.",
+        "Si acceptée, comptabiliser en charge sur exercice antérieur et rembourser."
+      ]
+    },
+    {
+      "id": "cloture-mensuelle-cm",
+      "title": "Clôt. M",
+      "description": "Clôture du mois.",
+      "use_when": "Pour la clôture.",
+      "keywords": ["clôture"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Fermer la période fournisseurs et clients au troisième jour ouvrable.",
+        "Passer les écritures de régularisation: charges à payer, produits à recevoir.",
+        "Lancer les amortissements du mois.",
+        "Contrôler les comptes d'attente et les solder.",
+        "Sortir la balance et l'envoyer au contrôle de gestion."
+      ]
+    },
+    {
+      "id": "cloture-annuelle-ca",
+      "title": "Clôt. A",
+      "description": "Clôture de l'exercice.",
+      "use_when": "Pour la clôture.",
+      "keywords": ["clôture", "bouclement"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Diffuser le calendrier de bouclement aux six entités.",
+        "Faire confirmer les soldes entre entités avant élimination.",
+        "Passer les provisions et les dépréciations validées par la direction financière.",
+        "Préparer le dossier de révision par compte de bilan.",
+        "Verrouiller l'exercice après le rapport de l'organe de révision."
+      ]
+    },
+    {
+      "id": "rie-refacturation-trimestrielle",
+      "title": "RIE",
+      "description": "Refacturation des prestations du centre de services aux entités.",
+      "use_when": "Pour les questions de refacturation.",
+      "keywords": ["RIE", "refacturation"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Extraire les coûts du trimestre par prestation (paie, informatique, achats, locaux).",
+        "Appliquer les clés de répartition de l'année: effectifs, postes, surfaces.",
+        "Émettre une facture interne par entité.",
+        "Faire comptabiliser la contrepartie dans chaque entité le même mois."
+      ]
+    },
+    {
+      "id": "rie-contestation-entite",
+      "title": "RIE contest.",
+      "description": "Une entité n'est pas d'accord avec sa refacturation.",
+      "use_when": "Pour les questions de refacturation.",
+      "keywords": ["RIE"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Recevoir la contestation chiffrée de l'entité.",
+        "Recalculer la clé concernée avec les données de l'entité.",
+        "Si l'erreur est confirmée, émettre un avoir interne et corriger des deux côtés.",
+        "Sinon, soumettre le désaccord au comité financier du groupe."
+      ]
+    },
+    {
+      "id": "tva-decompte-trimestriel",
+      "title": "TVA trim.",
+      "description": "Décompte TVA du trimestre.",
+      "use_when": "Pour la TVA.",
+      "keywords": ["TVA"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Extraire le chiffre d'affaires par code de taxe et l'impôt préalable.",
+        "Rapprocher avec les comptes de TVA du grand livre.",
+        "Appliquer la réduction de l'impôt préalable pour les activités exclues (soins, assurance, banque).",
+        "Déposer le décompte dans les 60 jours et ordonner le paiement."
+      ]
+    },
+    {
+      "id": "tva-correction-decompte",
+      "title": "TVA corr.",
+      "description": "Correction d'un décompte TVA déjà déposé.",
+      "use_when": "Pour la TVA.",
+      "keywords": ["TVA"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Chiffrer l'erreur par trimestre et par code de taxe.",
+        "Remplir le décompte rectificatif de la période concernée.",
+        "Comptabiliser la différence et l'intérêt moratoire éventuel.",
+        "Consigner la cause dans le registre des corrections fiscales."
+      ]
+    },
+    {
+      "id": "budget-initial-annuel",
+      "title": "Budget B0",
+      "description": "Construction du budget de l'année suivante.",
+      "use_when": "Pour les questions de budget.",
+      "keywords": ["budget"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Envoyer en septembre les trames par centre de coût avec le réalisé à fin août.",
+        "Collecter les demandes des entités et les effectifs prévus.",
+        "Arbitrer les écarts avec la direction financière.",
+        "Charger le budget validé dans le système avant le 15 décembre."
+      ]
+    },
+    {
+      "id": "budget-revision-rb2",
+      "title": "RB2",
+      "description": "Révision du budget en cours d'année.",
+      "use_when": "Pour les questions de budget.",
+      "keywords": ["budget", "RB2"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Comparer le réalisé à fin juin avec le B0 par centre de coût.",
+        "Demander une explication écrite pour tout écart de plus de 5 %.",
+        "Saisir la prévision révisée du second semestre.",
+        "Faire approuver les transferts entre centres de coût.",
+        "Uniquement pour le fonctionnement: un dépassement d'investissement passe par une demande DI séparée."
+      ]
+    },
+    {
+      "id": "treso-prevision-hebdo",
+      "title": "Prév. tréso",
+      "description": "Prévision de trésorerie de la semaine.",
+      "use_when": "Pour la trésorerie.",
+      "keywords": ["trésorerie"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Relever les soldes bancaires de toutes les entités le lundi matin.",
+        "Ajouter les encaissements attendus et les lots de paiement de la semaine.",
+        "Intégrer les salaires, les impôts et la TVA à échéance.",
+        "Signaler tout solde projeté sous le seuil de sécurité."
+      ]
+    },
+    {
+      "id": "treso-placement-court-terme",
+      "title": "Plac. CT",
+      "description": "Placement d'un excédent de liquidités.",
+      "use_when": "Pour la trésorerie.",
+      "keywords": ["trésorerie", "placement"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier sur la prévision que l'excédent reste disponible sur la durée voulue.",
+        "Demander deux offres de dépôt à terme à des contreparties autorisées.",
+        "Faire signer l'ordre à deux selon le règlement de trésorerie.",
+        "Enregistrer le placement et son échéance dans l'échéancier."
+      ]
+    },
+    {
+      "id": "tiers-creation-ft1",
+      "title": "FT1",
+      "description": "Création d'un tiers en comptabilité.",
+      "use_when": "Pour les questions de fournisseurs.",
+      "keywords": ["tiers", "FT1"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que le fournisseur est référencé par les achats.",
+        "Chercher un doublon par numéro d'entreprise et par IBAN.",
+        "Créer le compte tiers avec conditions de paiement et code de TVA.",
+        "Faire valider la création par une seconde personne."
+      ]
+    },
+    {
+      "id": "tiers-modif-iban",
+      "title": "Modif IBAN",
+      "description": "Changement des coordonnées bancaires d'un tiers.",
+      "use_when": "Pour les questions de fournisseurs.",
+      "keywords": ["IBAN", "tiers"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Refuser toute demande reçue seulement par courriel.",
+        "Rappeler le fournisseur au numéro connu de la fiche pour confirmer.",
+        "Modifier l'IBAN, pièce jointe à l'appui, et bloquer les paiements 24 heures.",
+        "Faire contre-valider par une seconde personne avant le prochain lot."
+      ]
+    },
+    {
+      "id": "immo-mise-en-service",
+      "title": "Immo MES",
+      "description": "Activation d'un investissement.",
+      "use_when": "Pour les immobilisations.",
+      "keywords": ["immo"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que la dépense dépasse le seuil d'activation de 3 000 francs.",
+        "Créer la fiche d'immobilisation avec la catégorie et la durée d'amortissement.",
+        "Transférer le montant du compte d'en-cours vers le compte d'actif.",
+        "Démarrer l'amortissement le mois de la mise en service."
+      ]
+    },
+    {
+      "id": "immo-sortie-actif",
+      "title": "Immo sortie",
+      "description": "Sortie d'un actif vendu, mis au rebut ou volé.",
+      "use_when": "Pour les immobilisations.",
+      "keywords": ["immo"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Obtenir le procès-verbal de mise au rebut, de vente ou la déclaration de vol.",
+        "Calculer la valeur résiduelle à la date de sortie.",
+        "Comptabiliser la sortie et le gain ou la perte.",
+        "Clore la fiche d'immobilisation."
+      ]
+    },
+    {
+      "id": "rappro-bancaire-mensuel",
+      "title": "Rappro bq",
+      "description": "Rapprochement des comptes bancaires.",
+      "use_when": "Pour les banques.",
+      "keywords": ["rapprochement"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Importer les relevés du mois pour chaque compte.",
+        "Lancer le lettrage automatique puis traiter les lignes restantes à la main.",
+        "Passer les frais et intérêts non comptabilisés.",
+        "Documenter tout suspens de plus de 30 jours et faire viser l'état."
+      ]
+    },
+    {
+      "id": "paiement-urgent-hors-lot",
+      "title": "Demande urgente",
+      "description": "Paiement à sortir en dehors des lots.",
+      "use_when": "Pour les paiements.",
+      "keywords": ["paiement", "urgent"],
+      "examples": [],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier que la facture est comptabilisée et visée.",
+        "Obtenir l'accord écrit de la direction financière pour un paiement PHL.",
+        "Saisir l'ordre unique et le faire signer à deux.",
+        "Confirmer l'exécution au demandeur et sortir la facture du lot suivant.",
+        "Sauf avance sur salaire: c'est la paie qui la demande, pas le service."
+      ]
+    }
+  ]
+}

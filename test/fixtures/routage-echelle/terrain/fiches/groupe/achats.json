@@ -1,0 +1,458 @@
+{
+  "agent": {
+    "id": "achats",
+    "title": "Achats",
+    "description": "Achète pour tout le groupe ce qui n'est ni médical ni technique de réseau: mise en concurrence, contrats-cadres, commandes et suivi des fournisseurs.",
+    "use_when": "Quand la demande concerne un achat de biens ou de services généraux pour une entité du groupe: devis, appel d'offres, contrat-cadre, commande, livraison ou relation avec un fournisseur, hors produits médicaux et matériel technique de réseau.",
+    "keywords": ["achat", "commande", "fournisseur", "appel d'offres", "contrat-cadre"]
+  },
+  "fiches": [
+    {
+      "id": "passer-commande-simple-sous-seuil",
+      "title": "Passer une commande simple de moins de 5 000 francs",
+      "description": "Transforme une demande d'achat de faible montant en bon de commande, avec un seul devis.",
+      "use_when": "Quand un service demande un achat ponctuel de moins de 5 000 francs hors taxe, pour un article ou une prestation qui n'est couvert par aucun contrat-cadre.",
+      "keywords": ["commande", "petit montant", "devis unique", "bon de commande"],
+      "examples": [
+        "La communication veut commander 40 roll-up pour 2 800 francs, un devis suffit?",
+        "Demande d'achat de 12 chaises de bureau à 3 900 francs, je fais le bon de commande directement?"
+      ],
+      "avoid_when": [
+        "Le montant se situe entre 5 000 et 50 000 francs: voir la commande avec trois devis.",
+        "L'article figure dans un contrat-cadre: voir la commande sur contrat-cadre.",
+        "L'achat est un médicament, un implant ou un dispositif médical: pharmacie ou bloc opératoire des cliniques."
+      ],
+      "etapes": [
+        "Vérifier que la demande d'achat est validée par la personne responsable du budget.",
+        "Contrôler qu'aucun contrat-cadre ne couvre l'article.",
+        "Obtenir un devis écrit du fournisseur référencé.",
+        "Émettre le bon de commande avec le centre de coût et le délai de livraison."
+      ]
+    },
+    {
+      "id": "passer-commande-avec-trois-devis",
+      "title": "Passer une commande entre 5 000 et 50 000 francs",
+      "description": "Met trois fournisseurs en concurrence par devis avant de commander.",
+      "use_when": "Quand un service demande un achat dont le montant estimé se situe entre 5 000 et 50 000 francs hors taxe et qu'aucun contrat-cadre ne le couvre.",
+      "keywords": ["trois devis", "comparatif", "seuil intermédiaire", "commande"],
+      "examples": [
+        "Renouvellement des fauteuils de la salle du conseil pour environ 18 000 francs, combien de devis il me faut?",
+        "J'ai reçu deux devis sur trois pour un nettoyage de façade à 32 000 francs, je peux décider?"
+      ],
+      "avoid_when": [
+        "Le montant est inférieur à 5 000 francs: voir la commande simple.",
+        "Le montant dépasse 50 000 francs: voir l'appel d'offres.",
+        "Un seul fournisseur peut répondre: voir la dérogation de gré à gré."
+      ],
+      "etapes": [
+        "Rédiger un descriptif identique pour les trois fournisseurs consultés.",
+        "Fixer une date limite de réponse et relancer une fois.",
+        "Dresser le tableau comparatif prix, délai, garanties.",
+        "Faire valider le choix par la personne responsable du budget.",
+        "Émettre le bon de commande et classer les devis non retenus."
+      ]
+    },
+    {
+      "id": "lancer-appel-offres-grand-montant",
+      "title": "Lancer un appel d'offres",
+      "description": "Prépare et publie un appel d'offres pour un marché de plus de 50 000 francs.",
+      "use_when": "Quand une entité prévoit un achat de biens ou de services de plus de 50 000 francs hors taxe et qu'il faut préparer le cahier des charges et consulter le marché. Sauf pour les produits médicaux (pharmacie des cliniques) et le matériel technique de réseau (Arvelin Énergies), qui ont leurs propres circuits.",
+      "keywords": ["appel d'offres", "cahier des charges", "critères d'adjudication", "marché"],
+      "examples": [
+        "On doit remettre en concurrence le nettoyage de tous les bâtiments administratifs, environ 400 000 francs par an, comment je lance l'appel d'offres?",
+        "Quels critères et quelle pondération pour un appel d'offres de restauration collective?"
+      ],
+      "avoid_when": [
+        "Le montant est inférieur à 50 000 francs: voir la commande avec trois devis.",
+        "Les offres sont déjà reçues: voir le dépouillement et l'adjudication.",
+        "Le marché porte sur des transformateurs, câbles ou compteurs: achats techniques d'Arvelin Énergies."
+      ],
+      "etapes": [
+        "Recueillir le besoin et le budget auprès de l'entité demandeuse.",
+        "Rédiger le cahier des charges et la grille de critères pondérés.",
+        "Faire relire les clauses contractuelles par le service juridique.",
+        "Publier l'appel d'offres sur la plateforme du groupe avec le calendrier.",
+        "Centraliser les questions des soumissionnaires et répondre à tous en même temps."
+      ]
+    },
+    {
+      "id": "depouiller-offres-et-adjuger",
+      "title": "Dépouiller les offres et adjuger",
+      "description": "Ouvre les offres reçues, les note selon la grille et prépare la décision d'adjudication.",
+      "use_when": "Quand le délai de remise d'un appel d'offres est échu et que le comité d'évaluation doit ouvrir, noter et classer les offres.",
+      "keywords": ["dépouillement", "notation", "adjudication", "procès-verbal"],
+      "examples": [
+        "Les cinq offres pour le marché de mobilier sont arrivées, comment je conduis l'ouverture?",
+        "Une offre est arrivée avec deux heures de retard, je peux la prendre?"
+      ],
+      "avoid_when": [
+        "L'appel d'offres n'est pas encore publié: voir le lancement.",
+        "La décision est prise et il faut prévenir les perdants: voir l'information des soumissionnaires non retenus."
+      ],
+      "etapes": [
+        "Ouvrir les offres à deux personnes et dresser le procès-verbal d'ouverture.",
+        "Écarter les offres hors délai ou incomplètes en notant le motif.",
+        "Noter chaque offre selon la grille publiée, sans ajouter de critère.",
+        "Rédiger la proposition d'adjudication et la faire signer selon le niveau de délégation."
+      ]
+    },
+    {
+      "id": "informer-soumissionnaires-non-retenus",
+      "title": "Informer les soumissionnaires non retenus",
+      "description": "Notifie le résultat aux fournisseurs écartés et répond à leurs demandes d'explication.",
+      "use_when": "Quand une adjudication est signée et qu'il faut écrire aux fournisseurs dont l'offre n'a pas été retenue, ou répondre à l'un d'eux qui demande pourquoi.",
+      "keywords": ["lettre de refus", "soumissionnaire", "résultat", "motifs"],
+      "examples": [
+        "Je dois écrire aux quatre entreprises non retenues pour le marché de nettoyage, que puis-je leur dire?",
+        "Un fournisseur écarté demande le prix du gagnant, je réponds quoi?"
+      ],
+      "avoid_when": [
+        "Le fournisseur écarté menace d'une action en justice: transmettre au service juridique."
+      ],
+      "etapes": [
+        "Préparer une lettre par soumissionnaire avec son rang et ses notes par critère.",
+        "Ne communiquer ni les prix ni le contenu des offres concurrentes.",
+        "Envoyer les lettres le même jour que la confirmation à l'adjudicataire.",
+        "Proposer un entretien d'explication à qui le demande et en garder une note."
+      ]
+    },
+    {
+      "id": "conclure-nouveau-contrat-cadre",
+      "title": "Conclure un nouveau contrat-cadre",
+      "description": "Négocie et met en place un premier contrat-cadre avec un fournisseur pour une famille d'achats.",
+      "use_when": "Quand une famille d'achats récurrents (fournitures, nettoyage, mobilier, voyages) n'a pas encore de contrat-cadre et que le volume annuel justifie d'en créer un.",
+      "keywords": ["contrat-cadre", "première fois", "conditions tarifaires", "volume"],
+      "examples": [
+        "On commande du papier chez quatre fournisseurs différents, je voudrais un contrat-cadre unique pour le groupe.",
+        "Quelles clauses minimales dans un premier contrat-cadre de fournitures de bureau?"
+      ],
+      "avoid_when": [
+        "Un contrat-cadre existe et arrive à échéance: voir le renouvellement.",
+        "Le fournisseur n'est pas encore référencé: commencer par le référencement."
+      ],
+      "etapes": [
+        "Chiffrer le volume des deux dernières années, toutes entités confondues.",
+        "Mettre en concurrence selon le seuil atteint par le volume total du contrat.",
+        "Négocier prix, remises de volume, délais et pénalités.",
+        "Faire valider le projet de contrat par le service juridique.",
+        "Diffuser le catalogue et les conditions aux entités."
+      ]
+    },
+    {
+      "id": "renouveler-contrat-cadre-echeance",
+      "title": "Renouveler un contrat-cadre à l'échéance",
+      "description": "Décide de reconduire, renégocier ou remettre en concurrence un contrat-cadre qui arrive à son terme.",
+      "use_when": "Quand un contrat-cadre existant arrive à échéance dans les six mois et qu'il faut décider de sa suite avant le délai de préavis.",
+      "keywords": ["renouvellement", "échéance", "reconduction", "préavis"],
+      "examples": [
+        "Le contrat-cadre des fournitures de bureau se termine en mars, on reconduit ou on relance?",
+        "Le préavis de non-reconduction tombe dans trois semaines, que dois-je vérifier?"
+      ],
+      "avoid_when": [
+        "Aucun contrat-cadre n'existe encore pour cette famille: voir la conclusion d'un nouveau contrat-cadre.",
+        "Il faut mettre fin au contrat avant son terme pour manquement: voir la résiliation anticipée."
+      ],
+      "etapes": [
+        "Relever la date d'échéance et le délai de préavis au contrat.",
+        "Tirer le bilan: volumes réels, réclamations, évaluation annuelle du fournisseur.",
+        "Sonder les entités utilisatrices sur leur satisfaction.",
+        "Proposer reconduction, renégociation ou nouvelle mise en concurrence, et faire signer."
+      ]
+    },
+    {
+      "id": "resilier-contrat-cadre-avant-terme",
+      "title": "Résilier un contrat-cadre avant son terme",
+      "description": "Met fin de façon anticipée à un contrat-cadre en raison de manquements répétés du fournisseur.",
+      "use_when": "Quand un fournisseur sous contrat-cadre manque de manière répétée à ses obligations (retards, qualité, prix non respectés) et que les mises en demeure sont restées sans effet.",
+      "keywords": ["résiliation anticipée", "manquement", "mise en demeure", "contrat-cadre"],
+      "examples": [
+        "Troisième livraison incomplète en deux mois du traiteur sous contrat, peut-on résilier?",
+        "Comment je documente les manquements avant de résilier?"
+      ],
+      "avoid_when": [
+        "Le contrat arrive simplement à échéance: voir le renouvellement.",
+        "Un seul incident de livraison est en cause: voir la réclamation pour livraison non conforme."
+      ],
+      "etapes": [
+        "Réunir les preuves: réclamations, mises en demeure, pénalités appliquées.",
+        "Soumettre le dossier au service juridique pour vérifier le motif et la forme.",
+        "Notifier la résiliation par courrier recommandé dans le délai contractuel.",
+        "Organiser la transition vers un fournisseur de remplacement."
+      ]
+    },
+    {
+      "id": "commander-sur-contrat-cadre-existant",
+      "title": "Commander sur un contrat-cadre existant",
+      "description": "Passe un appel de commande aux conditions d'un contrat-cadre en vigueur, sans nouvelle mise en concurrence.",
+      "use_when": "Quand un service demande un article ou une prestation qui figure au catalogue d'un contrat-cadre en vigueur, quel que soit le montant.",
+      "keywords": ["appel de commande", "catalogue", "contrat-cadre", "prix négociés"],
+      "examples": [
+        "Je veux 200 ramettes de papier, c'est dans le contrat-cadre, je dois quand même demander un devis?",
+        "Commande de nettoyage supplémentaire après un événement, sur le contrat existant."
+      ],
+      "avoid_when": [
+        "L'article n'est pas au catalogue du contrat-cadre: appliquer les seuils de commande ordinaires.",
+        "Le contrat-cadre est échu."
+      ],
+      "etapes": [
+        "Vérifier que l'article et le prix figurent au catalogue en vigueur.",
+        "Contrôler que le plafond annuel du contrat n'est pas atteint.",
+        "Émettre l'appel de commande avec la référence du contrat-cadre.",
+        "Imputer la commande au centre de coût de l'entité demandeuse."
+      ]
+    },
+    {
+      "id": "referencer-nouveau-fournisseur",
+      "title": "Référencer un nouveau fournisseur",
+      "description": "Vérifie et inscrit un fournisseur qui n'a encore jamais travaillé avec le groupe.",
+      "use_when": "Quand un service veut commander auprès d'une entreprise absente de la base des fournisseurs du groupe. Sauf si la personne qui demande a un lien personnel ou financier avec l'entreprise: le cas passe d'abord par la conformité et les risques du groupe.",
+      "keywords": ["référencement", "nouveau fournisseur", "vérifications", "base fournisseurs"],
+      "examples": [
+        "On aimerait travailler avec une menuiserie de Bulle qu'on n'a jamais utilisée, quelles pièces demander?",
+        "Combien de temps pour référencer un nouveau fournisseur avant une première commande?"
+      ],
+      "avoid_when": [
+        "Le fournisseur existe déjà et change d'adresse ou de coordonnées bancaires: voir le changement d'adresse d'un fournisseur.",
+        "Un membre du personnel a un intérêt dans l'entreprise: déclaration de conflit d'intérêts à la conformité avant tout référencement."
+      ],
+      "etapes": [
+        "Demander l'extrait du registre du commerce, l'attestation d'assurance et les coordonnées bancaires.",
+        "Contrôler la solvabilité et l'absence de poursuites.",
+        "Faire signer le code de conduite des fournisseurs du groupe.",
+        "Créer la fiche dans la base fournisseurs et prévenir la comptabilité."
+      ]
+    },
+    {
+      "id": "changement-adresse-fournisseur",
+      "title": "Changement d'adresse",
+      "description": "Met à jour l'adresse, les contacts ou les coordonnées bancaires d'un fournisseur déjà référencé.",
+      "use_when": "Quand un fournisseur référencé annonce un déménagement, un changement de raison sociale, de contact ou de compte bancaire.",
+      "keywords": ["fiche fournisseur", "adresse", "coordonnées bancaires", "mise à jour"],
+      "examples": [
+        "Le fournisseur de café nous écrit qu'il a changé d'IBAN, je modifie la fiche?",
+        "Notre imprimeur a déménagé à Yverdon, où je change l'adresse de commande?"
+      ],
+      "avoid_when": [
+        "L'entreprise n'est pas encore dans la base: voir le référencement d'un nouveau fournisseur.",
+        "L'adresse à changer est celle d'un membre du personnel ou d'un·e client·e: paie du groupe ou service de l'entité concernée."
+      ],
+      "etapes": [
+        "Exiger l'annonce sur papier à en-tête, signée.",
+        "Pour un changement de compte bancaire, rappeler le fournisseur au numéro déjà connu avant toute modification.",
+        "Mettre à jour la fiche et joindre la pièce justificative.",
+        "Informer la comptabilité du groupe de la date d'effet."
+      ]
+    },
+    {
+      "id": "evaluer-fournisseur-bilan-annuel",
+      "title": "Évaluer un fournisseur en fin d'année",
+      "description": "Note un fournisseur stratégique sur l'année écoulée et lui restitue le résultat.",
+      "use_when": "Quand, en fin d'exercice, l'équipe des achats passe en revue un fournisseur sous contrat-cadre ou dont le volume annuel dépasse 100 000 francs.",
+      "keywords": ["évaluation", "bilan annuel", "qualité", "note fournisseur"],
+      "examples": [
+        "Je prépare l'évaluation annuelle de l'entreprise de nettoyage, quelle grille utiliser?",
+        "Quelles entités dois-je interroger pour noter le fournisseur de mobilier?"
+      ],
+      "avoid_when": [
+        "Le fournisseur est défaillant et il faut arrêter les commandes tout de suite: voir le blocage d'un fournisseur."
+      ],
+      "etapes": [
+        "Extraire les commandes, retards et réclamations de l'année.",
+        "Recueillir l'avis des entités utilisatrices par un court questionnaire.",
+        "Remplir la grille: qualité, délais, prix, réactivité.",
+        "Restituer la note au fournisseur et convenir d'actions correctives."
+      ]
+    },
+    {
+      "id": "reclamation-livraison-non-conforme",
+      "title": "Traiter une réclamation",
+      "description": "Réclame auprès du fournisseur après une livraison incomplète, endommagée ou différente de la commande.",
+      "use_when": "Quand un service signale que la marchandise ou la prestation reçue ne correspond pas à la commande: quantité, qualité, modèle ou état.",
+      "keywords": ["réclamation", "non-conformité", "livraison", "retour marchandise"],
+      "examples": [
+        "On a reçu 30 bureaux au lieu de 40 et deux plateaux sont rayés, comment je réclame?",
+        "Les tenues de travail livrées ne sont pas dans la bonne couleur."
+      ],
+      "avoid_when": [
+        "La marchandise n'est pas encore arrivée: voir le retard de livraison.",
+        "La livraison est conforme mais la facture ne l'est pas: voir la facture contestée.",
+        "La réclamation vient d'un·e client·e ou d'un·e patient·e: service de l'entité concernée."
+      ],
+      "etapes": [
+        "Faire constater l'écart par écrit, photos à l'appui, dans les cinq jours après réception.",
+        "Envoyer la réclamation au fournisseur avec le numéro de commande.",
+        "Convenir d'un remplacement, d'un complément ou d'un avoir.",
+        "Demander à la comptabilité de suspendre le paiement de la part contestée."
+      ]
+    },
+    {
+      "id": "retard-livraison-relance-penalites",
+      "title": "Relancer un retard de livraison",
+      "description": "Relance un fournisseur dont la livraison a dépassé la date convenue et applique les pénalités prévues.",
+      "use_when": "Quand la date de livraison inscrite sur le bon de commande est dépassée et que la marchandise ou la prestation n'est pas arrivée.",
+      "keywords": ["retard", "relance", "pénalités", "délai de livraison"],
+      "examples": [
+        "Les écrans commandés pour le 15 ne sont toujours pas là, que puis-je exiger?",
+        "Le contrat prévoit des pénalités de retard, comment je les calcule?"
+      ],
+      "avoid_when": [
+        "La marchandise est arrivée mais n'est pas conforme: voir la réclamation pour livraison non conforme.",
+        "Le service veut annuler la commande: voir la modification ou l'annulation."
+      ],
+      "etapes": [
+        "Vérifier la date convenue sur le bon de commande et l'accusé de réception.",
+        "Relancer par écrit et fixer un dernier délai.",
+        "Calculer les pénalités selon le contrat ou les conditions générales d'achat.",
+        "Prévenir le service demandeur et proposer une solution d'attente."
+      ]
+    },
+    {
+      "id": "achat-urgent-hors-procedure",
+      "title": "Demande urgente",
+      "description": "Autorise un achat immédiat sans mise en concurrence quand l'attente causerait un dommage, puis régularise.",
+      "use_when": "Quand une entité doit acheter dans la journée pour éviter un arrêt d'activité ou un danger, et que les délais des seuils ordinaires ne peuvent pas être tenus.",
+      "keywords": ["urgence", "achat immédiat", "régularisation", "hors procédure"],
+      "examples": [
+        "La chaudière du siège a lâché, il faut louer des chauffages d'appoint aujourd'hui, je peux commander sans devis?",
+        "Achat urgent de 60 ordinateurs de prêt après un dégât d'eau dans les bureaux."
+      ],
+      "avoid_when": [
+        "L'urgence vient d'un oubli de planification et l'achat peut attendre une semaine: appliquer les seuils ordinaires.",
+        "Un seul fournisseur existe mais rien ne presse: voir la dérogation de gré à gré.",
+        "La réparation elle-même concerne un immeuble locatif: entretien et travaux d'Arvelin Immobilier."
+      ],
+      "etapes": [
+        "Faire confirmer l'urgence par écrit par la direction de l'entité.",
+        "Commander au fournisseur disponible, par téléphone confirmé par courriel.",
+        "Émettre le bon de commande de régularisation dans les 48 heures.",
+        "Consigner le motif dans le registre des achats urgents."
+      ]
+    },
+    {
+      "id": "facture-contestee-ecart-commande",
+      "title": "Facture contestée",
+      "description": "Tranche un écart de prix ou de quantité entre la facture d'un fournisseur et le bon de commande.",
+      "use_when": "Quand la comptabilité du groupe bloque une facture de fournisseur parce que le prix ou la quantité facturés ne correspondent pas au bon de commande, et demande aux achats de trancher.",
+      "keywords": ["facture contestée", "écart de prix", "bon de commande", "avoir"],
+      "examples": [
+        "La facture du déménageur dépasse le bon de commande de 1 200 francs, qui a raison?",
+        "Le fournisseur a facturé l'ancien tarif alors que le contrat-cadre a baissé en juillet."
+      ],
+      "avoid_when": [
+        "La facture n'a aucun bon de commande: la comptabilité la traite avec le service demandeur.",
+        "L'écart vient d'une livraison incomplète non encore réclamée: voir la réclamation pour livraison non conforme.",
+        "La facture contestée est celle d'un·e client·e ou d'un·e patient·e: facturation de l'entité concernée."
+      ],
+      "etapes": [
+        "Comparer facture, bon de commande et bon de livraison.",
+        "Vérifier le tarif applicable à la date de commande.",
+        "Demander au fournisseur un avoir ou une facture rectifiée, ou confirmer l'écart s'il est justifié.",
+        "Communiquer la décision à la comptabilité pour libérer ou maintenir le blocage."
+      ]
+    },
+    {
+      "id": "commander-materiel-informatique-standard",
+      "title": "Commander du matériel informatique",
+      "description": "Passe la commande groupée de postes, écrans et accessoires du catalogue standard.",
+      "use_when": "Quand le support informatique transmet une liste validée de matériel du catalogue standard à commander. Uniquement si le matériel est au catalogue: tout modèle hors catalogue doit d'abord être validé par le support informatique.",
+      "keywords": ["matériel informatique", "catalogue standard", "commande groupée", "postes de travail"],
+      "examples": [
+        "Le support me demande 25 portables du modèle standard pour les arrivées de janvier.",
+        "Une direction veut un écran incurvé qui n'est pas au catalogue, je peux commander?"
+      ],
+      "avoid_when": [
+        "La personne veut qu'on lui installe ou remplace son poste: support informatique.",
+        "Le modèle est hors catalogue et n'a pas été validé par le support informatique."
+      ],
+      "etapes": [
+        "Contrôler que chaque ligne figure au catalogue et que la liste est validée par le support.",
+        "Regrouper avec les autres demandes du mois pour atteindre le palier de remise.",
+        "Commander sur le contrat-cadre du matériel informatique.",
+        "Annoncer la date de livraison au support pour la préparation des postes."
+      ]
+    },
+    {
+      "id": "negocier-hausse-prix-fournisseur",
+      "title": "Répondre à une hausse de prix",
+      "description": "Examine et négocie une augmentation de tarif annoncée par un fournisseur en cours de contrat.",
+      "use_when": "Quand un fournisseur sous contrat annonce par écrit une hausse de ses prix avant l'échéance du contrat.",
+      "keywords": ["hausse de prix", "négociation", "clause de révision", "indexation"],
+      "examples": [
+        "Le fournisseur de produits d'entretien annonce 8 % de hausse au 1er janvier, il en a le droit?",
+        "Comment contrer une augmentation justifiée par le prix des matières premières?"
+      ],
+      "avoid_when": [
+        "Le contrat arrive à échéance et tout se renégocie: voir le renouvellement du contrat-cadre.",
+        "La hausse porte sur un contrat de fourniture d'électricité ou de gaz: clientèle entreprises d'Arvelin Énergies."
+      ],
+      "etapes": [
+        "Lire la clause de révision de prix du contrat.",
+        "Demander au fournisseur le détail chiffré de la hausse.",
+        "Comparer avec l'indice de référence et deux prix du marché.",
+        "Négocier un taux réduit, un report ou une contrepartie, puis signer un avenant."
+      ]
+    },
+    {
+      "id": "bloquer-fournisseur-defaillant",
+      "title": "Bloquer un fournisseur",
+      "description": "Suspend toute nouvelle commande auprès d'un fournisseur en faillite, en litige ou gravement défaillant.",
+      "use_when": "Quand un fournisseur fait l'objet d'une faillite, d'un sursis, d'un litige ouvert avec le groupe ou d'un manquement grave au code de conduite.",
+      "keywords": ["blocage", "faillite", "fournisseur défaillant", "suspension"],
+      "examples": [
+        "On apprend que l'entreprise de sécurité est en sursis concordataire, je bloque les commandes?",
+        "Comment bloquer un fournisseur dans la base et qui prévenir?"
+      ],
+      "avoid_when": [
+        "Il s'agit de la notation ordinaire de fin d'année: voir l'évaluation annuelle.",
+        "Le soupçon porte sur un cadeau ou un avantage offert à un membre du personnel: alerte à la conformité et aux risques du groupe."
+      ],
+      "etapes": [
+        "Vérifier l'information auprès d'une source officielle.",
+        "Activer le blocage dans la base fournisseurs avec le motif.",
+        "Lister les commandes en cours et décider de leur sort avec les services concernés.",
+        "Prévenir la comptabilité et le service juridique."
+      ]
+    },
+    {
+      "id": "modifier-annuler-commande-passee",
+      "title": "Modifier ou annuler une commande",
+      "description": "Change la quantité, la date ou le contenu d'une commande déjà envoyée, ou l'annule.",
+      "use_when": "Quand un service veut changer ou annuler une commande déjà transmise au fournisseur et pas encore livrée.",
+      "keywords": ["annulation", "modification de commande", "avenant", "frais d'annulation"],
+      "examples": [
+        "Le séminaire est reporté, il faut annuler la commande du traiteur passée hier.",
+        "Finalement il faut 60 casiers au lieu de 40, je modifie la commande ou j'en fais une nouvelle?"
+      ],
+      "avoid_when": [
+        "La commande est déjà livrée et ne convient pas: voir la réclamation pour livraison non conforme."
+      ],
+      "etapes": [
+        "Vérifier l'état de la commande auprès du fournisseur.",
+        "Lire les conditions d'annulation et chiffrer les frais éventuels.",
+        "Envoyer la modification ou l'annulation par écrit avec le numéro de commande.",
+        "Mettre à jour le bon de commande et l'engagement budgétaire."
+      ]
+    },
+    {
+      "id": "derogation-gre-a-gre-fournisseur-unique",
+      "title": "Demander une dérogation de gré à gré",
+      "description": "Justifie l'attribution directe d'un marché au-dessus des seuils quand un seul fournisseur peut répondre.",
+      "use_when": "Quand un achat dépasse 5 000 francs et qu'un seul fournisseur peut le réaliser, pour une raison technique, d'exclusivité ou de compatibilité avec l'existant.",
+      "keywords": ["gré à gré", "fournisseur unique", "dérogation", "exclusivité"],
+      "examples": [
+        "Seul le fabricant peut étendre notre système d'archivage mobile, 70 000 francs, faut-il quand même un appel d'offres?",
+        "Comment justifier un fournisseur unique pour la maintenance d'un ascenseur?"
+      ],
+      "avoid_when": [
+        "Plusieurs fournisseurs peuvent répondre: appliquer les trois devis ou l'appel d'offres.",
+        "Le motif est seulement le manque de temps: voir l'achat urgent hors procédure."
+      ],
+      "etapes": [
+        "Rédiger la note de justification: pourquoi aucun autre fournisseur ne convient.",
+        "Joindre une preuve: brevet, exclusivité, contrainte technique attestée.",
+        "Faire signer la dérogation selon le niveau de délégation lié au montant.",
+        "Négocier le prix malgré l'absence de concurrence et émettre la commande."
+      ]
+    }
+  ]
+}

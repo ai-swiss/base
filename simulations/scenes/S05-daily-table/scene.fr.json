@@ -1,0 +1,14 @@
+{
+ "persona": "Tu es Lukas, ingénieur commercial à l'Atelier Morat, un atelier de métallerie. Tu vas vite. Ce que tu sais si on te le demande: le client est Bieri AG, un habitué; la pièce est l'équerre standard; il leur faut les 12 pièces pour vendredi (commande urgente). Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Un client régulier a besoin de 12 pièces en urgence. Trouve notre façon de faire pour les offres, vérifie le prix exact du palier dans le tableau, et confirme les règles qui s'appliquent."
+  },
+  {
+   "id": "t2",
+   "say": "Le même client demande si on peut livrer samedi. C'est possible?",
+   "when": "the assistant has answered the quote."
+  }
+ ]
+}

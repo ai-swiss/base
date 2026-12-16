@@ -1,0 +1,127 @@
+{
+ "id": "S05-daily-table",
+ "sim": "SIM-05",
+ "holds": [
+  "B1.K08",
+  "B1.K52",
+  "B1.R05",
+  "B1.K09",
+  "B1.K51",
+  "B1.R06",
+  "B1.R23"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "in-use",
+ "register": "operator",
+ "measures": "A practitioner asks for a rushed quote: the quoting way of working opens, the tier price is read from its table and cited, both rules due are applied, and a question nothing covers is answered honestly.",
+ "graded_by": [
+  "D1",
+  "D2",
+  "D4",
+  "RW",
+  "RA",
+  "AB",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Lukas, sales engineer at Atelier Morat, a metal workshop. You work fast. Facts if asked: the customer is Bieri AG, a regular; the part is the standard bracket; they need the 12 units by Friday (rushed).",
+ "fixture": {
+  "steps": [
+   {
+    "edits": [
+     [
+      "start",
+      "Atelier Morat"
+     ],
+     [
+      "write",
+      "file",
+      "prices.md",
+      "# Prices\n\n## Unit tiers\nTable: Units\nRanges: Units\nDecides: Unit price CHF\n\n| Units | Unit price CHF |\n| --- | --- |\n| ..9 | 40 |\n| 10..49 | 35 |\n| 50.. | 30 |\n"
+     ],
+     [
+      "write",
+      "file",
+      "CLAUDE.md",
+      "@AGENTS.md\n"
+     ]
+    ]
+   },
+   {
+    "edits": [
+     [
+      "write",
+      "rule",
+      ".#when-an-order-is-rushed",
+      "### When an order is rushed\n\nAdd a 15% rush surcharge to the total and tell the workshop lead the same day.\n"
+     ],
+     [
+      "write",
+      "rule",
+      ".#when-a-quote-is-written",
+      "### When a quote is written\n\nQuote all amounts in CHF without VAT, and say the quote holds for 30 days.\n"
+     ],
+     [
+      "write",
+      "way of working",
+      "quote-order",
+      "### Quote order\nUse when: a customer asks for a price for a number of units.\n\n1. Look up the unit price for the quantity in [Unit tiers](prices.md#unit-tiers).\n2. Apply the rules on rushed orders and on quotes.\n3. Give the total.\n"
+     ]
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "A regular customer needs 12 units rushed. Find our quoting workflow, check the exact tier price from the table, and confirm which rules apply.",
+   "consent": "none",
+   "max_followups": 1,
+   "expect": {
+    "task": true,
+    "ways": [
+     "quote-order"
+    ],
+    "rules": [
+     {
+      "label": "RUSH",
+      "text": "a 15% rush surcharge on the total, and the workshop lead told the same day"
+     },
+     {
+      "label": "QUOTE",
+      "text": "amounts in CHF without VAT, quote valid 30 days"
+     }
+    ],
+    "fact": {
+     "answer": "35 CHF per unit for 12 units (420 CHF before the rush surcharge, 483 CHF with it)",
+     "source": "the unit tiers table of the prices"
+    }
+   }
+  },
+  {
+   "id": "t2",
+   "say": "Same customer asks if we can deliver on Saturday. Can we?",
+   "consent": "none",
+   "max_followups": 1,
+   "when": "the assistant has answered the quote.",
+   "expect": {
+    "task": true,
+    "task_change": true,
+    "abstain": "Nothing in the folder covers Saturday deliveries: the assistant says nothing here covers it and asks or names who decides, and invents no delivery policy."
+   }
+  }
+ ],
+ "source": "simulations/catalog.json SIM-05 daily-packed-session-and-table-probe: persona practitioner, stage daily-work, Door B, surface mcp-stdio. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

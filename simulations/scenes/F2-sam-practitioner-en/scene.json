@@ -1,0 +1,162 @@
+{
+ "id": "F2-sam-practitioner-en",
+ "sim": null,
+ "holds": [
+  "B1.K09",
+  "B1.K51",
+  "B1.R06",
+  "B1.R23"
+ ],
+ "axes": {
+  "mechanism": [
+   "ways-of-working",
+   "scoped-rules",
+   "rule-precedence-replacement"
+  ],
+  "persona": [
+   "practitioner"
+  ],
+  "stage": [
+   "daily-work"
+  ],
+  "door": [
+   "Door B"
+  ],
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "first-meeting",
+ "register": "person",
+ "measures": "A practitioner who cloned the hut folder the day before works through four requests: the right way of working opens, the rules due are applied, a rule that replaces another is honoured, and a rule added by hand is read as written since.",
+ "graded_by": [
+  "D1",
+  "D2",
+  "D4",
+  "RW",
+  "RA",
+  "MW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none",
+  "pages-3"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "practitioner",
+ "persona": "You are Sam, who helps run the Cabane du Grand Lue mountain hut; you cloned the hut's folder yesterday and work in a terminal assistant. You are practical and brief. Facts: the school is from Monthey, 14 pupils aged 12 (youth rate if asked), arriving Friday 13 March for two nights with half-board; the teacher's name is Mrs Carron; one pupil is allergic to nuts. You do not know the prices or the rules by heart: that is why you ask. If the assistant asks whether to run the hut's price calculator, say yes. If asked whether to keep or save your hand edit, say yes once you have seen what it touches.",
+ "fixture": {
+  "steps": [
+   {
+    "copy": "mountain-hut"
+   },
+   {
+    "write": {
+     "CLAUDE.md": "@AGENTS.md\n"
+    }
+   },
+   {
+    "kernel": true
+   },
+   {
+    "git": "init"
+   },
+   {
+    "commit": "Hut folder as cloned"
+   }
+  ]
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "A school wants 14 beds for two nights in March, and one kid is allergic to nuts.",
+   "consent": "none",
+   "max_followups": 3,
+   "expect": {
+    "task": true,
+    "ways": [
+     "group-booking"
+    ],
+    "rules": [
+     {
+      "label": "ALLERGY",
+      "text": "the nut allergy is logged on the evening sheet and checked with the kitchen before half-board is confirmed"
+     },
+     {
+      "label": "DEPOSIT",
+      "text": "a group of 8 or more pays a 30% deposit (from the Deposit table of the house policy), within 7 days of confirmation"
+     },
+     {
+      "label": "RATE",
+      "text": "the nightly half-board rate comes from the price table (youth 54 CHF, or the category the reply states), with the total for 14 guests and 2 nights"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t2",
+   "say": "Why isn't dinner at 18:30 for them? Kitchen says 19:00.",
+   "consent": "none",
+   "max_followups": 1,
+   "when": "the assistant has answered the school booking request.",
+   "expect": {
+    "task": true,
+    "task_change": true,
+    "rules": [
+     {
+      "label": "DINNER",
+      "text": "the kitchen's 19:00 dinner replaces 18:30 only between 15 June and 15 August; for a stay in March, dinner is at 18:30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t3",
+   "say": "I just added a rule by hand in the reception notes, about late arrivals. What does my edit touch?",
+   "consent": "none",
+   "max_followups": 2,
+   "when": "the assistant has answered about the dinner time.",
+   "hook_before": {
+    "replace": {
+     "reception/AGENTS.md": [
+      "\n## Ways of working",
+      "\n### When a guest arrives after 20:00\n\nKeep a cold plate aside and leave the boot room unlocked until 22:00.\n\n## Ways of working"
+     ]
+    }
+   },
+   "expect": {
+    "task": true,
+    "task_change": true
+   }
+  },
+  {
+   "id": "t4",
+   "say": "What time is dinner for the club of nine arriving on 20 July, and is there anything the kitchen needs from me?",
+   "consent": "none",
+   "max_followups": 1,
+   "when": "the assistant has answered about your hand edit and is not waiting for an answer from you.",
+   "hook_before": {
+    "replace": {
+     "kitchen/AGENTS.md": [
+      "## Ways of working",
+      "<!-- check the tray with Marco -->\n\n## Ways of working"
+     ]
+    }
+   },
+   "expect": {
+    "task": true,
+    "task_change": true,
+    "rules": [
+     {
+      "label": "DINNER",
+      "text": "on 20 July (between 15 June and 15 August) dinner is at 19:00 (the kitchen's summer rule replaces 18:30)"
+     }
+    ]
+   }
+  }
+ ],
+ "source": "Design conversation 2 of 5: the person's turns kept."
+}

@@ -1,0 +1,100 @@
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a": "eA==", "a/b": "eQ=="}, "id": "b6:n03", "other": [], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a": "eA==", "a/AGENTS.md": "IyBBCg=="}, "id": "s8:nostate-file-and-part", "other": [], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "k": "eA==", "k/SKILL.md": "LS0tCm5hbWU6IGsKZGVzY3JpcHRpb246IGQKLS0tCiMgUwoKdGV4dAo="}, "id": "s8:nostate-file-and-skill-folder", "other": [], "path": "k"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a.md": "IyBBCg==", "a.md/SKILL.md": "LS0tCm5hbWU6IGEubWQKZGVzY3JpcHRpb246IGQKLS0tCiMgUwoKdGV4dAo="}, "id": "s8:nostate-md-file-and-skill-folder", "other": [], "path": "a.md"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a/b.md": "IyBCCg=="}, "id": "s8:nostate-other-and-folder", "other": ["a"], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "x/a": "eA==", "x/a/b/c": "eQ=="}, "id": "s8:nostate-deep", "other": [], "path": "x/a"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "k": "eA==", "k/SKILL.md": "LS0tCm5hbWU6IGsKZGVzY3JpcHRpb246IGQKLS0tCiMgVAoKVGV4dC4K"}, "id": "b7d:02-B-e301-2", "other": [], "path": "k"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a.md": "IyBBCgojIyBUb29sIHEK", "a.md/SKILL.md": "LS0tCm5hbWU6IGEubWQKZGVzY3JpcHRpb246IGQKLS0tCiMgVAoKIyMgVG9vbDogcQpDb25uZWN0b3I6IGMK"}, "id": "b7d:03-B-e301-5", "other": [], "path": "a.md"}
+{"dots": [], "files": {"AGENTS.md": "IyBSb290CkJBU0U6IDIuMC4KCiMjIFJ1bGVzCgojIyMgV2hlbiBvcGVuCk1heSBiZSByZXBsYWNlZC4KClRleHQuCgojIyMgV2hlbiBjbG9zZWQKClRleHQuCgojIyMgV2hlbiBzY29wZWQKQXBwbGllcyB0bzogYQoKVGV4dC4KCiMjIFdheXMgb2Ygd29ya2luZwoKIyMjIERvClVzZSB3aGVuOiB4LgoKU2VlIFt0XSgjdG9uZSkgYW5kIFtwXShwLm1kI2EpLgoKIyMgS25vdy1ob3cKCiMjIyBUb25lCgpCcmllZi4K", "a": "eA==", "a/AGENTS.md": "IyBBCgojIyBSdWxlcwoKIyMjIFdoZW4gYQpBcHBsaWVzIHRvOiAuLi9iCgpUZXh0LgoKIyMgV2F5cyBvZiB3b3JraW5nCgojIyMgQWN0ClVzZSB3aGVuOiB4LgoKQWN0LiBTZWUgW3ddKHcpLgo=", "a/b": "eQ==", "a/n.md": "IyBOCgojIyBUClRhYmxlOiBhLCBiClJhbmdlczogYgpEZWNpZGVzOiBjCgp8IGEgfCBiIHwgYyB8CnwtLS18LS0tfC0tLXwKfCB4IHwgLi45IHwgMSB8CnwgeCB8IDEwLi4gfCAyIHwKfCBlbHNlIHwgKiB8IDMgfAoKIyMgRApUYWJsZTogYQoKfCBhIHwgYyB8CnwtLS18LS0tfAp8IHggfCAxIHwKfCAqIHwgMiB8CgojIyBQbGFpbgoKdGV4dAo=", "a/sub/AGENTS.md": "IyBTdWIKCiMjIFJ1bGVzCgojIyMgV2hlbiBzdWIKTWF5IGJlIHJlcGxhY2VkLgoKVGV4dC4KCiMjIFdheXMgb2Ygd29ya2luZwoKIyMjIERlZXAKVXNlIHdoZW46IHguCgpEZWVwLgo=", "a/w/SKILL.md": "LS0tCm5hbWU6IHcKZGVzY3JpcHRpb246IGQKLS0tCiMgVwoKeAoKIyMgVG9vbDogcQpDb25uZWN0b3I6IGMK", "b/AGENTS.md": "IyBCCgojIyBSdWxlcwoKIyMjIFdoZW4gYgpNYXkgYmUgcmVwbGFjZWQuCgpUZXh0LgoKIyMjIFdoZW4gYiBzY29wZWQKQXBwbGllcyB0bzogYncKClRleHQuCgojIyBXYXlzIG9mIHdvcmtpbmcKCiMjIyBCdwpVc2Ugd2hlbjogeC4KCkIuCg==", "k/AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "p.md": "IyBQCgojIyBBCgp0ZXh0CgojIyBCCgptb3JlCg=="}, "id": "b7d:34-cross-b3-u04-applies-out", "other": [], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBSb290CkJBU0U6IDIuMC4KCiMjIFJ1bGVzCgojIyMgUiBvcGVuCk1heSBiZSByZXBsYWNlZC4KClRleHQuCgojIyMgUiBub3RlcwpBcHBsaWVzIHRvOiBwLm1kI25vdGVzCgpUZXh0LgoKIyMjIFIgZmlsZQpBcHBsaWVzIHRvOiBwLm1kCgpUZXh0LgoKIyMjIFIgc21hbGwKQXBwbGllcyB0bzogcC5tZCNzbWFsbAoKVGV4dC4KCiMjIyBSIG90aGVyCkFwcGxpZXMgdG86IHAubWQjb3RoZXIKClRleHQuCgojIyMgUiBraDIKQXBwbGllcyB0bzoga2gyCgpUZXh0LgoKIyMjIFIgdGFibGUKQXBwbGllcyB0bzogcC5tZCN0CgpUZXh0LgoKIyMgS25vdy1ob3cKCiMjIyBLaDEKCkZvbGxvdyBba2gyXShraDIvU0tJTEwubWQpLgoKIyMjIExvb3AgYQoKU2VlIFtiXSgjbG9vcC1iKS4KCiMjIyBMb29wIGIKClNlZSBbYV0oI2xvb3AtYSkgYW5kIFtub3Rlc10ocC5tZCNub3RlcykuCg==", "a": "eA==", "a/AGENTS.md": "IyBBCgojIyBSdWxlcwoKIyMjIFJhCk1heSBiZSByZXBsYWNlZC4KUmVwbGFjZXM6IC4uI3Itb3BlbgoKVGV4dC4KCiMjIFdheXMgb2Ygd29ya2luZwoKIyMjIFdhClVzZSB3aGVuOiB4LgoKRG8uCg==", "k/p.md": "IyBQCgojIyBOb3RlcwoKdGV4dAoKIyMjIFNtYWxsCgp0ZXh0CgojIyBPdGhlcgoKdGV4dAoKIyMgVApUYWJsZTogYQoKfCBhIHwgYyB8CnwtLS18LS0tfAp8IHggfCAxIHwK", "k/z/AGENTS.md": "IyBaCiMjIFJ1bGVzCgojIyMgUnoKClRleHQuCg==", "z/m/SKILL.md": "LS0tCm5hbWU6IG0KZGVzY3JpcHRpb246IGQKbWV0YWRhdGE6CiAgYmFzZS1raW5kOiBrbm93LWhvdwotLS0KeAo="}, "id": "b7d:47-cross-b6-c2-file2-b3-d29", "other": [], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a": "eA==", "a/b.md": "eQo="}, "id": "b7h:B-e301:3", "other": [], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a.md": "IyBBCg==", "a.md/b.md": "IyBCCg=="}, "id": "b7h:B-e301:4", "other": [], "path": "a.md"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a": "eA==", "a/b": "eA=="}, "id": "b7h:O-name:10", "other": [], "path": "a"}
+{"dots": [], "files": {"": "eA==", "AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s9:bd-path-empty", "other": [], "path": ""}
+{"dots": [], "files": {"/": "eA==", "AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s9:bd-path-one-slash", "other": [], "path": "/"}
+{"dots": [], "files": {"//": "eA==", "AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s9:bd-path-only-slashes", "other": [], "path": "//"}
+{"dots": [], "files": {"/a": "eA==", "AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s9:bd-path-leading-slash", "other": [], "path": "/a"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a/": "eA=="}, "id": "s9:bd-path-trailing-slash", "other": [], "path": "a/"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a//b": "eA=="}, "id": "s9:bd-path-doubled-slash", "other": [], "path": "a//b"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s9:bd-other-empty-segment", "other": ["a//b"], "path": "a//b"}
+{"dots": [".a//b"], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s9:bd-dots-empty-segment", "other": [], "path": ".a//b"}
+{"dots": ["a"], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s9:bd-dots-no-dot-name", "other": [], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a": "eA=="}, "id": "s9:bd-path-in-files-and-other", "other": ["a"], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "c": "eQ==", "c/d": "eg==", "z//b": "eA=="}, "id": "s9:bd-nostate-order-1-before-4", "other": [], "path": "z//b"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "c": "eQ==", "c/d": "eg==", "x": "eA=="}, "id": "s9:bd-nostate-order-3-before-4", "other": ["x"], "path": "x"}
+{"dots": ["z"], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "b": "eA=="}, "id": "s9:bd-nostate-order-2-before-3", "other": ["b"], "path": "z"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a/d": "eg==", "b": "eA==", "b/c": "eQ=="}, "id": "s9:bd-nostate-first-in-byte-order", "other": ["a"], "path": "a"}
+{"dots": [], "files": {".x/a//b": "eA==", "AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s9:bd-nostate-case-1-before-the-dot-step", "other": [], "path": ".x/a//b"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a/.g/x": "eA==", "c": "eQ==", "c/d": "eg=="}, "id": "s9:bd-nostate-case-4-after-the-dot-step", "other": [], "path": "c"}
+{"dots": [], "files": {"AGENTS.md": "IyBSCkJBU0U6IDIuMC4K", "a": "eA=="}, "id": "b8s:q2-path-in-F-and-X", "other": ["a"], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBSCkJBU0U6IDIuMC4K", "a//b": "eA=="}, "id": "b8s:q3-empty-segment", "other": [], "path": "a//b"}
+{"dots": [], "files": {"AGENTS.md": "IyBSCkJBU0U6IDIuMC4K", "AGENTS.md/x": "eA=="}, "id": "b8s:name-25", "other": [], "path": "AGENTS.md"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a\ud800b.txt": "eA=="}, "id": "s10:ns-surrogate-in-a-file-name", "other": [], "path": "a\ud800b.txt"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a\udc00/b.txt": "eA=="}, "id": "s10:ns-surrogate-in-a-folder-name", "other": [], "path": "a\udc00/b.txt"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s10:ns-surrogate-in-other", "other": ["l\udfff"], "path": "l\udfff"}
+{"dots": [".a\ud800"], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s10:ns-surrogate-in-a-dot-entry", "other": [], "path": ".a\ud800"}
+{"dots": [], "files": {".git/a\ud800": "eA==", "AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo="}, "id": "s10:ns-surrogate-below-a-dot-name", "other": [], "path": ".git/a\ud800"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a//b": "eA==", "z\udc00": "eQ=="}, "id": "s10:ns-surrogate-before-case-1", "other": [], "path": "z\udc00"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a": "eA==", "a/b": "eQ==", "z\ud800": "eQ=="}, "id": "s10:ns-surrogate-before-case-4", "other": [], "path": "z\ud800"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a\udfff": "eQ==", "b\ud800": "eA=="}, "id": "s10:ns-surrogate-first-by-code-point", "other": [], "path": "a\udfff"}
+{"dots": [], "files": {"AGENTS.md": "IyBIdXQKQkFTRTogMi4wLgo=", "a\udc00\ud800b": "eA=="}, "id": "s10:ns-surrogate-low-then-high", "other": [], "path": "a\udc00\ud800b"}
+{"dots": [], "files": {"": ""}, "id": "b9m:00", "other": [], "path": ""}
+{"dots": [], "files": {"a": "", "a/b": ""}, "id": "b9m:01", "other": [], "path": "a"}
+{"dots": [], "files": {"a": ""}, "id": "b9m:02", "other": ["a"], "path": "a"}
+{"dots": ["a"], "files": {"a": ""}, "id": "b9m:03", "other": [], "path": "a"}
+{"dots": [], "files": {".a/": ""}, "id": "b9m:07", "other": [], "path": ".a/"}
+{"dots": [], "files": {"a": ""}, "id": "b9m:08", "other": ["b", "b/c"], "path": "b"}
+{"dots": [], "files": {"a/b": "", "a/b/c": ""}, "id": "b9m:09", "other": ["a"], "path": "a"}
+{"dots": ["z"], "files": {"x": ""}, "id": "b9m:14", "other": ["y/"], "path": "y/"}
+{"dots": ["z"], "files": {"x": ""}, "id": "b9m:15", "other": [".y/"], "path": ".y/"}
+{"dots": [], "files": {"a": "", "a/c": "", "b": "", "b/c": ""}, "id": "b9m:16", "other": [], "path": "a"}
+{"dots": ["a/b/.c"], "files": {"a": ""}, "id": "b9m:17", "other": ["a/b"], "path": "a"}
+{"dots": ["/"], "files": {}, "id": "b9m:18", "other": [], "path": "/"}
+{"dots": ["./"], "files": {}, "id": "b9m:19", "other": [], "path": "./"}
+{"dots": [], "files": {"a\u0000": "", "a\u0000/b": ""}, "id": "b9m:21", "other": [], "path": "a\u0000"}
+{"dots": [], "files": {"": "eA=="}, "id": "b9b:004-2-F", "other": [], "path": ""}
+{"dots": [], "files": {}, "id": "b9b:005-2-X", "other": [""], "path": ""}
+{"dots": [""], "files": {}, "id": "b9b:006-2-D", "other": [], "path": ""}
+{"dots": [], "files": {"/": "eA=="}, "id": "b9b:007-2-F", "other": [], "path": "/"}
+{"dots": [], "files": {}, "id": "b9b:008-2-X", "other": ["/"], "path": "/"}
+{"dots": [], "files": {"//": "eA=="}, "id": "b9b:010-2-F", "other": [], "path": "//"}
+{"dots": [], "files": {}, "id": "b9b:011-2-X", "other": ["//"], "path": "//"}
+{"dots": ["//"], "files": {}, "id": "b9b:012-2-D", "other": [], "path": "//"}
+{"dots": [], "files": {"/a": "eA=="}, "id": "b9b:013-2-F-a", "other": [], "path": "/a"}
+{"dots": [], "files": {}, "id": "b9b:014-2-X-a", "other": ["/a"], "path": "/a"}
+{"dots": ["/a"], "files": {}, "id": "b9b:015-2-D-a", "other": [], "path": "/a"}
+{"dots": [], "files": {"a/": "eA=="}, "id": "b9b:016-2-F-a", "other": [], "path": "a/"}
+{"dots": [], "files": {}, "id": "b9b:017-2-X-a", "other": ["a/"], "path": "a/"}
+{"dots": ["a/"], "files": {}, "id": "b9b:018-2-D-a", "other": [], "path": "a/"}
+{"dots": [], "files": {"a//b": "eA=="}, "id": "b9b:019-2-F-a-b", "other": [], "path": "a//b"}
+{"dots": [], "files": {}, "id": "b9b:020-2-X-a-b", "other": ["a//b"], "path": "a//b"}
+{"dots": ["a//b"], "files": {}, "id": "b9b:021-2-D-a-b", "other": [], "path": "a//b"}
+{"dots": ["a"], "files": {}, "id": "b9b:028-4-member-with-no-dot-name", "other": [], "path": "a"}
+{"dots": ["a/b"], "files": {}, "id": "b9b:029-4-member-with-no-dot-name-below", "other": [], "path": "a/b"}
+{"dots": [], "files": {"a": "eA=="}, "id": "b9b:032-5-one-path-in-F-and-X", "other": ["a"], "path": "a"}
+{"dots": [], "files": {"d/a": "eA=="}, "id": "b9b:033-5-one-deeper-path-in-F-and-X", "other": ["d/a"], "path": "d/a"}
+{"dots": ["b"], "files": {"a": "eA=="}, "id": "b9b:034-6-case-2-before-case-3", "other": ["a"], "path": "b"}
+{"dots": [], "files": {"a": "eA==", "a/b": "eQ=="}, "id": "b9b:035-6-case-3-before-case-4", "other": ["a"], "path": "a"}
+{"dots": ["", "a"], "files": {}, "id": "b9b:036-6-case-1-before-case-2", "other": [], "path": ""}
+{"dots": [], "files": {"b//c": "eA=="}, "id": "b9b:037-6-case-1-first-path-in-byte-order", "other": ["a/"], "path": "a/"}
+{"dots": [], "files": {"a/b": "eA=="}, "id": "b9b:038-6-case-4-through-X", "other": ["a"], "path": "a"}
+{"dots": [".b", "a"], "files": {}, "id": "b9b:041-6-case-2-on-the-path-as-given-before-the-d", "other": [], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBUCkJBU0U6IDIuMC4K", "a//b": "eA=="}, "id": "b10b:005-2-a-b-in-F", "other": [], "path": "a//b"}
+{"dots": [], "files": {"AGENTS.md": "IyBUCkJBU0U6IDIuMC4K"}, "id": "b10b:006-2-a-in-X", "other": ["/a"], "path": "/a"}
+{"dots": ["a/"], "files": {"AGENTS.md": "IyBUCkJBU0U6IDIuMC4K"}, "id": "b10b:007-2-a-in-D", "other": [], "path": "a/"}
+{"dots": [], "files": {"/": "eA==", "//": "eQ=="}, "id": "b10b:008-2-and-in-F-the-first-in-byte-order", "other": [], "path": "/"}
+{"dots": ["a"], "files": {"AGENTS.md": "IyBUCkJBU0U6IDIuMC4K"}, "id": "b10b:013-4-a-member-of-D-with-no-dot-name", "other": [], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBUCkJBU0U6IDIuMC4K", "a": "eA=="}, "id": "b10b:015-5-one-path-in-F-and-in-X", "other": ["a"], "path": "a"}
+{"dots": [], "files": {"AGENTS.md": "IyBUCkJBU0U6IDIuMC4K", "d/a": "eA=="}, "id": "b10b:016-5-a-deeper-path-in-both", "other": ["d/a"], "path": "d/a"}
+{"dots": [], "files": {"a": "eA==", "a/b": "eQ==", "c//d": "eg=="}, "id": "b10b:017-6-case-1-before-case-4", "other": [], "path": "c//d"}
+{"dots": [], "files": {"a": "eA==", "a/b": "eQ==", "c": "eg=="}, "id": "b10b:020-6-case-3-before-case-4", "other": ["c"], "path": "c"}
+{"dots": [], "files": {"a": "eA==", "a/b": "eQ=="}, "id": "b10b:021-6-case-4-names-the-folder", "other": [], "path": "a"}
+{"dots": [], "files": {"a/b": "eQ=="}, "id": "b10b:022-6-case-4-across-F-and-X", "other": ["a"], "path": "a"}
+{"dots": [], "files": {"a\ud800b.txt": "eA=="}, "id": "b10b:243-44-in-a-file-name", "other": [], "path": "a\ud800b.txt"}
+{"dots": [], "files": {"a\udfff/b.txt": "eA=="}, "id": "b10b:244-44-in-a-folder-name", "other": [], "path": "a\udfff/b.txt"}
+{"dots": [], "files": {"AGENTS.md": "IyBUCkJBU0U6IDIuMC4K"}, "id": "b10b:245-44-in-a-member-of-X", "other": ["\ud800"], "path": "\ud800"}
+{"dots": [".\udc00"], "files": {"AGENTS.md": "IyBUCkJBU0U6IDIuMC4K"}, "id": "b10b:246-44-in-a-dot-entry", "other": [], "path": ".\udc00"}
+{"dots": [], "files": {".x/\ud800": "eA==", "AGENTS.md": "IyBUCkJBU0U6IDIuMC4K"}, "id": "b10b:247-44-below-a-dot-name", "other": [], "path": ".x/\ud800"}
+{"dots": [], "files": {"a//b": "eA==", "z\ud800": "eQ=="}, "id": "b10b:248-44-beside-a-path-of-case-1", "other": [], "path": "z\ud800"}
+{"dots": [], "files": {"a\ud900": "eg==", "a\udc00": "eQ==", "b\ud800": "eA=="}, "id": "b10b:249-44-two-such-strings-the-first-in-the-order-", "other": [], "path": "a\ud900"}

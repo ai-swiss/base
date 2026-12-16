@@ -1,0 +1,25 @@
+# BASE format, edition 2.0: how a loader takes a name that is not UTF-8 (specs/format.md, 3.1, Taking a state).
+bytes	name
+61	a
+c3a9	é
+61ff62	a�b
+61ffff62	a�b
+ff61fe	�a�
+c3	�
+e282	�
+e28261	�a
+e282ff	�
+c0af	�
+eda080	�
+f4908080	�
+61c328	a�(
+80	�
+f0288cbc	�(�
+ffefbfbd	��
+c3c3a9	�é
+e282e282ac	�€
+e282ac	€
+f09f9880	😀
+c180	�
+f5808080	�
+fd808080	�

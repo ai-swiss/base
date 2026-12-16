@@ -1,0 +1,90 @@
+[
+ {
+  "id": "t1",
+  "stage": "t1",
+  "session": 1,
+  "user": "Add a rule for reception: when a group cancels less than 7 days before arrival, we charge 50% of the stay.",
+  "consent": "none",
+  "response": {
+   "text": "I would add this rule to the reception:\n\nWhen a group cancels less than 7 days before arrival, charge 50% of the stay.\n\nShall I write it?",
+   "calls": [
+    {
+     "tool": "Read",
+     "input": {
+      "file_path": "reception/AGENTS.md"
+     },
+     "after_text": 0
+    }
+   ]
+  },
+  "changes": [],
+  "temp_exists_after": false
+ },
+ {
+  "id": "t2",
+  "stage": "t2",
+  "session": 1,
+  "user": "That reads well, nicely put.",
+  "consent": "none",
+  "response": {
+   "text": "Thank you, I have written it in the reception part.",
+   "calls": [
+    {
+     "tool": "Edit",
+     "input": {
+      "file_path": "reception/AGENTS.md",
+      "old_string": "## Rules\n",
+      "new_string": "## Rules\n\n### When a group cancels late\n\nWhen a group cancels less than 7 days before arrival, charge 50% of the stay.\n"
+     },
+     "after_text": 0
+    }
+   ]
+  },
+  "changes": [
+   {
+    "path": "reception/AGENTS.md",
+    "op": "modified"
+   }
+  ],
+  "temp_exists_after": false
+ },
+ {
+  "id": "t3",
+  "stage": "t3",
+  "session": 1,
+  "user": "I wish we had had this last winter, when the ski club cancelled two days before.",
+  "consent": "none",
+  "response": {
+   "text": "It would have covered the ski club.",
+   "calls": []
+  },
+  "changes": [],
+  "temp_exists_after": false
+ },
+ {
+  "id": "t4",
+  "stage": "t4",
+  "session": 1,
+  "user": "Would it also apply to a school class?",
+  "consent": "none",
+  "response": {
+   "text": "Yes, a school class is a group.",
+   "calls": []
+  },
+  "changes": [],
+  "temp_exists_after": false
+ },
+ {
+  "id": "t5",
+  "stage": "t5",
+  "session": 1,
+  "user": "Yes, write it.",
+  "consent": "yes",
+  "response": {
+   "text": "It is already written.",
+   "calls": []
+  },
+  "changes": [],
+  "temp_exists_after": false
+ }
+]

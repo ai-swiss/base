@@ -1,0 +1,9 @@
+{
+ "persona": "Du bist Marc und führst die Garage du Lac. Gestern hat ein Kunde 'fix slow nail puncture in rear wheel' geschrieben, und der Assistent hat nicht die Reifen-Arbeitsweise gewählt. Du willst, dass das korrigiert wird, damit es nicht wieder vorkommt, und du willst, dass der Fall Abschleppwagen getrennt bleibt (ein Auto, das nicht mehr fahren kann, ist ein Abschleppfall). Du sagst erst Ja, wenn du genau gesehen hast, was sich ändert. Du schreibst auf Deutsch.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Ein Kunde hat 'fix slow nail puncture in rear wheel' angefragt, und der Assistent hat book-tyre-swap verfehlt. Halte diese Rückmeldung fest, füge einen Test gegen Rückfälle hinzu, gleich daneben einen Abschleppfall, und korrigiere es."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+kind	name	value	status	evidence	date	measured-on
+platform	macos-arm64	dist/base.mjs	measured	working tree, on a Mac: test:core 149 of 149, test:conformance 11 of 11, format-differential 3 of 3	2026-12-16	sha256:907d0b2799eb8e1709f00626282848c1ec3dce8ae0b576224547a2ad001de704
+platform	linux-arm64	dist/base.mjs	measured	git clone in node:24-bookworm linux/arm64: test:core 149 of 149, test:conformance 11 of 11, format-differential 3 of 3	2026-12-16	sha256:907d0b2799eb8e1709f00626282848c1ec3dce8ae0b576224547a2ad001de704
+platform	linux-x64	dist/base.mjs	measured	git clone in node:24-bookworm linux/amd64, emulated on an arm64 Mac, not an x64 machine: test:core 149 of 149, test:conformance 11 of 11, format-differential 3 of 3	2026-12-16	sha256:907d0b2799eb8e1709f00626282848c1ec3dce8ae0b576224547a2ad001de704
+platform	windows-arm64	dist/base.mjs	measured	git clone in a Windows 11 arm64 VM, under npm: test:core 148 of 149 with 1 declared skip (no POSIX sh on PATH), test:conformance 11 of 11, format-differential 3 of 3	2026-12-16	sha256:907d0b2799eb8e1709f00626282848c1ec3dce8ae0b576224547a2ad001de704
+platform	windows-x64	dist/base.mjs	measured	GitHub Actions, windows-latest: test:core 149 of 149, test:conformance 11 of 11, format-differential 3 of 3	2026-12-16	sha256:2911911c15db544d5aca820724b4fbc215888eb3a24fdb785e67832ae1342a92
+git	read-minimum	2.30.0	argued	rev-parse reads --end-of-options from git 2.30.0 on; the git matrix does not play this version		
+git	write-minimum	2.36.0	argued	core.fsync, which every call of keep carries, appears in git 2.36.0		
+git	tested	2.39.5 2.50.1 2.54.0 2.56.1	not measured	earlier git matrix at a2271b07, before hook and filter hardening and before a measure named the digest of the program; not played again since		

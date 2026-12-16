@@ -1,0 +1,20 @@
+{"n": 21, "ouverts": ["agents/groupe__services-generaux.md"], "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 22, "ouverts": ["agents/groupe__services-generaux.md"], "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 23, "ouverts": ["agents/banque__successions.md", "agents/banque__comptes.md"], "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client", "banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n": 24, "ouverts": ["agents/banque__successions.md", "agents/banque__comptes.md"], "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client", "banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n": 25, "ouverts": ["agents/banque__placements.md", "agents/banque__comptes.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 26, "ouverts": ["agents/banque__prevoyance.md", "agents/banque__hypotheques.md"], "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-achat-logement"]}}
+{"n": 27, "ouverts": ["agents/groupe__it-support.md"], "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 28, "ouverts": ["agents/groupe__rh-developpement.md", "agents/groupe__juridique.md", "agents/groupe__achats.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-nouvelle-creation"]}}
+{"n": 29, "ouverts": ["agents/banque__hypotheques.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 30, "ouverts": ["agents/banque__prevoyance.md", "agents/banque__hypotheques.md"], "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-amortissement-hypotheque"]}}
+{"n": 31, "ouverts": ["agents/groupe__rh-developpement.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 32, "ouverts": ["agents/banque__hypotheques.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 33, "ouverts": ["agents/banque__cartes.md"], "decision": {"issue": "destination", "destinations": ["banque:cartes/opc-fraude-non-reconnue"]}}
+{"n": 34, "ouverts": ["agents/groupe__finances.md"], "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}
+{"n": 35, "ouverts": ["agents/banque__successions.md"], "decision": {"issue": "destination", "destinations": ["banque:successions/enregistrer-deces-client", "banque:successions/payer-frais-funeraires-avant-certificat"]}}
+{"n": 36, "ouverts": ["agents/groupe__rh-paie.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}
+{"n": 37, "ouverts": ["agents/groupe__conformite-risques.md", "agents/groupe__achats.md"], "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-invitation-evenement"]}}
+{"n": 38, "ouverts": ["agents/banque__cartes.md"], "decision": {"issue": "destination", "destinations": ["banque:cartes/opc-fraude-non-reconnue"]}}
+{"n": 39, "ouverts": ["agents/groupe__achats.md", "agents/sante__hotellerie-logistique.md"], "decision": {"issue": "destination", "destinations": ["groupe:achats/lancer-appel-offres-grand-montant"]}}
+{"n": 40, "ouverts": ["agents/groupe__finances.md", "agents/groupe__rh-developpement.md"], "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}

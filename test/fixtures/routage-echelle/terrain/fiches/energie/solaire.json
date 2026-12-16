@@ -1,0 +1,438 @@
+{
+  "agent": {
+    "id": "solaire",
+    "title": "Solaire et autoconsommation",
+    "description": "Suit les installations de production solaire raccordées au réseau d'Arvelin Énergies: annonces, mises en service, reprise de l'énergie injectée, regroupements de consommation, subventions du fonds Arvelin Soleil.",
+    "use_when": "Quand la demande concerne une installation solaire: son annonce, sa mise en service, la rétribution de l'énergie injectée, un regroupement de consommation ou une subvention.",
+    "keywords": ["solaire", "photovoltaïque", "autoconsommation", "énergie injectée", "regroupement", "subvention"]
+  },
+  "fiches": [
+    {
+      "id": "annonce-installation-jusqu-30-kva",
+      "title": "Traiter l'annonce d'une installation jusqu'à 30 kVA",
+      "description": "Examiner et approuver l'annonce d'une installation photovoltaïque de petite puissance, typiquement sur une villa ou un petit immeuble.",
+      "use_when": "Quand un·e installateur·trice ou un·e propriétaire dépose l'annonce d'une nouvelle installation photovoltaïque fixe dont la puissance des onduleurs ne dépasse pas 30 kVA.",
+      "keywords": ["annonce", "photovoltaïque", "30 kVA", "villa"],
+      "examples": [
+        "J'ai reçu une annonce pour 9 kW sur le toit d'une villa à La Sarraz, que dois-je contrôler?",
+        "Un installateur annonce 22 kVA sur un rural, est-ce la procédure simple?"
+      ],
+      "avoid_when": [
+        "La puissance dépasse 30 kVA: voir l'annonce d'une installation de plus de 30 kVA.",
+        "Il s'agit d'un petit module à brancher sur une prise: voir l'annonce d'une installation enfichable."
+      ],
+      "etapes": [
+        "Vérifier que l'annonce porte la puissance des onduleurs, le schéma de principe et le numéro du point de mesure.",
+        "Contrôler que la puissance annoncée reste inférieure au calibre du raccordement.",
+        "Approuver l'annonce et la retourner avec les conditions techniques de raccordement.",
+        "Informer la personne des démarches de reprise de l'énergie et de subvention."
+      ]
+    },
+    {
+      "id": "annonce-installation-plus-30-kva",
+      "title": "Traiter l'annonce d'une installation de plus de 30 kVA",
+      "description": "Instruire l'annonce d'une installation de moyenne ou grande puissance, avec étude de l'impact sur le réseau.",
+      "use_when": "Quand l'annonce porte sur une installation photovoltaïque de plus de 30 kVA (toiture agricole, halle, immeuble). Si l'étude montre que le raccordement doit être renforcé, le renforcement lui-même est instruit par l'équipe raccordements.",
+      "keywords": ["annonce", "étude de réseau", "grande installation", "30 kVA"],
+      "examples": [
+        "Une exploitation agricole annonce 180 kW sur son hangar, quelle est la suite?",
+        "Faut-il une étude de réseau pour 45 kVA sur un immeuble locatif?"
+      ],
+      "avoid_when": [
+        "La puissance est de 30 kVA ou moins: voir l'annonce d'une installation jusqu'à 30 kVA."
+      ],
+      "etapes": [
+        "Contrôler le dossier: schéma, protections de découplage, puissance par onduleur.",
+        "Demander au bureau d'études la vérification de la tenue de tension sur le départ.",
+        "Communiquer le résultat: accord, accord avec limitation d'injection, ou renforcement nécessaire.",
+        "En cas de renforcement, ouvrir la demande auprès de l'équipe raccordements et suspendre l'annonce."
+      ]
+    },
+    {
+      "id": "annonce-installation-enfichable-balcon",
+      "title": "Enregistrer une installation enfichable",
+      "description": "Enregistrer un petit module solaire branché sur une prise, sur un balcon ou une terrasse, jusqu'à 600 W.",
+      "use_when": "Quand un·e locataire ou un·e propriétaire signale la pose d'un module solaire enfichable de 600 W au plus.",
+      "keywords": ["enfichable", "balcon", "600 W", "locataire"],
+      "examples": [
+        "Une locataire veut poser deux panneaux sur son balcon, doit-elle nous annoncer quelque chose?",
+        "Comment enregistrer un kit solaire de 400 W branché sur une prise?"
+      ],
+      "avoid_when": [
+        "Le module dépasse 600 W ou est raccordé de manière fixe au tableau: voir l'annonce d'une installation jusqu'à 30 kVA."
+      ],
+      "etapes": [
+        "Faire remplir le formulaire simplifié avec la puissance et la déclaration de conformité du module.",
+        "Vérifier qu'il n'existe pas déjà un module enfichable sur ce point de mesure.",
+        "Enregistrer l'installation sur le point de mesure.",
+        "Confirmer l'enregistrement en précisant qu'aucune rétribution n'est versée pour ces modules."
+      ]
+    },
+    {
+      "id": "mise-en-service-nouvelle-installation",
+      "title": "Mettre en service une nouvelle installation",
+      "description": "Autoriser la première mise en service d'une installation annoncée, une fois les contrôles reçus et le compteur adapté.",
+      "use_when": "Quand une installation approuvée est terminée et que l'installateur·trice demande à l'enclencher pour la première fois.",
+      "keywords": ["mise en service", "rapport de sécurité", "compteur bidirectionnel"],
+      "examples": [
+        "L'installation de la famille de Vufflens est posée, que manque-t-il pour autoriser l'enclenchement?",
+        "L'installateur a enclenché sans attendre notre accord, que dois-je faire?"
+      ],
+      "avoid_when": [
+        "L'installation produisait déjà et a été modifiée: voir la remise en service après une modification."
+      ],
+      "etapes": [
+        "Vérifier la réception du rapport de sécurité et du protocole d'essai de l'installation.",
+        "Commander la pose du compteur bidirectionnel à l'équipe de comptage.",
+        "Autoriser l'enclenchement par écrit dès la confirmation de pose.",
+        "Enregistrer la date de mise en service, qui fait foi pour la rétribution et la subvention."
+      ]
+    },
+    {
+      "id": "remise-en-service-apres-modification",
+      "title": "Remettre en service après une modification",
+      "description": "Valider la modification d'une installation existante: extension de la surface, remplacement d'onduleur, déplacement.",
+      "use_when": "Quand une installation déjà en service est agrandie ou voit son onduleur remplacé, et que l'installateur·trice annonce la fin des travaux.",
+      "keywords": ["extension", "remplacement d'onduleur", "modification"],
+      "examples": [
+        "Un client ajoute 4 kW à son installation de 2019, faut-il une nouvelle annonce?",
+        "L'onduleur a été remplacé par un modèle plus puissant, que dois-je mettre à jour?"
+      ],
+      "avoid_when": [
+        "L'installation n'a jamais produit: voir la mise en service d'une nouvelle installation.",
+        "Seule une batterie est ajoutée: voir l'annonce d'une batterie de stockage."
+      ],
+      "etapes": [
+        "Comparer la nouvelle puissance à celle de l'annonce d'origine.",
+        "Si le total dépasse 30 kVA, demander une étude de réseau avant tout accord.",
+        "Recevoir le rapport de sécurité des parties modifiées.",
+        "Mettre à jour la fiche de l'installation et l'avenant de reprise de l'énergie."
+      ]
+    },
+    {
+      "id": "ouvrir-reprise-energie-particulier",
+      "title": "Ouvrir la reprise de l'énergie injectée",
+      "description": "Établir la convention de reprise et paramétrer la rétribution de l'énergie qu'une petite installation injecte dans le réseau.",
+      "use_when": "Quand une installation de 100 kW au plus vient d'être mise en service et que son ou sa propriétaire doit être rétribué·e pour l'énergie refoulée.",
+      "keywords": ["reprise", "énergie injectée", "rétribution", "convention"],
+      "examples": [
+        "L'installation est en service depuis lundi, comment la cliente sera-t-elle payée pour ce qu'elle injecte?",
+        "Sur quel compte et à quel rythme verse-t-on la rétribution?"
+      ],
+      "avoid_when": [
+        "L'installation dépasse 100 kW: voir la reprise pour une installation de plus de 100 kW.",
+        "La personne conteste un décompte déjà reçu: voir Traiter une réclamation."
+      ],
+      "etapes": [
+        "Envoyer la convention de reprise au tarif publié de l'année.",
+        "Recueillir les coordonnées bancaires et, si nécessaire, le statut fiscal de la personne.",
+        "Paramétrer le décompte de rétribution sur le point de mesure de production.",
+        "Confirmer la date de début, alignée sur la mise en service."
+      ]
+    },
+    {
+      "id": "reprise-energie-plus-100-kw",
+      "title": "Ouvrir la reprise pour une installation de plus de 100 kW",
+      "description": "Mettre en place le décompte de reprise d'une grande installation, mesurée à la courbe de charge.",
+      "use_when": "Quand une installation de plus de 100 kW est mise en service et que l'énergie injectée est reprise par Arvelin Énergies. Sauf si le ou la producteur·trice vend son énergie à un tiers ou négocie un prix: le contrat est alors traité par la clientèle entreprises.",
+      "keywords": ["reprise", "grande installation", "100 kW", "courbe de charge"],
+      "examples": [
+        "Une halle logistique met en service 320 kW, quel régime de reprise s'applique?",
+        "Le producteur demande un prix fixe sur cinq ans pour son injection."
+      ],
+      "avoid_when": [
+        "L'installation est de 100 kW ou moins: voir Ouvrir la reprise de l'énergie injectée.",
+        "L'énergie est vendue à un tiers ou à prix négocié."
+      ],
+      "etapes": [
+        "Vérifier que le compteur enregistre la courbe de charge dans les deux sens.",
+        "Établir la convention de reprise au prix de référence trimestriel.",
+        "Paramétrer le décompte mensuel sur la courbe de charge.",
+        "Informer la personne de l'option de vente à un tiers et de l'équipe à contacter."
+      ]
+    },
+    {
+      "id": "reclamation-decompte-retribution",
+      "title": "Traiter une réclamation",
+      "description": "Examiner la contestation d'un décompte de rétribution de l'énergie injectée.",
+      "use_when": "Quand un·e producteur·trice conteste la quantité d'énergie reprise ou le montant versé sur un décompte de rétribution.",
+      "keywords": ["réclamation", "décompte de rétribution", "énergie injectée"],
+      "examples": [
+        "Le client dit que son onduleur affiche 6 200 kWh et qu'on lui en paie 4 100.",
+        "Une productrice n'a pas reçu son versement du deuxième trimestre."
+      ],
+      "avoid_when": [
+        "La contestation porte sur la facture de consommation: elle est traitée par la facturation de l'énergie.",
+        "La personne conteste le niveau du tarif de reprise publié: transmettre à l'équipe tarifs et régulation."
+      ],
+      "etapes": [
+        "Expliquer la différence entre production totale et énergie injectée après autoconsommation.",
+        "Comparer les index d'injection du compteur aux quantités du décompte.",
+        "Demander un contrôle du compteur à l'équipe de comptage si l'écart reste inexpliqué.",
+        "Corriger le décompte ou répondre par écrit avec le détail du calcul."
+      ]
+    },
+    {
+      "id": "creer-regroupement-consommation",
+      "title": "Créer un regroupement de consommation",
+      "description": "Enregistrer un regroupement dans le cadre de la consommation propre: un seul point de mesure envers le réseau pour plusieurs consommateur·trices d'un même site.",
+      "use_when": "Quand un·e propriétaire d'immeuble ou une copropriété annonce vouloir regrouper les logements derrière un seul point de mesure pour partager la production solaire du bâtiment.",
+      "keywords": ["regroupement", "consommation propre", "immeuble", "point de mesure unique"],
+      "examples": [
+        "Une propriétaire veut créer un regroupement pour les huit appartements de son immeuble.",
+        "Quel délai d'annonce faut-il pour former un regroupement au 1er janvier?"
+      ],
+      "avoid_when": [
+        "Le regroupement existe déjà et un·e participant·e entre ou sort: voir l'entrée ou la sortie d'un·e participant·e.",
+        "Les bâtiments ne sont pas voisins et l'énergie passerait par le réseau public: voir la communauté électrique locale."
+      ],
+      "etapes": [
+        "Vérifier le délai d'annonce de trois mois et la puissance de production par rapport au raccordement.",
+        "Recueillir la liste des participant·es avec leur accord écrit, et le nom de la personne représentante.",
+        "Commander à l'équipe de comptage la dépose des compteurs individuels et la pose du compteur de tête.",
+        "Demander à la facturation la clôture des contrats individuels et l'ouverture du contrat du regroupement."
+      ]
+    },
+    {
+      "id": "entree-participant-regroupement",
+      "title": "Faire entrer un·e participant·e dans un regroupement",
+      "description": "Rattacher un logement ou un local supplémentaire à un regroupement existant.",
+      "use_when": "Quand la personne représentante d'un regroupement existant annonce qu'un logement, jusque-là client individuel, rejoint le regroupement.",
+      "keywords": ["regroupement", "entrée", "participant"],
+      "examples": [
+        "Le locataire du 3e avait refusé à la création et veut maintenant rejoindre le regroupement.",
+        "Un nouvel attique a été construit, comment je l'ajoute au regroupement?"
+      ],
+      "avoid_when": [
+        "Un·e participant·e quitte le regroupement: voir la sortie d'un·e participant·e.",
+        "Le regroupement n'existe pas encore: voir la création d'un regroupement."
+      ],
+      "etapes": [
+        "Recevoir l'annonce signée par la personne représentante et par la personne qui entre.",
+        "Fixer la date d'entrée à la fin d'un mois.",
+        "Commander la dépose du compteur individuel à l'équipe de comptage.",
+        "Demander la clôture du contrat individuel à la facturation de l'énergie."
+      ]
+    },
+    {
+      "id": "sortie-participant-regroupement",
+      "title": "Faire sortir un·e participant·e d'un regroupement",
+      "description": "Rétablir un point de mesure individuel pour un logement qui quitte un regroupement.",
+      "use_when": "Quand un·e participant·e d'un regroupement fait valoir son droit de sortie et redevient client·e direct·e d'Arvelin Énergies.",
+      "keywords": ["regroupement", "sortie", "participant", "compteur individuel"],
+      "examples": [
+        "Une locataire veut sortir du regroupement de son immeuble parce qu'elle trouve le prix interne trop élevé.",
+        "Un commerce du rez quitte le regroupement à la fin de l'année."
+      ],
+      "avoid_when": [
+        "Tous les participant·es quittent le regroupement: voir la dissolution d'un regroupement.",
+        "La personne entre dans le regroupement: voir l'entrée d'un·e participant·e."
+      ],
+      "etapes": [
+        "Vérifier le motif de sortie et le préavis de trois mois.",
+        "Commander la pose d'un compteur individuel à l'équipe de comptage.",
+        "Demander l'ouverture d'un contrat individuel à la facturation de l'énergie.",
+        "Informer la personne représentante de la date de sortie."
+      ]
+    },
+    {
+      "id": "dissolution-regroupement-consommation",
+      "title": "Dissoudre un regroupement de consommation",
+      "description": "Mettre fin à un regroupement et rétablir un point de mesure par logement.",
+      "use_when": "Quand la personne représentante annonce la fin du regroupement (vente de l'immeuble, démontage de l'installation, décision de la copropriété).",
+      "keywords": ["regroupement", "dissolution", "fin"],
+      "examples": [
+        "La copropriété a voté la fin du regroupement, que faut-il remettre en place?",
+        "L'immeuble est vendu et l'acheteur ne veut pas reprendre le regroupement."
+      ],
+      "avoid_when": [
+        "Un·e seul·e participant·e s'en va et le regroupement continue: voir la sortie d'un·e participant·e."
+      ],
+      "etapes": [
+        "Recevoir la décision écrite et la date de fin souhaitée, avec trois mois de préavis.",
+        "Commander la pose d'un compteur par logement à l'équipe de comptage.",
+        "Transmettre la liste des occupant·es à la facturation pour l'ouverture des contrats.",
+        "Clôturer le regroupement et rattacher l'installation au point de mesure des communs."
+      ]
+    },
+    {
+      "id": "communaute-electrique-locale-inscription",
+      "title": "Inscrire une communauté électrique locale",
+      "description": "Enregistrer une communauté dont les membres partagent une production solaire en utilisant le réseau public à l'échelle du quartier ou de la commune.",
+      "use_when": "Quand des producteur·trices et des consommateur·trices de bâtiments distincts d'une même commune veulent partager de l'énergie solaire à travers le réseau.",
+      "keywords": ["communauté électrique locale", "quartier", "partage", "réseau public"],
+      "examples": [
+        "Une coopérative d'habitant·es veut partager la production du toit de l'école avec les maisons voisines.",
+        "Quelle différence avec un regroupement si les bâtiments ne se touchent pas?"
+      ],
+      "avoid_when": [
+        "Tous les participant·es sont derrière le même raccordement: voir la création d'un regroupement de consommation."
+      ],
+      "etapes": [
+        "Vérifier que tous les membres sont dans la même commune, au même niveau de réseau, et équipés d'un compteur intelligent.",
+        "Contrôler que la puissance de production atteint la part minimale de la puissance de raccordement des membres.",
+        "Enregistrer la liste des membres et la clé de répartition communiquée.",
+        "Confirmer la date de début et le rabais sur l'utilisation du réseau applicable."
+      ]
+    },
+    {
+      "id": "subvention-premiere-demande",
+      "title": "Instruire une demande de subvention",
+      "description": "Examiner la demande d'aide du fonds Arvelin Soleil déposée avant les travaux et réserver le montant.",
+      "use_when": "Quand un·e propriétaire dépose pour la première fois une demande de subvention au fonds Arvelin Soleil pour une installation qui n'est pas encore construite.",
+      "keywords": ["subvention", "fonds Arvelin Soleil", "promesse", "demande"],
+      "examples": [
+        "Un propriétaire demande l'aide du fonds pour 12 kW, a-t-il droit à quelque chose?",
+        "La demande est arrivée alors que les panneaux sont déjà posés, est-elle recevable?"
+      ],
+      "avoid_when": [
+        "L'installation est en service et la personne réclame le paiement promis: voir le versement de la subvention.",
+        "La demande a été refusée et la personne conteste: voir la contestation d'un refus de subvention."
+      ],
+      "etapes": [
+        "Vérifier que la demande est antérieure au début des travaux et que le bâtiment est dans la zone de desserte.",
+        "Calculer le montant selon le barème par kW, plafonné à 30 kW.",
+        "Vérifier le solde du fonds pour l'année.",
+        "Envoyer la promesse de subvention, valable douze mois, ou le refus motivé."
+      ]
+    },
+    {
+      "id": "subvention-versement-apres-mise-en-service",
+      "title": "Verser une subvention après la mise en service",
+      "description": "Contrôler les pièces finales et payer la subvention promise.",
+      "use_when": "Quand une installation au bénéfice d'une promesse de subvention est en service et que son ou sa propriétaire demande le paiement.",
+      "keywords": ["subvention", "versement", "promesse", "mise en service"],
+      "examples": [
+        "L'installation tourne depuis mars, le client envoie sa facture et demande le versement de l'aide.",
+        "La puissance posée est plus faible que celle de la promesse, combien verse-t-on?"
+      ],
+      "avoid_when": [
+        "Aucune promesse n'a encore été émise: voir l'instruction d'une demande de subvention."
+      ],
+      "etapes": [
+        "Vérifier que la mise en service est intervenue pendant la validité de la promesse.",
+        "Comparer la puissance installée à la puissance promise et réduire le montant si elle est inférieure.",
+        "Contrôler la facture acquittée de l'installateur·trice.",
+        "Ordonner le versement et clore le dossier."
+      ]
+    },
+    {
+      "id": "subvention-contestation-refus",
+      "title": "Répondre à la contestation d'un refus de subvention",
+      "description": "Réexaminer un refus ou une réduction de subvention que la personne conteste.",
+      "use_when": "Quand un·e propriétaire conteste par écrit le refus de sa demande au fonds Arvelin Soleil, ou la réduction du montant versé.",
+      "keywords": ["subvention", "refus", "contestation", "réexamen"],
+      "examples": [
+        "La demande a été refusée parce que les travaux avaient commencé, le client dit que seul l'échafaudage était posé.",
+        "Une propriétaire conteste la réduction de son aide après le changement de puissance."
+      ],
+      "avoid_when": [
+        "La personne dépose une nouvelle demande pour un autre projet: voir l'instruction d'une demande de subvention."
+      ],
+      "etapes": [
+        "Reprendre le dossier et le motif du refus au regard du règlement du fonds.",
+        "Demander les pièces qui appuient la contestation.",
+        "Soumettre le cas à la commission du fonds à sa prochaine séance.",
+        "Communiquer la décision motivée, qui est définitive."
+      ]
+    },
+    {
+      "id": "annonce-batterie-stockage",
+      "title": "Enregistrer une batterie de stockage",
+      "description": "Enregistrer l'ajout d'une batterie à une installation solaire et vérifier son mode de fonctionnement.",
+      "use_when": "Quand un·e installateur·trice annonce la pose d'une batterie stationnaire sur une installation existante ou en projet.",
+      "keywords": ["batterie", "stockage", "onduleur hybride"],
+      "examples": [
+        "Un client ajoute une batterie de 10 kWh à son installation, y a-t-il une annonce à faire?",
+        "La batterie peut-elle se charger depuis le réseau et réinjecter?"
+      ],
+      "avoid_when": [
+        "Les panneaux ou l'onduleur de production sont aussi modifiés: voir la remise en service après une modification."
+      ],
+      "etapes": [
+        "Recevoir l'avis avec la capacité, la puissance et le schéma de raccordement de la batterie.",
+        "Vérifier que la batterie ne peut pas réinjecter dans le réseau de l'énergie soutirée du réseau.",
+        "Enregistrer la batterie sur la fiche de l'installation.",
+        "Confirmer l'enregistrement à l'installateur·trice."
+      ]
+    },
+    {
+      "id": "limitation-puissance-injection",
+      "title": "Fixer une limitation d'injection",
+      "description": "Imposer ou convenir d'un plafond de puissance injectée lorsque le réseau local ne peut pas absorber toute la production.",
+      "use_when": "Quand l'étude de réseau conclut qu'une installation ne peut être raccordée qu'avec une puissance d'injection plafonnée, ou qu'un·e producteur·trice préfère un plafond à un renforcement payant.",
+      "keywords": ["limitation", "plafond d'injection", "écrêtage"],
+      "examples": [
+        "Le bureau d'études n'accepte que 70 % de la puissance annoncée, comment je le formalise?",
+        "Le producteur préfère plafonner plutôt que payer le renforcement de la ligne."
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Reprendre le plafond fixé par l'étude de réseau.",
+        "Rédiger l'avenant de limitation et le faire signer.",
+        "Demander à l'installateur·trice l'attestation de paramétrage de l'onduleur.",
+        "Inscrire le plafond sur la fiche de l'installation et la date de réexamen."
+      ]
+    },
+    {
+      "id": "changement-proprietaire-installation",
+      "title": "Changer le ou la propriétaire d'une installation",
+      "description": "Transférer la convention de reprise et les versements à la personne qui acquiert un bâtiment équipé.",
+      "use_when": "Quand un bâtiment équipé d'une installation solaire est vendu, donné ou hérité, et que la rétribution doit être versée à la nouvelle personne propriétaire.",
+      "keywords": ["changement de propriétaire", "vente", "convention de reprise"],
+      "examples": [
+        "La maison est vendue au 1er septembre, à qui verse-t-on la rétribution du troisième trimestre?",
+        "Les héritiers reprennent la ferme avec son installation de 60 kW."
+      ],
+      "avoid_when": [
+        "Seul·e l'occupant·e du logement change et non la personne propriétaire de l'installation: le changement de titulaire du contrat de consommation est traité par la facturation de l'énergie."
+      ],
+      "etapes": [
+        "Obtenir la date de transfert et une pièce qui l'atteste.",
+        "Établir un décompte de rétribution intermédiaire à cette date.",
+        "Faire signer la convention de reprise par la nouvelle personne propriétaire et saisir ses coordonnées bancaires.",
+        "Vérifier si une subvention est soumise à une durée d'exploitation minimale et en informer les deux parties."
+      ]
+    },
+    {
+      "id": "mise-hors-service-definitive-installation",
+      "title": "Mettre une installation hors service définitivement",
+      "description": "Clore le dossier d'une installation démontée ou détruite.",
+      "use_when": "Quand un·e propriétaire annonce le démontage définitif de son installation (réfection de toiture sans repose, incendie, démolition).",
+      "keywords": ["démontage", "hors service", "clôture"],
+      "examples": [
+        "Le toit est refait et le client ne remet pas ses panneaux, que faut-il clôturer?",
+        "L'installation a brûlé avec la grange, comment je ferme le dossier?"
+      ],
+      "avoid_when": [
+        "L'installation est démontée puis reposée après des travaux de toiture: voir la remise en service après une modification."
+      ],
+      "etapes": [
+        "Recevoir l'annonce écrite avec la date d'arrêt.",
+        "Établir le décompte final de rétribution.",
+        "Demander à l'équipe de comptage le remplacement du compteur bidirectionnel si nécessaire.",
+        "Clore la convention de reprise et radier l'installation du registre des garanties d'origine."
+      ]
+    },
+    {
+      "id": "inscription-garanties-origine",
+      "title": "Inscrire une installation au registre des garanties d'origine",
+      "description": "Faire certifier une installation et transmettre ses données de production pour l'émission de garanties d'origine.",
+      "use_when": "Quand une installation de plus de 30 kVA entre en service et doit être inscrite au registre des garanties d'origine, ou qu'un·e petit·e producteur·trice demande une inscription volontaire. Uniquement pour l'inscription et la transmission des données; l'achat ou la vente de garanties d'origine est traité par la clientèle entreprises.",
+      "keywords": ["garanties d'origine", "certification", "registre"],
+      "examples": [
+        "L'installation de 45 kVA de la menuiserie doit-elle être certifiée, et par qui?",
+        "Une cliente avec 8 kW veut des garanties d'origine pour sa production."
+      ],
+      "avoid_when": [
+        "Une entreprise veut acheter des garanties d'origine pour sa consommation."
+      ],
+      "etapes": [
+        "Vérifier la puissance et l'obligation ou non d'inscription.",
+        "Remplir les données certifiées de l'installation et les faire contresigner.",
+        "Transmettre le dossier à l'organisme de certification.",
+        "Activer l'envoi mensuel des données de production au registre."
+      ]
+    }
+  ]
+}

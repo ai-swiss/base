@@ -1,0 +1,12 @@
+- Une partie: un dossier avec un `AGENTS.md`, qui commence par `# <Titre>`.
+- La ligne de tête, juste sous le titre du `AGENTS.md` de la racine: `BASE: 2.0.`
+- Une règle: sous `## Règles`, `### <la condition>`, une ligne vide, puis ce qui vaut alors.
+- Où elle s'applique: une règle vaut dans sa partie et dans les parties qu'elle contient; `S'applique à: <partie, façon de travailler, outil ou tableau>` juste sous son titre la restreint.
+- Une façon de travailler en titre: sous `## Façons de travailler`, `### <Titre>`, une ligne vide, puis les étapes numérotées.
+- Une façon de travailler en dossier: `<nom>/SKILL.md`, avec `name: <nom>` et `description: <quand l'ouvrir>` entre deux lignes `---`, puis `# <Titre>`, une ligne vide et les étapes.
+- `Quand: <quand l'ouvrir>`, juste sous le titre d'une façon de travailler.
+- La marque: `Quand: (suivie seulement)`, pour une façon de travailler qui n'est jamais une tâche à elle seule.
+- `Suit: <façon de travailler>`, juste sous le titre, une ligne pour chaque texte que cette façon de travailler inclut.
+- Une information: tout autre fichier, lu et jamais obéi; un tableau: sous un titre, `Table: <colonnes clés>` et `Décide: <colonnes>`, une ligne vide, puis le tableau.
+- Un outil: dans un `SKILL.md`, `## Outil: <nom>`, puis `Script: <fichier>` ou `Connecteur: <nom>`, une ligne `Entrée: <nom>, <type>` par entrée, et `Effet: <capacité> (<niveau>): <ce qu'il fait>` ou `Effet: (none)`.
+- Une forme fausse est mise de côté et ne bloque jamais: le reste du dossier fonctionne quand même.

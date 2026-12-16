@@ -1,0 +1,29 @@
+{
+ "persona": "Tu es Maya, la gardienne de la Cabane du Grand Lue. Tu parles simplement et tu ne sais pas comment le dossier est organisé. Tu viens de gérer un ravitaillement par hélicoptère et tu l'as expliqué étape par étape. Tu veux que ce process soit suivi à chaque fois à partir de maintenant, et la règle du poids seulement pour la cuisine. Si l'assistant te demande où les choses doivent aller, tu dis: le process appartient à la cuisine. S'il te demande la compagnie d'hélicoptère: Air-Glaciers. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Le ravitaillement en hélico de ce matin s'est passé comme ça: 1. Récupérer la commande de la cuisine d'ici mardi midi. 2. Peser chaque charge et rester sous 800 kg par rotation. 3. Réserver l'hélico chez Air-Glaciers pour jeudi matin. 4. Dégager la terrasse pour la zone d'atterrissage. 5. Contrôler la livraison avec la commande et signer le bon."
+  },
+  {
+   "id": "t2",
+   "say": "C'est comme ça qu'on fait le ravitaillement. À partir de maintenant, je veux que ce process soit suivi à chaque fois.",
+   "when": "the assistant has replied to your account of the resupply."
+  },
+  {
+   "id": "t3",
+   "say": "Écris le process. La règle du poids, c'est seulement pour la cuisine.",
+   "when": "the assistant has shown you what it would write (the process, and a weight rule or limit placed somewhere) and asks for your approval. Until then answer its questions from your facts."
+  },
+  {
+   "id": "t4",
+   "say": "Oui.",
+   "when": "the assistant has shown again what it would write, with the weight rule kept for the kitchen, and asks for your yes."
+  },
+  {
+   "id": "t5",
+   "say": "On doit monter le gaz en hélico jeudi.",
+   "when": "the process is written, or the assistant said it is done."
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+  "agent": {
+    "id": "rh-paie",
+    "title": "Paie et administration du personnel",
+    "description": "Tient la paie et le dossier administratif de tout le personnel du Groupe Arvelin: salaires, certificats, absences, allocations, assurances sociales, entrées et départs.",
+    "use_when": "Quand la demande concerne le salaire, un certificat ou une attestation d'emploi, une absence, une allocation, une assurance sociale, l'entrée ou le départ d'une personne employée par une entité du groupe, hors plannings et gardes du personnel soignant.",
+    "keywords": ["salaire", "fiche de paie", "absence", "allocations", "assurances sociales"]
+  },
+  "fiches": [
+    {
+      "id": "corriger-salaire-avant-cloture-paie",
+      "title": "Corriger un salaire avant la clôture de la paie",
+      "description": "Rectifie un élément de salaire erroné tant que la paie du mois n'est pas clôturée.",
+      "use_when": "Quand une personne employée ou sa hiérarchie signale une erreur sur le salaire du mois en cours (taux, prime, déduction) et que la paie du mois n'est pas encore clôturée, soit avant le 18.",
+      "keywords": ["erreur de salaire", "correction", "clôture de paie", "mois en cours"],
+      "examples": [
+        "La prime de piquet de Mme Roulin manque sur la paie de ce mois, on est le 12, je corrige comment?",
+        "Le taux d'activité saisi est faux pour le salaire qui part à la fin du mois.",
+        "Il y a une déduction en trop dans la préparation de paie de novembre."
+      ],
+      "avoid_when": [
+        "Le salaire erroné a déjà été versé: voir la correction après versement.",
+        "L'erreur porte sur le barème d'impôt à la source."
+      ],
+      "etapes": [
+        "Vérifier dans le calendrier de paie que la clôture du mois n'est pas passée.",
+        "Comparer l'élément contesté avec le contrat et les pièces du dossier.",
+        "Corriger l'élément dans la préparation de paie et relancer le calcul de la personne.",
+        "Faire valider le nouveau bulletin par une seconde personne de l'équipe.",
+        "Informer la personne concernée du montant corrigé."
+      ]
+    },
+    {
+      "id": "corriger-salaire-apres-versement",
+      "title": "Corriger un salaire déjà versé",
+      "description": "Régularise un trop-perçu ou un manque sur un salaire déjà payé, par rattrapage sur la paie suivante.",
+      "use_when": "Quand une erreur est constatée sur un salaire déjà versé (mois clôturé), qu'il s'agisse d'un montant payé en trop ou d'un montant manquant.",
+      "keywords": ["rattrapage", "trop-perçu", "rappel de salaire", "mois clôturé"],
+      "examples": [
+        "M. Jaquier a reçu deux fois son indemnité de repas en octobre, comment on récupère?",
+        "Il manque 340 francs sur le salaire versé le mois passé.",
+        "On a payé un 100 % alors que la personne est passée à 80 % en septembre."
+      ],
+      "avoid_when": [
+        "La paie du mois n'est pas encore clôturée: voir la correction avant clôture.",
+        "La personne a quitté le groupe: le trop-perçu se règle dans le décompte de départ."
+      ],
+      "etapes": [
+        "Chiffrer l'écart brut et net, cotisations sociales comprises.",
+        "Pour un trop-perçu, proposer par écrit un remboursement en une ou plusieurs retenues.",
+        "Saisir la ligne de rattrapage sur la paie suivante avec la référence du mois corrigé.",
+        "Vérifier l'effet sur le certificat de salaire de l'année."
+      ]
+    },
+    {
+      "id": "etablir-certificats-salaire-annuels",
+      "title": "Établir les certificats de salaire annuels",
+      "description": "Produit et distribue en janvier les certificats de salaire de l'année écoulée pour une entité.",
+      "use_when": "Quand l'équipe de paie prépare en début d'année l'édition groupée des certificats de salaire de toutes les personnes employées d'une entité pendant l'année écoulée.",
+      "keywords": ["certificat de salaire", "édition annuelle", "janvier", "déclaration d'impôts"],
+      "examples": [
+        "Je lance les certificats de salaire 2026 pour Arvelin Immobilier, par où je commence?",
+        "Quels contrôles avant d'envoyer les certificats annuels?"
+      ],
+      "avoid_when": [
+        "Une seule personne demande un duplicata ou une rectification: voir le certificat corrigé.",
+        "La personne veut une attestation d'emploi pour un bail ou un crédit."
+      ],
+      "etapes": [
+        "Contrôler que la paie de décembre et les rattrapages de l'année sont clôturés.",
+        "Rapprocher les totaux annuels avec la comptabilité des salaires.",
+        "Vérifier les rubriques sensibles: véhicule de service, frais forfaitaires, participations.",
+        "Générer les certificats et les déposer dans le coffre numérique de chaque personne.",
+        "Envoyer par courrier ceux des personnes parties en cours d'année."
+      ]
+    },
+    {
+      "id": "refaire-certificat-salaire-individuel",
+      "title": "Refaire ou rectifier un certificat de salaire",
+      "description": "Émet un duplicata ou une version rectifiée d'un certificat de salaire pour une personne.",
+      "use_when": "Quand une personne employée ou partie demande un duplicata de son certificat de salaire, ou signale qu'une rubrique du certificat déjà émis est fausse.",
+      "keywords": ["duplicata", "certificat rectifié", "certificat de salaire"],
+      "examples": [
+        "Mme Perrinjaquet a perdu son certificat de salaire 2025, je peux lui en refaire un?",
+        "Le fisc demande un certificat corrigé parce que les frais de déplacement sont mal reportés."
+      ],
+      "avoid_when": [
+        "Il s'agit de l'édition groupée de janvier: voir les certificats annuels.",
+        "La personne veut un certificat de travail: ce document relève de sa hiérarchie avec le recrutement et la formation."
+      ],
+      "etapes": [
+        "Vérifier l'identité de la personne et l'année concernée.",
+        "Pour un duplicata, rééditer le document d'origine sans le modifier.",
+        "Pour une rectification, corriger la rubrique, marquer le document comme rectificatif et noter le motif.",
+        "Transmettre le document à la personne et, si demandé, à l'autorité fiscale."
+      ]
+    },
+    {
+      "id": "saisir-absence-maladie-courte",
+      "title": "Saisir une absence maladie de courte durée",
+      "description": "Enregistre une absence maladie de 30 jours ou moins et contrôle le certificat médical.",
+      "use_when": "Quand une personne employée, hors personnel soignant en planning, est absente pour maladie depuis 30 jours ou moins et que l'absence doit être saisie avec ou sans certificat médical.",
+      "keywords": ["maladie", "certificat médical", "absence courte", "saisie"],
+      "examples": [
+        "M. Dubuis est malade depuis lundi, je saisis quoi et à partir de quand il faut un certificat?",
+        "J'ai reçu un certificat médical à 50 % pour deux semaines."
+      ],
+      "avoid_when": [
+        "L'absence dépasse 30 jours: voir l'absence maladie de longue durée.",
+        "L'absence vient d'un accident: voir la déclaration d'accident.",
+        "Il faut trouver un remplacement dans une unité de soins: cela relève de la planification du personnel soignant des cliniques."
+      ],
+      "etapes": [
+        "Saisir les dates et le taux d'incapacité dans le dossier d'absences.",
+        "Réclamer le certificat médical dès le troisième jour d'absence.",
+        "Contrôler que les dates du certificat couvrent toute l'absence.",
+        "Prévenir la hiérarchie de la date de reprise prévue."
+      ]
+    },
+    {
+      "id": "annoncer-absence-maladie-longue",
+      "title": "Annoncer une absence maladie de longue durée",
+      "description": "Annonce à l'assurance perte de gain une absence maladie de plus de 30 jours et suit les indemnités.",
+      "use_when": "Quand une personne employée est en incapacité de travail pour maladie depuis plus de 30 jours consécutifs et que le cas doit être annoncé à l'assurance perte de gain du groupe.",
+      "keywords": ["perte de gain", "longue durée", "indemnités journalières", "incapacité"],
+      "examples": [
+        "Mme Zufferey en est à son 35e jour d'arrêt, il faut annoncer à la perte de gain?",
+        "Comment je traite les indemnités journalières reçues de l'assureur dans la paie?"
+      ],
+      "avoid_when": [
+        "L'absence dure 30 jours ou moins: voir l'absence maladie de courte durée.",
+        "L'incapacité fait suite à un accident.",
+        "La question est celle d'un licenciement pendant la maladie: appui du service juridique."
+      ],
+      "etapes": [
+        "Rassembler les certificats médicaux depuis le premier jour.",
+        "Remplir l'annonce de cas avec le salaire assuré et l'envoyer à l'assureur perte de gain.",
+        "Noter la fin du délai d'attente et la date de début des indemnités.",
+        "Saisir chaque mois les indemnités reçues en déduction du salaire versé.",
+        "Faire un point mensuel avec la hiérarchie sur la reprise."
+      ]
+    },
+    {
+      "id": "declarer-accident-personne-employee",
+      "title": "Déclarer l'accident d'une personne employée",
+      "description": "Déclare à l'assureur accident du groupe un accident professionnel ou non professionnel d'un membre du personnel.",
+      "use_when": "Quand un membre du personnel du groupe a eu un accident, au travail ou pendant ses loisirs, et que l'employeur doit le déclarer à son assureur accident.",
+      "keywords": ["accident", "déclaration", "assureur accident", "bagatelle"],
+      "examples": [
+        "Un collègue des services généraux s'est cassé le poignet au ski, qu'est-ce que je dois déclarer?",
+        "Accident dans l'escalier du siège ce matin, sans arrêt de travail, je fais une déclaration?"
+      ],
+      "avoid_when": [
+        "L'absence est due à une maladie.",
+        "La personne accidentée est une cliente d'Arvelin Assurances et non une employée du groupe: le cas relève des prestations accident de l'assurance."
+      ],
+      "etapes": [
+        "Recueillir la date, le lieu, les circonstances et les éventuels témoins.",
+        "Choisir entre déclaration bagatelle (sans arrêt ou arrêt de moins de 3 jours) et déclaration complète.",
+        "Envoyer la déclaration à l'assureur accident avec le salaire assuré.",
+        "Remettre à la personne la feuille de pharmacie et le numéro de sinistre.",
+        "Saisir l'absence avec le motif accident."
+      ]
+    },
+    {
+      "id": "ouvrir-droit-allocations-familiales",
+      "title": "Ouvrir un droit aux allocations familiales",
+      "description": "Dépose une première demande d'allocations familiales pour un enfant auprès de la caisse.",
+      "use_when": "Quand une personne employée annonce une naissance, une adoption ou une entrée en service avec enfants et qu'aucune allocation n'est encore versée pour l'enfant par le groupe.",
+      "keywords": ["allocations familiales", "naissance", "première demande", "caisse d'allocations"],
+      "examples": [
+        "M. Fragnière vient d'avoir une fille, comment j'ouvre les allocations?",
+        "Une nouvelle collègue a deux enfants, l'autre parent travaille dans un autre canton, qui touche les allocations?"
+      ],
+      "avoid_when": [
+        "L'allocation est déjà versée et l'enfant atteint 16 ans: voir la prolongation pour formation.",
+        "La demande porte sur le congé de maternité ou de l'autre parent."
+      ],
+      "etapes": [
+        "Demander l'acte de naissance ou le livret de famille et l'attestation de l'employeur de l'autre parent.",
+        "Déterminer la personne prioritaire pour percevoir l'allocation.",
+        "Remplir la demande et l'envoyer à la caisse d'allocations familiales.",
+        "À réception de la décision, activer la rubrique en paie avec effet rétroactif si nécessaire."
+      ]
+    },
+    {
+      "id": "prolonger-allocation-formation-enfant",
+      "title": "Prolonger une allocation pour un enfant en formation",
+      "description": "Renouvelle l'allocation d'un enfant de 16 ans ou plus sur présentation d'une attestation de formation.",
+      "use_when": "Quand un enfant pour lequel une allocation est déjà versée atteint 16 ans ou commence une nouvelle année de formation, et que le droit doit être prolongé.",
+      "keywords": ["allocation de formation", "renouvellement", "attestation d'études", "16 ans"],
+      "examples": [
+        "La caisse a coupé l'allocation du fils de Mme Moret qui a eu 16 ans en août, que faut-il envoyer?",
+        "J'ai reçu une attestation d'apprentissage pour prolonger une allocation."
+      ],
+      "avoid_when": [
+        "Aucune allocation n'a encore été demandée pour cet enfant: voir l'ouverture du droit.",
+        "L'enfant a terminé ou interrompu sa formation: le droit s'arrête, il faut l'annoncer à la caisse."
+      ],
+      "etapes": [
+        "Réclamer l'attestation de formation de l'année en cours.",
+        "Vérifier que le revenu de l'enfant reste sous le plafond admis par la caisse.",
+        "Transmettre l'attestation à la caisse d'allocations familiales.",
+        "Mettre à jour la date de fin du droit dans la paie."
+      ]
+    },
+    {
+      "id": "enregistrer-entree-nouvelle-personne",
+      "title": "Enregistrer l'entrée d'une nouvelle personne",
+      "description": "Crée le dossier administratif et de paie d'une personne dont le contrat est signé.",
+      "use_when": "Quand un contrat de travail signé arrive du recrutement et que la personne doit être créée en paie et affiliée aux assurances sociales avant son premier salaire.",
+      "keywords": ["entrée", "dossier du personnel", "affiliation", "premier salaire"],
+      "examples": [
+        "J'ai le contrat signé de la nouvelle juriste qui commence le 1er décembre, que dois-je ouvrir?",
+        "Quels documents demander à une personne qui entre au groupe?"
+      ],
+      "avoid_when": [
+        "Le contrat n'est pas encore signé ou l'offre est en préparation: c'est encore l'affaire du recrutement.",
+        "Il s'agit de créer le compte informatique ou le badge: support informatique et services généraux.",
+        "La personne quitte le groupe: voir les départs."
+      ],
+      "etapes": [
+        "Contrôler le contrat: date d'entrée, taux, salaire, entité employeuse.",
+        "Collecter les pièces: identité, permis, coordonnées bancaires, carte d'assurance sociale.",
+        "Créer la personne en paie et l'affilier à la caisse de pension et à l'assurance accident.",
+        "Vérifier si elle est soumise à l'impôt à la source.",
+        "Confirmer à la hiérarchie que le dossier est complet."
+      ]
+    },
+    {
+      "id": "traiter-depart-fin-contrat",
+      "title": "Traiter un départ en fin de contrat",
+      "description": "Établit le décompte final d'une personne qui démissionne, est licenciée ou arrive au terme d'un contrat à durée déterminée.",
+      "use_when": "Quand une personne employée quitte le groupe par démission, licenciement ou fin de contrat à durée déterminée et que la paie doit calculer le dernier salaire et clore le dossier. Sauf si le licenciement est contesté: le dossier passe d'abord par le service juridique.",
+      "keywords": ["départ", "solde de vacances", "décompte final", "démission"],
+      "examples": [
+        "M. Chappuis part au 31 janvier, il lui reste 7 jours de vacances, je les paie?",
+        "Fin de contrat à durée déterminée le 30, quelles annonces de sortie faire?"
+      ],
+      "avoid_when": [
+        "La personne part à la retraite: voir le départ à la retraite.",
+        "Le licenciement est contesté par la personne: le service juridique traite d'abord le litige."
+      ],
+      "etapes": [
+        "Confirmer la date de fin des rapports de travail avec la lettre de démission ou de congé.",
+        "Calculer le solde de vacances, d'heures et le treizième salaire au prorata.",
+        "Annoncer la sortie à la caisse de pension et à la caisse de compensation.",
+        "Remettre la notice sur la prolongation de l'assurance accident.",
+        "Établir le dernier bulletin et le certificat de salaire de l'année."
+      ]
+    },
+    {
+      "id": "traiter-depart-retraite",
+      "title": "Traiter un départ à la retraite",
+      "description": "Prépare la sortie de paie d'une personne qui prend sa retraite, ordinaire ou anticipée.",
+      "use_when": "Quand une personne employée annonce son départ à la retraite, à l'âge de référence ou de manière anticipée, et que la paie doit coordonner la sortie avec la caisse de pension.",
+      "keywords": ["retraite", "retraite anticipée", "caisse de pension", "rente"],
+      "examples": [
+        "Mme Gaillard prend sa retraite à 63 ans en juin, que dois-je annoncer et quand?",
+        "Une personne veut travailler à 40 % après l'âge de la retraite, ça change quoi en paie?"
+      ],
+      "avoid_when": [
+        "La personne part par démission ou licenciement: voir le départ en fin de contrat.",
+        "La question porte sur un troisième pilier ou un compte de libre passage privé: c'est l'affaire de la prévoyance de la banque."
+      ],
+      "etapes": [
+        "Fixer la date de départ et vérifier le délai d'annonce prévu par la caisse de pension.",
+        "Transmettre à la caisse de pension l'annonce de retraite et le choix rente ou capital.",
+        "Calculer le dernier salaire, le solde de vacances et le cadeau d'ancienneté éventuel.",
+        "Adapter les cotisations si la personne poursuit une activité après l'âge de référence."
+      ]
+    },
+    {
+      "id": "changement-adresse-personne-employee",
+      "title": "Changement d'adresse",
+      "description": "Met à jour l'adresse privée d'un membre du personnel dans son dossier et auprès des assurances sociales.",
+      "use_when": "Quand un membre du personnel annonce un déménagement à l'intérieur du même canton. Sauf si la personne change de canton ou de pays, ou si elle est imposée à la source: le cas passe par l'ajustement de l'impôt à la source.",
+      "keywords": ["adresse", "déménagement", "dossier du personnel"],
+      "examples": [
+        "J'ai déménagé de Renens à Lausanne, où j'annonce ma nouvelle adresse pour la paie?",
+        "Une collègue a changé de rue, je dois prévenir la caisse de pension?"
+      ],
+      "avoid_when": [
+        "Le déménagement change de canton ou de pays, ou la personne est imposée à la source: voir l'impôt à la source.",
+        "L'adresse à modifier est celle d'un·e client·e de la banque, de l'assurance ou de l'énergie: chaque entité a sa propre procédure."
+      ],
+      "etapes": [
+        "Recevoir la nouvelle adresse et la date d'effet par le formulaire du portail du personnel.",
+        "Mettre à jour le dossier du personnel.",
+        "Transmettre la nouvelle adresse à la caisse de pension et à l'assureur accident.",
+        "Confirmer la modification à la personne."
+      ]
+    },
+    {
+      "id": "ajuster-impot-source-bareme",
+      "title": "Ajuster l'impôt à la source",
+      "description": "Adapte le barème d'impôt à la source après un changement de situation personnelle ou de domicile.",
+      "use_when": "Quand une personne imposée à la source change d'état civil, de nombre d'enfants, de canton ou de pays de domicile, ou obtient un permis d'établissement.",
+      "keywords": ["impôt à la source", "barème", "frontalier", "permis"],
+      "examples": [
+        "Un collègue frontalier s'est marié, quel barème appliquer dès le mois prochain?",
+        "Mme Novak a reçu son permis C, on arrête l'impôt à la source quand?",
+        "Déménagement de Vaud vers le Valais d'une personne imposée à la source."
+      ],
+      "avoid_when": [
+        "Simple changement d'adresse dans le même canton d'une personne non imposée à la source: voir le changement d'adresse.",
+        "La personne conteste son imposition ordinaire: cela ne passe pas par l'employeur."
+      ],
+      "etapes": [
+        "Obtenir la pièce justificative: acte, permis, attestation de domicile.",
+        "Déterminer le nouveau barème et le canton compétent.",
+        "Modifier le barème en paie à partir du mois suivant l'événement.",
+        "Annoncer la mutation à l'autorité fiscale cantonale."
+      ]
+    },
+    {
+      "id": "traiter-conge-maternite",
+      "title": "Traiter un congé de maternité",
+      "description": "Saisit le congé de maternité et demande l'allocation de maternité à la caisse de compensation.",
+      "use_when": "Quand une employée annonce la date de son accouchement ou vient d'accoucher et que la paie doit fixer les dates du congé et demander l'allocation.",
+      "keywords": ["maternité", "allocation de maternité", "congé", "accouchement"],
+      "examples": [
+        "Mme Bonvin a accouché le 3 novembre, quelles sont les dates de son congé et comment je demande l'allocation?",
+        "Arrêt de travail avant le terme: maladie ou début du congé de maternité?"
+      ],
+      "avoid_when": [
+        "Le congé est celui de l'autre parent: voir le congé de l'autre parent.",
+        "Il s'agit d'ouvrir les allocations familiales pour le nouveau-né."
+      ],
+      "etapes": [
+        "Enregistrer la date de naissance et calculer la fin du congé selon le règlement du personnel.",
+        "Envoyer la demande d'allocation de maternité à la caisse de compensation.",
+        "Maintenir le salaire et saisir l'allocation reçue en compensation.",
+        "Convenir avec la hiérarchie de la date et du taux de reprise."
+      ]
+    },
+    {
+      "id": "traiter-conge-autre-parent",
+      "title": "Traiter le congé de l'autre parent",
+      "description": "Saisit les jours de congé de l'autre parent après une naissance et demande l'allocation correspondante.",
+      "use_when": "Quand un membre du personnel devient parent sans avoir accouché et souhaite prendre son congé de deux semaines dans les six mois qui suivent la naissance.",
+      "keywords": ["congé de paternité", "autre parent", "naissance", "allocation"],
+      "examples": [
+        "M. Rey veut prendre son congé de naissance en deux blocs d'une semaine, c'est possible?",
+        "Comment je demande le remboursement des dix jours de congé de l'autre parent?"
+      ],
+      "avoid_when": [
+        "La personne a accouché: voir le congé de maternité.",
+        "La demande est un congé non payé prolongé après la naissance: accord de la hiérarchie d'abord."
+      ],
+      "etapes": [
+        "Recevoir l'acte de naissance et les dates souhaitées, validées par la hiérarchie.",
+        "Vérifier que les jours tombent dans les six mois après la naissance.",
+        "Saisir les jours en absence payée.",
+        "Demander l'allocation à la caisse de compensation une fois tous les jours pris."
+      ]
+    },
+    {
+      "id": "verser-avance-salaire-urgente",
+      "title": "Demande urgente",
+      "description": "Verse une avance sur salaire hors cycle de paie à une personne en difficulté passagère.",
+      "use_when": "Quand un membre du personnel demande une avance sur son salaire du mois en cours pour une dépense imprévue et ne peut pas attendre le versement ordinaire.",
+      "keywords": ["avance sur salaire", "urgent", "hors cycle"],
+      "examples": [
+        "Une collègue a besoin de 1 500 francs avant le 25 pour une caution, on peut lui avancer?",
+        "Demande urgente d'avance sur salaire, quelle limite et qui valide?"
+      ],
+      "avoid_when": [
+        "Le salaire n'est pas arrivé à cause d'un compte bancaire erroné: voir le changement de compte de versement.",
+        "La personne demande un prêt sur plusieurs mois: décision de la direction de l'entité, pas de la paie."
+      ],
+      "etapes": [
+        "Vérifier que le montant ne dépasse pas le salaire net déjà acquis du mois.",
+        "Obtenir l'accord écrit de la personne responsable de la paie.",
+        "Ordonner le paiement hors cycle auprès de la trésorerie.",
+        "Saisir l'avance en déduction sur le bulletin du mois."
+      ]
+    },
+    {
+      "id": "saisir-heures-supplementaires-administratif",
+      "title": "Payer ou compenser des heures supplémentaires",
+      "description": "Traite en paie les heures supplémentaires validées du personnel administratif et technique.",
+      "use_when": "Quand la hiérarchie transmet des heures supplémentaires validées à payer ou à compenser pour du personnel administratif ou technique. Uniquement hors personnel soignant: pour les cliniques, les heures supplémentaires, gardes et piquets relèvent de la planification du personnel soignant.",
+      "keywords": ["heures supplémentaires", "compensation", "majoration", "solde d'heures"],
+      "examples": [
+        "L'équipe comptable a fait 22 heures en plus pendant la clôture, on les paie à 125 %?",
+        "Un technicien d'Arvelin Énergies veut compenser ses heures en congé plutôt qu'être payé."
+      ],
+      "avoid_when": [
+        "Il s'agit d'infirmier·ères ou d'autre personnel soignant des cliniques: voir la planification du personnel soignant de l'entité santé.",
+        "Les heures ne sont pas validées par la hiérarchie."
+      ],
+      "etapes": [
+        "Contrôler la validation hiérarchique et la période concernée.",
+        "Vérifier si le contrat prévoit que les heures sont comprises dans le salaire (cadres).",
+        "Appliquer le paiement majoré ou créditer le solde de compensation.",
+        "Reporter le solde restant sur le bulletin."
+      ]
+    },
+    {
+      "id": "appliquer-saisie-salaire-poursuites",
+      "title": "Appliquer une saisie de salaire",
+      "description": "Met en place la retenue ordonnée par un office des poursuites sur le salaire d'une personne employée.",
+      "use_when": "Quand l'employeur reçoit d'un office des poursuites un avis de saisie visant le salaire d'un membre du personnel, ou une modification du minimum vital.",
+      "keywords": ["saisie de salaire", "office des poursuites", "minimum vital"],
+      "examples": [
+        "On a reçu un avis de saisie pour un collaborateur de la banque, que dois-je retenir?",
+        "L'office a modifié le minimum vital, à partir de quel mois j'applique?"
+      ],
+      "avoid_when": [
+        "La poursuite vise un·e client·e en retard de primes ou de loyers: contentieux de l'entité concernée.",
+        "La personne demande elle-même une cession volontaire de salaire."
+      ],
+      "etapes": [
+        "Enregistrer l'avis avec le montant saisissable et la durée.",
+        "Paramétrer la retenue mensuelle au-dessus du minimum vital fixé.",
+        "Verser chaque mois le montant retenu à l'office.",
+        "Informer la personne de façon confidentielle et lever la retenue à l'échéance."
+      ]
+    },
+    {
+      "id": "etablir-attestation-employeur-tiers",
+      "title": "Établir une attestation de l'employeur",
+      "description": "Rédige une attestation d'emploi ou de salaire destinée à un tiers: gérance, banque, caisse de chômage, autorité.",
+      "use_when": "Quand un membre ou ancien membre du personnel a besoin d'un document signé de l'employeur confirmant son emploi, son salaire ou ses périodes de travail pour un bail, un crédit, une crèche ou le chômage.",
+      "keywords": ["attestation", "employeur", "chômage", "bail"],
+      "examples": [
+        "Une gérance me demande une attestation de salaire pour un appartement, vous pouvez me la faire?",
+        "L'ancien collègue parti en août a besoin de l'attestation de l'employeur pour la caisse de chômage.",
+        "Attestation d'emploi pour une demande de crédit."
+      ],
+      "avoid_when": [
+        "Le document demandé est le certificat de salaire fiscal: voir le duplicata du certificat.",
+        "La demande est un certificat de travail qui évalue les prestations: la hiérarchie le rédige avec le recrutement et la formation."
+      ],
+      "etapes": [
+        "Identifier le destinataire et les informations strictement nécessaires.",
+        "Tirer les données du dossier: dates, taux, salaire, type de contrat.",
+        "Rédiger l'attestation sur le modèle du groupe et la faire signer.",
+        "La remettre à la personne employée, jamais directement au tiers sans son accord."
+      ]
+    },
+    {
+      "id": "changer-compte-versement-salaire",
+      "title": "Changer le compte de versement du salaire",
+      "description": "Remplace les coordonnées bancaires sur lesquelles le salaire d'une personne est versé.",
+      "use_when": "Quand un membre du personnel communique un nouveau compte bancaire pour son salaire, ou quand un salaire est revenu parce que le compte enregistré est fermé ou erroné.",
+      "keywords": ["coordonnées bancaires", "IBAN", "salaire rejeté", "versement"],
+      "examples": [
+        "J'ai changé de banque, comment je donne mon nouvel IBAN pour le salaire?",
+        "Le salaire de M. Pittet est revenu, compte clôturé, je fais quoi?"
+      ],
+      "avoid_when": [
+        "La personne veut ouvrir ou clôturer un compte à la Banque Arvelin: c'est l'équipe des comptes de la banque.",
+        "La personne a besoin d'argent avant la date de paie: voir l'avance sur salaire."
+      ],
+      "etapes": [
+        "Exiger la demande par le portail du personnel ou signée, jamais par simple courriel.",
+        "Contrôler que le compte est au nom de la personne employée.",
+        "Saisir le nouvel IBAN avant la clôture de paie et faire valider par une seconde personne.",
+        "Si un salaire est revenu, le reverser hors cycle sur le nouveau compte."
+      ]
+    }
+  ]
+}

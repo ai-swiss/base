@@ -1,0 +1,27 @@
+{
+  "form": 2,
+  "programme": "{{programme}}",
+  "created": "{{date}}",
+  "vcs": "auto",
+  "seq": 0,
+  "test_command": null,
+  "pages": ["lane-rules.md"],
+  "evidence": [],
+  "ignored_ok": ["data/.lock"],
+  "names": {
+    "data/snapshots": "^[0-9]+\\.json$",
+    "data/sheets": "^[0-9]+\\.(spec\\.json|sheet\\.html|decisions\\.md)$"
+  },
+  "superseded": {},
+  "max_lag_days": 1,
+  "state_words": [
+    "\\bnot (yet )?(committed|merged|pushed)\\b",
+    "\\buncommitted\\b",
+    "\\b(is|are|still) (owed|pending|in progress)\\b",
+    "\\bas of (today|now)\\b"
+  ],
+  "lanes": [
+    { "id": "main", "scope": ["**"] }
+  ],
+  "items": []
+}

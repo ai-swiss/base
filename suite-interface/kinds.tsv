@@ -1,0 +1,13 @@
+# BASE interface, edition 2.0: every value a person can meet for what a thing is: its kind in the facts and what tells the value apart, the label shown, whether find --kind takes it, whether the edit line write takes it.
+value	kind	selects	label	find	write	since	withdrawn-in
+rule	rule	-	rule	yes	yes	1.6	
+way of working	way	-	way of working	yes	yes	1.6	
+information	information	-	information	yes	no	1.6	
+table	information	a Table field	table	yes	no	1.6	
+tool	tool	-	tool	yes	yes	1.6	
+part	none	a part	part	yes	yes	1.6	
+passage	information	a # in the address	information	yes	yes	1.6	
+record	information	a Record field	information	yes	no	1.6	
+skill	way	a skill folder	way of working	no	yes	2.0	
+file	none	a whole file	information	no	yes	2.0	
+know-how	way	a Know-how heading or base-kind	way of working	no	no	1.6	2.0

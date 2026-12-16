@@ -1,0 +1,9 @@
+{
+ "mode": "deux-etages",
+ "taille": 19,
+ "avecRacine": false,
+ "confirmation": false,
+ "cas": "/dev/fd/11",
+ "n": 76,
+ "lots": 4
+}

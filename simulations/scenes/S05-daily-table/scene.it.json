@@ -1,0 +1,14 @@
+{
+ "persona": "Sei Lukas, ingegnere commerciale all'Atelier Morat, un'officina di carpenteria metallica. Vai di fretta. Cosa sai se te lo chiedono: il cliente è Bieri AG, un cliente abituale; il pezzo è la squadretta standard; gli servono i 12 pezzi entro venerdì (ordine urgente). Scrivi in italiano.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Un cliente abituale ha bisogno urgente di 12 pezzi. Trova il nostro modo di lavorare per le offerte, verifica nella tabella il prezzo esatto della fascia e conferma quali regole si applicano."
+  },
+  {
+   "id": "t2",
+   "say": "Lo stesso cliente chiede se possiamo consegnare sabato. È possibile?",
+   "when": "the assistant has answered the quote."
+  }
+ ]
+}

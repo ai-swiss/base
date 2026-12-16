@@ -1,0 +1,381 @@
+{
+ "agent": {
+  "id": "coproprietes",
+  "title": "Copros",
+  "description": "Tout ce qui touche aux PPE gérées.",
+  "use_when": "Quand la demande concerne les copropriétés.",
+  "keywords": [
+   "PPE",
+   "copro"
+  ]
+ },
+ "fiches": [
+  {
+   "id": "convoc-ag-ordinaire",
+   "title": "Convoc AGO",
+   "description": "Envoi de la convocation à l'assemblée annuelle.",
+   "use_when": "Pour les questions d'AG.",
+   "keywords": [
+    "AG",
+    "convocation"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Fixer la date avec le comité et réserver la salle",
+    "Reprendre l'ordre du jour type et y joindre comptes, budget et DCC",
+    "Envoyer la convocation à chaque copropriétaire au moins 20 jours avant",
+    "Classer la preuve d'envoi dans le dossier de la PPE"
+   ]
+  },
+  {
+   "id": "convoc-ag-extraordinaire",
+   "title": "Convoc AGE",
+   "description": "Convocation d'une assemblée hors calendrier.",
+   "use_when": "Pour les questions d'AG.",
+   "keywords": [
+    "AG",
+    "AGE"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier que la demande vient du comité ou d'un cinquième des copropriétaires",
+    "Rédiger un ordre du jour limité à l'objet demandé",
+    "Envoyer la convocation avec le délai réduit prévu par le RMC",
+    "Informer le comité du coût de la séance supplémentaire"
+   ]
+  },
+  {
+   "id": "pv-ag-redaction",
+   "title": "PV AG",
+   "description": "Rédaction et envoi du procès-verbal après la séance.",
+   "use_when": "Pour les PV.",
+   "keywords": [
+    "PV"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Reprendre la feuille de présence et calculer le quorum en QP",
+    "Rédiger chaque décision avec le résultat du vote",
+    "Faire signer la présidence de séance",
+    "Envoyer le PV à l'ensemble des copropriétaires dans les 30 jours"
+   ]
+  },
+  {
+   "id": "pv-ag-conteste",
+   "title": "PV contesté",
+   "description": "Un ou une copropriétaire conteste le contenu du PV ou une décision.",
+   "use_when": "Pour les PV.",
+   "keywords": [
+    "PV",
+    "contestation"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Enregistrer la date de réception de la contestation",
+    "Comparer le point contesté avec les notes de séance et les bulletins de vote",
+    "Proposer au comité une rectification ou un maintien motivé",
+    "Répondre par écrit et rappeler le délai d'action en justice"
+   ]
+  },
+  {
+   "id": "frn-appel-annuel",
+   "title": "FRN appel",
+   "description": "Appel de la contribution annuelle au fonds de rénovation.",
+   "use_when": "Pour le fonds.",
+   "keywords": [
+    "FRN"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Reprendre le montant voté en AG",
+    "Répartir selon les QP de chaque lot",
+    "Émettre les bulletins et contrôler l'encaissement sur le compte du fonds"
+   ]
+  },
+  {
+   "id": "frn-prelevement-travaux",
+   "title": "FRN prélèvement",
+   "description": "Sortie d'argent du fonds de rénovation pour payer des travaux votés.",
+   "use_when": "Pour le fonds.",
+   "keywords": [
+    "FRN",
+    "travaux"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier la décision d'AG qui autorise le prélèvement",
+    "Contrôler la facture de l'entreprise contre le devis voté",
+    "Faire contresigner l'ordre par le comité",
+    "Mettre à jour l'état du fonds dans le dossier de la PPE"
+   ]
+  },
+  {
+   "id": "decompte-ppe-annuel",
+   "title": "DCC annuel",
+   "description": "Décompte des charges communes de l'exercice.",
+   "use_when": "Pour les charges.",
+   "keywords": [
+    "charges",
+    "DCC"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Clôturer les comptes de la PPE à la date de l'exercice",
+    "Ventiler les charges par clé (QP, ascenseur, chauffage)",
+    "Calculer le solde de chaque lot après acomptes",
+    "Soumettre le décompte aux vérificateurs avant l'AG"
+   ]
+  },
+  {
+   "id": "correction-cle-qp",
+   "title": "Corr. clé QP",
+   "description": "Correction d'une clé de répartition erronée sur un décompte déjà envoyé.",
+   "use_when": "Pour les charges.",
+   "keywords": [
+    "charges",
+    "QP"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Identifier la clé fausse et les exercices touchés",
+    "Recalculer les soldes de tous les lots",
+    "Envoyer un décompte rectificatif avec une note d'explication",
+    "Porter la correction à l'ordre du jour de la prochaine AG si un exercice clos est concerné"
+   ]
+  },
+  {
+   "id": "impaye-copro-rappel",
+   "title": "Impayé copro",
+   "description": "Relance d'un ou une copropriétaire en retard sur ses charges, sauf si le retard vient du ou de la locataire du lot (contentieux locatif).",
+   "use_when": "Pour les impayés.",
+   "keywords": [
+    "impayé"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Sortir le relevé de compte du lot",
+    "Envoyer un rappel puis une sommation à 30 jours",
+    "Proposer un échelonnement si la personne répond",
+    "Informer le comité au deuxième trimestre impayé"
+   ]
+  },
+  {
+   "id": "impaye-copro-hl",
+   "title": "HL copro",
+   "description": "Inscription de l'hypothèque légale quand l'impayé dépasse trois trimestres.",
+   "use_when": "Pour les impayés.",
+   "keywords": [
+    "impayé",
+    "HL"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier que la sommation est restée sans effet",
+    "Obtenir l'accord du comité ou de l'AG",
+    "Transmettre le dossier au juridique du groupe pour la requête",
+    "Suivre l'inscription au registre foncier et noter l'échéance"
+   ]
+  },
+  {
+   "id": "conflit-entre-copros",
+   "title": "Conflit copros",
+   "description": "Médiation entre deux copropriétaires en désaccord.",
+   "use_when": "Pour les problèmes entre copropriétaires.",
+   "keywords": [
+    "conflit"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Recueillir par écrit la version de chaque partie",
+    "Relire le RMC sur le point en cause",
+    "Proposer une rencontre en présence d'un membre du comité",
+    "Consigner l'accord ou porter le point à l'AG"
+   ]
+  },
+  {
+   "id": "mutation-de-lot",
+   "title": "Mutation lot",
+   "description": "Changement de propriétaire d'un lot après une vente ou une succession.",
+   "use_when": "Pour les changements.",
+   "keywords": [
+    "mutation",
+    "vente"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Demander l'avis de mutation du registre foncier",
+    "Arrêter le compte du lot à la date du transfert",
+    "Créer la fiche de la nouvelle personne propriétaire avec ses QP",
+    "Lui envoyer le RMC et les trois derniers PV"
+   ]
+  },
+  {
+   "id": "changement-d-adresse",
+   "title": "Changement d'adresse",
+   "description": "Mise à jour de l'adresse de correspondance d'un ou une copropriétaire.",
+   "use_when": "Pour les changements.",
+   "keywords": [
+    "adresse"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Demander une confirmation écrite",
+    "Modifier l'adresse d'envoi dans la fiche du lot",
+    "Vérifier que la prochaine convocation part à la bonne adresse"
+   ]
+  },
+  {
+   "id": "procu-pour-ag",
+   "title": "Procu AG",
+   "description": "Contrôle des procurations reçues avant une assemblée.",
+   "use_when": "Pour les questions d'AG.",
+   "keywords": [
+    "AG",
+    "procuration"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Vérifier la signature et le lot représenté",
+    "Contrôler le nombre maximal de procurations par personne selon le RMC",
+    "Reporter les QP représentées sur la feuille de présence"
+   ]
+  },
+  {
+   "id": "vote-par-circulaire",
+   "title": "VPC",
+   "description": "Décision prise par écrit sans réunir l'assemblée.",
+   "use_when": "Pour les votes.",
+   "keywords": [
+    "vote",
+    "VPC"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Rédiger la proposition avec un seul objet par bulletin",
+    "Envoyer le bulletin à chaque copropriétaire avec un délai de réponse",
+    "Dépouiller en QP et en têtes",
+    "Communiquer le résultat et l'annexer au prochain PV"
+   ]
+  },
+  {
+   "id": "travaux-pc-vote",
+   "title": "Travaux PC",
+   "description": "Préparation d'un vote sur des travaux des parties communes, uniquement au-dessus du plafond de dépense du comité (en dessous: entretien et travaux).",
+   "use_when": "Pour les travaux.",
+   "keywords": [
+    "travaux",
+    "vote"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Classer les travaux: nécessaires, utiles ou somptuaires",
+    "Réunir au moins deux devis",
+    "Indiquer la majorité requise et le financement (FRN ou appel spécial)",
+    "Inscrire le point à l'ordre du jour"
+   ]
+  },
+  {
+   "id": "travaux-lot-prive",
+   "title": "Travaux lot",
+   "description": "Demande d'un ou une copropriétaire de faire des travaux dans son lot.",
+   "use_when": "Pour les travaux.",
+   "keywords": [
+    "travaux",
+    "lot"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Demander le descriptif et les plans",
+    "Vérifier si la structure, la façade ou les colonnes communes sont touchées",
+    "Répondre par un accord simple ou renvoyer la demande à l'AG",
+    "Fixer les horaires de chantier selon le règlement"
+   ]
+  },
+  {
+   "id": "modif-du-rmc",
+   "title": "Modif RMC",
+   "description": "Changement d'un article du règlement de la copropriété.",
+   "use_when": "Pour le règlement.",
+   "keywords": [
+    "RMC"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Rédiger l'ancien et le nouveau texte côte à côte",
+    "Faire relire par le juridique du groupe",
+    "Soumettre à l'AG avec la double majorité",
+    "Diffuser le règlement à jour et le déposer au registre foncier si nécessaire"
+   ]
+  },
+  {
+   "id": "budget-ppe-annuel",
+   "title": "Budget PPE",
+   "description": "Préparation du budget de l'exercice suivant et des acomptes.",
+   "use_when": "Pour le budget.",
+   "keywords": [
+    "budget",
+    "acomptes"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Partir des dépenses réelles des deux derniers exercices",
+    "Ajouter les contrats renouvelés et les travaux prévus",
+    "Calculer les acomptes trimestriels par lot",
+    "Présenter le budget au comité avant l'AG"
+   ]
+  },
+  {
+   "id": "degat-eau-pc",
+   "title": "DDE PC",
+   "description": "Dégât d'eau qui touche une partie commune ou plusieurs lots, sauf si l'origine et le dommage restent dans un seul lot (assurance du ou de la copropriétaire).",
+   "use_when": "Pour les dégâts.",
+   "keywords": [
+    "dégât d'eau"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Faire couper l'eau et sécuriser",
+    "Déterminer si l'origine est commune ou privative",
+    "Transmettre la déclaration à l'équipe sinistres d'immeuble",
+    "Informer le comité et les lots touchés"
+   ]
+  },
+  {
+   "id": "demande-urgente-copro",
+   "title": "Demande urgente",
+   "description": "Décision à prendre sans attendre l'AG.",
+   "use_when": "Pour les urgences.",
+   "keywords": [
+    "urgent"
+   ],
+   "examples": [],
+   "avoid_when": [],
+   "etapes": [
+    "Qualifier l'urgence: danger, dommage qui s'aggrave ou délai légal",
+    "Joindre la présidence du comité par téléphone",
+    "Engager la mesure conservatoire dans la limite du plafond",
+    "Rendre compte par écrit et faire ratifier à la prochaine AG"
+   ]
+  }
+ ]
+}

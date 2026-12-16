@@ -1,0 +1,458 @@
+{
+  "agent": {
+    "id": "admissions",
+    "title": "Admissions",
+    "description": "Équipe des admissions des Cliniques Arvelin (Morges, Sion et centres ambulatoires): préadmission, entrée, garanties des assureurs, identité des patient·es, transferts et sorties administratives.",
+    "use_when": "Quand la demande concerne le parcours administratif d'un·e patient·e avant, pendant ou à la fin d'un séjour: dossier de préadmission, enregistrement de l'entrée, garantie de prise en charge, identité, transfert ou sortie administrative.",
+    "keywords": ["préadmission", "entrée", "garantie de prise en charge", "identité patient", "transfert", "sortie administrative"]
+  },
+  "fiches": [
+    {
+      "id": "preadmission-sejour-planifie",
+      "title": "Préparer la préadmission d'un séjour planifié",
+      "description": "Constituer le dossier administratif d'un séjour stationnaire annoncé au moins cinq jours avant l'entrée.",
+      "use_when": "Quand un cabinet ou un service annonce une hospitalisation avec nuitée dont la date est connue, et que le dossier administratif doit être complet avant l'arrivée du ou de la patient·e.",
+      "keywords": ["préadmission", "séjour stationnaire", "dossier administratif", "convocation"],
+      "examples": [
+        "Le cabinet d'orthopédie nous annonce une prothèse de hanche le 14, je dois monter la préadmission",
+        "Il me manque quoi pour boucler le dossier de préadmission de Mme Rochat, entrée prévue mardi à Sion ?",
+        "Prépare la convocation pour un séjour de quatre nuits à Morges"
+      ],
+      "avoid_when": [
+        "L'intervention se fait sans nuitée: voir la préadmission ambulatoire",
+        "La personne est déjà au desk le jour de l'entrée: voir l'accueil d'une entrée planifiée",
+        "La personne arrive sans annonce préalable: voir l'entrée en urgence"
+      ],
+      "etapes": [
+        "Recevoir l'annonce de séjour et contrôler la date, le site et l'unité prévue",
+        "Envoyer le formulaire de préadmission et la liste des pièces à fournir",
+        "Saisir les données d'assurance et la classe d'hébergement souhaitée",
+        "Lancer la demande de garantie si la couverture l'exige",
+        "Envoyer la convocation avec l'heure et le lieu d'entrée"
+      ]
+    },
+    {
+      "id": "preadmission-intervention-ambulatoire",
+      "title": "Préparer la préadmission d'une intervention ambulatoire",
+      "description": "Ouvrir le cas administratif d'une intervention sans nuitée dans une clinique ou un centre ambulatoire.",
+      "use_when": "Quand une intervention de jour est planifiée dans l'un des quatre centres ambulatoires ou en hôpital de jour, et que le cas doit être ouvert avant la venue du ou de la patient·e.",
+      "keywords": ["préadmission", "ambulatoire", "hôpital de jour", "centre ambulatoire"],
+      "examples": [
+        "Cataracte en ambulatoire jeudi au centre de Nyon, je prépare quoi côté admissions ?",
+        "Ouvre le cas pour une arthroscopie de jour, sans nuit prévue",
+        "La patiente vient pour une coloscopie demain, le cas n'existe pas encore"
+      ],
+      "avoid_when": [
+        "Le séjour comporte au moins une nuit: voir la préadmission d'un séjour planifié",
+        "L'intervention ambulatoire se transforme en hospitalisation le jour même: voir le changement de classe ou de type de séjour"
+      ],
+      "etapes": [
+        "Vérifier que l'intervention figure sur la liste des actes réalisables sans nuitée",
+        "Ouvrir le cas ambulatoire et rattacher le centre et la date",
+        "Contrôler la carte d'assuré·e et le garant du cas",
+        "Envoyer les consignes de venue et le rappel de l'heure"
+      ]
+    },
+    {
+      "id": "accueil-entree-planifiee",
+      "title": "Accueillir une entrée planifiée",
+      "description": "Enregistrer l'arrivée d'un·e patient·e convoqué·e et finaliser son dossier au desk.",
+      "use_when": "Quand un·e patient·e convoqué·e se présente au desk des admissions le jour prévu et que l'entrée doit être validée dans le système avant la montée en unité.",
+      "keywords": ["entrée", "desk", "bracelet", "jour d'entrée"],
+      "examples": [
+        "M. Favre est au desk pour son entrée de 7 h, qu'est-ce que je contrôle ?",
+        "La patiente est arrivée mais sa préadmission est incomplète, je fais comment pour l'entrer ?"
+      ],
+      "avoid_when": [
+        "La personne arrive sans convocation ou par les urgences: voir l'entrée en urgence",
+        "Le dossier se prépare plusieurs jours avant: voir la préadmission d'un séjour planifié"
+      ],
+      "etapes": [
+        "Contrôler la pièce d'identité et la carte d'assuré·e",
+        "Compléter les pièces manquantes de la préadmission",
+        "Valider l'entrée et imprimer le bracelet d'identification",
+        "Remettre le livret d'accueil et annoncer l'arrivée à l'unité"
+      ]
+    },
+    {
+      "id": "enregistrer-entree-en-urgence",
+      "title": "Enregistrer une entrée en urgence",
+      "description": "Créer le cas administratif d'une personne admise sans préadmission, y compris la nuit et le week-end.",
+      "use_when": "Quand une personne est hospitalisée sans annonce préalable (urgence, adressage direct par un·e médecin) et que le cas doit être créé pendant ou juste après sa prise en charge.",
+      "keywords": ["urgence", "entrée non planifiée", "cas provisoire", "garde"],
+      "examples": [
+        "Entrée cette nuit par la permanence de Sion, rien n'est saisi, je reprends le cas",
+        "Le médecin de garde hospitalise directement un patient, je l'enregistre comment sans préadmission ?",
+        "Urgence arrivée à 3 h, il me manque l'assurance"
+      ],
+      "avoid_when": [
+        "L'entrée était convoquée: voir l'accueil d'une entrée planifiée",
+        "L'identité de la personne est inconnue ou incertaine: voir l'identité provisoire",
+        "Il s'agit seulement d'obtenir la garantie après coup: voir la garantie manquante après l'entrée"
+      ],
+      "etapes": [
+        "Créer le cas avec les données minimales transmises par l'unité",
+        "Recueillir identité et assurance auprès de la personne ou de ses proches dès que possible",
+        "Annoncer l'entrée à l'assureur dans le délai prévu par la convention",
+        "Compléter le dossier le premier jour ouvrable suivant"
+      ]
+    },
+    {
+      "id": "garantie-assureur-avant-entree",
+      "title": "Demander une garantie de prise en charge avant l'entrée",
+      "description": "Obtenir de l'assureur l'accord de couverture d'un séjour ou d'une intervention planifiés.",
+      "use_when": "Quand un séjour est planifié et que la couverture (classe privée ou mi-privée, hors canton, assurance complémentaire) exige un accord écrit de l'assureur avant l'entrée.",
+      "keywords": ["garantie", "assureur", "prise en charge", "avant l'entrée"],
+      "examples": [
+        "Séjour mi-privé dans dix jours, je dois demander la garantie à la complémentaire",
+        "Patient domicilié à Fribourg opéré à Morges, il faut une garantie hors canton ?",
+        "Rédige la demande de garantie pour une entrée le 22"
+      ],
+      "avoid_when": [
+        "La personne est déjà hospitalisée sans garantie: voir la garantie manquante après l'entrée",
+        "L'assureur a déjà répondu non: voir le refus de garantie",
+        "Le séjour dure plus longtemps que la garantie accordée: voir la prolongation de garantie"
+      ],
+      "etapes": [
+        "Identifier le ou les assureurs concernés et la couverture annoncée",
+        "Réunir le diagnostic d'entrée, l'intervention prévue et la durée estimée",
+        "Envoyer la demande par le canal de l'assureur",
+        "Suivre la réponse et relancer trois jours ouvrables avant l'entrée",
+        "Classer l'accord dans le cas et informer le ou la patient·e"
+      ]
+    },
+    {
+      "id": "garantie-manquante-apres-entree",
+      "title": "Régulariser une garantie manquante après l'entrée",
+      "description": "Obtenir la garantie d'un séjour déjà commencé, le plus souvent après une entrée en urgence.",
+      "use_when": "Quand un·e patient·e est déjà dans les murs et qu'aucune garantie de prise en charge n'a été obtenue, parce que l'entrée s'est faite en urgence ou que la demande n'est pas partie à temps.",
+      "keywords": ["garantie", "régularisation", "séjour en cours", "assureur"],
+      "examples": [
+        "Le patient est entré dimanche en urgence, aucune garantie au dossier",
+        "On a oublié la demande de garantie et la patiente est opérée demain"
+      ],
+      "avoid_when": [
+        "L'entrée n'a pas encore eu lieu: voir la garantie avant l'entrée",
+        "Le séjour est terminé et la facture a été rejetée faute de garantie: c'est la facturation des patient·es qui traite le rejet"
+      ],
+      "etapes": [
+        "Vérifier la date et l'heure d'entrée et le motif d'urgence",
+        "Demander à l'unité le certificat médical d'entrée",
+        "Envoyer la demande rétroactive à l'assureur avec la mention du séjour en cours",
+        "Informer le ou la patient·e de la part non couverte tant que l'accord manque"
+      ]
+    },
+    {
+      "id": "traiter-refus-de-garantie",
+      "title": "Traiter un refus de garantie",
+      "description": "Donner suite à la réponse négative ou partielle d'un assureur sur une demande de garantie.",
+      "use_when": "Quand un assureur refuse la garantie demandée, ou ne l'accorde que pour une classe inférieure ou une durée réduite, avant ou pendant le séjour.",
+      "keywords": ["refus de garantie", "garantie partielle", "assureur", "reconsidération"],
+      "examples": [
+        "La complémentaire refuse la chambre privée, je propose quoi à la patiente ?",
+        "Garantie accordée en division commune seulement alors que le séjour est prévu en mi-privé",
+        "L'assureur refuse le hors canton, on fait une demande de reconsidération ?"
+      ],
+      "avoid_when": [
+        "Aucune réponse n'est encore arrivée: voir la demande de garantie avant l'entrée",
+        "Le refus arrive sur une facture déjà émise: voir la facturation des patient·es"
+      ],
+      "etapes": [
+        "Lire le motif du refus et la part éventuellement accordée",
+        "Informer le ou la patient·e et le ou la médecin responsable",
+        "Proposer les options: classe couverte, prise en charge personnelle avec acompte, report",
+        "Envoyer une demande de reconsidération si un élément médical nouveau existe",
+        "Consigner la décision de la personne dans le cas"
+      ]
+    },
+    {
+      "id": "prolongation-garantie-sejour",
+      "title": "Demander une prolongation de garantie",
+      "description": "Faire étendre une garantie existante quand le séjour dépasse la durée accordée.",
+      "use_when": "Quand un séjour couvert par une garantie limitée en jours se prolonge et que la date de fin accordée approche ou est dépassée.",
+      "keywords": ["prolongation", "garantie", "durée de séjour"],
+      "examples": [
+        "La garantie court jusqu'à vendredi et la sortie est repoussée d'une semaine",
+        "L'unité m'annonce une complication, il faut prolonger la garantie de M. Blanc"
+      ],
+      "avoid_when": [
+        "Aucune garantie n'a jamais été accordée pour ce séjour: voir la garantie manquante après l'entrée"
+      ],
+      "etapes": [
+        "Repérer les garanties qui arrivent à échéance dans les trois jours",
+        "Obtenir de l'unité la nouvelle date de sortie prévue et sa justification médicale",
+        "Envoyer la demande de prolongation avant l'échéance",
+        "Mettre à jour la date de fin de garantie dans le cas"
+      ]
+    },
+    {
+      "id": "verifier-identite-a-lentree",
+      "title": "Vérifier l'identité d'un·e patient·e",
+      "description": "Contrôler et corriger les données d'identité au moment de l'entrée.",
+      "use_when": "Quand, à l'entrée ou en cours de séjour, les données d'identité saisies ne correspondent pas à la pièce présentée (orthographe du nom, date de naissance, nom d'usage) et que la personne peut justifier de son identité.",
+      "keywords": ["identité", "pièce d'identité", "correction", "identitovigilance"],
+      "examples": [
+        "La date de naissance sur le bracelet ne correspond pas à la carte d'identité",
+        "Patiente enregistrée sous son nom de naissance, elle porte un autre nom aujourd'hui"
+      ],
+      "avoid_when": [
+        "La personne ne peut pas être identifiée du tout: voir l'identité provisoire",
+        "Deux dossiers existent pour la même personne: voir la fusion de doublons"
+      ],
+      "etapes": [
+        "Comparer la pièce officielle avec les données du dossier",
+        "Corriger les champs erronés et noter la pièce utilisée",
+        "Réimprimer le bracelet et les étiquettes",
+        "Prévenir l'unité de retirer les anciennes étiquettes"
+      ]
+    },
+    {
+      "id": "identite-provisoire-personne-inconnue",
+      "title": "Créer une identité provisoire",
+      "description": "Admettre une personne dont l'identité est inconnue ou invérifiable, puis la régulariser.",
+      "use_when": "Quand une personne est admise inconsciente, confuse ou sans papiers et qu'aucune identité fiable ne peut être saisie au moment de l'entrée.",
+      "keywords": ["identité provisoire", "personne inconnue", "régularisation"],
+      "examples": [
+        "Patient amené inconscient par l'ambulance, aucun papier sur lui",
+        "On a admis quelqu'un sous identité provisoire hier, la famille vient d'apporter sa carte"
+      ],
+      "avoid_when": [
+        "L'identité est connue mais mal saisie: voir la vérification d'identité"
+      ],
+      "etapes": [
+        "Créer le cas sous une identité provisoire selon la convention de nommage",
+        "Signaler le statut provisoire à l'unité et sur le bracelet",
+        "Rechercher l'identité auprès des proches ou des services de secours",
+        "Remplacer l'identité provisoire dès qu'une pièce est présentée et rééditer le bracelet"
+      ]
+    },
+    {
+      "id": "fusion-dossiers-en-doublon",
+      "title": "Fusionner deux dossiers administratifs en doublon",
+      "description": "Réunir deux numéros de patient·e créés pour la même personne.",
+      "use_when": "Quand la même personne apparaît sous deux numéros de patient·e, par exemple après une entrée en urgence ou un passage dans un centre ambulatoire.",
+      "keywords": ["doublon", "fusion", "numéro de patient·e"],
+      "examples": [
+        "J'ai deux fiches pour la même patiente, une à Morges et une au centre de Vevey",
+        "Doublon détecté à l'entrée, lequel des deux numéros je garde ?"
+      ],
+      "avoid_when": [
+        "Il n'y a qu'un dossier avec une donnée fausse: voir la vérification d'identité",
+        "La fusion touche le contenu médical du dossier: uniquement après accord des dossiers médicaux"
+      ],
+      "etapes": [
+        "Confirmer avec une pièce officielle que les deux dossiers concernent la même personne",
+        "Choisir le numéro à conserver selon la règle du plus ancien",
+        "Demander la fusion du volet médical à l'équipe des dossiers médicaux",
+        "Fusionner le volet administratif et contrôler les cas rattachés"
+      ]
+    },
+    {
+      "id": "changement-adresse-patient",
+      "title": "Changement d'adresse",
+      "description": "Mettre à jour l'adresse et les coordonnées d'un·e patient·e dans le dossier administratif.",
+      "use_when": "Quand un·e patient·e ou un·e proche annonce une nouvelle adresse, un nouveau numéro de téléphone ou une nouvelle personne de contact, avant ou pendant un séjour.",
+      "keywords": ["adresse", "coordonnées", "personne de contact"],
+      "examples": [
+        "La patiente a déménagé à Lausanne depuis sa dernière hospitalisation",
+        "Mets à jour l'adresse de M. Dupraz, il entre lundi"
+      ],
+      "avoid_when": [
+        "Seule l'adresse d'envoi d'une facture déjà émise doit changer: voir la facturation des patient·es",
+        "Le changement d'adresse concerne un membre du personnel: voir la paie du groupe"
+      ],
+      "etapes": [
+        "Enregistrer la nouvelle adresse et la date de validité",
+        "Vérifier si le nouveau canton de domicile change la couverture d'un séjour planifié",
+        "Signaler à la facturation les cas ouverts touchés par le changement"
+      ]
+    },
+    {
+      "id": "transfert-entre-morges-et-sion",
+      "title": "Organiser un transfert entre nos deux cliniques",
+      "description": "Gérer le volet administratif du passage d'un·e patient·e de Morges à Sion ou inversement.",
+      "use_when": "Quand un·e patient·e hospitalisé·e change de site à l'intérieur des Cliniques Arvelin et que le cas doit suivre sans rupture.",
+      "keywords": ["transfert interne", "Morges", "Sion", "changement de site"],
+      "examples": [
+        "Transfert de Sion à Morges demain pour la suite de la prise en charge, je fais quoi dans le cas ?",
+        "Le patient change de site, la garantie reste valable ?"
+      ],
+      "avoid_when": [
+        "La personne part vers un établissement extérieur au groupe: voir le transfert vers un autre établissement",
+        "La personne change seulement d'unité sur le même site: aucune démarche aux admissions"
+      ],
+      "etapes": [
+        "Confirmer avec les deux unités la date et l'heure du transfert",
+        "Clôturer le mouvement sur le site de départ et ouvrir celui du site d'arrivée dans le même cas",
+        "Informer l'assureur si la garantie mentionne un site précis",
+        "Commander le transport auprès de la logistique"
+      ]
+    },
+    {
+      "id": "transfert-vers-autre-etablissement",
+      "title": "Organiser un transfert vers un autre établissement",
+      "description": "Préparer la sortie administrative d'un·e patient·e transféré·e hors du groupe.",
+      "use_when": "Quand un·e patient·e quitte une clinique Arvelin pour un hôpital, une clinique de réadaptation ou un établissement médico-social extérieur.",
+      "keywords": ["transfert externe", "réadaptation", "établissement receveur"],
+      "examples": [
+        "Départ en réadaptation jeudi, quels documents administratifs partent avec le patient ?",
+        "L'hôpital cantonal reprend la patiente ce soir, je clos le cas comment ?"
+      ],
+      "avoid_when": [
+        "Le transfert se fait entre Morges et Sion: voir le transfert entre nos deux cliniques",
+        "La personne rentre chez elle: voir la sortie administrative"
+      ],
+      "etapes": [
+        "Obtenir la confirmation d'accueil de l'établissement receveur",
+        "Vérifier que la garantie de l'assureur couvre la suite ou que la demande est partie",
+        "Préparer la feuille de transfert administrative",
+        "Enregistrer la sortie avec le motif transfert et la destination"
+      ]
+    },
+    {
+      "id": "sortie-administrative-ordinaire",
+      "title": "Enregistrer une sortie administrative",
+      "description": "Clôturer le séjour d'un·e patient·e qui rentre à domicile sur décision médicale.",
+      "use_when": "Quand un·e médecin a signé la sortie et que le ou la patient·e passe au desk ou quitte l'unité pour rentrer à son domicile.",
+      "keywords": ["sortie", "clôture du séjour", "retour à domicile"],
+      "examples": [
+        "Sortie de la chambre 214 ce matin, je clos le séjour",
+        "Qu'est-ce que je remets à la patiente au moment de sa sortie ?"
+      ],
+      "avoid_when": [
+        "La personne part sans l'accord médical: voir la sortie contre avis médical",
+        "La personne est décédée pendant le séjour: voir les formalités de décès",
+        "La personne part vers un autre établissement: voir les transferts"
+      ],
+      "etapes": [
+        "Contrôler que l'ordre de sortie est signé",
+        "Enregistrer la date et l'heure de sortie",
+        "Encaisser ou noter les prestations personnelles restantes (téléphone, repas d'accompagnant·e)",
+        "Transmettre le cas clos à la facturation"
+      ]
+    },
+    {
+      "id": "sortie-contre-avis-medical",
+      "title": "Enregistrer une sortie contre avis médical",
+      "description": "Documenter le départ d'un·e patient·e qui quitte la clinique sans accord médical.",
+      "use_when": "Quand un·e patient·e décide de partir alors que l'équipe médicale s'y oppose, ou a quitté l'unité sans prévenir.",
+      "keywords": ["sortie contre avis", "décharge", "départ non autorisé"],
+      "examples": [
+        "Le patient veut partir ce soir malgré l'avis du chirurgien",
+        "La chambre 108 est vide, la patiente est partie sans rien dire"
+      ],
+      "avoid_when": [
+        "La sortie est signée par le ou la médecin: voir la sortie administrative"
+      ],
+      "etapes": [
+        "Vérifier que la décharge a été proposée et, si possible, signée",
+        "Enregistrer la sortie avec le motif contre avis médical et l'heure constatée",
+        "Informer l'assureur si la garantie le demande",
+        "Signaler le cas à la facturation pour la suite"
+      ]
+    },
+    {
+      "id": "formalites-administratives-deces",
+      "title": "Accomplir les formalités administratives d'un décès",
+      "description": "Clôturer le séjour après le décès d'un·e patient·e et orienter les proches.",
+      "use_when": "Quand un·e patient·e est décédé·e pendant son séjour et que les admissions doivent clôturer le cas, annoncer le décès à l'état civil et recevoir les proches.",
+      "keywords": ["décès", "état civil", "proches", "clôture du séjour"],
+      "examples": [
+        "Décès cette nuit à l'unité 3, quelles formalités de notre côté ?",
+        "La famille demande à qui s'adresser pour les effets personnels et les papiers"
+      ],
+      "avoid_when": [
+        "Les proches demandent une copie du dossier médical: c'est l'équipe des dossiers médicaux, sauf pour le simple certificat de présence",
+        "La personne est sortie vivante: voir la sortie administrative"
+      ],
+      "etapes": [
+        "Recevoir le constat médical de décès",
+        "Enregistrer la sortie avec le motif décès",
+        "Transmettre l'annonce à l'office de l'état civil dans le délai légal",
+        "Remettre aux proches la liste des démarches et les effets déposés au coffre"
+      ]
+    },
+    {
+      "id": "changement-classe-en-cours-sejour",
+      "title": "Changer la classe ou le type de séjour en cours de route",
+      "description": "Modifier la classe d'hébergement ou transformer un cas ambulatoire en séjour stationnaire.",
+      "use_when": "Quand un·e patient·e déjà admis·e demande une chambre d'une autre classe, ou qu'une intervention ambulatoire se termine par une nuit à la clinique.",
+      "keywords": ["classe d'hébergement", "surclassement", "conversion ambulatoire"],
+      "examples": [
+        "Le patient en commune veut passer en chambre privée à ses frais",
+        "L'ambulatoire de ce matin reste finalement la nuit, je convertis le cas ?"
+      ],
+      "avoid_when": [
+        "La classe est choisie avant l'entrée: voir la préadmission d'un séjour planifié",
+        "La question porte sur le prix du supplément: voir la facturation des patient·es"
+      ],
+      "etapes": [
+        "Vérifier la disponibilité avec l'unité",
+        "Faire signer l'accord de prise en charge personnelle ou demander une garantie complémentaire",
+        "Modifier la classe ou le type de cas à la date et à l'heure du changement",
+        "Prévenir la facturation de la nouvelle situation"
+      ]
+    },
+    {
+      "id": "admission-patient-domicilie-etranger",
+      "title": "Admettre un·e patient·e domicilié·e à l'étranger",
+      "description": "Ouvrir le dossier d'une personne sans domicile en Suisse, avec ou sans assurance reconnue.",
+      "use_when": "Quand la personne à admettre habite hors de Suisse, qu'elle vienne pour un séjour planifié ou qu'elle soit hospitalisée pendant un voyage.",
+      "keywords": ["patient·e étranger", "domicile à l'étranger", "assurance étrangère", "passeport"],
+      "examples": [
+        "Touriste hospitalisé à Sion après un accident de ski, il a une assurance voyage",
+        "Patiente domiciliée en France qui vient se faire opérer à Morges, je demande quels documents ?"
+      ],
+      "avoid_when": [
+        "L'acompte à verser avant le séjour doit être calculé ou encaissé: uniquement à la facturation des patient·es",
+        "La personne habite en Suisse et a une assurance suisse: voir la préadmission ordinaire"
+      ],
+      "etapes": [
+        "Copier le passeport et noter l'adresse à l'étranger",
+        "Identifier l'assurance et obtenir une prise en charge écrite ou le statut de personne payant elle-même",
+        "Transmettre le cas à la facturation pour le devis et l'acompte",
+        "N'envoyer la convocation qu'une fois l'acompte confirmé pour un séjour planifié"
+      ]
+    },
+    {
+      "id": "admission-personne-mineure-ou-protegee",
+      "title": "Admettre une personne mineure ou sous curatelle",
+      "description": "Recueillir les signatures et les coordonnées du ou de la représentant·e légal·e à l'admission.",
+      "use_when": "Quand la personne à admettre a moins de 18 ans ou fait l'objet d'une mesure de protection, et que les documents d'entrée doivent être signés par quelqu'un d'autre.",
+      "keywords": ["mineur·e", "curatelle", "représentant·e légal·e", "signature"],
+      "examples": [
+        "Entrée d'un enfant de 9 ans demain, seul un des parents sera présent",
+        "Le patient est sous curatelle, qui signe le formulaire d'admission ?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Identifier la personne habilitée à signer et demander le justificatif (livret, décision de curatelle)",
+        "Faire signer les documents d'admission par cette personne",
+        "Saisir ses coordonnées comme contact et comme destinataire de la correspondance",
+        "Organiser le lit d'accompagnant·e si l'unité le prévoit"
+      ]
+    },
+    {
+      "id": "traiter-reclamation-accueil-admission",
+      "title": "Traiter une réclamation",
+      "description": "Répondre à un mécontentement exprimé au desk sur l'accueil, l'attente ou les démarches d'admission.",
+      "use_when": "Quand un·e patient·e ou un·e proche se plaint auprès des admissions de l'attente au desk, d'une convocation erronée, d'une chambre qui ne correspond pas à la classe prévue ou d'une information administrative contradictoire.",
+      "keywords": ["réclamation", "accueil", "attente", "convocation erronée"],
+      "examples": [
+        "Un patient est furieux, sa convocation indiquait Morges alors qu'il est attendu à Sion",
+        "La dame attend depuis une heure au desk et veut parler à quelqu'un de responsable",
+        "Réclamation écrite sur l'accueil du centre ambulatoire, je réponds quoi ?"
+      ],
+      "avoid_when": [
+        "La plainte porte sur les soins ou sur un événement indésirable: c'est l'équipe qualité et sécurité des patient·es",
+        "La plainte porte sur le montant d'une facture: voir la facturation des patient·es"
+      ],
+      "etapes": [
+        "Écouter et noter les faits, la date et le site",
+        "Corriger tout de suite ce qui peut l'être (convocation, chambre, information)",
+        "Répondre par écrit dans les cinq jours ouvrables si la réclamation est écrite",
+        "Enregistrer la réclamation dans le registre du desk"
+      ]
+    }
+  ]
+}

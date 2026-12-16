@@ -1,0 +1,30 @@
+# The gateway unit of BASE: one image of a folder, served read-only behind a TLS gateway that names the subject of
+# each call from the client certificate. Build it from the root of a clone or of the package:
+#
+#   docker build -f contrib/gateway/Containerfile -t base-gateway .
+#
+# Each word in <ANGLE-BRACKETS> is a placeholder the operator fills before a build:
+#   <DIGEST-OF-THE-NODE-24-SLIM-IMAGE>  the digest of the base image, read from the registry
+#                                      (docker buildx imagetools inspect node:24-slim): a tag alone can move
+#   <FOLDER-IMAGE>                     the folder to serve, as the pipeline checked it out
+#   <DIGEST-OF-THE-STATE>              the digest of that folder's state: the member `digest` that
+#                                      `base -C <FOLDER-IMAGE> --json check` prints
+# The certificate and key of the gateway and the authority of the clients are mounted at run time under
+# /run/secrets/ (a secret of the orchestrator), never copied into the image.
+FROM node:24-slim@sha256:<DIGEST-OF-THE-NODE-24-SLIM-IMAGE>
+
+COPY dist/base.mjs /opt/base/dist/base.mjs
+COPY contrib/lib/ /opt/base/contrib/lib/
+COPY contrib/gateway/ /opt/base/contrib/gateway/
+COPY <FOLDER-IMAGE>/ /data/folder/
+
+# The image is owned by root and only read by the server. The one folder the server writes is the audit folder;
+# the audit lock goes in its configuration directory, which XDG_CONFIG_HOME puts there too.
+RUN mkdir -p /var/log/base/config && chown -R nobody:nogroup /var/log/base && chmod -R 0700 /var/log/base
+ENV XDG_CONFIG_HOME=/var/log/base/config
+# The private folder of the server's socket is made under TMPDIR, a tmpfs the run mounts on a read-only root.
+ENV TMPDIR=/run/base
+USER nobody
+
+EXPOSE 8443
+CMD ["node", "/opt/base/contrib/gateway/gateway.mjs", "--listen", "0.0.0.0:8443", "--tls-cert", "/run/secrets/gateway-cert.pem", "--tls-key", "/run/secrets/gateway-key.pem", "--client-ca", "/run/secrets/client-authority.pem", "--", "-C", "/data/folder", "--pin", "sha256:<DIGEST-OF-THE-STATE>", "--audit", "/var/log/base/audit.jsonl"]

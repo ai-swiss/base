@@ -1,0 +1,1 @@
+{"n": 3, "ouverts": ["agents/groupe__achats.md", "agents/sante__hotellerie-logistique.md"], "decision": {"issue": "destination", "destinations": ["groupe:achats/lancer-appel-offres-grand-montant"]}}

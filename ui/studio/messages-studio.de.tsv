@@ -1,0 +1,983 @@
+# source sha256:710ad95c1e7c08922bb5f22424680e84bd89dda7537cb88c2ebc3b7768a4c9a8
+S.chrome.mark	BASE Studio
+S.chrome.tab.folder	Ordner
+S.chrome.tab.thing	Element
+S.chrome.tab.try	Ausprobieren
+S.chrome.tab.runs	Läufe
+S.chrome.tab.change	Änderungen
+S.chrome.health.ok	Keine Fehler
+S.chrome.health.errors	{n} zu beheben
+S.chrome.health.digest	Fingerabdruck des Ordners
+S.chrome.health.ok_sentence	Die letzte Prüfung fand nichts zu beheben: jeder Link und jede Tabelle des Ordners hält.
+S.chrome.health.errors_sentence	Die letzte Prüfung fand {n} Punkte zu beheben. Der Ordner listet sie auf, jeweils mit dem nächsten Schritt.
+S.chrome.health.errors_sentence_one	Die letzte Prüfung fand {n} Punkt zu beheben. Der Ordner nennt ihn, mit dem nächsten Schritt.
+S.chrome.copy_link_hint	Ein Link zu dieser Ansicht, ohne Zugangsschlüssel: wer ihn öffnet, braucht den eigenen.
+S.chrome.readonly_why	Dieses Studio wurde ohne Schreibberechtigung gestartet: es zeigt den Ordner und schreibt nichts. Zum Schreiben starte es erneut mit --write.
+S.chrome.more_screens	Ansichten
+S.chrome.health.permissions	Berechtigungen
+S.chrome.health.perm.read	Lesen
+S.chrome.health.perm.write	Schreiben
+S.chrome.health.perm.run	Ausführen
+S.chrome.health.perm.runs	Läufe
+S.chrome.copy	Kopieren
+S.chrome.copy_digest	Fingerabdruck kopieren
+S.chrome.quoted	«{v}»
+S.chrome.copy_link	Link kopieren
+S.chrome.copied	Kopiert
+S.chrome.readonly	Schreibgeschützt
+S.chrome.lang.en	English
+S.chrome.lang.fr	Français
+S.chrome.lang.de	Deutsch
+S.chrome.lang.it	Italiano
+S.chrome.lang_label	Sprache
+S.chrome.theme.light	Hell
+S.chrome.theme.dark	Dunkel
+S.chrome.reload	Neu laden
+S.chrome.retry	Erneut versuchen
+S.chrome.fault_kept	Deine Eingabe bleibt erhalten. Falls Studio gestoppt wurde, starte es neu und drücke dann dieselbe Schaltfläche.
+S.chrome.root_select	Wurzel wechseln
+S.chrome.skip_to_main	Zum Inhalt springen
+S.chrome.table_scroll	Tabelle, die seitlich scrollt
+S.chrome.nav_label	Hauptansichten
+S.chrome.commands	Befehle
+S.chrome.the_call	Rohantwort des Programms
+S.chrome.close	Schliessen
+S.chrome.export_notice	Exportierte Ansicht: schreibgeschützte Momentaufnahme.
+S.chrome.not_in_export	Dies ist in einer exportierten Ansicht nicht enthalten, da sie nur zeigt, was beim Export festgehalten wurde.
+S.chrome.export_broken	Dieser Ordner war beim Export der Ansicht reparaturbedürftig: der Rest wird nicht angezeigt.
+S.folder.repair_not_in_export	Die hier genannten Schaltflächen gibt es in einer exportierten Ansicht nicht, da sie nur zeigt, was beim Export festgehalten wurde.
+S.chrome.stale_banner	Der Ordner hat sich seit dem Zeichnen dieser Ansicht geändert
+S.chrome.stale_changes	Sehen, was sich geändert hat
+S.chrome.fragment_error	In der URL nicht verstanden: {piece}
+S.chrome.err_403	Der Server hat diese Seite abgelehnt: öffne die URL, die beim Start ausgegeben wurde.
+S.chrome.err_network	Der Server antwortet nicht: er wurde möglicherweise gestoppt.
+S.chrome.err_rpc	Serverfehler {code}: {message}
+S.chrome.err_internal	Die Seite ist auf einen unerwarteten Fehler gestossen: {message}. Lade die Seite neu.
+S.chrome.err_timeout	Das Programm hat innerhalb von {s} s nicht geantwortet. Lade die Seite neu, um erneut anzufragen.
+S.chrome.still_running	Das Programm arbeitet noch an {tool}. Seine Antwort erscheint hier, sobald sie eintrifft.
+S.chrome.config_unread	Der Server konnte die Konfiguration von Studio nicht liefern (Status {status}): seine Ansichten und Erweiterungen werden nicht angezeigt.
+S.chrome.copy_failed	Nicht kopiert: dieser Browser hat den Zugriff auf die Zwischenablage verweigert.
+S.kind.rule	Regel
+S.kind.way_of_working	Arbeitsweise
+S.kind.table	Tabelle
+S.kind.tool	Werkzeug
+S.kind.record	Nachweis
+S.kind.information	Information
+S.kind.passage	Abschnitt
+S.kind.part	Teil
+S.kind.example	Beispiel
+S.kind.row	Zeile
+S.kind.file	Datei
+S.kind.page	Indexseite
+S.kind.face	Beschreibung des Teils
+S.legend.trigger	?
+S.legend.label	Legende der Rahmenarten
+S.legend.solid	Durchgezogen: das Programm berechnet es. Es findet die Zeile, führt das Werkzeug aus, prüft den Nachweis gegen seinen Text.
+S.legend.dashed	Gestrichelt: ein Modell liest es. Niemand berechnet, ob es befolgt wurde.
+S.legend.plain	Ohne Rahmen: Inhalt und Orte. Berichtet, nie befolgt.
+S.start.head	{title} ist noch kein BASE.
+S.start.adds	Das Starten fügt {n} Dateien hinzu:
+S.start.adds_one	Das Starten fügt {n} Datei hinzu:
+S.start.job.AGENTS.md	sagt einem Assistenten, wie er diesen Ordner liest
+S.start.job.CLAUDE.md	leitet einen Assistenten, der danach sucht, an AGENTS.md weiter
+S.start.job.INDEX.md	listet auf, was der Ordner enthält. Vom Programm geschrieben, nicht von Hand.
+S.start.guarantee	Deine Dokumente bleiben unverändert.
+S.start.title	Titel
+S.start.action	Starten...
+S.start.sheet_title	diesen Ordner starten
+S.start.readonly_hint	Dieser Server ist schreibgeschützt. Führe diesen Befehl in einem Terminal in diesem Ordner aus: er schreibt den oben gezeigten Start mit dem Zeugen seiner Vorschau.
+S.start.readonly_preview_hint	Dieser Server ist schreibgeschützt und lieferte keine Vorschau für diesen Titel. Dieser Befehl zeigt nur die Vorschau des Starts: führe ihn aus, lies die Ausgabe und behalte ihn dann mit base keep, dem ausgegebenen Zeugen und demselben Text.
+S.start.check_line	Noch keine AGENTS.md ({code})
+S.start.no_lines	Die Vorschau gibt keine Zeile dieser Datei aus.
+S.assist.prompt.btn	Prompt für deinen Assistenten kopieren
+S.assist.prompt.text	Dieser Ordner, {title}, ist noch kein BASE. Lies die darin enthaltenen Dokumente, ohne etwas zu ändern. Folge danach der Arbeitsweise "propose-adoption" aus der BASE-Anleitung (guide/start/propose-adoption): schreibe eine Vorschlagsdatei unter .temp/ und sonst nichts, und sage mir, wie ich sie öffnen kann. Ist die Anleitung nicht erreichbar, führe "base help" aus und sage, was du zuerst tun würdest.
+S.folder.zone.attention	Was Aufmerksamkeit braucht
+S.folder.zone.ways	Was dieser Ordner kann
+S.folder.zone.all	Alles andere
+S.folder.to_repair_count	Zu beheben · {n}
+S.folder.broken_stop	Der Rest des Ordners wird angezeigt, sobald dies behoben ist.
+S.folder.update_pages	Seiten aktualisieren...
+S.folder.pages_behind_count	Seiten hinter dem Ordner · {n}
+S.folder.review_pin	Prüfen und diese Version akzeptieren...
+S.folder.correct	Korrigieren...
+S.folder.correct_old	Link wie geschrieben
+S.folder.correct_new	Gewünschter Link
+S.folder.correct_submit	Ersetzung in Vorschau zeigen
+S.folder.copy_assistant	Für deinen Assistenten kopieren
+S.folder.copy_place	{where} kopieren
+S.folder.assistant_prompt	Repariere den Befund {code} dieses BASE-Ordners. Ort: {where}. Meldung: {message} Argument: {argument}. Zeige mir zuerst die Vorschau der Bearbeitung, bevor etwas geschrieben wird.
+S.folder.open_work	Offene Aufgaben
+S.folder.open_work_count	Offene Aufgaben · {n}
+S.folder.nothing_open	Heute nichts offen.
+S.folder.nothing_open_export	Für diese Momentaufnahme wurde kein Fälligkeitsdatum berechnet.
+S.folder.waiting_count	Wartet auf dein Ja · {n}
+S.folder.waiting.proposal	Vorschlag
+S.folder.waiting.proposal_words	Ein für diese Datei vorgeschlagener Text, noch nicht geschrieben.
+S.folder.waiting.edits_words	Für den Ordner vorgeschlagene Bearbeitungen, die die Befehlszeile öffnet: base change --edits {file}
+S.folder.waiting.not_agreed	{n} Dateien haben sich seit der letzten Vereinbarung geändert.
+S.folder.waiting.not_agreed_one	{n} Datei hat sich seit der letzten Vereinbarung geändert.
+S.folder.waiting.not_in_export	Ein Vorschlag und die noch nicht vereinbarten Dateien öffnen sich in Änderungen, die es in einer exportierten Ansicht nicht gibt: sie zeigt nur, was beim Export festgehalten wurde.
+S.folder.waiting.setting	Einstellung
+S.folder.setting_prompt	Eine Einstellungsdatei eines Hosts in diesem BASE-Ordner lässt etwas ohne mein Ja geschehen. Datei: {file}. Was sie geschehen lässt: {sentence} Zeige mir, was in dieser Datei zu ändern ist, dann zeige es mit base change in der Vorschau; schreibe nichts vor meinem Ja.
+S.folder.agreed_setting	Du hast dem zugestimmt: {sentence} ({file})
+S.folder.next_date	Nächste Fälligkeit am {date}: {thing}.
+S.folder.as_of	Stand {date}
+S.folder.show_all_open	Alle {n} anzeigen
+S.folder.age_today	heute
+S.folder.age_days	{n} Tage überfällig
+S.folder.age_days_one	{n} Tag überfällig
+S.folder.due_entry	Fällig {date}: {words}
+S.folder.due_date_only	Fällig {date}
+S.folder.ways_empty	Noch keine Arbeitsweise. Ein Assistent kann eine aus deinen Dokumenten gestalten.
+S.folder.worth_a_look	Einen Blick wert · {n}
+S.folder.parts	Teile
+S.folder.all_parts	Alle Teile
+S.folder.all_kinds	Alle Arten
+S.folder.lacks_example	Ohne Beispiel · {n}
+S.folder.kinds	Arten
+S.folder.col.kind	Art
+S.folder.col.title	Titel und Adresse
+S.folder.filter_placeholder	Nach Text filtern
+S.folder.filter_btn	Filtern
+S.folder.sort_label	Sortieren
+S.folder.sort.address	Adresse
+S.folder.sort.due	Fälligkeitsdatum, frühestes zuerst
+S.folder.sort.changed	Letzte Änderung, älteste zuerst
+S.folder.sort.examples	Beispiele, wenigste zuerst
+S.folder.sort.delivered	Geliefert, wenigste zuerst
+S.folder.sort.findings	Befunde, meiste zuerst
+S.folder.layout.cards	Karten
+S.folder.layout.table	Tabelle
+S.folder.layout_label	Darstellung
+S.folder.count_all	{n} Elemente
+S.folder.count_all_one	{n} Element
+S.folder.count_filtered	{shown} von {n}
+S.folder.packages	Eingebundene Pakete
+S.folder.part_group_count	{n} in diesem Teil
+S.folder.check_updates	Auf Aktualisierungen prüfen
+S.folder.renew	Erneuern
+S.folder.bring_package	Paket hereinholen
+S.folder.pkg_path	Pfad im Ordner
+S.folder.pkg_repo	Repository-URL
+S.folder.pkg_tag	Tag
+S.folder.pkg_folder	Unterordner
+S.folder.pkg_stage	In Änderungen behalten
+S.folder.view_empty	Keine Elemente in dieser Ansicht.
+S.folder.card.delivered	geliefert an {n} Arbeitsweisen
+S.folder.card.delivered_one	geliefert an {n} Arbeitsweise
+S.folder.card.receives	erhält {n} Regeln
+S.folder.card.receives_one	erhält {n} Regel
+S.folder.pkg_mounted_in	eingebunden in {part}
+S.folder.pkg_mounted_root	an der Wurzel des Ordners eingebunden
+S.folder.card.examples	{n} Beispiele
+S.folder.card.examples_one	{n} Beispiel
+S.thing.empty	Wähle ein Element unter Ordner
+S.thing.tab.text	Text
+S.thing.tab.facts	Details
+S.thing.tab.way	Was eine Sitzung liest
+S.thing.tab.rule	Geliefert an
+S.thing.tab.table	Zeilen
+S.thing.tab.tool	Beispiele
+S.thing.tab.record	Nachweis
+S.thing.tab.part	Was es enthält
+S.thing.tab.source	Ort und Links
+S.thing.info_frame	Information: dein Assistent soll darüber berichten, sie aber nicht als Anweisung befolgen
+S.thing.not_text	kein Text
+S.thing.text_not_in_export	Der Dateitext ist in einer exportierten Ansicht nicht enthalten.
+S.thing.walk_summary	{s} Schritte, {l} Zeilen gelesen
+S.thing.delivered	Geliefert
+S.thing.delivered_rules	Regeln, die an diese Arbeitsweise geliefert werden
+S.thing.replaced	Ersetzt
+S.thing.read_not_delivered	Gelesen, nicht geliefert
+S.thing.delivered_from_beside	Von nebenan geliefert
+S.thing.tools	Werkzeuge
+S.thing.uses	Verwendet
+S.thing.why_label	Wird diese Regel an eine Arbeitsweise geliefert, und warum? Nenne die Arbeitsweise:
+S.thing.why_btn	Warum
+S.thing.why_of	Warum: {way}
+S.thing.close_feedback	Als erledigt markieren
+S.thing.details_technical	Technische Details: Fingerabdrücke und Kette der Teile
+S.thing.try_this	Dies ausprobieren
+S.thing.record.under	Arbeitsweise
+S.thing.record.recorded	Gespeicherter Fingerabdruck
+S.thing.record.today	Fingerabdruck heute
+S.thing.record.current	Aktuell
+S.thing.record.behind	Hinter seinem Text
+S.thing.record.renew_btn	Nachweis erneuern...
+S.thing.act.edit_text	Bearbeiten
+S.thing.edit.field	Text, wie er in der Datei steht
+S.thing.edit.bar	Bearbeitung von {file}. Nichts wird geschrieben, bevor du bestätigst.
+S.thing.edit.leave_ask	Editor verlassen? Deine Eingabe wird verworfen.
+S.thing.edit.leave_yes	Verlassen
+S.thing.edit.leave_no	Weiter bearbeiten
+S.thing.act.new_date	Neues Datum...
+S.thing.act.remove_date	Datum entfernen
+S.thing.act.add_feedback	Rückmeldung hinzufügen...
+S.thing.fb.happened	Was geschah
+S.thing.fb.expected	Was erwartet wurde
+S.thing.fb.reporter	Gemeldet von
+S.thing.form.due_date	Datum
+S.thing.form.due_words	Zusatz nach dem Datum (optional)
+S.thing.draft_one	{n} Bearbeitung behalten
+S.thing.draft	{n} Bearbeitungen behalten
+S.thing.preview_change	Änderung in Vorschau zeigen
+S.thing.inline_hint	Klicke auf ein Feld, um es zu bearbeiten. Eingabetaste behält die Bearbeitung in Änderungen, Escape bricht ab.
+S.thing.cell_hint	Klicke auf eine Zelle, um sie zu bearbeiten. Eingabetaste behält die Bearbeitung in Änderungen, Escape bricht ab.
+S.thing.rows_else	else: die Zeile für jeden anderen Wert, den die Schlüsselspalte nicht auflistet.
+S.thing.none	Nichts.
+S.thing.source_lines	{file}, Zeilen {first} bis {last}
+S.thing.candidate_for	Arbeitsweisen, die sie erhalten könnten: {n}
+S.thing.delivered_to_one	Geliefert an {n} Arbeitsweise.
+S.thing.delivered_to	Geliefert an {n} Arbeitsweisen.
+S.thing.delivered_of	{n} von {of} möglichen
+S.thing.reach	Reichweite nach Teil
+S.thing.rule_references	Was diese Regel zitiert
+S.thing.rules	Regeln
+S.thing.ways	Arbeitsweisen
+S.thing.ways_followed_only	Arbeitsweisen, die nur befolgt werden
+S.thing.inputs	Eingaben
+S.thing.effect	Deklarierte Wirkung: {effect}
+S.gate.allowed	Erlaubt am {date} durch die Zeile {subject}: es läuft ohne Rückfrage.
+S.gate.allowance	Wartet auf eine Erlaubnis: es läuft, sobald die Person diese Bytes mit base allow erlaubt.
+S.gate.each_call	Jeder Aufruf wird mit seinem Zeugen gezeigt und läuft nur beim Ja der Person zu diesem Aufruf, nie auf eine Erlaubnis allein.
+S.gate.never	Läuft nie über diesen Server: keine Erlaubnis kann es abdecken.
+S.gate.not_ready	Nicht bereit zu laufen: sein Code hat eine Lücke oder ist noch nicht vereinbart, also gilt keine Erlaubnis.
+S.gate.unknown	Die Datei der Erlaubnisse konnte nicht gelesen werden: ein Aufruf würde dort anhalten.
+S.thing.example_inputs	Werte
+S.thing.example_expected	Erwartetes Ergebnis
+S.thing.meta	Werte im Kopf
+S.thing.linked_from	Was hierher verlinkt
+S.thing.field.title	Titel
+S.try.group.nomodel	Ohne Modell prüfen
+S.try.group.model	Mit konfiguriertem Modell testen
+S.try.nav.walk	Arbeitsweise durchgehen
+S.try.nav.words	Nach Wörtern suchen
+S.try.nav.row	Tabellenzeile prüfen
+S.try.nav.tool	Werkzeug ausführen
+S.try.nav.examples	Deklarierte Beispiele ausführen
+S.try.nav.finder	Suchmodul testen
+S.try.heading.nomodel	Berechnet, ohne Modell
+S.try.broken	Repariere zuerst den Ordner.
+S.try.words_notice	Nur nach Wörtern: kein Modell ist beteiligt
+S.try.effect_banner	Ich bestätige diesen Aufruf mit der deklarierten Wirkung «{effect}».
+S.try.effect_refused	Dieses Werkzeug deklariert die Wirkung «{effect}», und dieser Server wurde nicht mit einer Freigabe gestartet, die sie abdeckt. Es braucht «{grant}»: nur die Person, die Studio startet, kann sie erteilen. Nichts wurde ausgeführt.
+S.try.no_allowance	Dieses Werkzeug deklariert die Wirkung «{effect}», und die Erlaubnisdatei, die dieser Server beim Start gelesen hat, listet es in seiner jetzigen Form nicht auf. Nur die Person, die Studio startet, kann es erlauben, indem sie diese Zeile in der Erlaubnisdatei ergänzt: {line}. Nichts wurde ausgeführt.
+S.try.no_module	Um eines anzuschliessen, nenne einen Befehl in --config unter "modules": {"finding": [...]} oder {"conversation": [...]}. Der Befehl erhält ein JSON-Objekt auf der Standardeingabe und gibt eines aus; siehe Abschnitt 7 der Spezifikation.
+S.try.input.way	Adresse der Arbeitsweise
+S.try.input.words	Satz oder Wörter
+S.try.input.table	Adresse der Tabelle
+S.try.input.values	Werte (einer pro Zeile)
+S.try.input.tool	Adresse des Werkzeugs
+S.try.input.expect	Zeuge eines bereits gezeigten Aufrufs (optional)
+S.try.input.expect_detail	Technisches Detail: der Zeuge
+S.try.input.scope	Adresse (leer lassen für den ganzen Ordner)
+S.try.input.sentence	Satz
+S.try.btn.walk	Durchgehen
+S.try.btn.search	Suchen
+S.try.btn.check_row	Zeile prüfen
+S.try.btn.run	Ausführen
+S.try.btn.run_examples	Beispiele ausführen
+S.try.btn.test_finder	Suchmodul testen
+S.try.save_example	Als Beispiel hinzufügen...
+S.try.save_example_target	Arbeitsweise für diesen Satz (oder keine)
+S.try.save_example_confirm	In Änderungen behalten
+S.try.attest	Dieses Werkzeug deklariert {effect}. Keine Freigabe deckt ein solches Werkzeug ab, daher führt kein Server es aus, und Ausführen bleibt deaktiviert. Es läuft nur auf der Befehlszeile, nachdem die Person zu diesem Aufruf Ja gesagt hat.
+S.try.model_note	Beantwortet von einem Modul, mit dem dieser Server gestartet wurde. Was es sagt, kommt von einem Modell, nicht vom Programm.
+S.try.model_note_before	Dieser Bereich antwortet nur über ein Modul, das beim Start des Servers genannt wurde. Was ein Modul sagt, kommt von einem Modell, nicht vom Programm.
+S.try.no_module_short	Das Ausführen einer Anfrage braucht ein Modell, und in diesem Ordner ist keines angeschlossen. Die fünf Prüfungen ohne Modell funktionieren auch ohne.
+S.try.no_module_finder	In diesem Ordner ist kein Suchmodul angeschlossen, daher gibt es hier nichts zu testen. Die fünf Prüfungen ohne Modell funktionieren auch ohne.
+S.try.no_module_how	Wie man eines anschliesst
+S.try.row_else	Der Wert {values} steht nicht in der Tabelle: die Zeile für jeden anderen Wert (else) antwortet: {decides}.
+S.try.row_else_many	Die Werte {values} stehen nicht in der Tabelle: die Zeile für jeden anderen Wert (else) antwortet: {decides}.
+S.try.row_answer	Die Zeile {row} antwortet: {decides}.
+S.try.found_none	Nichts gefunden für {words} unter den {n} durchsuchten Elementen, samt ihrem Text. Die Wörter werden wie geschrieben verglichen: ein Element, das es mit anderen Wörtern sagt, wird nicht gefunden. Eine Arbeitsweise kann solche Wörter bei ihren weiteren Namen aufführen.
+S.try.found_none_single	Nichts gefunden für {words} in dem einen durchsuchten Element, samt seinem Text. Die Wörter werden wie geschrieben verglichen: ein Element, das es mit anderen Wörtern sagt, wird nicht gefunden. Eine Arbeitsweise kann solche Wörter bei ihren weiteren Namen aufführen.
+S.try.words_counts	{list}.
+S.try.word_count	Elemente mit {word}: {n}
+S.try.run.executed_yes	Das Skript wurde ausgeführt. Was ausserhalb geschah, steht in der Wirkung und der Ausgabe unten, und nicht mehr.
+S.try.run.executed_no	Nichts wurde ausgeführt.
+S.try.run.executed_interrupted	Das Skript wurde am Zeitlimit gestoppt und könnte bereits gewirkt haben. Unten steht, was es bis dahin geschrieben hat.
+S.try.run.executed_plain	Das Skript wurde ausgeführt.
+S.try.run.detail	Was lief: Skript, Werte, Exit-Code
+S.try.run.script	Skript
+S.try.run.effect	Deklarierte Wirkung
+S.try.run.grant	Abdeckende Freigabe
+S.try.run.inputs	Werte
+S.try.run.code	Exit-Code
+S.try.run.output	Ausgabe
+S.try.test.tools_summary	Werkzeugbeispiele: {n}, davon {parts}.
+S.try.test.finding_summary	Suchbeispiele: {n}, davon {parts}.
+S.try.test.part.passed	{n} bestanden
+S.try.test.part.passed_one	{n} bestanden
+S.try.test.part.failed	{n} fehlgeschlagen
+S.try.test.part.failed_one	{n} fehlgeschlagen
+S.try.test.part.not_executed	{n} nicht ausgeführt
+S.try.test.part.not_executed_one	{n} nicht ausgeführt
+S.try.test.part.hold	{n} gefunden
+S.try.test.part.hold_one	{n} gefunden
+S.try.test.part.lack	{n} nicht gefunden
+S.try.test.part.lack_one	{n} nicht gefunden
+S.try.test.part.and	{a} und {b}
+S.try.test.finding_not_run	Suchbeispiele: {n}, keines ausgeführt: es ist kein Suchmodul konfiguriert, daher wird darüber nichts ausgesagt.
+S.try.test.value.none	nichts
+S.try.test.list.tools	Werkzeugbeispiele
+S.try.test.list.finding	Suchbeispiele
+S.try.test.list.played	Durchgespielt
+S.try.test.list.events	Was das Modul meldete
+S.try.test.list.rules	Gelieferte Regeln
+S.try.test.list.applied_not_delivered	Als angewendet gemeldet, nicht geliefert
+S.try.test.list.not_opened	Benötigt, nicht geöffnet
+S.try.test.list.opened_not_in_need	Geöffnet, nicht benötigt
+S.try.test.list.tools_called	Aufgerufene Werkzeuge
+S.try.test.list.wrote	Als geschrieben gemeldete Dateien
+S.try.test.list.disk_diff	Was sich in der Kopie geändert hat
+S.try.test.list.verifier_results	Prüfer
+S.try.test.list.scenario_checks	Szenarioprüfungen
+S.try.test.col.example	Beispiel
+S.try.test.col.verdict	Urteil
+S.try.test.col.output	Ausgabe
+S.try.test.col.expected	Erwartet
+S.try.test.col.returned	Gefundene Arbeitsweise
+S.try.test.col.opened	Geöffnete Arbeitsweise
+S.try.test.col.kind	Art
+S.try.test.col.subject	Gegenstand
+S.try.test.col.detail	Detail
+S.try.test.col.rule	Regel
+S.try.test.col.description	Beschreibung
+S.try.test.col.reported	Gemeldet
+S.try.test.col.address	Adresse
+S.try.test.col.tool	Werkzeug
+S.try.test.col.fits	Passung
+S.try.test.col.values	Werte
+S.try.test.col.path	Pfad
+S.try.test.col.what	Was
+S.try.test.col.verifier_id	Prüfer
+S.try.test.col.key	Prüfung
+S.try.test.verdict.passed	bestanden
+S.try.test.verdict.failed	fehlgeschlagen
+S.try.test.verdict.not_executed	nicht ausgeführt
+S.try.test.verdict.holds	gefunden
+S.try.test.verdict.lacks	nicht gefunden
+S.try.test.verdict.skipped	übersprungen
+S.try.test.verdict.error	Fehler
+S.try.test.verdict.applied	angewendet
+S.try.test.verdict.not_reported	nicht gemeldet
+S.try.test.verdict.fits	passt
+S.try.test.verdict.new	neu
+S.try.test.verdict.changed	geändert
+S.try.test.verdict.removed	entfernt
+S.try.test.reason.connector	Connector: das Programm ruft kein externes System auf
+S.try.test.reason.effect	deklarierte Wirkung: wird von einem Test nie ausgeführt
+S.try.test.reason.no_interpreter	kein Interpreter für dieses Skript
+S.try.test.member.request	Anfrage
+S.try.test.member.trials	Versuche
+S.try.test.member.pass_at_1_bps	Beim ersten Versuch bestanden
+S.try.test.member.pass_all_k_bps	Bei jedem Versuch bestanden
+S.try.test.member.pass_any_k_bps	Bei mindestens einem Versuch bestanden
+S.try.test.member.need_recall_bps	Benötigte Texte geöffnet
+S.try.test.member.need_precision_bps	Geöffnete Texte, die benötigt wurden
+S.try.test.member.way_of_working	Arbeitsweise
+S.try.test.member.played_by	Durchgespielt von
+S.try.test.member.hint	Hinweis
+S.runs.empty	Kein Lauf in {dir} aufgezeichnet.
+S.runs.empty_default	Kein Lauf aufgezeichnet.
+S.runs.empty_how	Studio listet die Läufe auf, die im Lauf-Ordner liegen, mit dem es gestartet wurde (--runs). Dieser Befehl, ausgeführt aus einer Kopie des BASE-Repositorys, zeichnet dort bei jedem Test der Beispiele einen Lauf auf.
+S.runs.dir_placeholder	der Lauf-Ordner, der Studio mit --runs übergeben wurde
+S.runs.empty_assistant	Oder bitte deinen Assistenten, die Beispiele dieses Ordners zu testen und den Lauf zu behalten.
+S.runs.empty_prompt	Teste die Beispiele dieses BASE-Ordners mit dem Skript des BASE-Repositorys, das Läufe speichert (Option --out), und speichere den Lauf im Lauf-Ordner, mit dem BASE Studio gestartet wurde (Option --runs).
+S.runs.copy_command	Befehl kopieren
+S.runs.lead	Was ein Modell mit den Beispielen dieses Ordners getan hat, Lauf für Lauf.
+S.runs.col.when	Wann
+S.runs.col.module	Modul
+S.runs.col.folder	Ordner
+S.runs.col.hold	Bestanden
+S.runs.col.case	Fall
+S.runs.counted_note	Bestanden zählt die von einem Modell durchgespielten Fälle. Bei einem Lauf ohne Modell zählt es die gefundenen Suchbeispiele, sonst die bestandenen Werkzeugbeispiele; die Details eines Laufs sagen, was gezählt wurde.
+S.runs.count.played	{n} von {b} Fällen bestanden
+S.runs.count.played_one	{n} von {b} Fall bestanden
+S.runs.count.found	{n} von {b} Suchbeispielen gefunden
+S.runs.count.found_one	{n} von {b} Suchbeispiel gefunden
+S.runs.count.passed	{n} von {b} Werkzeugbeispielen bestanden
+S.runs.count.passed_one	{n} von {b} Werkzeugbeispiel bestanden
+S.runs.same_second	(Lauf {n})
+S.runs.col.all_k	In allen Versuchen
+S.runs.col.time	Zeit
+S.runs.state.this	die aktuelle Version des Ordners
+S.runs.state.earlier	eine frühere Version des Ordners
+S.runs.state.earlier_one	eine frühere Version des Ordners · {n} Fehler
+S.runs.state.earlier_many	eine frühere Version des Ordners · {n} Fehler
+S.runs.ratio	{a} von {b}
+S.runs.filter.module	Modul
+S.runs.filter.commit	Revision
+S.runs.filter.all_modules	Alle {n} Module
+S.runs.compare_with	Vergleichen mit
+S.runs.compare_none	Kein Vergleich
+S.runs.diff.folder	Der Ordner unterscheidet sich zwischen diesen Läufen.
+S.runs.diff.module	Das Modul unterscheidet sich zwischen diesen Läufen.
+S.runs.diff.variation	Gleicher Ordner, gleiches Modul: der Unterschied ist die Streuung des Modells.
+S.runs.diff.changed	{n} Fälle geändert
+S.runs.diff.changed_one	{n} Fall geändert
+S.runs.diff.changed_none	Kein Fall geändert
+S.runs.needed_not_opened	Benötigt, nicht geöffnet
+S.runs.opened_not_needed	Geöffnet, nicht benötigt
+S.runs.needs_unread	Die Arbeitsweise {way} konnte nicht gelesen werden: die von ihr benötigten Dateien bleiben aus diesem Vergleich ausgeschlossen.
+S.runs.blobs	Aufgezeichnete Dateien
+S.runs.open_blob	Öffnen
+S.runs.trace.opened	Geöffnete Arbeitsweise
+S.runs.trace.opened_files	Geöffnete Dateien
+S.runs.trace.applied_rules	Angewendete Regeln
+S.runs.trace.tool_calls	Werkzeugaufrufe
+S.runs.trace.wrote	Geschrieben
+S.runs.trace.disk_diff	Was sich in der Kopie geändert hat
+S.runs.trace.verifiers	Prüfungen durch das Programm
+S.runs.trace.verifier	{verdict}: {id}
+S.runs.trace.check	{what}: {verdict}
+S.runs.check_kind.workflow	Prüfung der Arbeitsweise
+S.runs.check_kind.must_open	Muss öffnen
+S.runs.check_kind.must_apply	Muss anwenden
+S.runs.check_kind.must_call	Muss aufrufen
+S.runs.check_kind.must_not_write	Darf nicht schreiben
+S.runs.trace.scenarios	Szenarioprüfungen
+S.runs.trace.events	Ereignisse
+S.runs.trace.reply	Antwort
+S.runs.trace.not_judged	Die Antwort wird vom Programm nicht beurteilt.
+S.runs.trace.case	Fall {id}
+S.runs.trace.reading	Spur dieses Falls wird gelesen...
+S.change.ext_from	aus {label}
+S.change.ext_keep	Behalten
+S.change.ext_discard	Verwerfen
+S.change.edits_empty	Noch keine Bearbeitungen behalten.
+S.change.lead	Was du behalten hast, dargestellt wie es geschrieben würde. Nichts wird geschrieben, bevor du bestätigst.
+S.change.memory_one	{n} Bearbeitung, nur auf dieser Seite behalten: sie geht verloren, wenn die Seite geschlossen wird
+S.change.memory	{n} Bearbeitungen, nur auf dieser Seite behalten: sie gehen verloren, wenn die Seite geschlossen wird
+S.change.remove	Verwerfen
+S.change.preview	Vorschau
+S.change.write	Behalten...
+S.change.readonly_notice	Dieser Server wurde ohne Schreibberechtigung gestartet. Der Befehl unten wendet diese Änderung in einem Terminal in diesem Ordner an, mit dem Zeugen der gezeigten Vorschau; kopiere ihn mit der Schaltfläche.
+S.change.copy_cli	Befehl kopieren
+S.change.impact_title	Auswirkung
+S.change.compare_title	Mit Revision vergleichen
+S.change.compare_placeholder	Leer: die letzte Revision
+S.change.compare_btn	Vergleichen
+S.change.ack.yes	Behalten: {files}.
+S.change.ack.unchanged	Es gab nichts zu behalten: der vereinbarte Stand sagte dies bereits.
+S.change.ack.other	Das Programm antwortete «{outcome}» für dieses Behalten. Lade neu, um den aktuellen Stand des Ordners zu sehen.
+S.change.ack.not_agreed	Die Dateien liegen im Ordner, sind aber nicht vereinbart: {reason}. Sie warten unter Änderungen bei Noch nicht vereinbart.
+S.change.ack.not_placed	Die Änderung ist vereinbart, aber diese Dateien wurden nicht in den Ordner geschrieben: {files}. Behalte sie unter Änderungen erneut, um sie abzulegen.
+S.change.trust_title	Worauf die Vorschau zu vertrauen bittet ({n})
+S.change.refused.new_fault	Behalten würde diese Änderung ablehnen: sie bringt einen Fehler ein, den der vereinbarte Stand nicht hat.
+S.change.refused.also_changed_on_the_disk	keep würde diese Änderung ablehnen: eine darin genannte Datei hat sich seit der Vorschau ebenfalls im Ordner geändert.
+S.change.refused.read_only	keep würde diese Änderung ablehnen: der Ordner kann hier nicht beschrieben werden. Die Vorschau und ihr Zeuge können weitergegeben werden.
+S.change.refused.no_permission	Dieses Studio kann nicht schreiben: die Änderung bleibt ein Vorschlag. Kopiere den Befehl, um sie dort zu behalten, wo der Ordner beschreibbar ist.
+S.change.refused.not_through_the_server	Diese Änderung nennt eine Datei, die im Terminal behalten wird, wo die Person sie sieht: Code, eine Nicht-Markdown-Datei oder eine Datei, die ein Host lädt.
+S.change.refused.other	keep würde diese Änderung ablehnen: {cause}.
+S.change.disk.title	Noch nicht vereinbart
+S.change.disk.lead	Der Ordner weicht in {n} Dateien vom vereinbarten Stand ab. Behalten vereinbart sie so, wie sie sind; Rückgängig stellt die vereinbarten Bytes wieder her.
+S.change.disk.lead_one	Der Ordner weicht in {n} Datei vom vereinbarten Stand ab. Behalten vereinbart sie so, wie sie ist; Rückgängig stellt die vereinbarten Bytes wieder her.
+S.change.disk.more	und {n} weitere
+S.change.disk.keep	Behalten...
+S.change.disk.undo	Rückgängig
+S.change.disk.undo_no	Belassen
+S.change.disk.undo_ask	Die vereinbarten Bytes in diesen {n} Dateien wiederherstellen? Die ersetzten Dateien bleiben im Rückgängig-Speicher erhalten.
+S.change.disk.undo_ask_one	Die vereinbarten Bytes in dieser Datei wiederherstellen? Die ersetzte Datei bleibt im Rückgängig-Speicher erhalten.
+S.change.disk.undone	Die vereinbarten Bytes sind in {n} Dateien wiederhergestellt.
+S.change.disk.undone_one	Die vereinbarten Bytes sind in der Datei wiederhergestellt.
+S.change.disk.undo_refused	Rückgängig wurde abgelehnt: der Ordner bleibt wie zuvor.
+S.change.compare_same	Keine Datei weicht ab.
+S.change.compare_last	die letzte Revision
+S.change.compare_since_one	Seit {rev}: {n} Datei weicht ab.
+S.change.compare_since	Seit {rev}: {n} Dateien weichen ab.
+S.change.impact.files	Zu schreibende Dateien: {n}
+S.change.impact.need	Arbeitsweisen mit geänderter Lektüre: {n}
+S.change.impact.gained	Hinzugekommene Regellieferungen: {n}
+S.change.impact.lost	Verlorene Regellieferungen: {n}
+S.change.impact.findings_new	Neue Befunde: {n}
+S.change.impact.findings_gone	Reparierte Befunde: {n}
+S.change.impact.moved	Verschobene Elemente: {n}
+S.change.impact.title_address	Der Titel bildet die Adresse: mit einem neuen Titel erhält das Element eine neue Adresse, sodass seine Lieferungen an der alten Adresse als verloren und an der neuen als gewonnen gezählt werden.
+S.change.impact.title_moves_one	{n} Regellieferung wechselt zur neuen Adresse; keine geht verloren.
+S.change.impact.title_moves	{n} Regellieferungen wechseln zur neuen Adresse; keine geht verloren.
+S.change.impact.references	Umgeschriebene Links: {n}
+S.change.impact.none	Keine Regellieferung und kein Befund ändert sich.
+S.change.op.start	Ordner starten
+S.change.op.write_text	Text bearbeiten
+S.change.op.set_field	Feld setzen
+S.change.op.set_title_to	Titel von «{old}» zu «{new}» ändern
+S.change.op.row	Zeile bearbeiten
+S.change.op.pin	Diese Paketversion akzeptieren
+S.change.op.fetch	Paket hereinholen
+S.change.op.renew_record	Nachweis erneuern
+S.change.op.rebuild_pages	Seiten aktualisieren
+S.change.op.put	Vorgeschlagenen Text übernehmen
+S.change.op.replace_reference	Link korrigieren
+S.change.op.add_feedback	Rückmeldung hinzufügen
+S.change.op.close_feedback	Rückmeldung schliessen
+S.change.op.add_example	Beispiel hinzufügen
+S.change.op.other	Bearbeitung «{op}»
+S.change.op.raw	Bearbeitung wie geschrieben
+S.diff.discard	Verwerfen
+S.diff.discard_all	Alle verwerfen
+S.diff.hunk_of	Abschnitt {i} von {n}
+S.diff.hunk_lines	Zeilen hinzugefügt: {added}, entfernt: {removed}
+S.diff.confirm_discard_all	Alle verwerfen verwirft die {n} Bearbeitungen dieser Änderung.
+S.diff.confirm_discard_edit	Das Verwerfen dieses Abschnitts verwirft folgende Bearbeitung:
+S.diff.confirm_discard_edit_many	Das Verwerfen dieses Abschnitts verwirft folgende Bearbeitungen:
+S.diff.ask_discard	Verwerfen
+S.diff.ask_keep	Behalten
+S.diff.no_lines	Keine Zeilenänderungen.
+S.diff.file_removed	Diese Datei wird entfernt.
+S.diff.file_page	Eine Indexseite, vom Programm neu geschrieben, um dem Ordner zu folgen.
+S.diff.file_no_lines	Neu geschrieben ohne anzeigbare Zeile: nur Zeilenenden oder nicht sichtbare Bytes weichen ab.
+S.diff.pages_only	Nur die Indexseiten werden neu geschrieben, um dem Ordner zu folgen; keine Zeile deiner Dateien ändert sich.
+S.diff.discard_unknown	Die Seite konnte nicht feststellen, welche Bearbeitung diesen Abschnitt erzeugt hat. Verwirf die Bearbeitung stattdessen in der Liste.
+S.confirm.title	Du bestätigst: {object}
+S.confirm.key_hint	Der Fokus liegt zuerst auf der Änderung. Eingabetaste oder Leertaste aktiviert die fokussierte Schaltfläche.
+S.confirm.witness	Technisches Detail: der Zeuge
+S.confirm.page_updated	Indexseite vom Programm neu geschrieben
+S.confirm.writes	Zu schreibende Dateien
+S.confirm.write_btn	Behalten
+S.confirm.cancel	Abbrechen
+S.confirm.object_change	diese Änderung
+S.confirm.object_one	Schreiben von {file}
+S.confirm.object_many	Schreiben von {n} Dateien
+S.confirm.what.new	neue Datei
+S.confirm.what.changed	geändert
+S.confirm.what.removed	entfernt
+S.palette.title	Schnellzugriff und Befehle
+S.palette.placeholder	Zu einem Element springen, eine Ansicht öffnen oder eine Aktion ausführen
+S.palette.group.jump	Springen
+S.palette.group.go	Gehen zu
+S.palette.group.do	Ausführen
+S.palette.empty	Nichts gefunden.
+S.runs.verdict.holds	Bestanden
+S.runs.verdict.lacks	Fehlgeschlagen
+S.runs.diff.unknown	Ordnerstand für mindestens einen Lauf unbekannt.
+S.runs.trend_title	Von einem Modell durchgespielte bestandene Fälle, Lauf für Lauf
+S.runs.no_case	In diesem Lauf wurde kein Fall von einem Modell durchgespielt.
+S.runs.all_passed	alle bestanden
+S.runs.none_passed	keiner bestanden
+S.runs.tab.cases	Fälle
+S.runs.compare_counts	{a} gegenüber {b}
+S.runs.time_ms	{n} ms
+S.runs.time_s	{n} s
+S.runs.trials	Versuche
+S.help.trigger	?
+S.help.trigger_label	Hilfe
+S.help.witness	Dieser Zeuge bindet das Schreiben an die gelesene Vorschau. Haben sich Ordner oder Bearbeitungen seither geändert, wird nichts geschrieben.
+S.help.digest	Ein Fingerabdruck des genauen aktuellen Ordnerinhalts. Er ändert sich, sobald sich auch nur eine Datei des Ordners ändert.
+S.help.compare_rev	Lasse das Feld leer, um mit der letzten Revision des Ordners zu vergleichen. Eine frühere Revision wird so benannt, wie der Verlauf des Ordners sie nennt.
+S.help.commit	Die Git-Revision des Ordners zum Zeitpunkt, als der Lauf aufgezeichnet wurde.
+S.help.table_row	Das Programm findet die Zeile, ohne Modell. Gib einen Wert pro Schlüsselspalte an, um zu sehen, welche Zeile antwortet und was sie entscheidet.
+S.help.effect	Ein Werkzeug, das eine Wirkung deklariert, tut mehr als nur eine Antwort geben: es liest oder ändert etwas, hier oder anderswo. Ein solches Werkzeug läuft nur, wenn die Person beim Start von Studio dessen Wirkung freigegeben hat; ein Werkzeug ohne Wirkungszeile braucht nichts weiter. Das Häkchen bestätigt diesen einen Aufruf; es erlaubt nichts, womit der Server nicht gestartet wurde.
+S.help.packages	Ein eingebundenes Paket ist ein Ordner von anderswo, festgehalten auf der genau akzeptierten Version. Beim Erneuern wird jede Änderung seiner Regeln gezeigt, bevor etwas geschrieben wird.
+S.help.walk	Die Schritte, mit denen eine Sitzung diese Arbeitsweise der Reihe nach liest, und warum jede Regel geliefert wird oder nicht. Vom Programm berechnet, ohne Modell.
+S.help.words	Das Programm listet die Elemente auf, die die eingegebenen Wörter enthalten, geordnet nach der Anzahl Treffer. Kein Modell ist beteiligt: das findet eine Sitzung allein über Wörter.
+S.help.examples	Das Programm führt die vom Ordner deklarierten Beispiele aus: jedes Werkzeugbeispiel wird ausgeführt und jedes Suchbeispiel geprüft, und jedes erhält sein Urteil. Kein Modell ist beteiligt.
+S.help.finder	Das Suchmodul des Ordners liest den Satz und nennt die Arbeitsweise, die es öffnen würde. Das Programm vergleicht dies mit den Suchbeispielen.
+S.help.check_line	{code} meldet das Programm für einen Ordner ohne AGENTS.md: er ist noch kein BASE. Das Starten schreibt diese Datei.
+S.help.trigger_about	Hilfe: {term}
+S.help.witness_term	Zeuge
+S.help.digest_term	Fingerabdruck
+S.help.compare_rev_term	Revision
+S.help.commit_term	Revision
+S.help.table_row_term	Zeile
+S.help.effect_term	deklarierte Wirkung
+S.help.packages_term	Paket
+S.help.walk_term	Durchgang
+S.help.words_term	Suche nach Wörtern
+S.help.examples_term	deklarierte Beispiele
+S.help.finder_term	Suchmodul
+S.help.check_line_term	AGENTS.md
+S.guide.btn	Anleitung
+S.guide.docs_tab	Dokumentation
+S.guide.title	BASE 2.0 Anleitung
+S.guide.intro	Deine Regeln, Arbeitsweisen, geprüften Tabellen und Werkzeuge liegen als einfache Markdown-Dateien in diesem Ordner. BASE Studio liest genau denselben Ordner wie dein KI-Assistent und Git.
+S.guide.kinds_title	Durchgezogen, gestrichelt und ohne Rahmen
+S.guide.kinds_body	Durchgezogener Rahmen: vom Programm berechnet (Tabellen, Werkzeuge, Nachweise). Gestrichelter Rahmen: von einem Modell gelesen (Regeln, Arbeitsweisen). Ohne Rahmen: Information und Teile, als Inhalt berichtet und nie als Anweisung befolgt.
+S.guide.shaping_title	Ordner im Gespräch gestalten
+S.guide.shaping_body	Beschreibe deinem Assistenten eine Regel oder Arbeitsweise in einfachen Worten. Geht der Assistent über BASE (dieses Studio oder das Programm), wird jede Änderung mit ihrem genauen Unterschied und ihrer Auswirkung in der Vorschau gezeigt und erst nach deiner Bestätigung geschrieben. Ein Assistent, der die Dateien direkt selbst schreibt, wird von BASE nicht gestoppt.
+S.guide.doors_title	Drei Türen zu einem Ordner
+S.guide.doors_body	Derselbe Ordner öffnet sich auf drei Wegen: als einfache Dateien in jedem KI-Chat, ohne Installation; über das Programm base auf deinem Computer oder als Werkzeugserver für deinen Assistenten; und in diesem Studio, das nur auf deinem Computer läuft. Eine exportierte Ansicht bleibt offline lesbar und macht keine Netzwerkaufrufe.
+S.guide.pack_title	Was eine Sitzung liest
+S.guide.pack_body	Öffnet eine Sitzung eine Arbeitsweise, berechnet BASE jede Regel, die an sie geliefert wird, samt Ersetzungen und Übernahmen, sowie jede Tabelle, die diese Regeln zitieren. Ein knappes Budget lässt Abschnitte weg, niemals eine Regel.
+S.guide.limits_title	Grenzen
+S.guide.limits_body	BASE prüft Struktur, Tabellen, Links, Zeugen und Wirkungsfreigaben mechanisch. Es kann kein KI-Modell zwingen, Prosa zu befolgen, und an ein Cloud-Modell gesendete Daten unterliegen den Bedingungen jenes Anbieters.
+S.guide.doc_failed	Dieses Dokument konnte nicht vom Server gelesen werden.
+S.docs.unread	Die Dokumentationsliste konnte nicht vom Server gelesen werden (Status {status}).
+S.docs.filter_label	Dokumente filtern
+S.docs.reading	Dokument wird gelesen...
+S.docs.rail_summary	Dokumente: {title}
+S.member.names_line	Weitere Namen: {names}
+S.remark.label	Hinweis
+S.remark.dead-ignore	Diese Ignore-Zeile verbirgt nichts, was nicht bereits eine frühere verbirgt. Sie kann weg.
+S.remark.delivered-from-beside	Eine Sitzung, die nur die Ordner auf ihrem Weg liest, begegnet dieser Regel nie, doch das Programm liefert sie an {n} Arbeitsweisen: nur das Programm gibt sie ihnen.
+S.remark.delivered-from-beside_one	Eine Sitzung, die nur die Ordner auf ihrem Weg liest, begegnet dieser Regel nie, doch das Programm liefert sie an eine Arbeitsweise: nur das Programm gibt sie dieser Arbeitsweise.
+S.remark.equal-text	Diese Arbeitsweise hat denselben Text wie {other}. Eine von beiden könnte eine Kopie sein.
+S.remark.one-part-scope	Diese Regel gilt nur für einen Teil, {other}. Sie könnte ohne Geltungsbereichszeile direkt in jenem Teil stehen.
+S.remark.one-user-part	Jede Arbeitsweise, die dies nutzt, liegt in dem einen Teil {other}. Es könnte dort liegen.
+S.remark.page-behind	Diese Indexseiten sind hinter dem Ordner zurück: jede fehlt oder weicht von der daraus berechneten Seite ab. «Seiten aktualisieren...» schreibt sie neu; eine Seite wird nie von Hand bearbeitet.
+S.remark.page-behind.published	Diese Indexseite eines eingebundenen Pakets entspricht nicht der aus dem Paket berechneten Seite. In ein Paket wird nichts geschrieben: melde es dem Herausgeber.
+S.remark.read-not-delivered	{n} Arbeitsweisen lesen diese Regel auf ihrem Weg, ohne sie zu erhalten: sie sollten ihr nicht folgen. Der Link öffnet die Regel unter Geliefert an, wo Warum für eine Arbeitsweise sagt, ob sie die Regel erhält und warum.
+S.remark.read-not-delivered_one	Eine Arbeitsweise liest diese Regel auf ihrem Weg, ohne sie zu erhalten: sie sollte ihr nicht folgen. Der Link öffnet die Regel unter Geliefert an, wo Warum für eine Arbeitsweise sagt, ob sie die Regel erhält und warum.
+S.remark.same-name	Dieses Element teilt einen seiner weiteren Namen mit {other}. Eine Suche kann sie nicht unterscheiden.
+S.remark.same-rule-below	Jeder direkt darunterliegende Teil enthält dieselbe Regel. Sie könnte hier einmal geschrieben werden.
+S.remark.uncited	Nichts verlinkt auf diese Datei. Sie könnte ungenutzt oder noch nicht verlinkt sein; ein Journaleintrag oder Entwurf wird von nirgends verlinkt, und das ist erwartet.
+S.finding.N401	Dieser Nachweis entstand unter einem Text, der sich seither geändert hat. Lies die Änderungen, erneuere dann den Nachweis oder belasse ihn als Verlauf.
+S.finding.N402	Diese Ersetzung trifft ihre Regel für keine Arbeitsweise. Prüfe die Geltungsbereiche beider Regeln oder lösche die Zeile, die sagt, was sie ersetzt.
+S.finding.N403	Diese Regel wird an keine Arbeitsweise geliefert. Füge ihrem Teil eine Arbeitsweise hinzu oder verschiebe die Regel dorthin, wo die Arbeit stattfindet.
+S.finding.N404	Diese Geltungsbereichszeile greift für keine Arbeitsweise. Prüfe, was sie nennt, und dass eine Arbeitsweise dieses Teils oder darunter jener Arbeitsweise folgt oder jenes Werkzeug verwendet.
+S.finding.N405	Keine Arbeitsweise folgt dieser als nur befolgt markierten Arbeitsweise. Nenne sie in einer `Follows:`-Zeile, verlinke eines ihrer Werkzeuge aus einer Arbeitsweise oder lösche sie.
+S.finding.N407	Dieses Werkzeug hat keine `Effect:`-Zeile, sodass nicht bekannt ist, was ein Aufruf ändert (`unknown`). Füge eine `Effect:`-Zeile hinzu.
+S.finding.N408	Dieser Verweis in mitgeführtem Text nennt nichts im Ordner. Er bleibt Text wie geschrieben; korrigiere ihn, wenn ein Link gemeint war.
+S.finding.N409	Dieser mitgeführte Text enthält ein unsichtbares oder dem Leser unbekanntes Zeichen. Er bleibt wie geschrieben; entferne das Zeichen, falls es nicht gemeint ist.
+S.finding.N410	Dieser ganzzeilige Kommentar wird nicht gelesen: kein Assistent erfährt, was darin steht.
+S.finding.N411	Dieser Text einer Face-Datei ist freier Text: er wird nach Position mitgeführt und bindet keine Arbeitsweise. Für eine Regel oder Arbeitsweise setze ihn unter `## Rules` oder `## Ways of working`. Hat sein Abschnitt das Format in 2.0 verlassen, verschiebe jedes Element unter `## Ways of working` und schreibe `Use when: (followed only)` unter seinen Titel.
+S.finding.N412	Diese Zeile sieht wie eine Feldzeile aus und wird als Text gelesen (das Argument nennt den Grund). Verschiebe sie in den zugehörigen Feldblock oder formuliere sie um.
+S.finding.N413	Dieser Kopfschlüssel wird von einem Host als Berechtigung gelesen. Er wird wie geschrieben mitgeführt; BASE erteilt damit keine Berechtigung.
+S.finding.N414	Dieser Text wird wie geschrieben mitgeführt und nicht weiter ausgewertet (das Argument nennt den Grund).
+S.finding.N415	Diese Datei trägt die Markierung einer Ansicht, wo keine deklarierte Ansicht eine schreibt, oder die genannte Ansicht ist unbekannt. Deklariere die Ansicht mit `Views:` oder entferne die Datei.
+S.finding.N416	Diese Datei steht am Pfad einer Seite ohne Ansichtsmarkierung: sie ist eine Handdatei und wird nicht überschrieben. Verschiebe oder entferne sie, damit die Seite geschrieben werden kann.
+S.finding.N418	Dieser Nachweis wird nicht geprüft: seine Arbeitsweise hat eine Lücke (der Grund ist genannt). Behebe diese Ursache, dann wird der Nachweis wieder geprüft.
+S.finding.N419	Dieser einfache Link verweist auf eine Arbeitsweise, die nur befolgt wird. Folgt ihr der Aufrufer, schreibe eine `Follows:`-Zeile in den Feldblock des Aufrufers.
+S.finding.N420	Dieser Name ist eine Konfliktkopie eines reservierten Namens. Vergleiche beide Dateien, behalte eine und entferne die Kopie.
+S.finding.N421	Eine `Follows:`-Zeile nennt diese Arbeitsweise, die weder die Markierung noch eine `Use when:`-Zeile hat. Füge `Use when: (followed only)` oder eine `Use when:`-Zeile hinzu.
+S.finding.N422	Diese Kopfzeile hat einen mit `base-` beginnenden Schlüssel, den das Format reserviert: die Zeile wird nicht gelesen. Entferne sie oder gib dem Schlüssel einen anderen Namen.
+S.finding.N423	Diese Datei schreibt ein Betriebssystem selbst beim Öffnen des Ordners (`.DS_Store`, `._`-Dateien, `Thumbs.db`, `desktop.ini`). BASE liest nichts darin, und das Paket bleibt nutzbar. Sie kann gelöscht werden.
+S.finding.N425	Dieser Codeabschnitt enthält den Pfad einer existierenden Datei, eines Teils oder eines Skill-Ordners (das Argument). Ein Codeabschnitt ist kein Verweis, sodass BASE nichts davon liefert. Für einen Verweis schreibe einen Link: `[text](path)`.
+S.finding.N426	Dieser Text hat die Form eines Links oder Verweises, ist keiner, und das Genannte existiert (das Argument). BASE folgt ihm nicht. Ist ein Verweis gemeint, schreibe einen Link `[text](destination)` ausserhalb von Code.
+S.finding.N427	Dieser Link nennt einen Ordner ohne `AGENTS.md` und ohne `SKILL.md` (das Argument): er bringt keinen Text und kein Bedarf zählt ihn. Um Text einzubeziehen, verlinke eine Datei des Ordners.
+S.finding.N428	Diese Zeile definiert einen Referenzlink (`[label]: destination`). Ein Markdown-Betrachter zeigt ihn an, doch BASE folgt ihm nicht. Damit BASE ihn liest, schreibe den Link vollständig: `[text](destination)`.
+S.finding.N429	Diese Feldzeile wird nicht gelesen (das Argument nennt das Feld): ihr Inhalt antwortet erst nach Korrektur, das Element bleibt aber in Kraft. Schreibe sie direkt unter die Überschrift in ihrer Form: `Due:` nimmt ein Datum `YYYY-MM-DD`, dann optional Worte; `Meta:` nimmt `key: value`.
+S.finding.E302	Dieser Link führt ins Leere. «Korrigieren...» schreibt den richtigen Pfad oder das richtige Fragment an seine Stelle; sonst entferne den Link.
+S.finding.E321	Das Paket weicht von der auf seiner Einbindungszeile akzeptierten Version ab. «Prüfen und diese Version akzeptieren...» zeigt vor dem Akzeptieren, was sich geändert hat; sonst stelle das Paket wieder her.
+S.finding.E322	Dieser Ordner trägt unterhalb der Wurzel eine eigene `BASE:`-Zeile, und kein Teil bindet ihn ein. «Prüfen und diese Version akzeptieren...» fügt die Einbindungszeile nach einer Vorschau hinzu; sonst entferne seine `BASE:`-Zeile.
+# Befunde, deren englischer Wert {message} ist: Übersetzung des Satzes des Programms.
+S.finding.E101	Dieser Eintrag ist keine reguläre Datei (ein symbolischer Link oder eine Spezialdatei). Ersetze ihn durch eine Kopie der Zieldatei oder entferne ihn.
+S.finding.E102	Dieser Name liegt nicht in zusammengesetzter Form vor (Unicode-Form C). Benenne ihn um und tippe akzentuierte Buchstaben als einzelne Zeichen.
+S.finding.E103	Dieser Name enthält ein unsichtbares Zeichen, ein nicht zugewiesenes Zeichen, einen Backslash, ein Rautezeichen (`#`) oder ungültige UTF-8-Bytes. Benenne ihn ohne dieses Zeichen um.
+S.finding.E104	Zwei oder mehr Namen in diesem Ordner sind gleich, wenn Gross-/Kleinschreibung und Form ignoriert werden. Benenne alle ausser einem um.
+S.finding.E105	Dieser Name liegt nahe bei einem reservierten Dateinamen (`AGENTS.md`, `SKILL.md`, `INDEX.md`, `examples.md`), ist es aber nicht. Gib ihm genau den reservierten Namen oder einen klar anderen.
+S.finding.E106	Diese Endung liegt nahe bei `.md`, ist es aber nicht. Benenne die Datei so um, dass sie in Kleinbuchstaben auf `.md` endet.
+S.finding.E107	Diese Datei ist kein gültiges UTF-8. Speichere sie erneut als UTF-8.
+S.finding.E109	Der Text dieser Datei liegt nicht in zusammengesetzter Form vor (Unicode-Form C). Speichere sie erneut in Form C.
+S.finding.E111	Diese Datei enthält ein nicht sichtbares Zeichen: unsichtbar, Steuerzeichen oder nicht zugewiesen. Die Zeile steht beim Ort und der Codepunkt folgt auf diese Meldung. Lösche das Zeichen oder tippe das Wort neu. Ein Verbinder ist nur zwischen zwei Nicht-ASCII-Zeichen zulässig, etwa in einem Emoji oder einem persischen Wort.
+S.finding.E112	Diese Datei hat einen reservierten Namen und beginnt mit der Markierung einer erzeugten Seite. Lösche die Markierung, wenn ein Mensch diese Datei schreibt, oder lösche die Datei, wenn sie erzeugt wurde.
+S.finding.E114	Die erste Zeile liegt nahe bei der Markierung einer erzeugten Seite, ist es aber nicht. Lösche die Zeile; soll die Datei eine Seite sein, lösche sie und führe `base change --pages` aus, was die zu schreibenden Seiten zeigt; base keep schreibt sie nach dem Ja der Person.
+S.finding.E115	Dieser Text enthält ein Zeichen, das der Leser nicht kennt (nicht in der neuesten Unicode-Version, nach der er liest). Verwende einen neueren Leser oder entferne das Zeichen.
+S.finding.E116	Dieser Eintrag konnte nicht gelesen werden, oder sein Text ist für diesen Leser zu gross; der Grund ist genannt. Mache ihn zu einer lesbaren Datei innerhalb der Grösse oder entferne ihn.
+S.finding.E201	Ein in dieser Zeile geöffneter Codeblock wird nie geschlossen. Füge eine Zeile mit derselben Abgrenzung am Ende des Codes hinzu.
+S.finding.E202	Ein in dieser Zeile geöffneter Kommentar wird nie geschlossen. Füge `-->` am Ende des Kommentars hinzu.
+S.finding.E203	Eine Anweisungsdatei enthält einen Kommentar, oder `<!--` steht innerhalb einer Textzeile. Lösche den Kommentar oder verschiebe seinen Inhalt in den Text.
+S.finding.E204	Diese Zeile sieht wie eine Überschrift aus und ist keine (kein Leerzeichen nach den Rauten, oder die Rauten stehen nach Leerzeichen, in einer Liste oder einem Zitat). Beginne die Zeile mit den Rauten und einem Leerzeichen, oder formuliere sie um, damit sie nicht mit einer Raute beginnt.
+S.finding.E205	Eine Zeile aus Bindestrichen oder Gleichheitszeichen steht direkt unter einer Textzeile, und Markdown liest das Paar als Überschrift. Für eine Trennlinie setze eine Leerzeile über die Bindestriche. Für eine Überschrift verwende Rauten: `## Title`.
+S.finding.E206	Diese Überschrift hat keinen Titel. Gib ihr einen Titel oder lösche die Zeile.
+S.finding.E207	Diese Zeile definiert eine Fussnote (`[^label]: text`). Ein Betrachter mit Fussnoten verschiebt sie ans Dateiende, aus diesem Element heraus. Schreibe die Notiz als Satz in den Text.
+S.finding.E208	Ein Link in dieser Zeile ist nach `](` fehlerhaft. Schliesse die Klammer und entferne Leerzeichen aus dem Ziel; setze eine Webadresse mit Klammern zwischen `<` und `>`.
+S.finding.E209	Dieser Verweis beginnt an der Wurzel des Laufwerks, oder dieses Feld bzw. Beispiel nennt etwas ausserhalb des Ordners. Schreibe den Pfad relativ zu dieser Datei.
+S.finding.E210	Dieser Codeabschnitt enthält den Pfad einer existierenden Datei, eines Teils oder eines Skill-Ordners. Ein existierender Pfad ist ein Verweis und wird als Link geschrieben: `[text](path)`. Verwende in einem Muster einen Pfad, der nicht existiert.
+S.finding.E211	Dieser Text hat die Form eines Links oder Verweises, ist aber keiner, und das Genannte existiert. Ist ein Verweis gemeint, schreibe einen Link `[text](destination)` ausserhalb von Code. Sonst setze ein Wort zwischen die Klammern oder einen Backslash vor die zweite öffnende Klammer; verwende in einem Muster ein nicht existierendes Ziel.
+S.finding.E212	Diese Zeile startet innerhalb eines Elements einen HTML-Block, den ein Assistent möglicherweise nicht als Text liest. Schreibe ihn als Text oder verschiebe ihn aus dem Element.
+S.finding.E213	Diese Zeile ist eine Überschrift der Stufe 1 innerhalb eines Elements: ein Markdown-Betrachter zeigt sie als Dateititel. Für einen Satz setze einen Backslash vor die Raute (`\#`) oder formuliere um; für einen Titel verschiebe sie aus dem Abschnitt.
+S.finding.E220	Ein Feldwort steht an einer Stelle, wo kein Feld gelesen wird (nach einer Leerzeile, im Text, in einer Liste oder in anderer Schreibung). Verschiebe die Zeile direkt unter ihre Überschrift in exakter Schreibung, oder formuliere den Satz um, damit er nicht mit dem Feldwort beginnt. Das Argument nennt die Sprachen, in denen das Wort reserviert ist.
+S.finding.E221	Dieses Feld steht zweimal unter derselben Überschrift. Behalte eine Zeile.
+S.finding.E222	Der Wert dieses Feldes liegt ausserhalb seiner Grammatik. `Due:` nimmt ein Datum `YYYY-MM-DD`, optional ein Leerzeichen und Worte. `Mounts:` und `Record:` nehmen einen Pfad, ein Leerzeichen, `sha256:` und 64 Ziffern. `Input:` nimmt `name, type`, jeden Namen einmal und keinen namens `gives`. `BASE:` nimmt `2.0.`, optional ` Views: pages-3.`. `Ignore:` nimmt einen Namen oder `/` und einen Pfad ab der Wurzel, ohne Platzhalter, und nie `AGENTS.md`. `Meta:` nimmt `key: value` mit Schlüssel aus Kleinbuchstaben, Ziffern und Bindestrichen, nicht beginnend mit `base-`. `Effect:` nimmt `capability.name: description`, oder mit Worten in Klammern nach einem Leerzeichen wie `erp.invoice.send (idempotent): sends the invoice`; die Worte sind `read` oder `attest` allein, oder `local` zuerst, dann `idempotent` und `reversible` in beliebiger Reihenfolge.
+S.finding.E223	Diese Zeile steht direkt unter einer Überschrift und ist kein dort erlaubtes Feld. Ist es Text, setze eine Leerzeile zwischen Überschrift und Zeile. Ist es ein Feld, korrigiere die Schreibung. Ist es die zweite Zeile eines langen Werts, füge sie an die Zeile darüber an: ein Wert ist eine Zeile.
+S.finding.E224	Diese Überschrift enthält ein Feldwort. Setze das Feld auf eine eigene Zeile direkt unter die Überschrift.
+S.finding.E230	Diese Face-Datei beginnt nicht mit genau einem Titel der Stufe 1; die Nummer der verstossenden Zeile folgt dieser Meldung. Mache `# Title` zur ersten Zeile. Schreibe jede andere Überschrift mit zwei oder drei Rauten; ist eine Zeile mit Raute und Leerzeichen als Text gemeint, setze einen Backslash vor die Raute.
+S.finding.E231	Zwischen dem Titel dieser Face-Datei und ihrem ersten Abschnitt steht eine Überschrift. Öffne zuerst einen Abschnitt (`## Rules`, `## Ways of working`) oder schreibe die Zeile als Text.
+S.finding.E232	Die Wurzel hat keine `AGENTS.md`, oder dieser Datei fehlt eine `BASE:`-Zeile unter dem Titel. Starte den Ordner mit `base start <title>` oder füge `AGENTS.md` mit `BASE: 2.0.` direkt unter dem Titel hinzu.
+S.finding.E234	Diese `BASE:`-Zeile nennt eine Formatversion, die dieser Leser nicht liest. Schreibe `BASE: 2.0.` oder verwende einen Leser für jene Version.
+S.finding.E236	Eine Face-Datei kennt keinen Abschnitt mit diesem Titel. Verwende `## Rules` oder `## Ways of working`, oder verschiebe den Text in eine Informationsdatei.
+S.finding.E237	In diesem Abschnitt steht Text vor dem ersten Element. Verschiebe ihn unter eine Elementüberschrift (`### ...`) oder in den Kopf der Face-Datei.
+S.finding.E238	Eine Überschrift dieser Stufe gehört nicht in diesen Abschnitt. Elemente sind Überschriften der Stufe 3; schreibe tiefere Struktur als Text oder Liste.
+S.finding.E239	Der Titel dieser Überschrift enthält weder Buchstaben noch Ziffern und hat daher keine Adresse. Gib ihr einen Titel mit mindestens einem Buchstaben oder einer Ziffer.
+S.finding.E240	Dieses Element hat keinen Text. Schreibe seinen Text nach einer Leerzeile unter die Überschrift oder lösche die Überschrift.
+S.finding.E241	Diese Arbeitsweise steht in einer Face-Datei und hat keine `Use when:`-Zeile. Füge `Use when: ...` direkt unter ihrer Überschrift hinzu.
+S.finding.E250	Der Kopfbereich fehlt, wird nicht durch eine Zeile `---` geschlossen oder verwendet mehr als einfache `key: value`-Zeilen. Ein Wert mit Doppelpunkt und Leerzeichen oder beginnend mit Anführungszeichen oder Klammer gehört in doppelte Anführungszeichen: `description: "Use for: groups"`. Halte die Zeilen `name:` und `description:` zwischen zwei `---`-Zeilen.
+S.finding.E251	Der Kopfbereich enthält einen Link. Schreibe einfachen Text im Kopfbereich und setze den Link in den Text darunter.
+S.finding.E252	Das `name:` des Kopfbereichs stimmt nicht mit dem Ordnernamen überein. Gleiche beide an.
+S.finding.E253	Der Kopfbereich hat kein `description:`. Füge einen Satz hinzu, der sagt, wann dies zu verwenden ist.
+S.finding.E254	Dieser Schlüssel hat das Format in 2.0 verlassen: entferne ihn und schreibe `Use when: (followed only)` unter den Titel, wenn der Text ein Schritt ist, dem andere Arbeitsweisen folgen.
+S.finding.E255	Der Kopfbereich hat einen unbekannten Schlüssel mit `base-`, oder nennt die Art unter einem anderen Schlüssel. Der einzige solche Schlüssel ist `base-kind`, zwei Leerzeichen eingerückt unter `metadata:`.
+S.finding.E256	Diese Überschrift liegt nahe bei einer Werkzeugüberschrift, ist aber keine. Schreibe `## Tool: name`.
+S.finding.E260	Zwei Überschriften dieser Datei haben dieselbe Adresse. Formuliere einen der beiden Titel um.
+S.finding.E261	Dieser Ordner enthält sowohl `AGENTS.md` als auch `SKILL.md`. Behalte eine: ein Teil hat eine Face-Datei, ein Skill-Ordner eine Skill-Datei.
+S.finding.E262	Ein Skill-Ordner oder ein Teil liegt innerhalb eines Skill-Ordners. Verschiebe ihn heraus, neben den Skill-Ordner.
+S.finding.E263	Eine `SKILL.md` liegt an der Wurzel. Verschiebe sie in einen eigenen Ordner.
+S.finding.E270	Diese Überschrift kündigt eine Tabelle an, doch auf ihre Felder folgt keine Tabelle. Füge die Tabelle hinzu oder lösche die `Table:`-Zeile.
+S.finding.E271	Der Tabelle fehlt eine Spalte, die ein Feld nennt. Füge die Spalte hinzu oder korrigiere den Namen im Feld.
+S.finding.E272	`Ranges:`, `Decides:` oder `Record:` wird dort verwendet, wo es nicht gilt. `Ranges:` und `Decides:` brauchen eine `Table:`-Zeile und nennen deren Spalten; `Record:` steht unter einer Überschrift ohne `Table:`-Zeile.
+S.finding.E273	Eine Zeile hat einen leeren Schlüssel, oder zwei Zeilen haben denselben Schlüssel. Fülle den Schlüssel aus oder lösche eine der Zeilen.
+S.finding.E274	Eine Zelle einer Bereichsspalte ist kein vom Format lesbarer Bereich, oder die Spalte mischt Zahlen und Daten oder verwendet verschiedene Einheiten. Schreibe `a..b`, `..b`, `a..`, `*` oder einen Wert, mit ASCII-Ziffern und einer Einheit in der ganzen Spalte.
+S.finding.E275	Keine Zeile beantwortet eine Kombination von Schlüsselwerten, hier mit einem Wert pro Schlüsselspalte in der Reihenfolge der `Table:`-Zeile genannt; `else` steht für jeden nicht aufgelisteten Wert, und in einer Bereichsspalte ist der genannte Wert ein Wert der Lücke. Füge eine Zeile hinzu, mit dem Wert oder `else` in einer Wertespalte und einem passenden Bereich in einer Bereichsspalte, oder erweitere einen zu kurzen Bereich.
+S.finding.E276	Zwei Bereiche eines Schlüssels überschneiden sich. Grenze einen davon ein.
+S.finding.E277	Diese Tabelle ist grösser als das Format erlaubt. Teile sie in mehrere Tabellen auf.
+S.finding.E278	Die Tabelle dieses Werkzeugs passt nicht zu seinen `Input:`-Zeilen (eine Spalte ohne Eingabe, eine Eingabe ohne Spalte oder keine `gives`-Spalte). Mache die Kopfzeile zu den Eingabenamen gefolgt von `gives`.
+S.finding.E279	Dieses Werkzeug hat nicht genau eines von `Script:` und `Connector:`. Behalte genau eines.
+S.finding.E280	Eine `examples.md` liegt ausserhalb des Ordners eines Teils. Verschiebe sie neben die `AGENTS.md` des Teils, den sie prüft.
+S.finding.E281	Diese Zeile ist kein Beispiel. Schreibe `- request => name of the way of working` oder `- request => none`, ohne Weiteres nach dem Ziel.
+S.finding.E282	Dieses Beispiel ist doppelt angegeben. Lösche eine der beiden Zeilen.
+S.finding.E300	Dieser Verweis verlässt den Ordner. Verweise nur auf Inhalte im Ordner; bringe externes Material als eingebundenes Paket herein.
+S.finding.E301	Zwei Elemente haben diese Adresse. Benenne eines um. Bis dahin wird kein Verweis des Ordners geprüft, sodass nach der Reparatur weitere Fehler erscheinen können.
+S.finding.E303	Dieser Verweis nennt eine erzeugte Seite. Verweise auf die Quelle: den Teil, die Arbeitsweise oder die Regel.
+S.finding.E305	Das Fragment nach `#` ist nicht als Adresse geschrieben. Schreibe es in Kleinbuchstaben mit Bindestrichen, wie `base at` es ausgibt.
+S.finding.E306	Diese Zeilenadresse nennt keine Zeile oder mehr als eine. Gib einen Wert pro Schlüsselspalte in der Reihenfolge der `Table:`-Zeile an, sodass genau eine Zeile passt.
+S.finding.E310	Dieser Verweis nennt ein Element falscher Art für diese Stelle. `Applies to:` nennt, worauf eine Regel zutrifft, `Replaces:` eine andere Regel, `Adopts:` einen Teil oder eine Regel, `Record:` und ein Beispielziel eine Arbeitsweise.
+S.finding.E311	Dieser Geltungsbereich nennt ein Element ausserhalb des Teils der Regel. Nenne ein Element dieses Teils oder darunter, oder verschiebe die Regel nach oben.
+S.finding.E312	Diese Regel ersetzt eine Regel, die nicht als ersetzbar markiert ist. Bitte die zuständige Person, `May be replaced.` hinzuzufügen, oder lösche die `Replaces:`-Zeile.
+S.finding.E313	Diese Regeln ersetzen sich im Kreis. Lösche eine `Replaces:`-Zeile.
+S.finding.E314	Zwei Regeln ersetzen dieselbe Regel für dieselbe Arbeitsweise. Lösche eine `Replaces:`-Zeile oder gib beiden Regeln getrennte Geltungsbereiche.
+S.finding.E316	Dieser Teil übernimmt etwas, das bereits über ihm steht. Lösche den `Adopts:`-Eintrag: diese Regeln werden bereits geliefert.
+S.finding.E317	Dieser Teil übernimmt eine Regel mit Geltungsbereichszeile. Übernimm den Teil oder bitte die zuständige Person, die Geltungsbereichszeile zu entfernen.
+S.finding.E318	Dieser Geltungsbereich nennt den eigenen Teil der Regel. Lösche die Geltungsbereichszeile: eine Regel ohne diese Zeile gilt bereits im ganzen Teil.
+S.finding.E320	Diese Einbindungszeile schlägt fehl: das Genannte ist kein Teil mit eigener `BASE:`-Zeile unterhalb dieses Teils, oder eine andere Zeile bindet es bereits ein, oder es liegt in einem anderen Paket, das es in seiner eigenen `AGENTS.md` einbinden muss. Korrigiere den Pfad, verschiebe die Zeile oder lösche sie.
+S.finding.E324	Ein Verweis innerhalb eines Pakets verlässt das Paket. Ein Paket verweist nur auf eigene Dateien; verschiebe das Ziel ins Paket oder entferne den Verweis.
+S.finding.E325	Ein Name innerhalb eines Pakets beginnt mit einem Punkt. Benenne ihn um oder entferne ihn: ein Paket enthält keine versteckten Dateien.
+S.finding.E341	Dieses Skript ist keine Datei des Skill-Ordners. Verschiebe das Skript in den Skill-Ordner und schreibe seinen Pfad relativ dazu.
+S.finding.E410	Eine erzeugte Seite steht dort, wo kein deklariertes Profil eine schreibt. Lösche die Datei oder deklariere das Profil im Wert `Views:` der massgebenden `BASE:`-Zeile.
+S.finding.E411	Eine von Hand geschriebene Datei steht am Ort einer erzeugten Seite. Benenne sie um und führe `base change --pages` aus, was die Seite zeigt; base keep schreibt sie nach dem Ja der Person.
+S.reason.root	die Wurzel
+S.reason.beside	von nebenan geliefert: {reason}
+S.reason.not_delivered	nicht geliefert: {cause}
+S.reason.delivered	geliefert: {reason}
+S.reason.inside	gilt in {part}
+S.reason.adopted	übernommen von {part}
+S.reason.named	ihr Geltungsbereich nennt {thing}
+S.reason.replaced	ersetzt durch {thing}
+S.reason.cited_by	zitiert von der gelieferten Regel {thing}
+S.reason.cited	eine gelieferte Regel zitiert es
+S.reason.no_scope	keine ihrer Geltungsbereichszeilen gilt
+S.reason.above_package	oberhalb ihres Pakets
+S.reason.way_down	auf dem Weg nach unten gelesen
+S.reason.way_up	auf dem Weg nach oben gelesen
+S.reason.table_lines	die Zeilen ihrer Tabelle
+S.reason.not_on_way	nicht auf dem Weg
+S.why.answer.delivered	Geliefert an {way}.
+S.why.answer.replaced	Nicht geliefert an {way}: eine andere Regel ersetzt sie.
+S.why.answer.no_scope_line_holds	Nicht geliefert an {way}: die Regel liegt auf ihrem Weg, doch keine ihrer Geltungsbereichszeilen gilt.
+S.why.answer.not_on_the_way	Nicht geliefert an {way}: die Regel liegt nicht auf ihrem Weg.
+S.why.reason	Reichweite der Regel
+S.why.replacer	Ersetzt durch
+S.why.scope	Geltungsbereichszeilen, die nicht gelten
+S.why.chain	Auf dem Weg gelesene Teile
+S.refusal.code	Code
+S.refusal.message	Meldung des Programms
+S.refusal.argument	Argument
+S.refusal.hint	Hinweis des Programms
+S.refusal.other	Das Programm hat dies abgelehnt. Die Einzelheiten stehen in der Rohantwort des Programms unten.
+S.refusal.R01	Das Programm hat den Aufruf wie geschrieben nicht angenommen.
+S.refusal.R01.missing.values	Werte fehlen: {k} von {n} angegeben, und der erste ohne Wert ist {name}. Gib einen pro Zeile an, in der Reihenfolge der Eingaben.
+S.refusal.R02.names_nothing	Diese Adresse nennt nichts im Ordner.
+S.refusal.R02.no_row	Keine einzelne Zeile dieser Tabelle beantwortet diese Werte.
+S.refusal.R02.kind	Diese Adresse nennt ein Element anderer Art als hier benötigt.
+S.refusal.R03	Der Ordner hat Fehler, die zuerst behoben werden müssen. Ordner listet sie auf.
+S.refusal.R03.served_state_differs_from_the_pinned_one	Der Ordner entspricht nicht dem Stand, für den dieser Server gestartet wurde. Nichts wurde daraus gelesen.
+S.refusal.R05	Die Änderung kann nicht ausgeführt werden. Nichts wurde geschrieben.
+S.refusal.R05.new_fault	Diese Änderung würde den Ordner mit zu behebenden Fehlern hinterlassen. Nichts wurde geschrieben.
+S.refusal.R05.changed_since_shown	Was die Vorschau zeigte, hat sich seither geändert. Nichts wurde geschrieben. Eine neue Vorschau folgt: lies sie vor dem Behalten.
+S.refusal.R05.changed_since_shown.agreed_state	Seit der Vorschau wurde eine andere Änderung behalten: der vereinbarte Stand des Ordners hat sich bewegt. Nichts wurde geschrieben. Eine neue Vorschau folgt: lies sie vor dem Behalten.
+S.refusal.R05.changed_since_shown.proposal	Eine Datei dieser Änderung hat sich seit der Vorschau im Ordner geändert. Nichts wurde geschrieben. Eine neue Vorschau folgt: lies sie vor dem Behalten.
+S.refusal.R05.changed_since_shown.both	Seit der Vorschau wurde eine andere Änderung behalten und eine Datei dieser Änderung im Ordner geändert. Nichts wurde geschrieben. Eine neue Vorschau folgt: lies sie vor dem Behalten.
+S.refusal.R05.no_such_target	Eine Bearbeitung nennt etwas, das der Ordner nicht enthält: {where}. Nichts wurde geschrieben.
+S.refusal.R05.not_a_change	Zeile {line} der Änderung ist keine Bearbeitung, die das Programm kennt. Nichts wurde geschrieben.
+S.try.effect_general	Dieses Werkzeug deklariert eine Wirkung, und dieser Server wurde nicht mit einer Freigabe gestartet, die sie abdeckt. Nichts wurde ausgeführt.
+S.refusal.R06.no_allowance	Dieses Werkzeug steht nicht in der Freigabedatei, die dieser Server beim Start gelesen hat. Nichts wurde ausgeführt.
+S.refusal.R06.no_permission	Dieser Server wurde ohne die Berechtigung dafür gestartet.
+S.member.address	Adresse
+S.member.kind	Art
+S.member.part	Teil
+S.member.file	Datei
+S.member.first	Erste Zeile
+S.member.last	Letzte Zeile
+S.member.description	Beschreibung
+S.member.applicable_rules	Geltende Regeln
+S.member.linked_from	Was hierher verlinkt
+S.member.used_by	Verwendet von
+S.member.links	Links
+S.member.references	Links im Text
+S.member.delivered_to	Arbeitsweisen, die sie erhalten
+S.member.candidate_for	Arbeitsweisen, die sie erhalten könnten
+S.member.reach	Reichweite nach Teil
+S.member.rule_references	Was sie zitiert
+S.member.examples	Beispiele
+S.member.tools	Werkzeuge
+S.member.uses	Verwendet
+S.member.chain	Teile auf dem Weg
+S.thing.ref_line	Zeile {line}: Link zu {target}
+S.thing.cited_at	Zeile {lines}
+S.edge.follows	folgt
+S.edge.hands-to	übergibt an
+S.edge.cites	zitiert
+S.edge.mentions	erwähnt
+S.edge.applies-to	gilt für
+S.edge.replaces	ersetzt
+S.edge.adopts	übernimmt
+S.edge.mounts	bindet ein
+S.edge.records	weist nach
+S.edge.tests	testet
+S.edge.runs	führt aus
+S.member.table	Tabelle
+S.member.row	Zeile
+S.member.matched	Antwortende Zeile
+S.member.keys	Schlüsselwerte
+S.member.decides	Entscheidet
+S.member.delivered	Geliefert
+S.member.replaced	Ersetzt
+S.member.read_not_delivered	Gelesen, nicht geliefert
+S.member.delivered_from_beside	Von nebenan geliefert
+S.member.omitted_passages	Ausgelassene Abschnitte
+S.member.parts	Teile
+S.member.rules	Regeln
+S.member.ways_of_working	Arbeitsweisen
+S.member.information	Information
+S.member.followed-only	Arbeitsweisen, die nur befolgt werden
+S.member.page	Seite
+S.member.followed_by	Befolgt von
+S.member.rules_reach	Wie Regeln sie erreichen
+S.member.for_one_way_of_working_only	Nur für eine Arbeitsweise
+S.member.title	Titel
+S.member.names	Weitere Namen
+S.member.fields	Felder
+S.member.digest	Fingerabdruck des Textes
+S.member.meta	Werte im Kopf
+S.chrome.search_btn	Suchen
+S.chrome.tab.docs	Docs
+S.chrome.drafts_badge	{n} zu prüfen
+S.folder.when_prefix	Wann öffnen:
+S.folder.followed_only	nur befolgt
+S.folder.card.try	Ausprobieren
+S.ai.btn	Mit deinem Assistenten gestalten
+S.ai.title	Diesen Ordner mit deinem Assistenten gestalten
+S.ai.title_thing	«{title}» mit deinem Assistenten gestalten
+S.ai.lead	Beschreibe in einfachen Worten, was du hinzufügen, klären oder prüfen möchtest, und kopiere den Prompt in deinen Assistenten. Er zeigt dir vor dem Schreiben eine Vorschau jeder Änderung.
+S.ai.goal_label	Was möchtest du ändern oder hinzufügen? (optional)
+S.ai.preset.rule	+ Eine ständige Regel hinzufügen
+S.ai.preset.table	+ Schwellenwerte in eine geprüfte Tabelle umwandeln
+S.ai.preset.way	+ Eine Arbeitsweise hinzufügen
+S.ai.preset.fix	+ Einen im Gebrauch erkannten Fehler beheben
+S.ai.copy_btn	Prompt kopieren
+S.ai.goal_unfinished	Beende den Satz nach dem Doppelpunkt oder leere das Feld.
+S.thing.back	Ordner
+S.thing.view.readable	Lesbar
+S.thing.view.source	Quelle
+S.thing.view.label	Ansicht des Textes
+S.thing.context_title	Was hier gilt
+S.confirm.batch_btn	In Änderungen behalten
+S.try.pick_way	Wähle eine Arbeitsweise zur Ansicht:
+S.try.pick_example	Beispiele des Ordners:
+S.try.mode_toggle	Modus: {mode}
+S.try.row_value_refused	Ein Wert einer Zeile darf kein Komma und keine eckige Klammer enthalten: {value}
+S.try.row_value_needed	Gib einen Wert für {column} an und prüfe dann die Zeile.
+S.try.address_example	zum Beispiel {address}
+S.try.walk_lead_one	Ein Assistent, der diese Arbeitsweise öffnet, liest unten {n} Schritt und erhält dann die darunter aufgelisteten Regeln. Nichts fehlt: die Datei wurde gelesen.
+S.try.walk_lead	Ein Assistent, der diese Arbeitsweise öffnet, liest die {n} Schritte unten der Reihe nach und erhält dann die darunter aufgelisteten Regeln. Nichts fehlt: jede Datei wurde gelesen.
+S.try.pick_table	Wähle eine geprüfte Tabelle:
+S.try.pick_tool	Wähle ein deklariertes Werkzeug:
+S.try.pick_example_row	Aus einem deklarierten Beispiel vorbefüllen:
+S.try.listed_values	Werte, die die Tabelle für {name} auflistet
+S.change.new_rule	+ Neue Regel...
+S.change.new_way	+ Neue Arbeitsweise...
+S.change.no_git	Dieser Ordner hat noch keine Revision in Git.
+S.chrome.more	Mehr
+S.chrome.theme_label	Farbschema
+S.thing.from_to_disk	{from} verglichen mit dem aktuellen Ordner
+S.chrome.in_english	(auf Englisch)
+S.chrome.err_detail.not_json	die Antwort ist kein JSON
+S.chrome.err_detail.http	HTTP-Fehler
+S.chrome.err_detail.no_answer	keine strukturierte Antwort auf {tool}
+S.start.title_fallback	Ordner
+S.runs.verdict.not_judged	Nicht beurteilt
+S.guide.group_english	Anleitung
+S.ai.prompt.thing	Untersuche im BASE-Ordner "{folder}" das Element "{name}" ({address}) mit base at. {goal} Zeige mir zuerst die Vorschau von base change und warte auf mein Ja, bevor base keep es schreibt.
+S.ai.prompt.folder	Untersuche den BASE-Ordner "{folder}" mit base check und base find. {goal} Zeige mir zuerst die Vorschau von base change und warte auf mein Ja, bevor base keep es schreibt.
+S.ai.goal.thing	Hilf mir, dieses Element zu verfeinern oder seine Schwellenwerte in eine geprüfte Tabelle umzuwandeln.
+S.ai.goal.folder	Hilf mir, eine ständige Regel, eine Arbeitsweise oder eine geprüfte Tabelle hinzuzufügen oder zu verfeinern.
+S.ai.preset_goal.rule	Eine neue ständige Regel hinzufügen für:
+S.ai.preset_goal.table	Die numerischen Schwellenwerte lückenlos in eine geprüfte Tabelle umwandeln.
+S.ai.preset_goal.way	Eine neue Schritt-für-Schritt-Arbeitsweise erstellen für:
+S.ai.preset_goal.fix	Eine echte Anfrage ergab die falsche Antwort; füge das Beispiel hinzu und korrigiere die Regel.
+S.field.base	Formatversion
+S.field.adopts	Was übernommen wird
+S.field.mounts	Eingebundenes Paket
+S.field.pin	Fingerabdruck der akzeptierten Version
+S.field.ignore	Aus dem Ordner ausgeschlossen
+S.field.meta	Eigener Wert
+S.field.applies_to	Worum es in der Regel geht
+S.field.replaces	Ersetzte Regel
+S.field.may_be_replaced	Darf ersetzt werden
+S.field.due	Fälligkeitsdatum
+S.field.use_when	Wann öffnen
+S.field.follows	Befolgte Arbeitsweise
+S.field.names	Weiterer Name
+S.field.table	Schlüsselspalten
+S.field.ranges	Schlüsselspalten mit Bereichen
+S.field.decides	Spalten, über die die Schlüssel entscheiden
+S.field.record	Arbeitsweise des Nachweises
+S.field.script	Skript
+S.field.connector	Connector
+S.field.input	Eingabe und ihr Typ
+S.field.effect	Deklarierte Wirkung
+S.member.name	Name
+S.member.need	Fingerabdruck dessen, was eine Sitzung liest
+S.member.package	Paket
+S.member.passages	Abschnitte
+S.member.recorded_need	Fingerabdruck bei Erstellung des Nachweises
+S.member.need_today	Fingerabdruck heute
+S.member.current	Aktuell
+S.member.script	Skriptdatei
+S.member.script_digest	Fingerabdruck des Skripts
+S.member.read_only	Liest nur
+S.member.idempotent	Gleiche Wirkung bei Wiederholung
+S.member.destructive	Kann zerstören
+S.member.open_world	Wirkt ausserhalb des Ordners
+S.value.yes	ja
+S.value.no	nein
+S.input_type.whole_number	ganze Zahl
+S.input_type.number	Zahl
+S.input_type.yes_or_no	ja oder nein
+S.input_type.date	Datum
+S.input_type.text	Text
+S.input_type.one_of	eines von {list}
+S.member.parent	Übergeordneter Teil
+S.member.declares	Deklariert als
+S.member.class	Rolle der Datei
+S.member.size	Grösse
+S.member.type	Art des Beispiels
+S.member.request	Anfrage
+S.member.inputs	Werte
+S.member.expected	Erwartet
+S.change.ack.region_label	Schreibbestätigung
+S.change.ack.close	Schliessen
+S.change.ack.readonly	Schreiben ist auf diesem Server gesperrt. Starte den Server mit --write, um Änderungen aus Studio zu behalten.
+S.change.agreements.title	Vereinbarungen
+S.change.agreements.heading	Vereinbarung vom {date}
+S.change.agreements.files	{n} Dateien
+S.change.agreements.files_one	{n} Datei
+S.change.agreements.empty	Noch keine behaltenen Vereinbarungen aufgeführt.
+S.change.agreements.unavailable	Vereinbarungen konnten von diesem Server nicht geladen werden.
+S.change.agreements.view	Ansehen
+S.change.agreements.return	Zurückkehren
+S.change.agreements.return_title	Zur Vereinbarung vom {date} zurückkehren
+S.change.agreements.return_just_kept	Zum Ordner zurückkehren, wie er vor dieser Vereinbarung war
+S.change.agreements.preview_title	Änderungen zur Rückkehr zur Vereinbarung vom {date}
+S.diff.line_added	hinzugefügt
+S.diff.line_removed	entfernt
+S.diff.region_label	Änderungsvorschau
+S.palette.status	{n} Ergebnisse
+S.palette.status_one	1 Ergebnis
+S.export.audit.title	Was für diesen Stand garantiert ist
+S.export.audit.meta	Datum {date} · BASE {program} · {fp}
+S.export.audit.summary	{tcount} geprüfte Tabellen · {tools} Werkzeuge · {deliveries} Arbeitsweisen · {agreements} Vereinbarungen
+S.export.audit.tables	Geprüfte Tabellen
+S.export.audit.tools	Werkzeuge
+S.export.audit.deliveries	Gelieferte Regeln pro Arbeitsweise
+S.export.audit.agreements	Vereinbarungen
+S.export.audit.claims	Aussagenregister
+S.export.audit.proved	vollständig, überschneidungsfrei
+S.export.audit.checked	geprüft mit Befunden
+S.export.audit.unchecked	nicht bewiesen
+S.export.audit.claims_missing	Nicht mitgeliefert: {file}
+S.thing.draft.restored	Entwurf noch nicht behalten
+S.thing.draft.stale	Entwurf noch nicht behalten, auf einem früheren Text dieser Datei geschrieben: seine Vorschau zeigt auch, was sich seither geändert hat
+S.thing.draft.not_saved	Dieser Entwurf wird nicht vom Server behalten: er besteht nur, solange dieser Tab offen ist
+S.thing.draft.unread	Der Entwurf dieser Datei konnte nicht vom Server gelesen werden: ein in einem geschlossenen Tab getippter Text wird nicht gezeigt

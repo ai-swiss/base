@@ -1,0 +1,24 @@
+id	operation	condition	call	since	withdrawn-in
+no-base-folder	find at why run test	the state is none (R03 no BASE folder)	null	2.0	
+first-meeting	*	the state line first meeting stands	["change"]	2.0	
+replaced-elsewhere	*	the state line agreed state replaced elsewhere stands	["change"]	2.0	
+proposal-waiting	find at check change	a proposal of this user waits under .proposed/	["change", "--put", "<path>=.proposed/<path>.txt", ...], one pair per waiting file, sorted by path	2.0	
+not-a-waiting-proposal	find at check change	a file of .proposed/ is announced as not counted as a waiting proposal	null	2.0	
+not-agreed	*	the line not yet agreed, no agreed state yet or agreed state unreadable stands	["change"]; null in case 2 of the agreed state under git	2.0	
+no-kernel	find at check change	no kernel is found in the root face	null	2.0	
+set-aside	find at why	a query on a partial state	null	2.0	
+find-rows	find	find gives a row	null; where the catalogue is cut, the same call with --limit <catalogue_total>	2.0	
+find-none	find	find gives no row	null; where the catalogue is cut, the same call with --limit <catalogue_total>	2.0	
+at-way	at	at on a way of working	null	2.0	
+at-information	at	at on an information file, a passage or a table	null	2.0	
+change-print	change start	change prints a proposal with a witness	["keep", <witness>] and the arguments of the print; for a text change wrote to a waiting file, --put <path>=.proposed/<path>.txt	2.0	
+change-stopped	change	change is refused, or prints keep would be refused:	after a print with no argument or --only, where this user owns every file it would return, ["undo", <witness>] and the --only of the print; after R05 not met here on --pages, ["change"]; else null	2.0	
+unchanged	change keep undo	no difference from the agreed state; keep or undo answers unchanged	null; after undo with the witness of a kept change, ["change", "--back", <witness>]	2.0	
+keep-done	keep	keep answers kept	["change", "--back", <witness>]	2.0	
+keep-not-agreed	keep	keep answers placed, not agreed	null	2.0	
+keep-partial	keep	keep answers kept; not placed	["keep", <witness>] where a path is left blocked by another program or behind a link; else null	2.0	
+keep-refused	keep	keep is refused	null	2.0	
+undo-done	undo	undo answers returned, or returned; not returned	["undo", "--list"]	2.0	
+run-refused	run	run is refused	under R06 call not shown, ["run", <address>, <values as given>], then "--env", <name> per name and "--allowances", <file> as given, then "--expect", <run witness>; else null	2.0	
+run-result	run	run gives a result	null	2.0	
+tidy	check at	a notice or a remark carries a repair	null	2.0	

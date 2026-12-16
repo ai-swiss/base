@@ -1,0 +1,19 @@
+{"n": 39, "ouverts": ["agents/immo__etats-des-lieux.md", "agents/immo__contentieux-locatif.md"], "decision": {"issue": "changer", "destinations": ["immo:contentieux-locatif/rappel-loyer-premier-retard"]}}
+{"n": 40, "ouverts": ["agents/assurance__souscription-particuliers.md", "agents/assurance__medecin-conseil.md"], "decision": {"issue": "changer", "destinations": ["assurance:souscription-particuliers/examiner-questionnaire-sante-affection-declaree"]}}
+{"n": 41, "ouverts": ["agents/energie__raccordements.md"], "decision": {"issue": "continuer"}}
+{"n": 42, "ouverts": ["agents/groupe__communication.md", "agents/immo__charges-loyers.md", "agents/groupe__juridique.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 43, "ouverts": ["agents/energie__depannage-reseau.md", "agents/energie__chantiers.md"], "decision": {"issue": "changer", "destinations": ["energie:chantiers/facturer-degat-conduite-responsable"]}}
+{"n": 44, "ouverts": ["agents/immo__location.md", "agents/immo__contentieux-locatif.md"], "decision": {"issue": "changer", "destinations": ["immo:contentieux-locatif/comminatoire-bail-logement"]}}
+{"n": 45, "ouverts": ["agents/banque__paiements.md", "agents/banque__cartes.md"], "decision": {"issue": "changer", "destinations": ["banque:cartes/lim-modification-durable"]}}
+{"n": 46, "ouverts": ["agents/sante__admissions.md"], "decision": {"issue": "continuer"}}
+{"n": 47, "ouverts": ["agents/banque__cartes.md"], "decision": {"issue": "continuer"}}
+{"n": 48, "ouverts": ["agents/immo__charges-loyers.md", "agents/immo__entretien-travaux.md"], "decision": {"issue": "changer", "destinations": ["immo:entretien-travaux/panne-chauffage-collectif"]}}
+{"n": 49, "ouverts": ["agents/groupe__rh-developpement.md", "agents/groupe__rh-paie.md"], "decision": {"issue": "changer", "destinations": ["groupe:rh-paie/traiter-depart-fin-contrat"]}}
+{"n": 50, "ouverts": ["agents/immo__etats-des-lieux.md"], "decision": {"issue": "continuer"}}
+{"n": 51, "ouverts": ["agents/energie__depannage-reseau.md", "agents/energie__chantiers.md"], "decision": {"issue": "changer", "destinations": ["energie:chantiers/degat-conduite-tiers-annonce"]}}
+{"n": 52, "ouverts": ["agents/groupe__it-support.md", "agents/groupe__achats.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 53, "ouverts": ["agents/banque__prevoyance.md"], "decision": {"issue": "continuer"}}
+{"n": 54, "ouverts": ["agents/banque__placements.md", "agents/groupe__juridique.md", "agents/banque__prevoyance.md"], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 55, "ouverts": ["agents/banque__paiements.md"], "decision": {"issue": "continuer"}}
+{"n": 56, "ouverts": ["agents/immo__etats-des-lieux.md", "agents/immo__commercialisation.md"], "decision": {"issue": "changer", "destinations": ["immo:commercialisation/annonce-logement-publication"]}}
+{"n": 57, "ouverts": ["agents/groupe__rh-developpement.md", "agents/groupe__it-support.md"], "decision": {"issue": "changer", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}

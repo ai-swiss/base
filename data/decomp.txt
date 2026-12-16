@@ -1,0 +1,5915 @@
+# BASE decomposition mappings, from the Unicode Character Database 16.0.0 with annexes 17.0.0. Lines <cp> canonical|compatibility <cp>... <age>: the one-step mapping of UnicodeData.txt; the age is the version that assigned the code point. Hangul syllables are algorithmic and have no line.
+00A0 compatibility 0020 1.1.0
+00A8 compatibility 0020 0308 1.1.0
+00AA compatibility 0061 1.1.0
+00AF compatibility 0020 0304 1.1.0
+00B2 compatibility 0032 1.1.0
+00B3 compatibility 0033 1.1.0
+00B4 compatibility 0020 0301 1.1.0
+00B5 compatibility 03BC 1.1.0
+00B8 compatibility 0020 0327 1.1.0
+00B9 compatibility 0031 1.1.0
+00BA compatibility 006F 1.1.0
+00BC compatibility 0031 2044 0034 1.1.0
+00BD compatibility 0031 2044 0032 1.1.0
+00BE compatibility 0033 2044 0034 1.1.0
+00C0 canonical 0041 0300 1.1.0
+00C1 canonical 0041 0301 1.1.0
+00C2 canonical 0041 0302 1.1.0
+00C3 canonical 0041 0303 1.1.0
+00C4 canonical 0041 0308 1.1.0
+00C5 canonical 0041 030A 1.1.0
+00C7 canonical 0043 0327 1.1.0
+00C8 canonical 0045 0300 1.1.0
+00C9 canonical 0045 0301 1.1.0
+00CA canonical 0045 0302 1.1.0
+00CB canonical 0045 0308 1.1.0
+00CC canonical 0049 0300 1.1.0
+00CD canonical 0049 0301 1.1.0
+00CE canonical 0049 0302 1.1.0
+00CF canonical 0049 0308 1.1.0
+00D1 canonical 004E 0303 1.1.0
+00D2 canonical 004F 0300 1.1.0
+00D3 canonical 004F 0301 1.1.0
+00D4 canonical 004F 0302 1.1.0
+00D5 canonical 004F 0303 1.1.0
+00D6 canonical 004F 0308 1.1.0
+00D9 canonical 0055 0300 1.1.0
+00DA canonical 0055 0301 1.1.0
+00DB canonical 0055 0302 1.1.0
+00DC canonical 0055 0308 1.1.0
+00DD canonical 0059 0301 1.1.0
+00E0 canonical 0061 0300 1.1.0
+00E1 canonical 0061 0301 1.1.0
+00E2 canonical 0061 0302 1.1.0
+00E3 canonical 0061 0303 1.1.0
+00E4 canonical 0061 0308 1.1.0
+00E5 canonical 0061 030A 1.1.0
+00E7 canonical 0063 0327 1.1.0
+00E8 canonical 0065 0300 1.1.0
+00E9 canonical 0065 0301 1.1.0
+00EA canonical 0065 0302 1.1.0
+00EB canonical 0065 0308 1.1.0
+00EC canonical 0069 0300 1.1.0
+00ED canonical 0069 0301 1.1.0
+00EE canonical 0069 0302 1.1.0
+00EF canonical 0069 0308 1.1.0
+00F1 canonical 006E 0303 1.1.0
+00F2 canonical 006F 0300 1.1.0
+00F3 canonical 006F 0301 1.1.0
+00F4 canonical 006F 0302 1.1.0
+00F5 canonical 006F 0303 1.1.0
+00F6 canonical 006F 0308 1.1.0
+00F9 canonical 0075 0300 1.1.0
+00FA canonical 0075 0301 1.1.0
+00FB canonical 0075 0302 1.1.0
+00FC canonical 0075 0308 1.1.0
+00FD canonical 0079 0301 1.1.0
+00FF canonical 0079 0308 1.1.0
+0100 canonical 0041 0304 1.1.0
+0101 canonical 0061 0304 1.1.0
+0102 canonical 0041 0306 1.1.0
+0103 canonical 0061 0306 1.1.0
+0104 canonical 0041 0328 1.1.0
+0105 canonical 0061 0328 1.1.0
+0106 canonical 0043 0301 1.1.0
+0107 canonical 0063 0301 1.1.0
+0108 canonical 0043 0302 1.1.0
+0109 canonical 0063 0302 1.1.0
+010A canonical 0043 0307 1.1.0
+010B canonical 0063 0307 1.1.0
+010C canonical 0043 030C 1.1.0
+010D canonical 0063 030C 1.1.0
+010E canonical 0044 030C 1.1.0
+010F canonical 0064 030C 1.1.0
+0112 canonical 0045 0304 1.1.0
+0113 canonical 0065 0304 1.1.0
+0114 canonical 0045 0306 1.1.0
+0115 canonical 0065 0306 1.1.0
+0116 canonical 0045 0307 1.1.0
+0117 canonical 0065 0307 1.1.0
+0118 canonical 0045 0328 1.1.0
+0119 canonical 0065 0328 1.1.0
+011A canonical 0045 030C 1.1.0
+011B canonical 0065 030C 1.1.0
+011C canonical 0047 0302 1.1.0
+011D canonical 0067 0302 1.1.0
+011E canonical 0047 0306 1.1.0
+011F canonical 0067 0306 1.1.0
+0120 canonical 0047 0307 1.1.0
+0121 canonical 0067 0307 1.1.0
+0122 canonical 0047 0327 1.1.0
+0123 canonical 0067 0327 1.1.0
+0124 canonical 0048 0302 1.1.0
+0125 canonical 0068 0302 1.1.0
+0128 canonical 0049 0303 1.1.0
+0129 canonical 0069 0303 1.1.0
+012A canonical 0049 0304 1.1.0
+012B canonical 0069 0304 1.1.0
+012C canonical 0049 0306 1.1.0
+012D canonical 0069 0306 1.1.0
+012E canonical 0049 0328 1.1.0
+012F canonical 0069 0328 1.1.0
+0130 canonical 0049 0307 1.1.0
+0132 compatibility 0049 004A 1.1.0
+0133 compatibility 0069 006A 1.1.0
+0134 canonical 004A 0302 1.1.0
+0135 canonical 006A 0302 1.1.0
+0136 canonical 004B 0327 1.1.0
+0137 canonical 006B 0327 1.1.0
+0139 canonical 004C 0301 1.1.0
+013A canonical 006C 0301 1.1.0
+013B canonical 004C 0327 1.1.0
+013C canonical 006C 0327 1.1.0
+013D canonical 004C 030C 1.1.0
+013E canonical 006C 030C 1.1.0
+013F compatibility 004C 00B7 1.1.0
+0140 compatibility 006C 00B7 1.1.0
+0143 canonical 004E 0301 1.1.0
+0144 canonical 006E 0301 1.1.0
+0145 canonical 004E 0327 1.1.0
+0146 canonical 006E 0327 1.1.0
+0147 canonical 004E 030C 1.1.0
+0148 canonical 006E 030C 1.1.0
+0149 compatibility 02BC 006E 1.1.0
+014C canonical 004F 0304 1.1.0
+014D canonical 006F 0304 1.1.0
+014E canonical 004F 0306 1.1.0
+014F canonical 006F 0306 1.1.0
+0150 canonical 004F 030B 1.1.0
+0151 canonical 006F 030B 1.1.0
+0154 canonical 0052 0301 1.1.0
+0155 canonical 0072 0301 1.1.0
+0156 canonical 0052 0327 1.1.0
+0157 canonical 0072 0327 1.1.0
+0158 canonical 0052 030C 1.1.0
+0159 canonical 0072 030C 1.1.0
+015A canonical 0053 0301 1.1.0
+015B canonical 0073 0301 1.1.0
+015C canonical 0053 0302 1.1.0
+015D canonical 0073 0302 1.1.0
+015E canonical 0053 0327 1.1.0
+015F canonical 0073 0327 1.1.0
+0160 canonical 0053 030C 1.1.0
+0161 canonical 0073 030C 1.1.0
+0162 canonical 0054 0327 1.1.0
+0163 canonical 0074 0327 1.1.0
+0164 canonical 0054 030C 1.1.0
+0165 canonical 0074 030C 1.1.0
+0168 canonical 0055 0303 1.1.0
+0169 canonical 0075 0303 1.1.0
+016A canonical 0055 0304 1.1.0
+016B canonical 0075 0304 1.1.0
+016C canonical 0055 0306 1.1.0
+016D canonical 0075 0306 1.1.0
+016E canonical 0055 030A 1.1.0
+016F canonical 0075 030A 1.1.0
+0170 canonical 0055 030B 1.1.0
+0171 canonical 0075 030B 1.1.0
+0172 canonical 0055 0328 1.1.0
+0173 canonical 0075 0328 1.1.0
+0174 canonical 0057 0302 1.1.0
+0175 canonical 0077 0302 1.1.0
+0176 canonical 0059 0302 1.1.0
+0177 canonical 0079 0302 1.1.0
+0178 canonical 0059 0308 1.1.0
+0179 canonical 005A 0301 1.1.0
+017A canonical 007A 0301 1.1.0
+017B canonical 005A 0307 1.1.0
+017C canonical 007A 0307 1.1.0
+017D canonical 005A 030C 1.1.0
+017E canonical 007A 030C 1.1.0
+017F compatibility 0073 1.1.0
+01A0 canonical 004F 031B 1.1.0
+01A1 canonical 006F 031B 1.1.0
+01AF canonical 0055 031B 1.1.0
+01B0 canonical 0075 031B 1.1.0
+01C4 compatibility 0044 017D 1.1.0
+01C5 compatibility 0044 017E 1.1.0
+01C6 compatibility 0064 017E 1.1.0
+01C7 compatibility 004C 004A 1.1.0
+01C8 compatibility 004C 006A 1.1.0
+01C9 compatibility 006C 006A 1.1.0
+01CA compatibility 004E 004A 1.1.0
+01CB compatibility 004E 006A 1.1.0
+01CC compatibility 006E 006A 1.1.0
+01CD canonical 0041 030C 1.1.0
+01CE canonical 0061 030C 1.1.0
+01CF canonical 0049 030C 1.1.0
+01D0 canonical 0069 030C 1.1.0
+01D1 canonical 004F 030C 1.1.0
+01D2 canonical 006F 030C 1.1.0
+01D3 canonical 0055 030C 1.1.0
+01D4 canonical 0075 030C 1.1.0
+01D5 canonical 00DC 0304 1.1.0
+01D6 canonical 00FC 0304 1.1.0
+01D7 canonical 00DC 0301 1.1.0
+01D8 canonical 00FC 0301 1.1.0
+01D9 canonical 00DC 030C 1.1.0
+01DA canonical 00FC 030C 1.1.0
+01DB canonical 00DC 0300 1.1.0
+01DC canonical 00FC 0300 1.1.0
+01DE canonical 00C4 0304 1.1.0
+01DF canonical 00E4 0304 1.1.0
+01E0 canonical 0226 0304 1.1.0
+01E1 canonical 0227 0304 1.1.0
+01E2 canonical 00C6 0304 1.1.0
+01E3 canonical 00E6 0304 1.1.0
+01E6 canonical 0047 030C 1.1.0
+01E7 canonical 0067 030C 1.1.0
+01E8 canonical 004B 030C 1.1.0
+01E9 canonical 006B 030C 1.1.0
+01EA canonical 004F 0328 1.1.0
+01EB canonical 006F 0328 1.1.0
+01EC canonical 01EA 0304 1.1.0
+01ED canonical 01EB 0304 1.1.0
+01EE canonical 01B7 030C 1.1.0
+01EF canonical 0292 030C 1.1.0
+01F0 canonical 006A 030C 1.1.0
+01F1 compatibility 0044 005A 1.1.0
+01F2 compatibility 0044 007A 1.1.0
+01F3 compatibility 0064 007A 1.1.0
+01F4 canonical 0047 0301 1.1.0
+01F5 canonical 0067 0301 1.1.0
+01F8 canonical 004E 0300 3.0.0
+01F9 canonical 006E 0300 3.0.0
+01FA canonical 00C5 0301 1.1.0
+01FB canonical 00E5 0301 1.1.0
+01FC canonical 00C6 0301 1.1.0
+01FD canonical 00E6 0301 1.1.0
+01FE canonical 00D8 0301 1.1.0
+01FF canonical 00F8 0301 1.1.0
+0200 canonical 0041 030F 1.1.0
+0201 canonical 0061 030F 1.1.0
+0202 canonical 0041 0311 1.1.0
+0203 canonical 0061 0311 1.1.0
+0204 canonical 0045 030F 1.1.0
+0205 canonical 0065 030F 1.1.0
+0206 canonical 0045 0311 1.1.0
+0207 canonical 0065 0311 1.1.0
+0208 canonical 0049 030F 1.1.0
+0209 canonical 0069 030F 1.1.0
+020A canonical 0049 0311 1.1.0
+020B canonical 0069 0311 1.1.0
+020C canonical 004F 030F 1.1.0
+020D canonical 006F 030F 1.1.0
+020E canonical 004F 0311 1.1.0
+020F canonical 006F 0311 1.1.0
+0210 canonical 0052 030F 1.1.0
+0211 canonical 0072 030F 1.1.0
+0212 canonical 0052 0311 1.1.0
+0213 canonical 0072 0311 1.1.0
+0214 canonical 0055 030F 1.1.0
+0215 canonical 0075 030F 1.1.0
+0216 canonical 0055 0311 1.1.0
+0217 canonical 0075 0311 1.1.0
+0218 canonical 0053 0326 3.0.0
+0219 canonical 0073 0326 3.0.0
+021A canonical 0054 0326 3.0.0
+021B canonical 0074 0326 3.0.0
+021E canonical 0048 030C 3.0.0
+021F canonical 0068 030C 3.0.0
+0226 canonical 0041 0307 3.0.0
+0227 canonical 0061 0307 3.0.0
+0228 canonical 0045 0327 3.0.0
+0229 canonical 0065 0327 3.0.0
+022A canonical 00D6 0304 3.0.0
+022B canonical 00F6 0304 3.0.0
+022C canonical 00D5 0304 3.0.0
+022D canonical 00F5 0304 3.0.0
+022E canonical 004F 0307 3.0.0
+022F canonical 006F 0307 3.0.0
+0230 canonical 022E 0304 3.0.0
+0231 canonical 022F 0304 3.0.0
+0232 canonical 0059 0304 3.0.0
+0233 canonical 0079 0304 3.0.0
+02B0 compatibility 0068 1.1.0
+02B1 compatibility 0266 1.1.0
+02B2 compatibility 006A 1.1.0
+02B3 compatibility 0072 1.1.0
+02B4 compatibility 0279 1.1.0
+02B5 compatibility 027B 1.1.0
+02B6 compatibility 0281 1.1.0
+02B7 compatibility 0077 1.1.0
+02B8 compatibility 0079 1.1.0
+02D8 compatibility 0020 0306 1.1.0
+02D9 compatibility 0020 0307 1.1.0
+02DA compatibility 0020 030A 1.1.0
+02DB compatibility 0020 0328 1.1.0
+02DC compatibility 0020 0303 1.1.0
+02DD compatibility 0020 030B 1.1.0
+02E0 compatibility 0263 1.1.0
+02E1 compatibility 006C 1.1.0
+02E2 compatibility 0073 1.1.0
+02E3 compatibility 0078 1.1.0
+02E4 compatibility 0295 1.1.0
+0340 canonical 0300 1.1.0
+0341 canonical 0301 1.1.0
+0343 canonical 0313 1.1.0
+0344 canonical 0308 0301 1.1.0
+0374 canonical 02B9 1.1.0
+037A compatibility 0020 0345 1.1.0
+037E canonical 003B 1.1.0
+0384 compatibility 0020 0301 1.1.0
+0385 canonical 00A8 0301 1.1.0
+0386 canonical 0391 0301 1.1.0
+0387 canonical 00B7 1.1.0
+0388 canonical 0395 0301 1.1.0
+0389 canonical 0397 0301 1.1.0
+038A canonical 0399 0301 1.1.0
+038C canonical 039F 0301 1.1.0
+038E canonical 03A5 0301 1.1.0
+038F canonical 03A9 0301 1.1.0
+0390 canonical 03CA 0301 1.1.0
+03AA canonical 0399 0308 1.1.0
+03AB canonical 03A5 0308 1.1.0
+03AC canonical 03B1 0301 1.1.0
+03AD canonical 03B5 0301 1.1.0
+03AE canonical 03B7 0301 1.1.0
+03AF canonical 03B9 0301 1.1.0
+03B0 canonical 03CB 0301 1.1.0
+03CA canonical 03B9 0308 1.1.0
+03CB canonical 03C5 0308 1.1.0
+03CC canonical 03BF 0301 1.1.0
+03CD canonical 03C5 0301 1.1.0
+03CE canonical 03C9 0301 1.1.0
+03D0 compatibility 03B2 1.1.0
+03D1 compatibility 03B8 1.1.0
+03D2 compatibility 03A5 1.1.0
+03D3 canonical 03D2 0301 1.1.0
+03D4 canonical 03D2 0308 1.1.0
+03D5 compatibility 03C6 1.1.0
+03D6 compatibility 03C0 1.1.0
+03F0 compatibility 03BA 1.1.0
+03F1 compatibility 03C1 1.1.0
+03F2 compatibility 03C2 1.1.0
+03F4 compatibility 0398 3.1.0
+03F5 compatibility 03B5 3.1.0
+03F9 compatibility 03A3 4.0.0
+0400 canonical 0415 0300 3.0.0
+0401 canonical 0415 0308 1.1.0
+0403 canonical 0413 0301 1.1.0
+0407 canonical 0406 0308 1.1.0
+040C canonical 041A 0301 1.1.0
+040D canonical 0418 0300 3.0.0
+040E canonical 0423 0306 1.1.0
+0419 canonical 0418 0306 1.1.0
+0439 canonical 0438 0306 1.1.0
+0450 canonical 0435 0300 3.0.0
+0451 canonical 0435 0308 1.1.0
+0453 canonical 0433 0301 1.1.0
+0457 canonical 0456 0308 1.1.0
+045C canonical 043A 0301 1.1.0
+045D canonical 0438 0300 3.0.0
+045E canonical 0443 0306 1.1.0
+0476 canonical 0474 030F 1.1.0
+0477 canonical 0475 030F 1.1.0
+04C1 canonical 0416 0306 1.1.0
+04C2 canonical 0436 0306 1.1.0
+04D0 canonical 0410 0306 1.1.0
+04D1 canonical 0430 0306 1.1.0
+04D2 canonical 0410 0308 1.1.0
+04D3 canonical 0430 0308 1.1.0
+04D6 canonical 0415 0306 1.1.0
+04D7 canonical 0435 0306 1.1.0
+04DA canonical 04D8 0308 1.1.0
+04DB canonical 04D9 0308 1.1.0
+04DC canonical 0416 0308 1.1.0
+04DD canonical 0436 0308 1.1.0
+04DE canonical 0417 0308 1.1.0
+04DF canonical 0437 0308 1.1.0
+04E2 canonical 0418 0304 1.1.0
+04E3 canonical 0438 0304 1.1.0
+04E4 canonical 0418 0308 1.1.0
+04E5 canonical 0438 0308 1.1.0
+04E6 canonical 041E 0308 1.1.0
+04E7 canonical 043E 0308 1.1.0
+04EA canonical 04E8 0308 1.1.0
+04EB canonical 04E9 0308 1.1.0
+04EC canonical 042D 0308 3.0.0
+04ED canonical 044D 0308 3.0.0
+04EE canonical 0423 0304 1.1.0
+04EF canonical 0443 0304 1.1.0
+04F0 canonical 0423 0308 1.1.0
+04F1 canonical 0443 0308 1.1.0
+04F2 canonical 0423 030B 1.1.0
+04F3 canonical 0443 030B 1.1.0
+04F4 canonical 0427 0308 1.1.0
+04F5 canonical 0447 0308 1.1.0
+04F8 canonical 042B 0308 1.1.0
+04F9 canonical 044B 0308 1.1.0
+0587 compatibility 0565 0582 1.1.0
+0622 canonical 0627 0653 1.1.0
+0623 canonical 0627 0654 1.1.0
+0624 canonical 0648 0654 1.1.0
+0625 canonical 0627 0655 1.1.0
+0626 canonical 064A 0654 1.1.0
+0675 compatibility 0627 0674 1.1.0
+0676 compatibility 0648 0674 1.1.0
+0677 compatibility 06C7 0674 1.1.0
+0678 compatibility 064A 0674 1.1.0
+06C0 canonical 06D5 0654 1.1.0
+06C2 canonical 06C1 0654 1.1.0
+06D3 canonical 06D2 0654 1.1.0
+0929 canonical 0928 093C 1.1.0
+0931 canonical 0930 093C 1.1.0
+0934 canonical 0933 093C 1.1.0
+0958 canonical 0915 093C 1.1.0
+0959 canonical 0916 093C 1.1.0
+095A canonical 0917 093C 1.1.0
+095B canonical 091C 093C 1.1.0
+095C canonical 0921 093C 1.1.0
+095D canonical 0922 093C 1.1.0
+095E canonical 092B 093C 1.1.0
+095F canonical 092F 093C 1.1.0
+09CB canonical 09C7 09BE 1.1.0
+09CC canonical 09C7 09D7 1.1.0
+09DC canonical 09A1 09BC 1.1.0
+09DD canonical 09A2 09BC 1.1.0
+09DF canonical 09AF 09BC 1.1.0
+0A33 canonical 0A32 0A3C 1.1.0
+0A36 canonical 0A38 0A3C 1.1.0
+0A59 canonical 0A16 0A3C 1.1.0
+0A5A canonical 0A17 0A3C 1.1.0
+0A5B canonical 0A1C 0A3C 1.1.0
+0A5E canonical 0A2B 0A3C 1.1.0
+0B48 canonical 0B47 0B56 1.1.0
+0B4B canonical 0B47 0B3E 1.1.0
+0B4C canonical 0B47 0B57 1.1.0
+0B5C canonical 0B21 0B3C 1.1.0
+0B5D canonical 0B22 0B3C 1.1.0
+0B94 canonical 0B92 0BD7 1.1.0
+0BCA canonical 0BC6 0BBE 1.1.0
+0BCB canonical 0BC7 0BBE 1.1.0
+0BCC canonical 0BC6 0BD7 1.1.0
+0C48 canonical 0C46 0C56 1.1.0
+0CC0 canonical 0CBF 0CD5 1.1.0
+0CC7 canonical 0CC6 0CD5 1.1.0
+0CC8 canonical 0CC6 0CD6 1.1.0
+0CCA canonical 0CC6 0CC2 1.1.0
+0CCB canonical 0CCA 0CD5 1.1.0
+0D4A canonical 0D46 0D3E 1.1.0
+0D4B canonical 0D47 0D3E 1.1.0
+0D4C canonical 0D46 0D57 1.1.0
+0DDA canonical 0DD9 0DCA 3.0.0
+0DDC canonical 0DD9 0DCF 3.0.0
+0DDD canonical 0DDC 0DCA 3.0.0
+0DDE canonical 0DD9 0DDF 3.0.0
+0E33 compatibility 0E4D 0E32 1.1.0
+0EB3 compatibility 0ECD 0EB2 1.1.0
+0EDC compatibility 0EAB 0E99 1.1.0
+0EDD compatibility 0EAB 0EA1 1.1.0
+0F0C compatibility 0F0B 2.0.0
+0F43 canonical 0F42 0FB7 2.0.0
+0F4D canonical 0F4C 0FB7 2.0.0
+0F52 canonical 0F51 0FB7 2.0.0
+0F57 canonical 0F56 0FB7 2.0.0
+0F5C canonical 0F5B 0FB7 2.0.0
+0F69 canonical 0F40 0FB5 2.0.0
+0F73 canonical 0F71 0F72 2.0.0
+0F75 canonical 0F71 0F74 2.0.0
+0F76 canonical 0FB2 0F80 2.0.0
+0F77 compatibility 0FB2 0F81 2.0.0
+0F78 canonical 0FB3 0F80 2.0.0
+0F79 compatibility 0FB3 0F81 2.0.0
+0F81 canonical 0F71 0F80 2.0.0
+0F93 canonical 0F92 0FB7 2.0.0
+0F9D canonical 0F9C 0FB7 2.0.0
+0FA2 canonical 0FA1 0FB7 2.0.0
+0FA7 canonical 0FA6 0FB7 2.0.0
+0FAC canonical 0FAB 0FB7 2.0.0
+0FB9 canonical 0F90 0FB5 2.0.0
+1026 canonical 1025 102E 3.0.0
+10FC compatibility 10DC 4.1.0
+1B06 canonical 1B05 1B35 5.0.0
+1B08 canonical 1B07 1B35 5.0.0
+1B0A canonical 1B09 1B35 5.0.0
+1B0C canonical 1B0B 1B35 5.0.0
+1B0E canonical 1B0D 1B35 5.0.0
+1B12 canonical 1B11 1B35 5.0.0
+1B3B canonical 1B3A 1B35 5.0.0
+1B3D canonical 1B3C 1B35 5.0.0
+1B40 canonical 1B3E 1B35 5.0.0
+1B41 canonical 1B3F 1B35 5.0.0
+1B43 canonical 1B42 1B35 5.0.0
+1D2C compatibility 0041 4.0.0
+1D2D compatibility 00C6 4.0.0
+1D2E compatibility 0042 4.0.0
+1D30 compatibility 0044 4.0.0
+1D31 compatibility 0045 4.0.0
+1D32 compatibility 018E 4.0.0
+1D33 compatibility 0047 4.0.0
+1D34 compatibility 0048 4.0.0
+1D35 compatibility 0049 4.0.0
+1D36 compatibility 004A 4.0.0
+1D37 compatibility 004B 4.0.0
+1D38 compatibility 004C 4.0.0
+1D39 compatibility 004D 4.0.0
+1D3A compatibility 004E 4.0.0
+1D3C compatibility 004F 4.0.0
+1D3D compatibility 0222 4.0.0
+1D3E compatibility 0050 4.0.0
+1D3F compatibility 0052 4.0.0
+1D40 compatibility 0054 4.0.0
+1D41 compatibility 0055 4.0.0
+1D42 compatibility 0057 4.0.0
+1D43 compatibility 0061 4.0.0
+1D44 compatibility 0250 4.0.0
+1D45 compatibility 0251 4.0.0
+1D46 compatibility 1D02 4.0.0
+1D47 compatibility 0062 4.0.0
+1D48 compatibility 0064 4.0.0
+1D49 compatibility 0065 4.0.0
+1D4A compatibility 0259 4.0.0
+1D4B compatibility 025B 4.0.0
+1D4C compatibility 025C 4.0.0
+1D4D compatibility 0067 4.0.0
+1D4F compatibility 006B 4.0.0
+1D50 compatibility 006D 4.0.0
+1D51 compatibility 014B 4.0.0
+1D52 compatibility 006F 4.0.0
+1D53 compatibility 0254 4.0.0
+1D54 compatibility 1D16 4.0.0
+1D55 compatibility 1D17 4.0.0
+1D56 compatibility 0070 4.0.0
+1D57 compatibility 0074 4.0.0
+1D58 compatibility 0075 4.0.0
+1D59 compatibility 1D1D 4.0.0
+1D5A compatibility 026F 4.0.0
+1D5B compatibility 0076 4.0.0
+1D5C compatibility 1D25 4.0.0
+1D5D compatibility 03B2 4.0.0
+1D5E compatibility 03B3 4.0.0
+1D5F compatibility 03B4 4.0.0
+1D60 compatibility 03C6 4.0.0
+1D61 compatibility 03C7 4.0.0
+1D62 compatibility 0069 4.0.0
+1D63 compatibility 0072 4.0.0
+1D64 compatibility 0075 4.0.0
+1D65 compatibility 0076 4.0.0
+1D66 compatibility 03B2 4.0.0
+1D67 compatibility 03B3 4.0.0
+1D68 compatibility 03C1 4.0.0
+1D69 compatibility 03C6 4.0.0
+1D6A compatibility 03C7 4.0.0
+1D78 compatibility 043D 4.1.0
+1D9B compatibility 0252 4.1.0
+1D9C compatibility 0063 4.1.0
+1D9D compatibility 0255 4.1.0
+1D9E compatibility 00F0 4.1.0
+1D9F compatibility 025C 4.1.0
+1DA0 compatibility 0066 4.1.0
+1DA1 compatibility 025F 4.1.0
+1DA2 compatibility 0261 4.1.0
+1DA3 compatibility 0265 4.1.0
+1DA4 compatibility 0268 4.1.0
+1DA5 compatibility 0269 4.1.0
+1DA6 compatibility 026A 4.1.0
+1DA7 compatibility 1D7B 4.1.0
+1DA8 compatibility 029D 4.1.0
+1DA9 compatibility 026D 4.1.0
+1DAA compatibility 1D85 4.1.0
+1DAB compatibility 029F 4.1.0
+1DAC compatibility 0271 4.1.0
+1DAD compatibility 0270 4.1.0
+1DAE compatibility 0272 4.1.0
+1DAF compatibility 0273 4.1.0
+1DB0 compatibility 0274 4.1.0
+1DB1 compatibility 0275 4.1.0
+1DB2 compatibility 0278 4.1.0
+1DB3 compatibility 0282 4.1.0
+1DB4 compatibility 0283 4.1.0
+1DB5 compatibility 01AB 4.1.0
+1DB6 compatibility 0289 4.1.0
+1DB7 compatibility 028A 4.1.0
+1DB8 compatibility 1D1C 4.1.0
+1DB9 compatibility 028B 4.1.0
+1DBA compatibility 028C 4.1.0
+1DBB compatibility 007A 4.1.0
+1DBC compatibility 0290 4.1.0
+1DBD compatibility 0291 4.1.0
+1DBE compatibility 0292 4.1.0
+1DBF compatibility 03B8 4.1.0
+1E00 canonical 0041 0325 1.1.0
+1E01 canonical 0061 0325 1.1.0
+1E02 canonical 0042 0307 1.1.0
+1E03 canonical 0062 0307 1.1.0
+1E04 canonical 0042 0323 1.1.0
+1E05 canonical 0062 0323 1.1.0
+1E06 canonical 0042 0331 1.1.0
+1E07 canonical 0062 0331 1.1.0
+1E08 canonical 00C7 0301 1.1.0
+1E09 canonical 00E7 0301 1.1.0
+1E0A canonical 0044 0307 1.1.0
+1E0B canonical 0064 0307 1.1.0
+1E0C canonical 0044 0323 1.1.0
+1E0D canonical 0064 0323 1.1.0
+1E0E canonical 0044 0331 1.1.0
+1E0F canonical 0064 0331 1.1.0
+1E10 canonical 0044 0327 1.1.0
+1E11 canonical 0064 0327 1.1.0
+1E12 canonical 0044 032D 1.1.0
+1E13 canonical 0064 032D 1.1.0
+1E14 canonical 0112 0300 1.1.0
+1E15 canonical 0113 0300 1.1.0
+1E16 canonical 0112 0301 1.1.0
+1E17 canonical 0113 0301 1.1.0
+1E18 canonical 0045 032D 1.1.0
+1E19 canonical 0065 032D 1.1.0
+1E1A canonical 0045 0330 1.1.0
+1E1B canonical 0065 0330 1.1.0
+1E1C canonical 0228 0306 1.1.0
+1E1D canonical 0229 0306 1.1.0
+1E1E canonical 0046 0307 1.1.0
+1E1F canonical 0066 0307 1.1.0
+1E20 canonical 0047 0304 1.1.0
+1E21 canonical 0067 0304 1.1.0
+1E22 canonical 0048 0307 1.1.0
+1E23 canonical 0068 0307 1.1.0
+1E24 canonical 0048 0323 1.1.0
+1E25 canonical 0068 0323 1.1.0
+1E26 canonical 0048 0308 1.1.0
+1E27 canonical 0068 0308 1.1.0
+1E28 canonical 0048 0327 1.1.0
+1E29 canonical 0068 0327 1.1.0
+1E2A canonical 0048 032E 1.1.0
+1E2B canonical 0068 032E 1.1.0
+1E2C canonical 0049 0330 1.1.0
+1E2D canonical 0069 0330 1.1.0
+1E2E canonical 00CF 0301 1.1.0
+1E2F canonical 00EF 0301 1.1.0
+1E30 canonical 004B 0301 1.1.0
+1E31 canonical 006B 0301 1.1.0
+1E32 canonical 004B 0323 1.1.0
+1E33 canonical 006B 0323 1.1.0
+1E34 canonical 004B 0331 1.1.0
+1E35 canonical 006B 0331 1.1.0
+1E36 canonical 004C 0323 1.1.0
+1E37 canonical 006C 0323 1.1.0
+1E38 canonical 1E36 0304 1.1.0
+1E39 canonical 1E37 0304 1.1.0
+1E3A canonical 004C 0331 1.1.0
+1E3B canonical 006C 0331 1.1.0
+1E3C canonical 004C 032D 1.1.0
+1E3D canonical 006C 032D 1.1.0
+1E3E canonical 004D 0301 1.1.0
+1E3F canonical 006D 0301 1.1.0
+1E40 canonical 004D 0307 1.1.0
+1E41 canonical 006D 0307 1.1.0
+1E42 canonical 004D 0323 1.1.0
+1E43 canonical 006D 0323 1.1.0
+1E44 canonical 004E 0307 1.1.0
+1E45 canonical 006E 0307 1.1.0
+1E46 canonical 004E 0323 1.1.0
+1E47 canonical 006E 0323 1.1.0
+1E48 canonical 004E 0331 1.1.0
+1E49 canonical 006E 0331 1.1.0
+1E4A canonical 004E 032D 1.1.0
+1E4B canonical 006E 032D 1.1.0
+1E4C canonical 00D5 0301 1.1.0
+1E4D canonical 00F5 0301 1.1.0
+1E4E canonical 00D5 0308 1.1.0
+1E4F canonical 00F5 0308 1.1.0
+1E50 canonical 014C 0300 1.1.0
+1E51 canonical 014D 0300 1.1.0
+1E52 canonical 014C 0301 1.1.0
+1E53 canonical 014D 0301 1.1.0
+1E54 canonical 0050 0301 1.1.0
+1E55 canonical 0070 0301 1.1.0
+1E56 canonical 0050 0307 1.1.0
+1E57 canonical 0070 0307 1.1.0
+1E58 canonical 0052 0307 1.1.0
+1E59 canonical 0072 0307 1.1.0
+1E5A canonical 0052 0323 1.1.0
+1E5B canonical 0072 0323 1.1.0
+1E5C canonical 1E5A 0304 1.1.0
+1E5D canonical 1E5B 0304 1.1.0
+1E5E canonical 0052 0331 1.1.0
+1E5F canonical 0072 0331 1.1.0
+1E60 canonical 0053 0307 1.1.0
+1E61 canonical 0073 0307 1.1.0
+1E62 canonical 0053 0323 1.1.0
+1E63 canonical 0073 0323 1.1.0
+1E64 canonical 015A 0307 1.1.0
+1E65 canonical 015B 0307 1.1.0
+1E66 canonical 0160 0307 1.1.0
+1E67 canonical 0161 0307 1.1.0
+1E68 canonical 1E62 0307 1.1.0
+1E69 canonical 1E63 0307 1.1.0
+1E6A canonical 0054 0307 1.1.0
+1E6B canonical 0074 0307 1.1.0
+1E6C canonical 0054 0323 1.1.0
+1E6D canonical 0074 0323 1.1.0
+1E6E canonical 0054 0331 1.1.0
+1E6F canonical 0074 0331 1.1.0
+1E70 canonical 0054 032D 1.1.0
+1E71 canonical 0074 032D 1.1.0
+1E72 canonical 0055 0324 1.1.0
+1E73 canonical 0075 0324 1.1.0
+1E74 canonical 0055 0330 1.1.0
+1E75 canonical 0075 0330 1.1.0
+1E76 canonical 0055 032D 1.1.0
+1E77 canonical 0075 032D 1.1.0
+1E78 canonical 0168 0301 1.1.0
+1E79 canonical 0169 0301 1.1.0
+1E7A canonical 016A 0308 1.1.0
+1E7B canonical 016B 0308 1.1.0
+1E7C canonical 0056 0303 1.1.0
+1E7D canonical 0076 0303 1.1.0
+1E7E canonical 0056 0323 1.1.0
+1E7F canonical 0076 0323 1.1.0
+1E80 canonical 0057 0300 1.1.0
+1E81 canonical 0077 0300 1.1.0
+1E82 canonical 0057 0301 1.1.0
+1E83 canonical 0077 0301 1.1.0
+1E84 canonical 0057 0308 1.1.0
+1E85 canonical 0077 0308 1.1.0
+1E86 canonical 0057 0307 1.1.0
+1E87 canonical 0077 0307 1.1.0
+1E88 canonical 0057 0323 1.1.0
+1E89 canonical 0077 0323 1.1.0
+1E8A canonical 0058 0307 1.1.0
+1E8B canonical 0078 0307 1.1.0
+1E8C canonical 0058 0308 1.1.0
+1E8D canonical 0078 0308 1.1.0
+1E8E canonical 0059 0307 1.1.0
+1E8F canonical 0079 0307 1.1.0
+1E90 canonical 005A 0302 1.1.0
+1E91 canonical 007A 0302 1.1.0
+1E92 canonical 005A 0323 1.1.0
+1E93 canonical 007A 0323 1.1.0
+1E94 canonical 005A 0331 1.1.0
+1E95 canonical 007A 0331 1.1.0
+1E96 canonical 0068 0331 1.1.0
+1E97 canonical 0074 0308 1.1.0
+1E98 canonical 0077 030A 1.1.0
+1E99 canonical 0079 030A 1.1.0
+1E9A compatibility 0061 02BE 1.1.0
+1E9B canonical 017F 0307 2.0.0
+1EA0 canonical 0041 0323 1.1.0
+1EA1 canonical 0061 0323 1.1.0
+1EA2 canonical 0041 0309 1.1.0
+1EA3 canonical 0061 0309 1.1.0
+1EA4 canonical 00C2 0301 1.1.0
+1EA5 canonical 00E2 0301 1.1.0
+1EA6 canonical 00C2 0300 1.1.0
+1EA7 canonical 00E2 0300 1.1.0
+1EA8 canonical 00C2 0309 1.1.0
+1EA9 canonical 00E2 0309 1.1.0
+1EAA canonical 00C2 0303 1.1.0
+1EAB canonical 00E2 0303 1.1.0
+1EAC canonical 1EA0 0302 1.1.0
+1EAD canonical 1EA1 0302 1.1.0
+1EAE canonical 0102 0301 1.1.0
+1EAF canonical 0103 0301 1.1.0
+1EB0 canonical 0102 0300 1.1.0
+1EB1 canonical 0103 0300 1.1.0
+1EB2 canonical 0102 0309 1.1.0
+1EB3 canonical 0103 0309 1.1.0
+1EB4 canonical 0102 0303 1.1.0
+1EB5 canonical 0103 0303 1.1.0
+1EB6 canonical 1EA0 0306 1.1.0
+1EB7 canonical 1EA1 0306 1.1.0
+1EB8 canonical 0045 0323 1.1.0
+1EB9 canonical 0065 0323 1.1.0
+1EBA canonical 0045 0309 1.1.0
+1EBB canonical 0065 0309 1.1.0
+1EBC canonical 0045 0303 1.1.0
+1EBD canonical 0065 0303 1.1.0
+1EBE canonical 00CA 0301 1.1.0
+1EBF canonical 00EA 0301 1.1.0
+1EC0 canonical 00CA 0300 1.1.0
+1EC1 canonical 00EA 0300 1.1.0
+1EC2 canonical 00CA 0309 1.1.0
+1EC3 canonical 00EA 0309 1.1.0
+1EC4 canonical 00CA 0303 1.1.0
+1EC5 canonical 00EA 0303 1.1.0
+1EC6 canonical 1EB8 0302 1.1.0
+1EC7 canonical 1EB9 0302 1.1.0
+1EC8 canonical 0049 0309 1.1.0
+1EC9 canonical 0069 0309 1.1.0
+1ECA canonical 0049 0323 1.1.0
+1ECB canonical 0069 0323 1.1.0
+1ECC canonical 004F 0323 1.1.0
+1ECD canonical 006F 0323 1.1.0
+1ECE canonical 004F 0309 1.1.0
+1ECF canonical 006F 0309 1.1.0
+1ED0 canonical 00D4 0301 1.1.0
+1ED1 canonical 00F4 0301 1.1.0
+1ED2 canonical 00D4 0300 1.1.0
+1ED3 canonical 00F4 0300 1.1.0
+1ED4 canonical 00D4 0309 1.1.0
+1ED5 canonical 00F4 0309 1.1.0
+1ED6 canonical 00D4 0303 1.1.0
+1ED7 canonical 00F4 0303 1.1.0
+1ED8 canonical 1ECC 0302 1.1.0
+1ED9 canonical 1ECD 0302 1.1.0
+1EDA canonical 01A0 0301 1.1.0
+1EDB canonical 01A1 0301 1.1.0
+1EDC canonical 01A0 0300 1.1.0
+1EDD canonical 01A1 0300 1.1.0
+1EDE canonical 01A0 0309 1.1.0
+1EDF canonical 01A1 0309 1.1.0
+1EE0 canonical 01A0 0303 1.1.0
+1EE1 canonical 01A1 0303 1.1.0
+1EE2 canonical 01A0 0323 1.1.0
+1EE3 canonical 01A1 0323 1.1.0
+1EE4 canonical 0055 0323 1.1.0
+1EE5 canonical 0075 0323 1.1.0
+1EE6 canonical 0055 0309 1.1.0
+1EE7 canonical 0075 0309 1.1.0
+1EE8 canonical 01AF 0301 1.1.0
+1EE9 canonical 01B0 0301 1.1.0
+1EEA canonical 01AF 0300 1.1.0
+1EEB canonical 01B0 0300 1.1.0
+1EEC canonical 01AF 0309 1.1.0
+1EED canonical 01B0 0309 1.1.0
+1EEE canonical 01AF 0303 1.1.0
+1EEF canonical 01B0 0303 1.1.0
+1EF0 canonical 01AF 0323 1.1.0
+1EF1 canonical 01B0 0323 1.1.0
+1EF2 canonical 0059 0300 1.1.0
+1EF3 canonical 0079 0300 1.1.0
+1EF4 canonical 0059 0323 1.1.0
+1EF5 canonical 0079 0323 1.1.0
+1EF6 canonical 0059 0309 1.1.0
+1EF7 canonical 0079 0309 1.1.0
+1EF8 canonical 0059 0303 1.1.0
+1EF9 canonical 0079 0303 1.1.0
+1F00 canonical 03B1 0313 1.1.0
+1F01 canonical 03B1 0314 1.1.0
+1F02 canonical 1F00 0300 1.1.0
+1F03 canonical 1F01 0300 1.1.0
+1F04 canonical 1F00 0301 1.1.0
+1F05 canonical 1F01 0301 1.1.0
+1F06 canonical 1F00 0342 1.1.0
+1F07 canonical 1F01 0342 1.1.0
+1F08 canonical 0391 0313 1.1.0
+1F09 canonical 0391 0314 1.1.0
+1F0A canonical 1F08 0300 1.1.0
+1F0B canonical 1F09 0300 1.1.0
+1F0C canonical 1F08 0301 1.1.0
+1F0D canonical 1F09 0301 1.1.0
+1F0E canonical 1F08 0342 1.1.0
+1F0F canonical 1F09 0342 1.1.0
+1F10 canonical 03B5 0313 1.1.0
+1F11 canonical 03B5 0314 1.1.0
+1F12 canonical 1F10 0300 1.1.0
+1F13 canonical 1F11 0300 1.1.0
+1F14 canonical 1F10 0301 1.1.0
+1F15 canonical 1F11 0301 1.1.0
+1F18 canonical 0395 0313 1.1.0
+1F19 canonical 0395 0314 1.1.0
+1F1A canonical 1F18 0300 1.1.0
+1F1B canonical 1F19 0300 1.1.0
+1F1C canonical 1F18 0301 1.1.0
+1F1D canonical 1F19 0301 1.1.0
+1F20 canonical 03B7 0313 1.1.0
+1F21 canonical 03B7 0314 1.1.0
+1F22 canonical 1F20 0300 1.1.0
+1F23 canonical 1F21 0300 1.1.0
+1F24 canonical 1F20 0301 1.1.0
+1F25 canonical 1F21 0301 1.1.0
+1F26 canonical 1F20 0342 1.1.0
+1F27 canonical 1F21 0342 1.1.0
+1F28 canonical 0397 0313 1.1.0
+1F29 canonical 0397 0314 1.1.0
+1F2A canonical 1F28 0300 1.1.0
+1F2B canonical 1F29 0300 1.1.0
+1F2C canonical 1F28 0301 1.1.0
+1F2D canonical 1F29 0301 1.1.0
+1F2E canonical 1F28 0342 1.1.0
+1F2F canonical 1F29 0342 1.1.0
+1F30 canonical 03B9 0313 1.1.0
+1F31 canonical 03B9 0314 1.1.0
+1F32 canonical 1F30 0300 1.1.0
+1F33 canonical 1F31 0300 1.1.0
+1F34 canonical 1F30 0301 1.1.0
+1F35 canonical 1F31 0301 1.1.0
+1F36 canonical 1F30 0342 1.1.0
+1F37 canonical 1F31 0342 1.1.0
+1F38 canonical 0399 0313 1.1.0
+1F39 canonical 0399 0314 1.1.0
+1F3A canonical 1F38 0300 1.1.0
+1F3B canonical 1F39 0300 1.1.0
+1F3C canonical 1F38 0301 1.1.0
+1F3D canonical 1F39 0301 1.1.0
+1F3E canonical 1F38 0342 1.1.0
+1F3F canonical 1F39 0342 1.1.0
+1F40 canonical 03BF 0313 1.1.0
+1F41 canonical 03BF 0314 1.1.0
+1F42 canonical 1F40 0300 1.1.0
+1F43 canonical 1F41 0300 1.1.0
+1F44 canonical 1F40 0301 1.1.0
+1F45 canonical 1F41 0301 1.1.0
+1F48 canonical 039F 0313 1.1.0
+1F49 canonical 039F 0314 1.1.0
+1F4A canonical 1F48 0300 1.1.0
+1F4B canonical 1F49 0300 1.1.0
+1F4C canonical 1F48 0301 1.1.0
+1F4D canonical 1F49 0301 1.1.0
+1F50 canonical 03C5 0313 1.1.0
+1F51 canonical 03C5 0314 1.1.0
+1F52 canonical 1F50 0300 1.1.0
+1F53 canonical 1F51 0300 1.1.0
+1F54 canonical 1F50 0301 1.1.0
+1F55 canonical 1F51 0301 1.1.0
+1F56 canonical 1F50 0342 1.1.0
+1F57 canonical 1F51 0342 1.1.0
+1F59 canonical 03A5 0314 1.1.0
+1F5B canonical 1F59 0300 1.1.0
+1F5D canonical 1F59 0301 1.1.0
+1F5F canonical 1F59 0342 1.1.0
+1F60 canonical 03C9 0313 1.1.0
+1F61 canonical 03C9 0314 1.1.0
+1F62 canonical 1F60 0300 1.1.0
+1F63 canonical 1F61 0300 1.1.0
+1F64 canonical 1F60 0301 1.1.0
+1F65 canonical 1F61 0301 1.1.0
+1F66 canonical 1F60 0342 1.1.0
+1F67 canonical 1F61 0342 1.1.0
+1F68 canonical 03A9 0313 1.1.0
+1F69 canonical 03A9 0314 1.1.0
+1F6A canonical 1F68 0300 1.1.0
+1F6B canonical 1F69 0300 1.1.0
+1F6C canonical 1F68 0301 1.1.0
+1F6D canonical 1F69 0301 1.1.0
+1F6E canonical 1F68 0342 1.1.0
+1F6F canonical 1F69 0342 1.1.0
+1F70 canonical 03B1 0300 1.1.0
+1F71 canonical 03AC 1.1.0
+1F72 canonical 03B5 0300 1.1.0
+1F73 canonical 03AD 1.1.0
+1F74 canonical 03B7 0300 1.1.0
+1F75 canonical 03AE 1.1.0
+1F76 canonical 03B9 0300 1.1.0
+1F77 canonical 03AF 1.1.0
+1F78 canonical 03BF 0300 1.1.0
+1F79 canonical 03CC 1.1.0
+1F7A canonical 03C5 0300 1.1.0
+1F7B canonical 03CD 1.1.0
+1F7C canonical 03C9 0300 1.1.0
+1F7D canonical 03CE 1.1.0
+1F80 canonical 1F00 0345 1.1.0
+1F81 canonical 1F01 0345 1.1.0
+1F82 canonical 1F02 0345 1.1.0
+1F83 canonical 1F03 0345 1.1.0
+1F84 canonical 1F04 0345 1.1.0
+1F85 canonical 1F05 0345 1.1.0
+1F86 canonical 1F06 0345 1.1.0
+1F87 canonical 1F07 0345 1.1.0
+1F88 canonical 1F08 0345 1.1.0
+1F89 canonical 1F09 0345 1.1.0
+1F8A canonical 1F0A 0345 1.1.0
+1F8B canonical 1F0B 0345 1.1.0
+1F8C canonical 1F0C 0345 1.1.0
+1F8D canonical 1F0D 0345 1.1.0
+1F8E canonical 1F0E 0345 1.1.0
+1F8F canonical 1F0F 0345 1.1.0
+1F90 canonical 1F20 0345 1.1.0
+1F91 canonical 1F21 0345 1.1.0
+1F92 canonical 1F22 0345 1.1.0
+1F93 canonical 1F23 0345 1.1.0
+1F94 canonical 1F24 0345 1.1.0
+1F95 canonical 1F25 0345 1.1.0
+1F96 canonical 1F26 0345 1.1.0
+1F97 canonical 1F27 0345 1.1.0
+1F98 canonical 1F28 0345 1.1.0
+1F99 canonical 1F29 0345 1.1.0
+1F9A canonical 1F2A 0345 1.1.0
+1F9B canonical 1F2B 0345 1.1.0
+1F9C canonical 1F2C 0345 1.1.0
+1F9D canonical 1F2D 0345 1.1.0
+1F9E canonical 1F2E 0345 1.1.0
+1F9F canonical 1F2F 0345 1.1.0
+1FA0 canonical 1F60 0345 1.1.0
+1FA1 canonical 1F61 0345 1.1.0
+1FA2 canonical 1F62 0345 1.1.0
+1FA3 canonical 1F63 0345 1.1.0
+1FA4 canonical 1F64 0345 1.1.0
+1FA5 canonical 1F65 0345 1.1.0
+1FA6 canonical 1F66 0345 1.1.0
+1FA7 canonical 1F67 0345 1.1.0
+1FA8 canonical 1F68 0345 1.1.0
+1FA9 canonical 1F69 0345 1.1.0
+1FAA canonical 1F6A 0345 1.1.0
+1FAB canonical 1F6B 0345 1.1.0
+1FAC canonical 1F6C 0345 1.1.0
+1FAD canonical 1F6D 0345 1.1.0
+1FAE canonical 1F6E 0345 1.1.0
+1FAF canonical 1F6F 0345 1.1.0
+1FB0 canonical 03B1 0306 1.1.0
+1FB1 canonical 03B1 0304 1.1.0
+1FB2 canonical 1F70 0345 1.1.0
+1FB3 canonical 03B1 0345 1.1.0
+1FB4 canonical 03AC 0345 1.1.0
+1FB6 canonical 03B1 0342 1.1.0
+1FB7 canonical 1FB6 0345 1.1.0
+1FB8 canonical 0391 0306 1.1.0
+1FB9 canonical 0391 0304 1.1.0
+1FBA canonical 0391 0300 1.1.0
+1FBB canonical 0386 1.1.0
+1FBC canonical 0391 0345 1.1.0
+1FBD compatibility 0020 0313 1.1.0
+1FBE canonical 03B9 1.1.0
+1FBF compatibility 0020 0313 1.1.0
+1FC0 compatibility 0020 0342 1.1.0
+1FC1 canonical 00A8 0342 1.1.0
+1FC2 canonical 1F74 0345 1.1.0
+1FC3 canonical 03B7 0345 1.1.0
+1FC4 canonical 03AE 0345 1.1.0
+1FC6 canonical 03B7 0342 1.1.0
+1FC7 canonical 1FC6 0345 1.1.0
+1FC8 canonical 0395 0300 1.1.0
+1FC9 canonical 0388 1.1.0
+1FCA canonical 0397 0300 1.1.0
+1FCB canonical 0389 1.1.0
+1FCC canonical 0397 0345 1.1.0
+1FCD canonical 1FBF 0300 1.1.0
+1FCE canonical 1FBF 0301 1.1.0
+1FCF canonical 1FBF 0342 1.1.0
+1FD0 canonical 03B9 0306 1.1.0
+1FD1 canonical 03B9 0304 1.1.0
+1FD2 canonical 03CA 0300 1.1.0
+1FD3 canonical 0390 1.1.0
+1FD6 canonical 03B9 0342 1.1.0
+1FD7 canonical 03CA 0342 1.1.0
+1FD8 canonical 0399 0306 1.1.0
+1FD9 canonical 0399 0304 1.1.0
+1FDA canonical 0399 0300 1.1.0
+1FDB canonical 038A 1.1.0
+1FDD canonical 1FFE 0300 1.1.0
+1FDE canonical 1FFE 0301 1.1.0
+1FDF canonical 1FFE 0342 1.1.0
+1FE0 canonical 03C5 0306 1.1.0
+1FE1 canonical 03C5 0304 1.1.0
+1FE2 canonical 03CB 0300 1.1.0
+1FE3 canonical 03B0 1.1.0
+1FE4 canonical 03C1 0313 1.1.0
+1FE5 canonical 03C1 0314 1.1.0
+1FE6 canonical 03C5 0342 1.1.0
+1FE7 canonical 03CB 0342 1.1.0
+1FE8 canonical 03A5 0306 1.1.0
+1FE9 canonical 03A5 0304 1.1.0
+1FEA canonical 03A5 0300 1.1.0
+1FEB canonical 038E 1.1.0
+1FEC canonical 03A1 0314 1.1.0
+1FED canonical 00A8 0300 1.1.0
+1FEE canonical 0385 1.1.0
+1FEF canonical 0060 1.1.0
+1FF2 canonical 1F7C 0345 1.1.0
+1FF3 canonical 03C9 0345 1.1.0
+1FF4 canonical 03CE 0345 1.1.0
+1FF6 canonical 03C9 0342 1.1.0
+1FF7 canonical 1FF6 0345 1.1.0
+1FF8 canonical 039F 0300 1.1.0
+1FF9 canonical 038C 1.1.0
+1FFA canonical 03A9 0300 1.1.0
+1FFB canonical 038F 1.1.0
+1FFC canonical 03A9 0345 1.1.0
+1FFD canonical 00B4 1.1.0
+1FFE compatibility 0020 0314 1.1.0
+2000 canonical 2002 1.1.0
+2001 canonical 2003 1.1.0
+2002 compatibility 0020 1.1.0
+2003 compatibility 0020 1.1.0
+2004 compatibility 0020 1.1.0
+2005 compatibility 0020 1.1.0
+2006 compatibility 0020 1.1.0
+2007 compatibility 0020 1.1.0
+2008 compatibility 0020 1.1.0
+2009 compatibility 0020 1.1.0
+200A compatibility 0020 1.1.0
+2011 compatibility 2010 1.1.0
+2017 compatibility 0020 0333 1.1.0
+2024 compatibility 002E 1.1.0
+2025 compatibility 002E 002E 1.1.0
+2026 compatibility 002E 002E 002E 1.1.0
+202F compatibility 0020 3.0.0
+2033 compatibility 2032 2032 1.1.0
+2034 compatibility 2032 2032 2032 1.1.0
+2036 compatibility 2035 2035 1.1.0
+2037 compatibility 2035 2035 2035 1.1.0
+203C compatibility 0021 0021 1.1.0
+203E compatibility 0020 0305 1.1.0
+2047 compatibility 003F 003F 3.2.0
+2048 compatibility 003F 0021 3.0.0
+2049 compatibility 0021 003F 3.0.0
+2057 compatibility 2032 2032 2032 2032 3.2.0
+205F compatibility 0020 3.2.0
+2070 compatibility 0030 1.1.0
+2071 compatibility 0069 3.2.0
+2074 compatibility 0034 1.1.0
+2075 compatibility 0035 1.1.0
+2076 compatibility 0036 1.1.0
+2077 compatibility 0037 1.1.0
+2078 compatibility 0038 1.1.0
+2079 compatibility 0039 1.1.0
+207A compatibility 002B 1.1.0
+207B compatibility 2212 1.1.0
+207C compatibility 003D 1.1.0
+207D compatibility 0028 1.1.0
+207E compatibility 0029 1.1.0
+207F compatibility 006E 1.1.0
+2080 compatibility 0030 1.1.0
+2081 compatibility 0031 1.1.0
+2082 compatibility 0032 1.1.0
+2083 compatibility 0033 1.1.0
+2084 compatibility 0034 1.1.0
+2085 compatibility 0035 1.1.0
+2086 compatibility 0036 1.1.0
+2087 compatibility 0037 1.1.0
+2088 compatibility 0038 1.1.0
+2089 compatibility 0039 1.1.0
+208A compatibility 002B 1.1.0
+208B compatibility 2212 1.1.0
+208C compatibility 003D 1.1.0
+208D compatibility 0028 1.1.0
+208E compatibility 0029 1.1.0
+2090 compatibility 0061 4.1.0
+2091 compatibility 0065 4.1.0
+2092 compatibility 006F 4.1.0
+2093 compatibility 0078 4.1.0
+2094 compatibility 0259 4.1.0
+2095 compatibility 0068 6.0.0
+2096 compatibility 006B 6.0.0
+2097 compatibility 006C 6.0.0
+2098 compatibility 006D 6.0.0
+2099 compatibility 006E 6.0.0
+209A compatibility 0070 6.0.0
+209B compatibility 0073 6.0.0
+209C compatibility 0074 6.0.0
+20A8 compatibility 0052 0073 1.1.0
+2100 compatibility 0061 002F 0063 1.1.0
+2101 compatibility 0061 002F 0073 1.1.0
+2102 compatibility 0043 1.1.0
+2103 compatibility 00B0 0043 1.1.0
+2105 compatibility 0063 002F 006F 1.1.0
+2106 compatibility 0063 002F 0075 1.1.0
+2107 compatibility 0190 1.1.0
+2109 compatibility 00B0 0046 1.1.0
+210A compatibility 0067 1.1.0
+210B compatibility 0048 1.1.0
+210C compatibility 0048 1.1.0
+210D compatibility 0048 1.1.0
+210E compatibility 0068 1.1.0
+210F compatibility 0127 1.1.0
+2110 compatibility 0049 1.1.0
+2111 compatibility 0049 1.1.0
+2112 compatibility 004C 1.1.0
+2113 compatibility 006C 1.1.0
+2115 compatibility 004E 1.1.0
+2116 compatibility 004E 006F 1.1.0
+2119 compatibility 0050 1.1.0
+211A compatibility 0051 1.1.0
+211B compatibility 0052 1.1.0
+211C compatibility 0052 1.1.0
+211D compatibility 0052 1.1.0
+2120 compatibility 0053 004D 1.1.0
+2121 compatibility 0054 0045 004C 1.1.0
+2122 compatibility 0054 004D 1.1.0
+2124 compatibility 005A 1.1.0
+2126 canonical 03A9 1.1.0
+2128 compatibility 005A 1.1.0
+212A canonical 004B 1.1.0
+212B canonical 00C5 1.1.0
+212C compatibility 0042 1.1.0
+212D compatibility 0043 1.1.0
+212F compatibility 0065 1.1.0
+2130 compatibility 0045 1.1.0
+2131 compatibility 0046 1.1.0
+2133 compatibility 004D 1.1.0
+2134 compatibility 006F 1.1.0
+2135 compatibility 05D0 1.1.0
+2136 compatibility 05D1 1.1.0
+2137 compatibility 05D2 1.1.0
+2138 compatibility 05D3 1.1.0
+2139 compatibility 0069 3.0.0
+213B compatibility 0046 0041 0058 4.0.0
+213C compatibility 03C0 4.1.0
+213D compatibility 03B3 3.2.0
+213E compatibility 0393 3.2.0
+213F compatibility 03A0 3.2.0
+2140 compatibility 2211 3.2.0
+2145 compatibility 0044 3.2.0
+2146 compatibility 0064 3.2.0
+2147 compatibility 0065 3.2.0
+2148 compatibility 0069 3.2.0
+2149 compatibility 006A 3.2.0
+2150 compatibility 0031 2044 0037 5.2.0
+2151 compatibility 0031 2044 0039 5.2.0
+2152 compatibility 0031 2044 0031 0030 5.2.0
+2153 compatibility 0031 2044 0033 1.1.0
+2154 compatibility 0032 2044 0033 1.1.0
+2155 compatibility 0031 2044 0035 1.1.0
+2156 compatibility 0032 2044 0035 1.1.0
+2157 compatibility 0033 2044 0035 1.1.0
+2158 compatibility 0034 2044 0035 1.1.0
+2159 compatibility 0031 2044 0036 1.1.0
+215A compatibility 0035 2044 0036 1.1.0
+215B compatibility 0031 2044 0038 1.1.0
+215C compatibility 0033 2044 0038 1.1.0
+215D compatibility 0035 2044 0038 1.1.0
+215E compatibility 0037 2044 0038 1.1.0
+215F compatibility 0031 2044 1.1.0
+2160 compatibility 0049 1.1.0
+2161 compatibility 0049 0049 1.1.0
+2162 compatibility 0049 0049 0049 1.1.0
+2163 compatibility 0049 0056 1.1.0
+2164 compatibility 0056 1.1.0
+2165 compatibility 0056 0049 1.1.0
+2166 compatibility 0056 0049 0049 1.1.0
+2167 compatibility 0056 0049 0049 0049 1.1.0
+2168 compatibility 0049 0058 1.1.0
+2169 compatibility 0058 1.1.0
+216A compatibility 0058 0049 1.1.0
+216B compatibility 0058 0049 0049 1.1.0
+216C compatibility 004C 1.1.0
+216D compatibility 0043 1.1.0
+216E compatibility 0044 1.1.0
+216F compatibility 004D 1.1.0
+2170 compatibility 0069 1.1.0
+2171 compatibility 0069 0069 1.1.0
+2172 compatibility 0069 0069 0069 1.1.0
+2173 compatibility 0069 0076 1.1.0
+2174 compatibility 0076 1.1.0
+2175 compatibility 0076 0069 1.1.0
+2176 compatibility 0076 0069 0069 1.1.0
+2177 compatibility 0076 0069 0069 0069 1.1.0
+2178 compatibility 0069 0078 1.1.0
+2179 compatibility 0078 1.1.0
+217A compatibility 0078 0069 1.1.0
+217B compatibility 0078 0069 0069 1.1.0
+217C compatibility 006C 1.1.0
+217D compatibility 0063 1.1.0
+217E compatibility 0064 1.1.0
+217F compatibility 006D 1.1.0
+2189 compatibility 0030 2044 0033 5.2.0
+219A canonical 2190 0338 1.1.0
+219B canonical 2192 0338 1.1.0
+21AE canonical 2194 0338 1.1.0
+21CD canonical 21D0 0338 1.1.0
+21CE canonical 21D4 0338 1.1.0
+21CF canonical 21D2 0338 1.1.0
+2204 canonical 2203 0338 1.1.0
+2209 canonical 2208 0338 1.1.0
+220C canonical 220B 0338 1.1.0
+2224 canonical 2223 0338 1.1.0
+2226 canonical 2225 0338 1.1.0
+222C compatibility 222B 222B 1.1.0
+222D compatibility 222B 222B 222B 1.1.0
+222F compatibility 222E 222E 1.1.0
+2230 compatibility 222E 222E 222E 1.1.0
+2241 canonical 223C 0338 1.1.0
+2244 canonical 2243 0338 1.1.0
+2247 canonical 2245 0338 1.1.0
+2249 canonical 2248 0338 1.1.0
+2260 canonical 003D 0338 1.1.0
+2262 canonical 2261 0338 1.1.0
+226D canonical 224D 0338 1.1.0
+226E canonical 003C 0338 1.1.0
+226F canonical 003E 0338 1.1.0
+2270 canonical 2264 0338 1.1.0
+2271 canonical 2265 0338 1.1.0
+2274 canonical 2272 0338 1.1.0
+2275 canonical 2273 0338 1.1.0
+2278 canonical 2276 0338 1.1.0
+2279 canonical 2277 0338 1.1.0
+2280 canonical 227A 0338 1.1.0
+2281 canonical 227B 0338 1.1.0
+2284 canonical 2282 0338 1.1.0
+2285 canonical 2283 0338 1.1.0
+2288 canonical 2286 0338 1.1.0
+2289 canonical 2287 0338 1.1.0
+22AC canonical 22A2 0338 1.1.0
+22AD canonical 22A8 0338 1.1.0
+22AE canonical 22A9 0338 1.1.0
+22AF canonical 22AB 0338 1.1.0
+22E0 canonical 227C 0338 1.1.0
+22E1 canonical 227D 0338 1.1.0
+22E2 canonical 2291 0338 1.1.0
+22E3 canonical 2292 0338 1.1.0
+22EA canonical 22B2 0338 1.1.0
+22EB canonical 22B3 0338 1.1.0
+22EC canonical 22B4 0338 1.1.0
+22ED canonical 22B5 0338 1.1.0
+2329 canonical 3008 1.1.0
+232A canonical 3009 1.1.0
+2460 compatibility 0031 1.1.0
+2461 compatibility 0032 1.1.0
+2462 compatibility 0033 1.1.0
+2463 compatibility 0034 1.1.0
+2464 compatibility 0035 1.1.0
+2465 compatibility 0036 1.1.0
+2466 compatibility 0037 1.1.0
+2467 compatibility 0038 1.1.0
+2468 compatibility 0039 1.1.0
+2469 compatibility 0031 0030 1.1.0
+246A compatibility 0031 0031 1.1.0
+246B compatibility 0031 0032 1.1.0
+246C compatibility 0031 0033 1.1.0
+246D compatibility 0031 0034 1.1.0
+246E compatibility 0031 0035 1.1.0
+246F compatibility 0031 0036 1.1.0
+2470 compatibility 0031 0037 1.1.0
+2471 compatibility 0031 0038 1.1.0
+2472 compatibility 0031 0039 1.1.0
+2473 compatibility 0032 0030 1.1.0
+2474 compatibility 0028 0031 0029 1.1.0
+2475 compatibility 0028 0032 0029 1.1.0
+2476 compatibility 0028 0033 0029 1.1.0
+2477 compatibility 0028 0034 0029 1.1.0
+2478 compatibility 0028 0035 0029 1.1.0
+2479 compatibility 0028 0036 0029 1.1.0
+247A compatibility 0028 0037 0029 1.1.0
+247B compatibility 0028 0038 0029 1.1.0
+247C compatibility 0028 0039 0029 1.1.0
+247D compatibility 0028 0031 0030 0029 1.1.0
+247E compatibility 0028 0031 0031 0029 1.1.0
+247F compatibility 0028 0031 0032 0029 1.1.0
+2480 compatibility 0028 0031 0033 0029 1.1.0
+2481 compatibility 0028 0031 0034 0029 1.1.0
+2482 compatibility 0028 0031 0035 0029 1.1.0
+2483 compatibility 0028 0031 0036 0029 1.1.0
+2484 compatibility 0028 0031 0037 0029 1.1.0
+2485 compatibility 0028 0031 0038 0029 1.1.0
+2486 compatibility 0028 0031 0039 0029 1.1.0
+2487 compatibility 0028 0032 0030 0029 1.1.0
+2488 compatibility 0031 002E 1.1.0
+2489 compatibility 0032 002E 1.1.0
+248A compatibility 0033 002E 1.1.0
+248B compatibility 0034 002E 1.1.0
+248C compatibility 0035 002E 1.1.0
+248D compatibility 0036 002E 1.1.0
+248E compatibility 0037 002E 1.1.0
+248F compatibility 0038 002E 1.1.0
+2490 compatibility 0039 002E 1.1.0
+2491 compatibility 0031 0030 002E 1.1.0
+2492 compatibility 0031 0031 002E 1.1.0
+2493 compatibility 0031 0032 002E 1.1.0
+2494 compatibility 0031 0033 002E 1.1.0
+2495 compatibility 0031 0034 002E 1.1.0
+2496 compatibility 0031 0035 002E 1.1.0
+2497 compatibility 0031 0036 002E 1.1.0
+2498 compatibility 0031 0037 002E 1.1.0
+2499 compatibility 0031 0038 002E 1.1.0
+249A compatibility 0031 0039 002E 1.1.0
+249B compatibility 0032 0030 002E 1.1.0
+249C compatibility 0028 0061 0029 1.1.0
+249D compatibility 0028 0062 0029 1.1.0
+249E compatibility 0028 0063 0029 1.1.0
+249F compatibility 0028 0064 0029 1.1.0
+24A0 compatibility 0028 0065 0029 1.1.0
+24A1 compatibility 0028 0066 0029 1.1.0
+24A2 compatibility 0028 0067 0029 1.1.0
+24A3 compatibility 0028 0068 0029 1.1.0
+24A4 compatibility 0028 0069 0029 1.1.0
+24A5 compatibility 0028 006A 0029 1.1.0
+24A6 compatibility 0028 006B 0029 1.1.0
+24A7 compatibility 0028 006C 0029 1.1.0
+24A8 compatibility 0028 006D 0029 1.1.0
+24A9 compatibility 0028 006E 0029 1.1.0
+24AA compatibility 0028 006F 0029 1.1.0
+24AB compatibility 0028 0070 0029 1.1.0
+24AC compatibility 0028 0071 0029 1.1.0
+24AD compatibility 0028 0072 0029 1.1.0
+24AE compatibility 0028 0073 0029 1.1.0
+24AF compatibility 0028 0074 0029 1.1.0
+24B0 compatibility 0028 0075 0029 1.1.0
+24B1 compatibility 0028 0076 0029 1.1.0
+24B2 compatibility 0028 0077 0029 1.1.0
+24B3 compatibility 0028 0078 0029 1.1.0
+24B4 compatibility 0028 0079 0029 1.1.0
+24B5 compatibility 0028 007A 0029 1.1.0
+24B6 compatibility 0041 1.1.0
+24B7 compatibility 0042 1.1.0
+24B8 compatibility 0043 1.1.0
+24B9 compatibility 0044 1.1.0
+24BA compatibility 0045 1.1.0
+24BB compatibility 0046 1.1.0
+24BC compatibility 0047 1.1.0
+24BD compatibility 0048 1.1.0
+24BE compatibility 0049 1.1.0
+24BF compatibility 004A 1.1.0
+24C0 compatibility 004B 1.1.0
+24C1 compatibility 004C 1.1.0
+24C2 compatibility 004D 1.1.0
+24C3 compatibility 004E 1.1.0
+24C4 compatibility 004F 1.1.0
+24C5 compatibility 0050 1.1.0
+24C6 compatibility 0051 1.1.0
+24C7 compatibility 0052 1.1.0
+24C8 compatibility 0053 1.1.0
+24C9 compatibility 0054 1.1.0
+24CA compatibility 0055 1.1.0
+24CB compatibility 0056 1.1.0
+24CC compatibility 0057 1.1.0
+24CD compatibility 0058 1.1.0
+24CE compatibility 0059 1.1.0
+24CF compatibility 005A 1.1.0
+24D0 compatibility 0061 1.1.0
+24D1 compatibility 0062 1.1.0
+24D2 compatibility 0063 1.1.0
+24D3 compatibility 0064 1.1.0
+24D4 compatibility 0065 1.1.0
+24D5 compatibility 0066 1.1.0
+24D6 compatibility 0067 1.1.0
+24D7 compatibility 0068 1.1.0
+24D8 compatibility 0069 1.1.0
+24D9 compatibility 006A 1.1.0
+24DA compatibility 006B 1.1.0
+24DB compatibility 006C 1.1.0
+24DC compatibility 006D 1.1.0
+24DD compatibility 006E 1.1.0
+24DE compatibility 006F 1.1.0
+24DF compatibility 0070 1.1.0
+24E0 compatibility 0071 1.1.0
+24E1 compatibility 0072 1.1.0
+24E2 compatibility 0073 1.1.0
+24E3 compatibility 0074 1.1.0
+24E4 compatibility 0075 1.1.0
+24E5 compatibility 0076 1.1.0
+24E6 compatibility 0077 1.1.0
+24E7 compatibility 0078 1.1.0
+24E8 compatibility 0079 1.1.0
+24E9 compatibility 007A 1.1.0
+24EA compatibility 0030 1.1.0
+2A0C compatibility 222B 222B 222B 222B 3.2.0
+2A74 compatibility 003A 003A 003D 3.2.0
+2A75 compatibility 003D 003D 3.2.0
+2A76 compatibility 003D 003D 003D 3.2.0
+2ADC canonical 2ADD 0338 3.2.0
+2C7C compatibility 006A 5.1.0
+2C7D compatibility 0056 5.1.0
+2D6F compatibility 2D61 4.1.0
+2E9F compatibility 6BCD 3.0.0
+2EF3 compatibility 9F9F 3.0.0
+2F00 compatibility 4E00 3.0.0
+2F01 compatibility 4E28 3.0.0
+2F02 compatibility 4E36 3.0.0
+2F03 compatibility 4E3F 3.0.0
+2F04 compatibility 4E59 3.0.0
+2F05 compatibility 4E85 3.0.0
+2F06 compatibility 4E8C 3.0.0
+2F07 compatibility 4EA0 3.0.0
+2F08 compatibility 4EBA 3.0.0
+2F09 compatibility 513F 3.0.0
+2F0A compatibility 5165 3.0.0
+2F0B compatibility 516B 3.0.0
+2F0C compatibility 5182 3.0.0
+2F0D compatibility 5196 3.0.0
+2F0E compatibility 51AB 3.0.0
+2F0F compatibility 51E0 3.0.0
+2F10 compatibility 51F5 3.0.0
+2F11 compatibility 5200 3.0.0
+2F12 compatibility 529B 3.0.0
+2F13 compatibility 52F9 3.0.0
+2F14 compatibility 5315 3.0.0
+2F15 compatibility 531A 3.0.0
+2F16 compatibility 5338 3.0.0
+2F17 compatibility 5341 3.0.0
+2F18 compatibility 535C 3.0.0
+2F19 compatibility 5369 3.0.0
+2F1A compatibility 5382 3.0.0
+2F1B compatibility 53B6 3.0.0
+2F1C compatibility 53C8 3.0.0
+2F1D compatibility 53E3 3.0.0
+2F1E compatibility 56D7 3.0.0
+2F1F compatibility 571F 3.0.0
+2F20 compatibility 58EB 3.0.0
+2F21 compatibility 5902 3.0.0
+2F22 compatibility 590A 3.0.0
+2F23 compatibility 5915 3.0.0
+2F24 compatibility 5927 3.0.0
+2F25 compatibility 5973 3.0.0
+2F26 compatibility 5B50 3.0.0
+2F27 compatibility 5B80 3.0.0
+2F28 compatibility 5BF8 3.0.0
+2F29 compatibility 5C0F 3.0.0
+2F2A compatibility 5C22 3.0.0
+2F2B compatibility 5C38 3.0.0
+2F2C compatibility 5C6E 3.0.0
+2F2D compatibility 5C71 3.0.0
+2F2E compatibility 5DDB 3.0.0
+2F2F compatibility 5DE5 3.0.0
+2F30 compatibility 5DF1 3.0.0
+2F31 compatibility 5DFE 3.0.0
+2F32 compatibility 5E72 3.0.0
+2F33 compatibility 5E7A 3.0.0
+2F34 compatibility 5E7F 3.0.0
+2F35 compatibility 5EF4 3.0.0
+2F36 compatibility 5EFE 3.0.0
+2F37 compatibility 5F0B 3.0.0
+2F38 compatibility 5F13 3.0.0
+2F39 compatibility 5F50 3.0.0
+2F3A compatibility 5F61 3.0.0
+2F3B compatibility 5F73 3.0.0
+2F3C compatibility 5FC3 3.0.0
+2F3D compatibility 6208 3.0.0
+2F3E compatibility 6236 3.0.0
+2F3F compatibility 624B 3.0.0
+2F40 compatibility 652F 3.0.0
+2F41 compatibility 6534 3.0.0
+2F42 compatibility 6587 3.0.0
+2F43 compatibility 6597 3.0.0
+2F44 compatibility 65A4 3.0.0
+2F45 compatibility 65B9 3.0.0
+2F46 compatibility 65E0 3.0.0
+2F47 compatibility 65E5 3.0.0
+2F48 compatibility 66F0 3.0.0
+2F49 compatibility 6708 3.0.0
+2F4A compatibility 6728 3.0.0
+2F4B compatibility 6B20 3.0.0
+2F4C compatibility 6B62 3.0.0
+2F4D compatibility 6B79 3.0.0
+2F4E compatibility 6BB3 3.0.0
+2F4F compatibility 6BCB 3.0.0
+2F50 compatibility 6BD4 3.0.0
+2F51 compatibility 6BDB 3.0.0
+2F52 compatibility 6C0F 3.0.0
+2F53 compatibility 6C14 3.0.0
+2F54 compatibility 6C34 3.0.0
+2F55 compatibility 706B 3.0.0
+2F56 compatibility 722A 3.0.0
+2F57 compatibility 7236 3.0.0
+2F58 compatibility 723B 3.0.0
+2F59 compatibility 723F 3.0.0
+2F5A compatibility 7247 3.0.0
+2F5B compatibility 7259 3.0.0
+2F5C compatibility 725B 3.0.0
+2F5D compatibility 72AC 3.0.0
+2F5E compatibility 7384 3.0.0
+2F5F compatibility 7389 3.0.0
+2F60 compatibility 74DC 3.0.0
+2F61 compatibility 74E6 3.0.0
+2F62 compatibility 7518 3.0.0
+2F63 compatibility 751F 3.0.0
+2F64 compatibility 7528 3.0.0
+2F65 compatibility 7530 3.0.0
+2F66 compatibility 758B 3.0.0
+2F67 compatibility 7592 3.0.0
+2F68 compatibility 7676 3.0.0
+2F69 compatibility 767D 3.0.0
+2F6A compatibility 76AE 3.0.0
+2F6B compatibility 76BF 3.0.0
+2F6C compatibility 76EE 3.0.0
+2F6D compatibility 77DB 3.0.0
+2F6E compatibility 77E2 3.0.0
+2F6F compatibility 77F3 3.0.0
+2F70 compatibility 793A 3.0.0
+2F71 compatibility 79B8 3.0.0
+2F72 compatibility 79BE 3.0.0
+2F73 compatibility 7A74 3.0.0
+2F74 compatibility 7ACB 3.0.0
+2F75 compatibility 7AF9 3.0.0
+2F76 compatibility 7C73 3.0.0
+2F77 compatibility 7CF8 3.0.0
+2F78 compatibility 7F36 3.0.0
+2F79 compatibility 7F51 3.0.0
+2F7A compatibility 7F8A 3.0.0
+2F7B compatibility 7FBD 3.0.0
+2F7C compatibility 8001 3.0.0
+2F7D compatibility 800C 3.0.0
+2F7E compatibility 8012 3.0.0
+2F7F compatibility 8033 3.0.0
+2F80 compatibility 807F 3.0.0
+2F81 compatibility 8089 3.0.0
+2F82 compatibility 81E3 3.0.0
+2F83 compatibility 81EA 3.0.0
+2F84 compatibility 81F3 3.0.0
+2F85 compatibility 81FC 3.0.0
+2F86 compatibility 820C 3.0.0
+2F87 compatibility 821B 3.0.0
+2F88 compatibility 821F 3.0.0
+2F89 compatibility 826E 3.0.0
+2F8A compatibility 8272 3.0.0
+2F8B compatibility 8278 3.0.0
+2F8C compatibility 864D 3.0.0
+2F8D compatibility 866B 3.0.0
+2F8E compatibility 8840 3.0.0
+2F8F compatibility 884C 3.0.0
+2F90 compatibility 8863 3.0.0
+2F91 compatibility 897E 3.0.0
+2F92 compatibility 898B 3.0.0
+2F93 compatibility 89D2 3.0.0
+2F94 compatibility 8A00 3.0.0
+2F95 compatibility 8C37 3.0.0
+2F96 compatibility 8C46 3.0.0
+2F97 compatibility 8C55 3.0.0
+2F98 compatibility 8C78 3.0.0
+2F99 compatibility 8C9D 3.0.0
+2F9A compatibility 8D64 3.0.0
+2F9B compatibility 8D70 3.0.0
+2F9C compatibility 8DB3 3.0.0
+2F9D compatibility 8EAB 3.0.0
+2F9E compatibility 8ECA 3.0.0
+2F9F compatibility 8F9B 3.0.0
+2FA0 compatibility 8FB0 3.0.0
+2FA1 compatibility 8FB5 3.0.0
+2FA2 compatibility 9091 3.0.0
+2FA3 compatibility 9149 3.0.0
+2FA4 compatibility 91C6 3.0.0
+2FA5 compatibility 91CC 3.0.0
+2FA6 compatibility 91D1 3.0.0
+2FA7 compatibility 9577 3.0.0
+2FA8 compatibility 9580 3.0.0
+2FA9 compatibility 961C 3.0.0
+2FAA compatibility 96B6 3.0.0
+2FAB compatibility 96B9 3.0.0
+2FAC compatibility 96E8 3.0.0
+2FAD compatibility 9751 3.0.0
+2FAE compatibility 975E 3.0.0
+2FAF compatibility 9762 3.0.0
+2FB0 compatibility 9769 3.0.0
+2FB1 compatibility 97CB 3.0.0
+2FB2 compatibility 97ED 3.0.0
+2FB3 compatibility 97F3 3.0.0
+2FB4 compatibility 9801 3.0.0
+2FB5 compatibility 98A8 3.0.0
+2FB6 compatibility 98DB 3.0.0
+2FB7 compatibility 98DF 3.0.0
+2FB8 compatibility 9996 3.0.0
+2FB9 compatibility 9999 3.0.0
+2FBA compatibility 99AC 3.0.0
+2FBB compatibility 9AA8 3.0.0
+2FBC compatibility 9AD8 3.0.0
+2FBD compatibility 9ADF 3.0.0
+2FBE compatibility 9B25 3.0.0
+2FBF compatibility 9B2F 3.0.0
+2FC0 compatibility 9B32 3.0.0
+2FC1 compatibility 9B3C 3.0.0
+2FC2 compatibility 9B5A 3.0.0
+2FC3 compatibility 9CE5 3.0.0
+2FC4 compatibility 9E75 3.0.0
+2FC5 compatibility 9E7F 3.0.0
+2FC6 compatibility 9EA5 3.0.0
+2FC7 compatibility 9EBB 3.0.0
+2FC8 compatibility 9EC3 3.0.0
+2FC9 compatibility 9ECD 3.0.0
+2FCA compatibility 9ED1 3.0.0
+2FCB compatibility 9EF9 3.0.0
+2FCC compatibility 9EFD 3.0.0
+2FCD compatibility 9F0E 3.0.0
+2FCE compatibility 9F13 3.0.0
+2FCF compatibility 9F20 3.0.0
+2FD0 compatibility 9F3B 3.0.0
+2FD1 compatibility 9F4A 3.0.0
+2FD2 compatibility 9F52 3.0.0
+2FD3 compatibility 9F8D 3.0.0
+2FD4 compatibility 9F9C 3.0.0
+2FD5 compatibility 9FA0 3.0.0
+3000 compatibility 0020 1.1.0
+3036 compatibility 3012 1.1.0
+3038 compatibility 5341 3.0.0
+3039 compatibility 5344 3.0.0
+303A compatibility 5345 3.0.0
+304C canonical 304B 3099 1.1.0
+304E canonical 304D 3099 1.1.0
+3050 canonical 304F 3099 1.1.0
+3052 canonical 3051 3099 1.1.0
+3054 canonical 3053 3099 1.1.0
+3056 canonical 3055 3099 1.1.0
+3058 canonical 3057 3099 1.1.0
+305A canonical 3059 3099 1.1.0
+305C canonical 305B 3099 1.1.0
+305E canonical 305D 3099 1.1.0
+3060 canonical 305F 3099 1.1.0
+3062 canonical 3061 3099 1.1.0
+3065 canonical 3064 3099 1.1.0
+3067 canonical 3066 3099 1.1.0
+3069 canonical 3068 3099 1.1.0
+3070 canonical 306F 3099 1.1.0
+3071 canonical 306F 309A 1.1.0
+3073 canonical 3072 3099 1.1.0
+3074 canonical 3072 309A 1.1.0
+3076 canonical 3075 3099 1.1.0
+3077 canonical 3075 309A 1.1.0
+3079 canonical 3078 3099 1.1.0
+307A canonical 3078 309A 1.1.0
+307C canonical 307B 3099 1.1.0
+307D canonical 307B 309A 1.1.0
+3094 canonical 3046 3099 1.1.0
+309B compatibility 0020 3099 1.1.0
+309C compatibility 0020 309A 1.1.0
+309E canonical 309D 3099 1.1.0
+309F compatibility 3088 308A 3.2.0
+30AC canonical 30AB 3099 1.1.0
+30AE canonical 30AD 3099 1.1.0
+30B0 canonical 30AF 3099 1.1.0
+30B2 canonical 30B1 3099 1.1.0
+30B4 canonical 30B3 3099 1.1.0
+30B6 canonical 30B5 3099 1.1.0
+30B8 canonical 30B7 3099 1.1.0
+30BA canonical 30B9 3099 1.1.0
+30BC canonical 30BB 3099 1.1.0
+30BE canonical 30BD 3099 1.1.0
+30C0 canonical 30BF 3099 1.1.0
+30C2 canonical 30C1 3099 1.1.0
+30C5 canonical 30C4 3099 1.1.0
+30C7 canonical 30C6 3099 1.1.0
+30C9 canonical 30C8 3099 1.1.0
+30D0 canonical 30CF 3099 1.1.0
+30D1 canonical 30CF 309A 1.1.0
+30D3 canonical 30D2 3099 1.1.0
+30D4 canonical 30D2 309A 1.1.0
+30D6 canonical 30D5 3099 1.1.0
+30D7 canonical 30D5 309A 1.1.0
+30D9 canonical 30D8 3099 1.1.0
+30DA canonical 30D8 309A 1.1.0
+30DC canonical 30DB 3099 1.1.0
+30DD canonical 30DB 309A 1.1.0
+30F4 canonical 30A6 3099 1.1.0
+30F7 canonical 30EF 3099 1.1.0
+30F8 canonical 30F0 3099 1.1.0
+30F9 canonical 30F1 3099 1.1.0
+30FA canonical 30F2 3099 1.1.0
+30FE canonical 30FD 3099 1.1.0
+30FF compatibility 30B3 30C8 3.2.0
+3131 compatibility 1100 1.1.0
+3132 compatibility 1101 1.1.0
+3133 compatibility 11AA 1.1.0
+3134 compatibility 1102 1.1.0
+3135 compatibility 11AC 1.1.0
+3136 compatibility 11AD 1.1.0
+3137 compatibility 1103 1.1.0
+3138 compatibility 1104 1.1.0
+3139 compatibility 1105 1.1.0
+313A compatibility 11B0 1.1.0
+313B compatibility 11B1 1.1.0
+313C compatibility 11B2 1.1.0
+313D compatibility 11B3 1.1.0
+313E compatibility 11B4 1.1.0
+313F compatibility 11B5 1.1.0
+3140 compatibility 111A 1.1.0
+3141 compatibility 1106 1.1.0
+3142 compatibility 1107 1.1.0
+3143 compatibility 1108 1.1.0
+3144 compatibility 1121 1.1.0
+3145 compatibility 1109 1.1.0
+3146 compatibility 110A 1.1.0
+3147 compatibility 110B 1.1.0
+3148 compatibility 110C 1.1.0
+3149 compatibility 110D 1.1.0
+314A compatibility 110E 1.1.0
+314B compatibility 110F 1.1.0
+314C compatibility 1110 1.1.0
+314D compatibility 1111 1.1.0
+314E compatibility 1112 1.1.0
+314F compatibility 1161 1.1.0
+3150 compatibility 1162 1.1.0
+3151 compatibility 1163 1.1.0
+3152 compatibility 1164 1.1.0
+3153 compatibility 1165 1.1.0
+3154 compatibility 1166 1.1.0
+3155 compatibility 1167 1.1.0
+3156 compatibility 1168 1.1.0
+3157 compatibility 1169 1.1.0
+3158 compatibility 116A 1.1.0
+3159 compatibility 116B 1.1.0
+315A compatibility 116C 1.1.0
+315B compatibility 116D 1.1.0
+315C compatibility 116E 1.1.0
+315D compatibility 116F 1.1.0
+315E compatibility 1170 1.1.0
+315F compatibility 1171 1.1.0
+3160 compatibility 1172 1.1.0
+3161 compatibility 1173 1.1.0
+3162 compatibility 1174 1.1.0
+3163 compatibility 1175 1.1.0
+3164 compatibility 1160 1.1.0
+3165 compatibility 1114 1.1.0
+3166 compatibility 1115 1.1.0
+3167 compatibility 11C7 1.1.0
+3168 compatibility 11C8 1.1.0
+3169 compatibility 11CC 1.1.0
+316A compatibility 11CE 1.1.0
+316B compatibility 11D3 1.1.0
+316C compatibility 11D7 1.1.0
+316D compatibility 11D9 1.1.0
+316E compatibility 111C 1.1.0
+316F compatibility 11DD 1.1.0
+3170 compatibility 11DF 1.1.0
+3171 compatibility 111D 1.1.0
+3172 compatibility 111E 1.1.0
+3173 compatibility 1120 1.1.0
+3174 compatibility 1122 1.1.0
+3175 compatibility 1123 1.1.0
+3176 compatibility 1127 1.1.0
+3177 compatibility 1129 1.1.0
+3178 compatibility 112B 1.1.0
+3179 compatibility 112C 1.1.0
+317A compatibility 112D 1.1.0
+317B compatibility 112E 1.1.0
+317C compatibility 112F 1.1.0
+317D compatibility 1132 1.1.0
+317E compatibility 1136 1.1.0
+317F compatibility 1140 1.1.0
+3180 compatibility 1147 1.1.0
+3181 compatibility 114C 1.1.0
+3182 compatibility 11F1 1.1.0
+3183 compatibility 11F2 1.1.0
+3184 compatibility 1157 1.1.0
+3185 compatibility 1158 1.1.0
+3186 compatibility 1159 1.1.0
+3187 compatibility 1184 1.1.0
+3188 compatibility 1185 1.1.0
+3189 compatibility 1188 1.1.0
+318A compatibility 1191 1.1.0
+318B compatibility 1192 1.1.0
+318C compatibility 1194 1.1.0
+318D compatibility 119E 1.1.0
+318E compatibility 11A1 1.1.0
+3192 compatibility 4E00 1.1.0
+3193 compatibility 4E8C 1.1.0
+3194 compatibility 4E09 1.1.0
+3195 compatibility 56DB 1.1.0
+3196 compatibility 4E0A 1.1.0
+3197 compatibility 4E2D 1.1.0
+3198 compatibility 4E0B 1.1.0
+3199 compatibility 7532 1.1.0
+319A compatibility 4E59 1.1.0
+319B compatibility 4E19 1.1.0
+319C compatibility 4E01 1.1.0
+319D compatibility 5929 1.1.0
+319E compatibility 5730 1.1.0
+319F compatibility 4EBA 1.1.0
+3200 compatibility 0028 1100 0029 1.1.0
+3201 compatibility 0028 1102 0029 1.1.0
+3202 compatibility 0028 1103 0029 1.1.0
+3203 compatibility 0028 1105 0029 1.1.0
+3204 compatibility 0028 1106 0029 1.1.0
+3205 compatibility 0028 1107 0029 1.1.0
+3206 compatibility 0028 1109 0029 1.1.0
+3207 compatibility 0028 110B 0029 1.1.0
+3208 compatibility 0028 110C 0029 1.1.0
+3209 compatibility 0028 110E 0029 1.1.0
+320A compatibility 0028 110F 0029 1.1.0
+320B compatibility 0028 1110 0029 1.1.0
+320C compatibility 0028 1111 0029 1.1.0
+320D compatibility 0028 1112 0029 1.1.0
+320E compatibility 0028 1100 1161 0029 1.1.0
+320F compatibility 0028 1102 1161 0029 1.1.0
+3210 compatibility 0028 1103 1161 0029 1.1.0
+3211 compatibility 0028 1105 1161 0029 1.1.0
+3212 compatibility 0028 1106 1161 0029 1.1.0
+3213 compatibility 0028 1107 1161 0029 1.1.0
+3214 compatibility 0028 1109 1161 0029 1.1.0
+3215 compatibility 0028 110B 1161 0029 1.1.0
+3216 compatibility 0028 110C 1161 0029 1.1.0
+3217 compatibility 0028 110E 1161 0029 1.1.0
+3218 compatibility 0028 110F 1161 0029 1.1.0
+3219 compatibility 0028 1110 1161 0029 1.1.0
+321A compatibility 0028 1111 1161 0029 1.1.0
+321B compatibility 0028 1112 1161 0029 1.1.0
+321C compatibility 0028 110C 116E 0029 1.1.0
+321D compatibility 0028 110B 1169 110C 1165 11AB 0029 4.0.0
+321E compatibility 0028 110B 1169 1112 116E 0029 4.0.0
+3220 compatibility 0028 4E00 0029 1.1.0
+3221 compatibility 0028 4E8C 0029 1.1.0
+3222 compatibility 0028 4E09 0029 1.1.0
+3223 compatibility 0028 56DB 0029 1.1.0
+3224 compatibility 0028 4E94 0029 1.1.0
+3225 compatibility 0028 516D 0029 1.1.0
+3226 compatibility 0028 4E03 0029 1.1.0
+3227 compatibility 0028 516B 0029 1.1.0
+3228 compatibility 0028 4E5D 0029 1.1.0
+3229 compatibility 0028 5341 0029 1.1.0
+322A compatibility 0028 6708 0029 1.1.0
+322B compatibility 0028 706B 0029 1.1.0
+322C compatibility 0028 6C34 0029 1.1.0
+322D compatibility 0028 6728 0029 1.1.0
+322E compatibility 0028 91D1 0029 1.1.0
+322F compatibility 0028 571F 0029 1.1.0
+3230 compatibility 0028 65E5 0029 1.1.0
+3231 compatibility 0028 682A 0029 1.1.0
+3232 compatibility 0028 6709 0029 1.1.0
+3233 compatibility 0028 793E 0029 1.1.0
+3234 compatibility 0028 540D 0029 1.1.0
+3235 compatibility 0028 7279 0029 1.1.0
+3236 compatibility 0028 8CA1 0029 1.1.0
+3237 compatibility 0028 795D 0029 1.1.0
+3238 compatibility 0028 52B4 0029 1.1.0
+3239 compatibility 0028 4EE3 0029 1.1.0
+323A compatibility 0028 547C 0029 1.1.0
+323B compatibility 0028 5B66 0029 1.1.0
+323C compatibility 0028 76E3 0029 1.1.0
+323D compatibility 0028 4F01 0029 1.1.0
+323E compatibility 0028 8CC7 0029 1.1.0
+323F compatibility 0028 5354 0029 1.1.0
+3240 compatibility 0028 796D 0029 1.1.0
+3241 compatibility 0028 4F11 0029 1.1.0
+3242 compatibility 0028 81EA 0029 1.1.0
+3243 compatibility 0028 81F3 0029 1.1.0
+3244 compatibility 554F 5.2.0
+3245 compatibility 5E7C 5.2.0
+3246 compatibility 6587 5.2.0
+3247 compatibility 7B8F 5.2.0
+3250 compatibility 0050 0054 0045 4.0.0
+3251 compatibility 0032 0031 3.2.0
+3252 compatibility 0032 0032 3.2.0
+3253 compatibility 0032 0033 3.2.0
+3254 compatibility 0032 0034 3.2.0
+3255 compatibility 0032 0035 3.2.0
+3256 compatibility 0032 0036 3.2.0
+3257 compatibility 0032 0037 3.2.0
+3258 compatibility 0032 0038 3.2.0
+3259 compatibility 0032 0039 3.2.0
+325A compatibility 0033 0030 3.2.0
+325B compatibility 0033 0031 3.2.0
+325C compatibility 0033 0032 3.2.0
+325D compatibility 0033 0033 3.2.0
+325E compatibility 0033 0034 3.2.0
+325F compatibility 0033 0035 3.2.0
+3260 compatibility 1100 1.1.0
+3261 compatibility 1102 1.1.0
+3262 compatibility 1103 1.1.0
+3263 compatibility 1105 1.1.0
+3264 compatibility 1106 1.1.0
+3265 compatibility 1107 1.1.0
+3266 compatibility 1109 1.1.0
+3267 compatibility 110B 1.1.0
+3268 compatibility 110C 1.1.0
+3269 compatibility 110E 1.1.0
+326A compatibility 110F 1.1.0
+326B compatibility 1110 1.1.0
+326C compatibility 1111 1.1.0
+326D compatibility 1112 1.1.0
+326E compatibility 1100 1161 1.1.0
+326F compatibility 1102 1161 1.1.0
+3270 compatibility 1103 1161 1.1.0
+3271 compatibility 1105 1161 1.1.0
+3272 compatibility 1106 1161 1.1.0
+3273 compatibility 1107 1161 1.1.0
+3274 compatibility 1109 1161 1.1.0
+3275 compatibility 110B 1161 1.1.0
+3276 compatibility 110C 1161 1.1.0
+3277 compatibility 110E 1161 1.1.0
+3278 compatibility 110F 1161 1.1.0
+3279 compatibility 1110 1161 1.1.0
+327A compatibility 1111 1161 1.1.0
+327B compatibility 1112 1161 1.1.0
+327C compatibility 110E 1161 11B7 1100 1169 4.0.0
+327D compatibility 110C 116E 110B 1174 4.0.0
+327E compatibility 110B 116E 4.1.0
+3280 compatibility 4E00 1.1.0
+3281 compatibility 4E8C 1.1.0
+3282 compatibility 4E09 1.1.0
+3283 compatibility 56DB 1.1.0
+3284 compatibility 4E94 1.1.0
+3285 compatibility 516D 1.1.0
+3286 compatibility 4E03 1.1.0
+3287 compatibility 516B 1.1.0
+3288 compatibility 4E5D 1.1.0
+3289 compatibility 5341 1.1.0
+328A compatibility 6708 1.1.0
+328B compatibility 706B 1.1.0
+328C compatibility 6C34 1.1.0
+328D compatibility 6728 1.1.0
+328E compatibility 91D1 1.1.0
+328F compatibility 571F 1.1.0
+3290 compatibility 65E5 1.1.0
+3291 compatibility 682A 1.1.0
+3292 compatibility 6709 1.1.0
+3293 compatibility 793E 1.1.0
+3294 compatibility 540D 1.1.0
+3295 compatibility 7279 1.1.0
+3296 compatibility 8CA1 1.1.0
+3297 compatibility 795D 1.1.0
+3298 compatibility 52B4 1.1.0
+3299 compatibility 79D8 1.1.0
+329A compatibility 7537 1.1.0
+329B compatibility 5973 1.1.0
+329C compatibility 9069 1.1.0
+329D compatibility 512A 1.1.0
+329E compatibility 5370 1.1.0
+329F compatibility 6CE8 1.1.0
+32A0 compatibility 9805 1.1.0
+32A1 compatibility 4F11 1.1.0
+32A2 compatibility 5199 1.1.0
+32A3 compatibility 6B63 1.1.0
+32A4 compatibility 4E0A 1.1.0
+32A5 compatibility 4E2D 1.1.0
+32A6 compatibility 4E0B 1.1.0
+32A7 compatibility 5DE6 1.1.0
+32A8 compatibility 53F3 1.1.0
+32A9 compatibility 533B 1.1.0
+32AA compatibility 5B97 1.1.0
+32AB compatibility 5B66 1.1.0
+32AC compatibility 76E3 1.1.0
+32AD compatibility 4F01 1.1.0
+32AE compatibility 8CC7 1.1.0
+32AF compatibility 5354 1.1.0
+32B0 compatibility 591C 1.1.0
+32B1 compatibility 0033 0036 3.2.0
+32B2 compatibility 0033 0037 3.2.0
+32B3 compatibility 0033 0038 3.2.0
+32B4 compatibility 0033 0039 3.2.0
+32B5 compatibility 0034 0030 3.2.0
+32B6 compatibility 0034 0031 3.2.0
+32B7 compatibility 0034 0032 3.2.0
+32B8 compatibility 0034 0033 3.2.0
+32B9 compatibility 0034 0034 3.2.0
+32BA compatibility 0034 0035 3.2.0
+32BB compatibility 0034 0036 3.2.0
+32BC compatibility 0034 0037 3.2.0
+32BD compatibility 0034 0038 3.2.0
+32BE compatibility 0034 0039 3.2.0
+32BF compatibility 0035 0030 3.2.0
+32C0 compatibility 0031 6708 1.1.0
+32C1 compatibility 0032 6708 1.1.0
+32C2 compatibility 0033 6708 1.1.0
+32C3 compatibility 0034 6708 1.1.0
+32C4 compatibility 0035 6708 1.1.0
+32C5 compatibility 0036 6708 1.1.0
+32C6 compatibility 0037 6708 1.1.0
+32C7 compatibility 0038 6708 1.1.0
+32C8 compatibility 0039 6708 1.1.0
+32C9 compatibility 0031 0030 6708 1.1.0
+32CA compatibility 0031 0031 6708 1.1.0
+32CB compatibility 0031 0032 6708 1.1.0
+32CC compatibility 0048 0067 4.0.0
+32CD compatibility 0065 0072 0067 4.0.0
+32CE compatibility 0065 0056 4.0.0
+32CF compatibility 004C 0054 0044 4.0.0
+32D0 compatibility 30A2 1.1.0
+32D1 compatibility 30A4 1.1.0
+32D2 compatibility 30A6 1.1.0
+32D3 compatibility 30A8 1.1.0
+32D4 compatibility 30AA 1.1.0
+32D5 compatibility 30AB 1.1.0
+32D6 compatibility 30AD 1.1.0
+32D7 compatibility 30AF 1.1.0
+32D8 compatibility 30B1 1.1.0
+32D9 compatibility 30B3 1.1.0
+32DA compatibility 30B5 1.1.0
+32DB compatibility 30B7 1.1.0
+32DC compatibility 30B9 1.1.0
+32DD compatibility 30BB 1.1.0
+32DE compatibility 30BD 1.1.0
+32DF compatibility 30BF 1.1.0
+32E0 compatibility 30C1 1.1.0
+32E1 compatibility 30C4 1.1.0
+32E2 compatibility 30C6 1.1.0
+32E3 compatibility 30C8 1.1.0
+32E4 compatibility 30CA 1.1.0
+32E5 compatibility 30CB 1.1.0
+32E6 compatibility 30CC 1.1.0
+32E7 compatibility 30CD 1.1.0
+32E8 compatibility 30CE 1.1.0
+32E9 compatibility 30CF 1.1.0
+32EA compatibility 30D2 1.1.0
+32EB compatibility 30D5 1.1.0
+32EC compatibility 30D8 1.1.0
+32ED compatibility 30DB 1.1.0
+32EE compatibility 30DE 1.1.0
+32EF compatibility 30DF 1.1.0
+32F0 compatibility 30E0 1.1.0
+32F1 compatibility 30E1 1.1.0
+32F2 compatibility 30E2 1.1.0
+32F3 compatibility 30E4 1.1.0
+32F4 compatibility 30E6 1.1.0
+32F5 compatibility 30E8 1.1.0
+32F6 compatibility 30E9 1.1.0
+32F7 compatibility 30EA 1.1.0
+32F8 compatibility 30EB 1.1.0
+32F9 compatibility 30EC 1.1.0
+32FA compatibility 30ED 1.1.0
+32FB compatibility 30EF 1.1.0
+32FC compatibility 30F0 1.1.0
+32FD compatibility 30F1 1.1.0
+32FE compatibility 30F2 1.1.0
+32FF compatibility 4EE4 548C 12.1.0
+3300 compatibility 30A2 30D1 30FC 30C8 1.1.0
+3301 compatibility 30A2 30EB 30D5 30A1 1.1.0
+3302 compatibility 30A2 30F3 30DA 30A2 1.1.0
+3303 compatibility 30A2 30FC 30EB 1.1.0
+3304 compatibility 30A4 30CB 30F3 30B0 1.1.0
+3305 compatibility 30A4 30F3 30C1 1.1.0
+3306 compatibility 30A6 30A9 30F3 1.1.0
+3307 compatibility 30A8 30B9 30AF 30FC 30C9 1.1.0
+3308 compatibility 30A8 30FC 30AB 30FC 1.1.0
+3309 compatibility 30AA 30F3 30B9 1.1.0
+330A compatibility 30AA 30FC 30E0 1.1.0
+330B compatibility 30AB 30A4 30EA 1.1.0
+330C compatibility 30AB 30E9 30C3 30C8 1.1.0
+330D compatibility 30AB 30ED 30EA 30FC 1.1.0
+330E compatibility 30AC 30ED 30F3 1.1.0
+330F compatibility 30AC 30F3 30DE 1.1.0
+3310 compatibility 30AE 30AC 1.1.0
+3311 compatibility 30AE 30CB 30FC 1.1.0
+3312 compatibility 30AD 30E5 30EA 30FC 1.1.0
+3313 compatibility 30AE 30EB 30C0 30FC 1.1.0
+3314 compatibility 30AD 30ED 1.1.0
+3315 compatibility 30AD 30ED 30B0 30E9 30E0 1.1.0
+3316 compatibility 30AD 30ED 30E1 30FC 30C8 30EB 1.1.0
+3317 compatibility 30AD 30ED 30EF 30C3 30C8 1.1.0
+3318 compatibility 30B0 30E9 30E0 1.1.0
+3319 compatibility 30B0 30E9 30E0 30C8 30F3 1.1.0
+331A compatibility 30AF 30EB 30BC 30A4 30ED 1.1.0
+331B compatibility 30AF 30ED 30FC 30CD 1.1.0
+331C compatibility 30B1 30FC 30B9 1.1.0
+331D compatibility 30B3 30EB 30CA 1.1.0
+331E compatibility 30B3 30FC 30DD 1.1.0
+331F compatibility 30B5 30A4 30AF 30EB 1.1.0
+3320 compatibility 30B5 30F3 30C1 30FC 30E0 1.1.0
+3321 compatibility 30B7 30EA 30F3 30B0 1.1.0
+3322 compatibility 30BB 30F3 30C1 1.1.0
+3323 compatibility 30BB 30F3 30C8 1.1.0
+3324 compatibility 30C0 30FC 30B9 1.1.0
+3325 compatibility 30C7 30B7 1.1.0
+3326 compatibility 30C9 30EB 1.1.0
+3327 compatibility 30C8 30F3 1.1.0
+3328 compatibility 30CA 30CE 1.1.0
+3329 compatibility 30CE 30C3 30C8 1.1.0
+332A compatibility 30CF 30A4 30C4 1.1.0
+332B compatibility 30D1 30FC 30BB 30F3 30C8 1.1.0
+332C compatibility 30D1 30FC 30C4 1.1.0
+332D compatibility 30D0 30FC 30EC 30EB 1.1.0
+332E compatibility 30D4 30A2 30B9 30C8 30EB 1.1.0
+332F compatibility 30D4 30AF 30EB 1.1.0
+3330 compatibility 30D4 30B3 1.1.0
+3331 compatibility 30D3 30EB 1.1.0
+3332 compatibility 30D5 30A1 30E9 30C3 30C9 1.1.0
+3333 compatibility 30D5 30A3 30FC 30C8 1.1.0
+3334 compatibility 30D6 30C3 30B7 30A7 30EB 1.1.0
+3335 compatibility 30D5 30E9 30F3 1.1.0
+3336 compatibility 30D8 30AF 30BF 30FC 30EB 1.1.0
+3337 compatibility 30DA 30BD 1.1.0
+3338 compatibility 30DA 30CB 30D2 1.1.0
+3339 compatibility 30D8 30EB 30C4 1.1.0
+333A compatibility 30DA 30F3 30B9 1.1.0
+333B compatibility 30DA 30FC 30B8 1.1.0
+333C compatibility 30D9 30FC 30BF 1.1.0
+333D compatibility 30DD 30A4 30F3 30C8 1.1.0
+333E compatibility 30DC 30EB 30C8 1.1.0
+333F compatibility 30DB 30F3 1.1.0
+3340 compatibility 30DD 30F3 30C9 1.1.0
+3341 compatibility 30DB 30FC 30EB 1.1.0
+3342 compatibility 30DB 30FC 30F3 1.1.0
+3343 compatibility 30DE 30A4 30AF 30ED 1.1.0
+3344 compatibility 30DE 30A4 30EB 1.1.0
+3345 compatibility 30DE 30C3 30CF 1.1.0
+3346 compatibility 30DE 30EB 30AF 1.1.0
+3347 compatibility 30DE 30F3 30B7 30E7 30F3 1.1.0
+3348 compatibility 30DF 30AF 30ED 30F3 1.1.0
+3349 compatibility 30DF 30EA 1.1.0
+334A compatibility 30DF 30EA 30D0 30FC 30EB 1.1.0
+334B compatibility 30E1 30AC 1.1.0
+334C compatibility 30E1 30AC 30C8 30F3 1.1.0
+334D compatibility 30E1 30FC 30C8 30EB 1.1.0
+334E compatibility 30E4 30FC 30C9 1.1.0
+334F compatibility 30E4 30FC 30EB 1.1.0
+3350 compatibility 30E6 30A2 30F3 1.1.0
+3351 compatibility 30EA 30C3 30C8 30EB 1.1.0
+3352 compatibility 30EA 30E9 1.1.0
+3353 compatibility 30EB 30D4 30FC 1.1.0
+3354 compatibility 30EB 30FC 30D6 30EB 1.1.0
+3355 compatibility 30EC 30E0 1.1.0
+3356 compatibility 30EC 30F3 30C8 30B2 30F3 1.1.0
+3357 compatibility 30EF 30C3 30C8 1.1.0
+3358 compatibility 0030 70B9 1.1.0
+3359 compatibility 0031 70B9 1.1.0
+335A compatibility 0032 70B9 1.1.0
+335B compatibility 0033 70B9 1.1.0
+335C compatibility 0034 70B9 1.1.0
+335D compatibility 0035 70B9 1.1.0
+335E compatibility 0036 70B9 1.1.0
+335F compatibility 0037 70B9 1.1.0
+3360 compatibility 0038 70B9 1.1.0
+3361 compatibility 0039 70B9 1.1.0
+3362 compatibility 0031 0030 70B9 1.1.0
+3363 compatibility 0031 0031 70B9 1.1.0
+3364 compatibility 0031 0032 70B9 1.1.0
+3365 compatibility 0031 0033 70B9 1.1.0
+3366 compatibility 0031 0034 70B9 1.1.0
+3367 compatibility 0031 0035 70B9 1.1.0
+3368 compatibility 0031 0036 70B9 1.1.0
+3369 compatibility 0031 0037 70B9 1.1.0
+336A compatibility 0031 0038 70B9 1.1.0
+336B compatibility 0031 0039 70B9 1.1.0
+336C compatibility 0032 0030 70B9 1.1.0
+336D compatibility 0032 0031 70B9 1.1.0
+336E compatibility 0032 0032 70B9 1.1.0
+336F compatibility 0032 0033 70B9 1.1.0
+3370 compatibility 0032 0034 70B9 1.1.0
+3371 compatibility 0068 0050 0061 1.1.0
+3372 compatibility 0064 0061 1.1.0
+3373 compatibility 0041 0055 1.1.0
+3374 compatibility 0062 0061 0072 1.1.0
+3375 compatibility 006F 0056 1.1.0
+3376 compatibility 0070 0063 1.1.0
+3377 compatibility 0064 006D 4.0.0
+3378 compatibility 0064 006D 00B2 4.0.0
+3379 compatibility 0064 006D 00B3 4.0.0
+337A compatibility 0049 0055 4.0.0
+337B compatibility 5E73 6210 1.1.0
+337C compatibility 662D 548C 1.1.0
+337D compatibility 5927 6B63 1.1.0
+337E compatibility 660E 6CBB 1.1.0
+337F compatibility 682A 5F0F 4F1A 793E 1.1.0
+3380 compatibility 0070 0041 1.1.0
+3381 compatibility 006E 0041 1.1.0
+3382 compatibility 03BC 0041 1.1.0
+3383 compatibility 006D 0041 1.1.0
+3384 compatibility 006B 0041 1.1.0
+3385 compatibility 004B 0042 1.1.0
+3386 compatibility 004D 0042 1.1.0
+3387 compatibility 0047 0042 1.1.0
+3388 compatibility 0063 0061 006C 1.1.0
+3389 compatibility 006B 0063 0061 006C 1.1.0
+338A compatibility 0070 0046 1.1.0
+338B compatibility 006E 0046 1.1.0
+338C compatibility 03BC 0046 1.1.0
+338D compatibility 03BC 0067 1.1.0
+338E compatibility 006D 0067 1.1.0
+338F compatibility 006B 0067 1.1.0
+3390 compatibility 0048 007A 1.1.0
+3391 compatibility 006B 0048 007A 1.1.0
+3392 compatibility 004D 0048 007A 1.1.0
+3393 compatibility 0047 0048 007A 1.1.0
+3394 compatibility 0054 0048 007A 1.1.0
+3395 compatibility 03BC 2113 1.1.0
+3396 compatibility 006D 2113 1.1.0
+3397 compatibility 0064 2113 1.1.0
+3398 compatibility 006B 2113 1.1.0
+3399 compatibility 0066 006D 1.1.0
+339A compatibility 006E 006D 1.1.0
+339B compatibility 03BC 006D 1.1.0
+339C compatibility 006D 006D 1.1.0
+339D compatibility 0063 006D 1.1.0
+339E compatibility 006B 006D 1.1.0
+339F compatibility 006D 006D 00B2 1.1.0
+33A0 compatibility 0063 006D 00B2 1.1.0
+33A1 compatibility 006D 00B2 1.1.0
+33A2 compatibility 006B 006D 00B2 1.1.0
+33A3 compatibility 006D 006D 00B3 1.1.0
+33A4 compatibility 0063 006D 00B3 1.1.0
+33A5 compatibility 006D 00B3 1.1.0
+33A6 compatibility 006B 006D 00B3 1.1.0
+33A7 compatibility 006D 2215 0073 1.1.0
+33A8 compatibility 006D 2215 0073 00B2 1.1.0
+33A9 compatibility 0050 0061 1.1.0
+33AA compatibility 006B 0050 0061 1.1.0
+33AB compatibility 004D 0050 0061 1.1.0
+33AC compatibility 0047 0050 0061 1.1.0
+33AD compatibility 0072 0061 0064 1.1.0
+33AE compatibility 0072 0061 0064 2215 0073 1.1.0
+33AF compatibility 0072 0061 0064 2215 0073 00B2 1.1.0
+33B0 compatibility 0070 0073 1.1.0
+33B1 compatibility 006E 0073 1.1.0
+33B2 compatibility 03BC 0073 1.1.0
+33B3 compatibility 006D 0073 1.1.0
+33B4 compatibility 0070 0056 1.1.0
+33B5 compatibility 006E 0056 1.1.0
+33B6 compatibility 03BC 0056 1.1.0
+33B7 compatibility 006D 0056 1.1.0
+33B8 compatibility 006B 0056 1.1.0
+33B9 compatibility 004D 0056 1.1.0
+33BA compatibility 0070 0057 1.1.0
+33BB compatibility 006E 0057 1.1.0
+33BC compatibility 03BC 0057 1.1.0
+33BD compatibility 006D 0057 1.1.0
+33BE compatibility 006B 0057 1.1.0
+33BF compatibility 004D 0057 1.1.0
+33C0 compatibility 006B 03A9 1.1.0
+33C1 compatibility 004D 03A9 1.1.0
+33C2 compatibility 0061 002E 006D 002E 1.1.0
+33C3 compatibility 0042 0071 1.1.0
+33C4 compatibility 0063 0063 1.1.0
+33C5 compatibility 0063 0064 1.1.0
+33C6 compatibility 0043 2215 006B 0067 1.1.0
+33C7 compatibility 0043 006F 002E 1.1.0
+33C8 compatibility 0064 0042 1.1.0
+33C9 compatibility 0047 0079 1.1.0
+33CA compatibility 0068 0061 1.1.0
+33CB compatibility 0048 0050 1.1.0
+33CC compatibility 0069 006E 1.1.0
+33CD compatibility 004B 004B 1.1.0
+33CE compatibility 004B 004D 1.1.0
+33CF compatibility 006B 0074 1.1.0
+33D0 compatibility 006C 006D 1.1.0
+33D1 compatibility 006C 006E 1.1.0
+33D2 compatibility 006C 006F 0067 1.1.0
+33D3 compatibility 006C 0078 1.1.0
+33D4 compatibility 006D 0062 1.1.0
+33D5 compatibility 006D 0069 006C 1.1.0
+33D6 compatibility 006D 006F 006C 1.1.0
+33D7 compatibility 0050 0048 1.1.0
+33D8 compatibility 0070 002E 006D 002E 1.1.0
+33D9 compatibility 0050 0050 004D 1.1.0
+33DA compatibility 0050 0052 1.1.0
+33DB compatibility 0073 0072 1.1.0
+33DC compatibility 0053 0076 1.1.0
+33DD compatibility 0057 0062 1.1.0
+33DE compatibility 0056 2215 006D 4.0.0
+33DF compatibility 0041 2215 006D 4.0.0
+33E0 compatibility 0031 65E5 1.1.0
+33E1 compatibility 0032 65E5 1.1.0
+33E2 compatibility 0033 65E5 1.1.0
+33E3 compatibility 0034 65E5 1.1.0
+33E4 compatibility 0035 65E5 1.1.0
+33E5 compatibility 0036 65E5 1.1.0
+33E6 compatibility 0037 65E5 1.1.0
+33E7 compatibility 0038 65E5 1.1.0
+33E8 compatibility 0039 65E5 1.1.0
+33E9 compatibility 0031 0030 65E5 1.1.0
+33EA compatibility 0031 0031 65E5 1.1.0
+33EB compatibility 0031 0032 65E5 1.1.0
+33EC compatibility 0031 0033 65E5 1.1.0
+33ED compatibility 0031 0034 65E5 1.1.0
+33EE compatibility 0031 0035 65E5 1.1.0
+33EF compatibility 0031 0036 65E5 1.1.0
+33F0 compatibility 0031 0037 65E5 1.1.0
+33F1 compatibility 0031 0038 65E5 1.1.0
+33F2 compatibility 0031 0039 65E5 1.1.0
+33F3 compatibility 0032 0030 65E5 1.1.0
+33F4 compatibility 0032 0031 65E5 1.1.0
+33F5 compatibility 0032 0032 65E5 1.1.0
+33F6 compatibility 0032 0033 65E5 1.1.0
+33F7 compatibility 0032 0034 65E5 1.1.0
+33F8 compatibility 0032 0035 65E5 1.1.0
+33F9 compatibility 0032 0036 65E5 1.1.0
+33FA compatibility 0032 0037 65E5 1.1.0
+33FB compatibility 0032 0038 65E5 1.1.0
+33FC compatibility 0032 0039 65E5 1.1.0
+33FD compatibility 0033 0030 65E5 1.1.0
+33FE compatibility 0033 0031 65E5 1.1.0
+33FF compatibility 0067 0061 006C 4.0.0
+A69C compatibility 044A 7.0.0
+A69D compatibility 044C 7.0.0
+A770 compatibility A76F 5.1.0
+A7F1 compatibility 0053 17.0.0
+A7F2 compatibility 0043 14.0.0
+A7F3 compatibility 0046 14.0.0
+A7F4 compatibility 0051 14.0.0
+A7F8 compatibility 0126 6.1.0
+A7F9 compatibility 0153 6.1.0
+AB5C compatibility A727 7.0.0
+AB5D compatibility AB37 7.0.0
+AB5E compatibility 026B 7.0.0
+AB5F compatibility AB52 7.0.0
+AB69 compatibility 028D 13.0.0
+F900 canonical 8C48 1.1.0
+F901 canonical 66F4 1.1.0
+F902 canonical 8ECA 1.1.0
+F903 canonical 8CC8 1.1.0
+F904 canonical 6ED1 1.1.0
+F905 canonical 4E32 1.1.0
+F906 canonical 53E5 1.1.0
+F907 canonical 9F9C 1.1.0
+F908 canonical 9F9C 1.1.0
+F909 canonical 5951 1.1.0
+F90A canonical 91D1 1.1.0
+F90B canonical 5587 1.1.0
+F90C canonical 5948 1.1.0
+F90D canonical 61F6 1.1.0
+F90E canonical 7669 1.1.0
+F90F canonical 7F85 1.1.0
+F910 canonical 863F 1.1.0
+F911 canonical 87BA 1.1.0
+F912 canonical 88F8 1.1.0
+F913 canonical 908F 1.1.0
+F914 canonical 6A02 1.1.0
+F915 canonical 6D1B 1.1.0
+F916 canonical 70D9 1.1.0
+F917 canonical 73DE 1.1.0
+F918 canonical 843D 1.1.0
+F919 canonical 916A 1.1.0
+F91A canonical 99F1 1.1.0
+F91B canonical 4E82 1.1.0
+F91C canonical 5375 1.1.0
+F91D canonical 6B04 1.1.0
+F91E canonical 721B 1.1.0
+F91F canonical 862D 1.1.0
+F920 canonical 9E1E 1.1.0
+F921 canonical 5D50 1.1.0
+F922 canonical 6FEB 1.1.0
+F923 canonical 85CD 1.1.0
+F924 canonical 8964 1.1.0
+F925 canonical 62C9 1.1.0
+F926 canonical 81D8 1.1.0
+F927 canonical 881F 1.1.0
+F928 canonical 5ECA 1.1.0
+F929 canonical 6717 1.1.0
+F92A canonical 6D6A 1.1.0
+F92B canonical 72FC 1.1.0
+F92C canonical 90CE 1.1.0
+F92D canonical 4F86 1.1.0
+F92E canonical 51B7 1.1.0
+F92F canonical 52DE 1.1.0
+F930 canonical 64C4 1.1.0
+F931 canonical 6AD3 1.1.0
+F932 canonical 7210 1.1.0
+F933 canonical 76E7 1.1.0
+F934 canonical 8001 1.1.0
+F935 canonical 8606 1.1.0
+F936 canonical 865C 1.1.0
+F937 canonical 8DEF 1.1.0
+F938 canonical 9732 1.1.0
+F939 canonical 9B6F 1.1.0
+F93A canonical 9DFA 1.1.0
+F93B canonical 788C 1.1.0
+F93C canonical 797F 1.1.0
+F93D canonical 7DA0 1.1.0
+F93E canonical 83C9 1.1.0
+F93F canonical 9304 1.1.0
+F940 canonical 9E7F 1.1.0
+F941 canonical 8AD6 1.1.0
+F942 canonical 58DF 1.1.0
+F943 canonical 5F04 1.1.0
+F944 canonical 7C60 1.1.0
+F945 canonical 807E 1.1.0
+F946 canonical 7262 1.1.0
+F947 canonical 78CA 1.1.0
+F948 canonical 8CC2 1.1.0
+F949 canonical 96F7 1.1.0
+F94A canonical 58D8 1.1.0
+F94B canonical 5C62 1.1.0
+F94C canonical 6A13 1.1.0
+F94D canonical 6DDA 1.1.0
+F94E canonical 6F0F 1.1.0
+F94F canonical 7D2F 1.1.0
+F950 canonical 7E37 1.1.0
+F951 canonical 964B 1.1.0
+F952 canonical 52D2 1.1.0
+F953 canonical 808B 1.1.0
+F954 canonical 51DC 1.1.0
+F955 canonical 51CC 1.1.0
+F956 canonical 7A1C 1.1.0
+F957 canonical 7DBE 1.1.0
+F958 canonical 83F1 1.1.0
+F959 canonical 9675 1.1.0
+F95A canonical 8B80 1.1.0
+F95B canonical 62CF 1.1.0
+F95C canonical 6A02 1.1.0
+F95D canonical 8AFE 1.1.0
+F95E canonical 4E39 1.1.0
+F95F canonical 5BE7 1.1.0
+F960 canonical 6012 1.1.0
+F961 canonical 7387 1.1.0
+F962 canonical 7570 1.1.0
+F963 canonical 5317 1.1.0
+F964 canonical 78FB 1.1.0
+F965 canonical 4FBF 1.1.0
+F966 canonical 5FA9 1.1.0
+F967 canonical 4E0D 1.1.0
+F968 canonical 6CCC 1.1.0
+F969 canonical 6578 1.1.0
+F96A canonical 7D22 1.1.0
+F96B canonical 53C3 1.1.0
+F96C canonical 585E 1.1.0
+F96D canonical 7701 1.1.0
+F96E canonical 8449 1.1.0
+F96F canonical 8AAA 1.1.0
+F970 canonical 6BBA 1.1.0
+F971 canonical 8FB0 1.1.0
+F972 canonical 6C88 1.1.0
+F973 canonical 62FE 1.1.0
+F974 canonical 82E5 1.1.0
+F975 canonical 63A0 1.1.0
+F976 canonical 7565 1.1.0
+F977 canonical 4EAE 1.1.0
+F978 canonical 5169 1.1.0
+F979 canonical 51C9 1.1.0
+F97A canonical 6881 1.1.0
+F97B canonical 7CE7 1.1.0
+F97C canonical 826F 1.1.0
+F97D canonical 8AD2 1.1.0
+F97E canonical 91CF 1.1.0
+F97F canonical 52F5 1.1.0
+F980 canonical 5442 1.1.0
+F981 canonical 5973 1.1.0
+F982 canonical 5EEC 1.1.0
+F983 canonical 65C5 1.1.0
+F984 canonical 6FFE 1.1.0
+F985 canonical 792A 1.1.0
+F986 canonical 95AD 1.1.0
+F987 canonical 9A6A 1.1.0
+F988 canonical 9E97 1.1.0
+F989 canonical 9ECE 1.1.0
+F98A canonical 529B 1.1.0
+F98B canonical 66C6 1.1.0
+F98C canonical 6B77 1.1.0
+F98D canonical 8F62 1.1.0
+F98E canonical 5E74 1.1.0
+F98F canonical 6190 1.1.0
+F990 canonical 6200 1.1.0
+F991 canonical 649A 1.1.0
+F992 canonical 6F23 1.1.0
+F993 canonical 7149 1.1.0
+F994 canonical 7489 1.1.0
+F995 canonical 79CA 1.1.0
+F996 canonical 7DF4 1.1.0
+F997 canonical 806F 1.1.0
+F998 canonical 8F26 1.1.0
+F999 canonical 84EE 1.1.0
+F99A canonical 9023 1.1.0
+F99B canonical 934A 1.1.0
+F99C canonical 5217 1.1.0
+F99D canonical 52A3 1.1.0
+F99E canonical 54BD 1.1.0
+F99F canonical 70C8 1.1.0
+F9A0 canonical 88C2 1.1.0
+F9A1 canonical 8AAA 1.1.0
+F9A2 canonical 5EC9 1.1.0
+F9A3 canonical 5FF5 1.1.0
+F9A4 canonical 637B 1.1.0
+F9A5 canonical 6BAE 1.1.0
+F9A6 canonical 7C3E 1.1.0
+F9A7 canonical 7375 1.1.0
+F9A8 canonical 4EE4 1.1.0
+F9A9 canonical 56F9 1.1.0
+F9AA canonical 5BE7 1.1.0
+F9AB canonical 5DBA 1.1.0
+F9AC canonical 601C 1.1.0
+F9AD canonical 73B2 1.1.0
+F9AE canonical 7469 1.1.0
+F9AF canonical 7F9A 1.1.0
+F9B0 canonical 8046 1.1.0
+F9B1 canonical 9234 1.1.0
+F9B2 canonical 96F6 1.1.0
+F9B3 canonical 9748 1.1.0
+F9B4 canonical 9818 1.1.0
+F9B5 canonical 4F8B 1.1.0
+F9B6 canonical 79AE 1.1.0
+F9B7 canonical 91B4 1.1.0
+F9B8 canonical 96B8 1.1.0
+F9B9 canonical 60E1 1.1.0
+F9BA canonical 4E86 1.1.0
+F9BB canonical 50DA 1.1.0
+F9BC canonical 5BEE 1.1.0
+F9BD canonical 5C3F 1.1.0
+F9BE canonical 6599 1.1.0
+F9BF canonical 6A02 1.1.0
+F9C0 canonical 71CE 1.1.0
+F9C1 canonical 7642 1.1.0
+F9C2 canonical 84FC 1.1.0
+F9C3 canonical 907C 1.1.0
+F9C4 canonical 9F8D 1.1.0
+F9C5 canonical 6688 1.1.0
+F9C6 canonical 962E 1.1.0
+F9C7 canonical 5289 1.1.0
+F9C8 canonical 677B 1.1.0
+F9C9 canonical 67F3 1.1.0
+F9CA canonical 6D41 1.1.0
+F9CB canonical 6E9C 1.1.0
+F9CC canonical 7409 1.1.0
+F9CD canonical 7559 1.1.0
+F9CE canonical 786B 1.1.0
+F9CF canonical 7D10 1.1.0
+F9D0 canonical 985E 1.1.0
+F9D1 canonical 516D 1.1.0
+F9D2 canonical 622E 1.1.0
+F9D3 canonical 9678 1.1.0
+F9D4 canonical 502B 1.1.0
+F9D5 canonical 5D19 1.1.0
+F9D6 canonical 6DEA 1.1.0
+F9D7 canonical 8F2A 1.1.0
+F9D8 canonical 5F8B 1.1.0
+F9D9 canonical 6144 1.1.0
+F9DA canonical 6817 1.1.0
+F9DB canonical 7387 1.1.0
+F9DC canonical 9686 1.1.0
+F9DD canonical 5229 1.1.0
+F9DE canonical 540F 1.1.0
+F9DF canonical 5C65 1.1.0
+F9E0 canonical 6613 1.1.0
+F9E1 canonical 674E 1.1.0
+F9E2 canonical 68A8 1.1.0
+F9E3 canonical 6CE5 1.1.0
+F9E4 canonical 7406 1.1.0
+F9E5 canonical 75E2 1.1.0
+F9E6 canonical 7F79 1.1.0
+F9E7 canonical 88CF 1.1.0
+F9E8 canonical 88E1 1.1.0
+F9E9 canonical 91CC 1.1.0
+F9EA canonical 96E2 1.1.0
+F9EB canonical 533F 1.1.0
+F9EC canonical 6EBA 1.1.0
+F9ED canonical 541D 1.1.0
+F9EE canonical 71D0 1.1.0
+F9EF canonical 7498 1.1.0
+F9F0 canonical 85FA 1.1.0
+F9F1 canonical 96A3 1.1.0
+F9F2 canonical 9C57 1.1.0
+F9F3 canonical 9E9F 1.1.0
+F9F4 canonical 6797 1.1.0
+F9F5 canonical 6DCB 1.1.0
+F9F6 canonical 81E8 1.1.0
+F9F7 canonical 7ACB 1.1.0
+F9F8 canonical 7B20 1.1.0
+F9F9 canonical 7C92 1.1.0
+F9FA canonical 72C0 1.1.0
+F9FB canonical 7099 1.1.0
+F9FC canonical 8B58 1.1.0
+F9FD canonical 4EC0 1.1.0
+F9FE canonical 8336 1.1.0
+F9FF canonical 523A 1.1.0
+FA00 canonical 5207 1.1.0
+FA01 canonical 5EA6 1.1.0
+FA02 canonical 62D3 1.1.0
+FA03 canonical 7CD6 1.1.0
+FA04 canonical 5B85 1.1.0
+FA05 canonical 6D1E 1.1.0
+FA06 canonical 66B4 1.1.0
+FA07 canonical 8F3B 1.1.0
+FA08 canonical 884C 1.1.0
+FA09 canonical 964D 1.1.0
+FA0A canonical 898B 1.1.0
+FA0B canonical 5ED3 1.1.0
+FA0C canonical 5140 1.1.0
+FA0D canonical 55C0 1.1.0
+FA10 canonical 585A 1.1.0
+FA12 canonical 6674 1.1.0
+FA15 canonical 51DE 1.1.0
+FA16 canonical 732A 1.1.0
+FA17 canonical 76CA 1.1.0
+FA18 canonical 793C 1.1.0
+FA19 canonical 795E 1.1.0
+FA1A canonical 7965 1.1.0
+FA1B canonical 798F 1.1.0
+FA1C canonical 9756 1.1.0
+FA1D canonical 7CBE 1.1.0
+FA1E canonical 7FBD 1.1.0
+FA20 canonical 8612 1.1.0
+FA22 canonical 8AF8 1.1.0
+FA25 canonical 9038 1.1.0
+FA26 canonical 90FD 1.1.0
+FA2A canonical 98EF 1.1.0
+FA2B canonical 98FC 1.1.0
+FA2C canonical 9928 1.1.0
+FA2D canonical 9DB4 1.1.0
+FA2E canonical 90DE 6.1.0
+FA2F canonical 96B7 6.1.0
+FA30 canonical 4FAE 3.2.0
+FA31 canonical 50E7 3.2.0
+FA32 canonical 514D 3.2.0
+FA33 canonical 52C9 3.2.0
+FA34 canonical 52E4 3.2.0
+FA35 canonical 5351 3.2.0
+FA36 canonical 559D 3.2.0
+FA37 canonical 5606 3.2.0
+FA38 canonical 5668 3.2.0
+FA39 canonical 5840 3.2.0
+FA3A canonical 58A8 3.2.0
+FA3B canonical 5C64 3.2.0
+FA3C canonical 5C6E 3.2.0
+FA3D canonical 6094 3.2.0
+FA3E canonical 6168 3.2.0
+FA3F canonical 618E 3.2.0
+FA40 canonical 61F2 3.2.0
+FA41 canonical 654F 3.2.0
+FA42 canonical 65E2 3.2.0
+FA43 canonical 6691 3.2.0
+FA44 canonical 6885 3.2.0
+FA45 canonical 6D77 3.2.0
+FA46 canonical 6E1A 3.2.0
+FA47 canonical 6F22 3.2.0
+FA48 canonical 716E 3.2.0
+FA49 canonical 722B 3.2.0
+FA4A canonical 7422 3.2.0
+FA4B canonical 7891 3.2.0
+FA4C canonical 793E 3.2.0
+FA4D canonical 7949 3.2.0
+FA4E canonical 7948 3.2.0
+FA4F canonical 7950 3.2.0
+FA50 canonical 7956 3.2.0
+FA51 canonical 795D 3.2.0
+FA52 canonical 798D 3.2.0
+FA53 canonical 798E 3.2.0
+FA54 canonical 7A40 3.2.0
+FA55 canonical 7A81 3.2.0
+FA56 canonical 7BC0 3.2.0
+FA57 canonical 7DF4 3.2.0
+FA58 canonical 7E09 3.2.0
+FA59 canonical 7E41 3.2.0
+FA5A canonical 7F72 3.2.0
+FA5B canonical 8005 3.2.0
+FA5C canonical 81ED 3.2.0
+FA5D canonical 8279 3.2.0
+FA5E canonical 8279 3.2.0
+FA5F canonical 8457 3.2.0
+FA60 canonical 8910 3.2.0
+FA61 canonical 8996 3.2.0
+FA62 canonical 8B01 3.2.0
+FA63 canonical 8B39 3.2.0
+FA64 canonical 8CD3 3.2.0
+FA65 canonical 8D08 3.2.0
+FA66 canonical 8FB6 3.2.0
+FA67 canonical 9038 3.2.0
+FA68 canonical 96E3 3.2.0
+FA69 canonical 97FF 3.2.0
+FA6A canonical 983B 3.2.0
+FA6B canonical 6075 5.2.0
+FA6C canonical 242EE 5.2.0
+FA6D canonical 8218 5.2.0
+FA70 canonical 4E26 4.1.0
+FA71 canonical 51B5 4.1.0
+FA72 canonical 5168 4.1.0
+FA73 canonical 4F80 4.1.0
+FA74 canonical 5145 4.1.0
+FA75 canonical 5180 4.1.0
+FA76 canonical 52C7 4.1.0
+FA77 canonical 52FA 4.1.0
+FA78 canonical 559D 4.1.0
+FA79 canonical 5555 4.1.0
+FA7A canonical 5599 4.1.0
+FA7B canonical 55E2 4.1.0
+FA7C canonical 585A 4.1.0
+FA7D canonical 58B3 4.1.0
+FA7E canonical 5944 4.1.0
+FA7F canonical 5954 4.1.0
+FA80 canonical 5A62 4.1.0
+FA81 canonical 5B28 4.1.0
+FA82 canonical 5ED2 4.1.0
+FA83 canonical 5ED9 4.1.0
+FA84 canonical 5F69 4.1.0
+FA85 canonical 5FAD 4.1.0
+FA86 canonical 60D8 4.1.0
+FA87 canonical 614E 4.1.0
+FA88 canonical 6108 4.1.0
+FA89 canonical 618E 4.1.0
+FA8A canonical 6160 4.1.0
+FA8B canonical 61F2 4.1.0
+FA8C canonical 6234 4.1.0
+FA8D canonical 63C4 4.1.0
+FA8E canonical 641C 4.1.0
+FA8F canonical 6452 4.1.0
+FA90 canonical 6556 4.1.0
+FA91 canonical 6674 4.1.0
+FA92 canonical 6717 4.1.0
+FA93 canonical 671B 4.1.0
+FA94 canonical 6756 4.1.0
+FA95 canonical 6B79 4.1.0
+FA96 canonical 6BBA 4.1.0
+FA97 canonical 6D41 4.1.0
+FA98 canonical 6EDB 4.1.0
+FA99 canonical 6ECB 4.1.0
+FA9A canonical 6F22 4.1.0
+FA9B canonical 701E 4.1.0
+FA9C canonical 716E 4.1.0
+FA9D canonical 77A7 4.1.0
+FA9E canonical 7235 4.1.0
+FA9F canonical 72AF 4.1.0
+FAA0 canonical 732A 4.1.0
+FAA1 canonical 7471 4.1.0
+FAA2 canonical 7506 4.1.0
+FAA3 canonical 753B 4.1.0
+FAA4 canonical 761D 4.1.0
+FAA5 canonical 761F 4.1.0
+FAA6 canonical 76CA 4.1.0
+FAA7 canonical 76DB 4.1.0
+FAA8 canonical 76F4 4.1.0
+FAA9 canonical 774A 4.1.0
+FAAA canonical 7740 4.1.0
+FAAB canonical 78CC 4.1.0
+FAAC canonical 7AB1 4.1.0
+FAAD canonical 7BC0 4.1.0
+FAAE canonical 7C7B 4.1.0
+FAAF canonical 7D5B 4.1.0
+FAB0 canonical 7DF4 4.1.0
+FAB1 canonical 7F3E 4.1.0
+FAB2 canonical 8005 4.1.0
+FAB3 canonical 8352 4.1.0
+FAB4 canonical 83EF 4.1.0
+FAB5 canonical 8779 4.1.0
+FAB6 canonical 8941 4.1.0
+FAB7 canonical 8986 4.1.0
+FAB8 canonical 8996 4.1.0
+FAB9 canonical 8ABF 4.1.0
+FABA canonical 8AF8 4.1.0
+FABB canonical 8ACB 4.1.0
+FABC canonical 8B01 4.1.0
+FABD canonical 8AFE 4.1.0
+FABE canonical 8AED 4.1.0
+FABF canonical 8B39 4.1.0
+FAC0 canonical 8B8A 4.1.0
+FAC1 canonical 8D08 4.1.0
+FAC2 canonical 8F38 4.1.0
+FAC3 canonical 9072 4.1.0
+FAC4 canonical 9199 4.1.0
+FAC5 canonical 9276 4.1.0
+FAC6 canonical 967C 4.1.0
+FAC7 canonical 96E3 4.1.0
+FAC8 canonical 9756 4.1.0
+FAC9 canonical 97DB 4.1.0
+FACA canonical 97FF 4.1.0
+FACB canonical 980B 4.1.0
+FACC canonical 983B 4.1.0
+FACD canonical 9B12 4.1.0
+FACE canonical 9F9C 4.1.0
+FACF canonical 2284A 4.1.0
+FAD0 canonical 22844 4.1.0
+FAD1 canonical 233D5 4.1.0
+FAD2 canonical 3B9D 4.1.0
+FAD3 canonical 4018 4.1.0
+FAD4 canonical 4039 4.1.0
+FAD5 canonical 25249 4.1.0
+FAD6 canonical 25CD0 4.1.0
+FAD7 canonical 27ED3 4.1.0
+FAD8 canonical 9F43 4.1.0
+FAD9 canonical 9F8E 4.1.0
+FB00 compatibility 0066 0066 1.1.0
+FB01 compatibility 0066 0069 1.1.0
+FB02 compatibility 0066 006C 1.1.0
+FB03 compatibility 0066 0066 0069 1.1.0
+FB04 compatibility 0066 0066 006C 1.1.0
+FB05 compatibility 017F 0074 1.1.0
+FB06 compatibility 0073 0074 1.1.0
+FB13 compatibility 0574 0576 1.1.0
+FB14 compatibility 0574 0565 1.1.0
+FB15 compatibility 0574 056B 1.1.0
+FB16 compatibility 057E 0576 1.1.0
+FB17 compatibility 0574 056D 1.1.0
+FB1D canonical 05D9 05B4 3.0.0
+FB1F canonical 05F2 05B7 1.1.0
+FB20 compatibility 05E2 1.1.0
+FB21 compatibility 05D0 1.1.0
+FB22 compatibility 05D3 1.1.0
+FB23 compatibility 05D4 1.1.0
+FB24 compatibility 05DB 1.1.0
+FB25 compatibility 05DC 1.1.0
+FB26 compatibility 05DD 1.1.0
+FB27 compatibility 05E8 1.1.0
+FB28 compatibility 05EA 1.1.0
+FB29 compatibility 002B 1.1.0
+FB2A canonical 05E9 05C1 1.1.0
+FB2B canonical 05E9 05C2 1.1.0
+FB2C canonical FB49 05C1 1.1.0
+FB2D canonical FB49 05C2 1.1.0
+FB2E canonical 05D0 05B7 1.1.0
+FB2F canonical 05D0 05B8 1.1.0
+FB30 canonical 05D0 05BC 1.1.0
+FB31 canonical 05D1 05BC 1.1.0
+FB32 canonical 05D2 05BC 1.1.0
+FB33 canonical 05D3 05BC 1.1.0
+FB34 canonical 05D4 05BC 1.1.0
+FB35 canonical 05D5 05BC 1.1.0
+FB36 canonical 05D6 05BC 1.1.0
+FB38 canonical 05D8 05BC 1.1.0
+FB39 canonical 05D9 05BC 1.1.0
+FB3A canonical 05DA 05BC 1.1.0
+FB3B canonical 05DB 05BC 1.1.0
+FB3C canonical 05DC 05BC 1.1.0
+FB3E canonical 05DE 05BC 1.1.0
+FB40 canonical 05E0 05BC 1.1.0
+FB41 canonical 05E1 05BC 1.1.0
+FB43 canonical 05E3 05BC 1.1.0
+FB44 canonical 05E4 05BC 1.1.0
+FB46 canonical 05E6 05BC 1.1.0
+FB47 canonical 05E7 05BC 1.1.0
+FB48 canonical 05E8 05BC 1.1.0
+FB49 canonical 05E9 05BC 1.1.0
+FB4A canonical 05EA 05BC 1.1.0
+FB4B canonical 05D5 05B9 1.1.0
+FB4C canonical 05D1 05BF 1.1.0
+FB4D canonical 05DB 05BF 1.1.0
+FB4E canonical 05E4 05BF 1.1.0
+FB4F compatibility 05D0 05DC 1.1.0
+FB50 compatibility 0671 1.1.0
+FB51 compatibility 0671 1.1.0
+FB52 compatibility 067B 1.1.0
+FB53 compatibility 067B 1.1.0
+FB54 compatibility 067B 1.1.0
+FB55 compatibility 067B 1.1.0
+FB56 compatibility 067E 1.1.0
+FB57 compatibility 067E 1.1.0
+FB58 compatibility 067E 1.1.0
+FB59 compatibility 067E 1.1.0
+FB5A compatibility 0680 1.1.0
+FB5B compatibility 0680 1.1.0
+FB5C compatibility 0680 1.1.0
+FB5D compatibility 0680 1.1.0
+FB5E compatibility 067A 1.1.0
+FB5F compatibility 067A 1.1.0
+FB60 compatibility 067A 1.1.0
+FB61 compatibility 067A 1.1.0
+FB62 compatibility 067F 1.1.0
+FB63 compatibility 067F 1.1.0
+FB64 compatibility 067F 1.1.0
+FB65 compatibility 067F 1.1.0
+FB66 compatibility 0679 1.1.0
+FB67 compatibility 0679 1.1.0
+FB68 compatibility 0679 1.1.0
+FB69 compatibility 0679 1.1.0
+FB6A compatibility 06A4 1.1.0
+FB6B compatibility 06A4 1.1.0
+FB6C compatibility 06A4 1.1.0
+FB6D compatibility 06A4 1.1.0
+FB6E compatibility 06A6 1.1.0
+FB6F compatibility 06A6 1.1.0
+FB70 compatibility 06A6 1.1.0
+FB71 compatibility 06A6 1.1.0
+FB72 compatibility 0684 1.1.0
+FB73 compatibility 0684 1.1.0
+FB74 compatibility 0684 1.1.0
+FB75 compatibility 0684 1.1.0
+FB76 compatibility 0683 1.1.0
+FB77 compatibility 0683 1.1.0
+FB78 compatibility 0683 1.1.0
+FB79 compatibility 0683 1.1.0
+FB7A compatibility 0686 1.1.0
+FB7B compatibility 0686 1.1.0
+FB7C compatibility 0686 1.1.0
+FB7D compatibility 0686 1.1.0
+FB7E compatibility 0687 1.1.0
+FB7F compatibility 0687 1.1.0
+FB80 compatibility 0687 1.1.0
+FB81 compatibility 0687 1.1.0
+FB82 compatibility 068D 1.1.0
+FB83 compatibility 068D 1.1.0
+FB84 compatibility 068C 1.1.0
+FB85 compatibility 068C 1.1.0
+FB86 compatibility 068E 1.1.0
+FB87 compatibility 068E 1.1.0
+FB88 compatibility 0688 1.1.0
+FB89 compatibility 0688 1.1.0
+FB8A compatibility 0698 1.1.0
+FB8B compatibility 0698 1.1.0
+FB8C compatibility 0691 1.1.0
+FB8D compatibility 0691 1.1.0
+FB8E compatibility 06A9 1.1.0
+FB8F compatibility 06A9 1.1.0
+FB90 compatibility 06A9 1.1.0
+FB91 compatibility 06A9 1.1.0
+FB92 compatibility 06AF 1.1.0
+FB93 compatibility 06AF 1.1.0
+FB94 compatibility 06AF 1.1.0
+FB95 compatibility 06AF 1.1.0
+FB96 compatibility 06B3 1.1.0
+FB97 compatibility 06B3 1.1.0
+FB98 compatibility 06B3 1.1.0
+FB99 compatibility 06B3 1.1.0
+FB9A compatibility 06B1 1.1.0
+FB9B compatibility 06B1 1.1.0
+FB9C compatibility 06B1 1.1.0
+FB9D compatibility 06B1 1.1.0
+FB9E compatibility 06BA 1.1.0
+FB9F compatibility 06BA 1.1.0
+FBA0 compatibility 06BB 1.1.0
+FBA1 compatibility 06BB 1.1.0
+FBA2 compatibility 06BB 1.1.0
+FBA3 compatibility 06BB 1.1.0
+FBA4 compatibility 06C0 1.1.0
+FBA5 compatibility 06C0 1.1.0
+FBA6 compatibility 06C1 1.1.0
+FBA7 compatibility 06C1 1.1.0
+FBA8 compatibility 06C1 1.1.0
+FBA9 compatibility 06C1 1.1.0
+FBAA compatibility 06BE 1.1.0
+FBAB compatibility 06BE 1.1.0
+FBAC compatibility 06BE 1.1.0
+FBAD compatibility 06BE 1.1.0
+FBAE compatibility 06D2 1.1.0
+FBAF compatibility 06D2 1.1.0
+FBB0 compatibility 06D3 1.1.0
+FBB1 compatibility 06D3 1.1.0
+FBD3 compatibility 06AD 1.1.0
+FBD4 compatibility 06AD 1.1.0
+FBD5 compatibility 06AD 1.1.0
+FBD6 compatibility 06AD 1.1.0
+FBD7 compatibility 06C7 1.1.0
+FBD8 compatibility 06C7 1.1.0
+FBD9 compatibility 06C6 1.1.0
+FBDA compatibility 06C6 1.1.0
+FBDB compatibility 06C8 1.1.0
+FBDC compatibility 06C8 1.1.0
+FBDD compatibility 0677 1.1.0
+FBDE compatibility 06CB 1.1.0
+FBDF compatibility 06CB 1.1.0
+FBE0 compatibility 06C5 1.1.0
+FBE1 compatibility 06C5 1.1.0
+FBE2 compatibility 06C9 1.1.0
+FBE3 compatibility 06C9 1.1.0
+FBE4 compatibility 06D0 1.1.0
+FBE5 compatibility 06D0 1.1.0
+FBE6 compatibility 06D0 1.1.0
+FBE7 compatibility 06D0 1.1.0
+FBE8 compatibility 0649 1.1.0
+FBE9 compatibility 0649 1.1.0
+FBEA compatibility 0626 0627 1.1.0
+FBEB compatibility 0626 0627 1.1.0
+FBEC compatibility 0626 06D5 1.1.0
+FBED compatibility 0626 06D5 1.1.0
+FBEE compatibility 0626 0648 1.1.0
+FBEF compatibility 0626 0648 1.1.0
+FBF0 compatibility 0626 06C7 1.1.0
+FBF1 compatibility 0626 06C7 1.1.0
+FBF2 compatibility 0626 06C6 1.1.0
+FBF3 compatibility 0626 06C6 1.1.0
+FBF4 compatibility 0626 06C8 1.1.0
+FBF5 compatibility 0626 06C8 1.1.0
+FBF6 compatibility 0626 06D0 1.1.0
+FBF7 compatibility 0626 06D0 1.1.0
+FBF8 compatibility 0626 06D0 1.1.0
+FBF9 compatibility 0626 0649 1.1.0
+FBFA compatibility 0626 0649 1.1.0
+FBFB compatibility 0626 0649 1.1.0
+FBFC compatibility 06CC 1.1.0
+FBFD compatibility 06CC 1.1.0
+FBFE compatibility 06CC 1.1.0
+FBFF compatibility 06CC 1.1.0
+FC00 compatibility 0626 062C 1.1.0
+FC01 compatibility 0626 062D 1.1.0
+FC02 compatibility 0626 0645 1.1.0
+FC03 compatibility 0626 0649 1.1.0
+FC04 compatibility 0626 064A 1.1.0
+FC05 compatibility 0628 062C 1.1.0
+FC06 compatibility 0628 062D 1.1.0
+FC07 compatibility 0628 062E 1.1.0
+FC08 compatibility 0628 0645 1.1.0
+FC09 compatibility 0628 0649 1.1.0
+FC0A compatibility 0628 064A 1.1.0
+FC0B compatibility 062A 062C 1.1.0
+FC0C compatibility 062A 062D 1.1.0
+FC0D compatibility 062A 062E 1.1.0
+FC0E compatibility 062A 0645 1.1.0
+FC0F compatibility 062A 0649 1.1.0
+FC10 compatibility 062A 064A 1.1.0
+FC11 compatibility 062B 062C 1.1.0
+FC12 compatibility 062B 0645 1.1.0
+FC13 compatibility 062B 0649 1.1.0
+FC14 compatibility 062B 064A 1.1.0
+FC15 compatibility 062C 062D 1.1.0
+FC16 compatibility 062C 0645 1.1.0
+FC17 compatibility 062D 062C 1.1.0
+FC18 compatibility 062D 0645 1.1.0
+FC19 compatibility 062E 062C 1.1.0
+FC1A compatibility 062E 062D 1.1.0
+FC1B compatibility 062E 0645 1.1.0
+FC1C compatibility 0633 062C 1.1.0
+FC1D compatibility 0633 062D 1.1.0
+FC1E compatibility 0633 062E 1.1.0
+FC1F compatibility 0633 0645 1.1.0
+FC20 compatibility 0635 062D 1.1.0
+FC21 compatibility 0635 0645 1.1.0
+FC22 compatibility 0636 062C 1.1.0
+FC23 compatibility 0636 062D 1.1.0
+FC24 compatibility 0636 062E 1.1.0
+FC25 compatibility 0636 0645 1.1.0
+FC26 compatibility 0637 062D 1.1.0
+FC27 compatibility 0637 0645 1.1.0
+FC28 compatibility 0638 0645 1.1.0
+FC29 compatibility 0639 062C 1.1.0
+FC2A compatibility 0639 0645 1.1.0
+FC2B compatibility 063A 062C 1.1.0
+FC2C compatibility 063A 0645 1.1.0
+FC2D compatibility 0641 062C 1.1.0
+FC2E compatibility 0641 062D 1.1.0
+FC2F compatibility 0641 062E 1.1.0
+FC30 compatibility 0641 0645 1.1.0
+FC31 compatibility 0641 0649 1.1.0
+FC32 compatibility 0641 064A 1.1.0
+FC33 compatibility 0642 062D 1.1.0
+FC34 compatibility 0642 0645 1.1.0
+FC35 compatibility 0642 0649 1.1.0
+FC36 compatibility 0642 064A 1.1.0
+FC37 compatibility 0643 0627 1.1.0
+FC38 compatibility 0643 062C 1.1.0
+FC39 compatibility 0643 062D 1.1.0
+FC3A compatibility 0643 062E 1.1.0
+FC3B compatibility 0643 0644 1.1.0
+FC3C compatibility 0643 0645 1.1.0
+FC3D compatibility 0643 0649 1.1.0
+FC3E compatibility 0643 064A 1.1.0
+FC3F compatibility 0644 062C 1.1.0
+FC40 compatibility 0644 062D 1.1.0
+FC41 compatibility 0644 062E 1.1.0
+FC42 compatibility 0644 0645 1.1.0
+FC43 compatibility 0644 0649 1.1.0
+FC44 compatibility 0644 064A 1.1.0
+FC45 compatibility 0645 062C 1.1.0
+FC46 compatibility 0645 062D 1.1.0
+FC47 compatibility 0645 062E 1.1.0
+FC48 compatibility 0645 0645 1.1.0
+FC49 compatibility 0645 0649 1.1.0
+FC4A compatibility 0645 064A 1.1.0
+FC4B compatibility 0646 062C 1.1.0
+FC4C compatibility 0646 062D 1.1.0
+FC4D compatibility 0646 062E 1.1.0
+FC4E compatibility 0646 0645 1.1.0
+FC4F compatibility 0646 0649 1.1.0
+FC50 compatibility 0646 064A 1.1.0
+FC51 compatibility 0647 062C 1.1.0
+FC52 compatibility 0647 0645 1.1.0
+FC53 compatibility 0647 0649 1.1.0
+FC54 compatibility 0647 064A 1.1.0
+FC55 compatibility 064A 062C 1.1.0
+FC56 compatibility 064A 062D 1.1.0
+FC57 compatibility 064A 062E 1.1.0
+FC58 compatibility 064A 0645 1.1.0
+FC59 compatibility 064A 0649 1.1.0
+FC5A compatibility 064A 064A 1.1.0
+FC5B compatibility 0630 0670 1.1.0
+FC5C compatibility 0631 0670 1.1.0
+FC5D compatibility 0649 0670 1.1.0
+FC5E compatibility 0020 064C 0651 1.1.0
+FC5F compatibility 0020 064D 0651 1.1.0
+FC60 compatibility 0020 064E 0651 1.1.0
+FC61 compatibility 0020 064F 0651 1.1.0
+FC62 compatibility 0020 0650 0651 1.1.0
+FC63 compatibility 0020 0651 0670 1.1.0
+FC64 compatibility 0626 0631 1.1.0
+FC65 compatibility 0626 0632 1.1.0
+FC66 compatibility 0626 0645 1.1.0
+FC67 compatibility 0626 0646 1.1.0
+FC68 compatibility 0626 0649 1.1.0
+FC69 compatibility 0626 064A 1.1.0
+FC6A compatibility 0628 0631 1.1.0
+FC6B compatibility 0628 0632 1.1.0
+FC6C compatibility 0628 0645 1.1.0
+FC6D compatibility 0628 0646 1.1.0
+FC6E compatibility 0628 0649 1.1.0
+FC6F compatibility 0628 064A 1.1.0
+FC70 compatibility 062A 0631 1.1.0
+FC71 compatibility 062A 0632 1.1.0
+FC72 compatibility 062A 0645 1.1.0
+FC73 compatibility 062A 0646 1.1.0
+FC74 compatibility 062A 0649 1.1.0
+FC75 compatibility 062A 064A 1.1.0
+FC76 compatibility 062B 0631 1.1.0
+FC77 compatibility 062B 0632 1.1.0
+FC78 compatibility 062B 0645 1.1.0
+FC79 compatibility 062B 0646 1.1.0
+FC7A compatibility 062B 0649 1.1.0
+FC7B compatibility 062B 064A 1.1.0
+FC7C compatibility 0641 0649 1.1.0
+FC7D compatibility 0641 064A 1.1.0
+FC7E compatibility 0642 0649 1.1.0
+FC7F compatibility 0642 064A 1.1.0
+FC80 compatibility 0643 0627 1.1.0
+FC81 compatibility 0643 0644 1.1.0
+FC82 compatibility 0643 0645 1.1.0
+FC83 compatibility 0643 0649 1.1.0
+FC84 compatibility 0643 064A 1.1.0
+FC85 compatibility 0644 0645 1.1.0
+FC86 compatibility 0644 0649 1.1.0
+FC87 compatibility 0644 064A 1.1.0
+FC88 compatibility 0645 0627 1.1.0
+FC89 compatibility 0645 0645 1.1.0
+FC8A compatibility 0646 0631 1.1.0
+FC8B compatibility 0646 0632 1.1.0
+FC8C compatibility 0646 0645 1.1.0
+FC8D compatibility 0646 0646 1.1.0
+FC8E compatibility 0646 0649 1.1.0
+FC8F compatibility 0646 064A 1.1.0
+FC90 compatibility 0649 0670 1.1.0
+FC91 compatibility 064A 0631 1.1.0
+FC92 compatibility 064A 0632 1.1.0
+FC93 compatibility 064A 0645 1.1.0
+FC94 compatibility 064A 0646 1.1.0
+FC95 compatibility 064A 0649 1.1.0
+FC96 compatibility 064A 064A 1.1.0
+FC97 compatibility 0626 062C 1.1.0
+FC98 compatibility 0626 062D 1.1.0
+FC99 compatibility 0626 062E 1.1.0
+FC9A compatibility 0626 0645 1.1.0
+FC9B compatibility 0626 0647 1.1.0
+FC9C compatibility 0628 062C 1.1.0
+FC9D compatibility 0628 062D 1.1.0
+FC9E compatibility 0628 062E 1.1.0
+FC9F compatibility 0628 0645 1.1.0
+FCA0 compatibility 0628 0647 1.1.0
+FCA1 compatibility 062A 062C 1.1.0
+FCA2 compatibility 062A 062D 1.1.0
+FCA3 compatibility 062A 062E 1.1.0
+FCA4 compatibility 062A 0645 1.1.0
+FCA5 compatibility 062A 0647 1.1.0
+FCA6 compatibility 062B 0645 1.1.0
+FCA7 compatibility 062C 062D 1.1.0
+FCA8 compatibility 062C 0645 1.1.0
+FCA9 compatibility 062D 062C 1.1.0
+FCAA compatibility 062D 0645 1.1.0
+FCAB compatibility 062E 062C 1.1.0
+FCAC compatibility 062E 0645 1.1.0
+FCAD compatibility 0633 062C 1.1.0
+FCAE compatibility 0633 062D 1.1.0
+FCAF compatibility 0633 062E 1.1.0
+FCB0 compatibility 0633 0645 1.1.0
+FCB1 compatibility 0635 062D 1.1.0
+FCB2 compatibility 0635 062E 1.1.0
+FCB3 compatibility 0635 0645 1.1.0
+FCB4 compatibility 0636 062C 1.1.0
+FCB5 compatibility 0636 062D 1.1.0
+FCB6 compatibility 0636 062E 1.1.0
+FCB7 compatibility 0636 0645 1.1.0
+FCB8 compatibility 0637 062D 1.1.0
+FCB9 compatibility 0638 0645 1.1.0
+FCBA compatibility 0639 062C 1.1.0
+FCBB compatibility 0639 0645 1.1.0
+FCBC compatibility 063A 062C 1.1.0
+FCBD compatibility 063A 0645 1.1.0
+FCBE compatibility 0641 062C 1.1.0
+FCBF compatibility 0641 062D 1.1.0
+FCC0 compatibility 0641 062E 1.1.0
+FCC1 compatibility 0641 0645 1.1.0
+FCC2 compatibility 0642 062D 1.1.0
+FCC3 compatibility 0642 0645 1.1.0
+FCC4 compatibility 0643 062C 1.1.0
+FCC5 compatibility 0643 062D 1.1.0
+FCC6 compatibility 0643 062E 1.1.0
+FCC7 compatibility 0643 0644 1.1.0
+FCC8 compatibility 0643 0645 1.1.0
+FCC9 compatibility 0644 062C 1.1.0
+FCCA compatibility 0644 062D 1.1.0
+FCCB compatibility 0644 062E 1.1.0
+FCCC compatibility 0644 0645 1.1.0
+FCCD compatibility 0644 0647 1.1.0
+FCCE compatibility 0645 062C 1.1.0
+FCCF compatibility 0645 062D 1.1.0
+FCD0 compatibility 0645 062E 1.1.0
+FCD1 compatibility 0645 0645 1.1.0
+FCD2 compatibility 0646 062C 1.1.0
+FCD3 compatibility 0646 062D 1.1.0
+FCD4 compatibility 0646 062E 1.1.0
+FCD5 compatibility 0646 0645 1.1.0
+FCD6 compatibility 0646 0647 1.1.0
+FCD7 compatibility 0647 062C 1.1.0
+FCD8 compatibility 0647 0645 1.1.0
+FCD9 compatibility 0647 0670 1.1.0
+FCDA compatibility 064A 062C 1.1.0
+FCDB compatibility 064A 062D 1.1.0
+FCDC compatibility 064A 062E 1.1.0
+FCDD compatibility 064A 0645 1.1.0
+FCDE compatibility 064A 0647 1.1.0
+FCDF compatibility 0626 0645 1.1.0
+FCE0 compatibility 0626 0647 1.1.0
+FCE1 compatibility 0628 0645 1.1.0
+FCE2 compatibility 0628 0647 1.1.0
+FCE3 compatibility 062A 0645 1.1.0
+FCE4 compatibility 062A 0647 1.1.0
+FCE5 compatibility 062B 0645 1.1.0
+FCE6 compatibility 062B 0647 1.1.0
+FCE7 compatibility 0633 0645 1.1.0
+FCE8 compatibility 0633 0647 1.1.0
+FCE9 compatibility 0634 0645 1.1.0
+FCEA compatibility 0634 0647 1.1.0
+FCEB compatibility 0643 0644 1.1.0
+FCEC compatibility 0643 0645 1.1.0
+FCED compatibility 0644 0645 1.1.0
+FCEE compatibility 0646 0645 1.1.0
+FCEF compatibility 0646 0647 1.1.0
+FCF0 compatibility 064A 0645 1.1.0
+FCF1 compatibility 064A 0647 1.1.0
+FCF2 compatibility 0640 064E 0651 1.1.0
+FCF3 compatibility 0640 064F 0651 1.1.0
+FCF4 compatibility 0640 0650 0651 1.1.0
+FCF5 compatibility 0637 0649 1.1.0
+FCF6 compatibility 0637 064A 1.1.0
+FCF7 compatibility 0639 0649 1.1.0
+FCF8 compatibility 0639 064A 1.1.0
+FCF9 compatibility 063A 0649 1.1.0
+FCFA compatibility 063A 064A 1.1.0
+FCFB compatibility 0633 0649 1.1.0
+FCFC compatibility 0633 064A 1.1.0
+FCFD compatibility 0634 0649 1.1.0
+FCFE compatibility 0634 064A 1.1.0
+FCFF compatibility 062D 0649 1.1.0
+FD00 compatibility 062D 064A 1.1.0
+FD01 compatibility 062C 0649 1.1.0
+FD02 compatibility 062C 064A 1.1.0
+FD03 compatibility 062E 0649 1.1.0
+FD04 compatibility 062E 064A 1.1.0
+FD05 compatibility 0635 0649 1.1.0
+FD06 compatibility 0635 064A 1.1.0
+FD07 compatibility 0636 0649 1.1.0
+FD08 compatibility 0636 064A 1.1.0
+FD09 compatibility 0634 062C 1.1.0
+FD0A compatibility 0634 062D 1.1.0
+FD0B compatibility 0634 062E 1.1.0
+FD0C compatibility 0634 0645 1.1.0
+FD0D compatibility 0634 0631 1.1.0
+FD0E compatibility 0633 0631 1.1.0
+FD0F compatibility 0635 0631 1.1.0
+FD10 compatibility 0636 0631 1.1.0
+FD11 compatibility 0637 0649 1.1.0
+FD12 compatibility 0637 064A 1.1.0
+FD13 compatibility 0639 0649 1.1.0
+FD14 compatibility 0639 064A 1.1.0
+FD15 compatibility 063A 0649 1.1.0
+FD16 compatibility 063A 064A 1.1.0
+FD17 compatibility 0633 0649 1.1.0
+FD18 compatibility 0633 064A 1.1.0
+FD19 compatibility 0634 0649 1.1.0
+FD1A compatibility 0634 064A 1.1.0
+FD1B compatibility 062D 0649 1.1.0
+FD1C compatibility 062D 064A 1.1.0
+FD1D compatibility 062C 0649 1.1.0
+FD1E compatibility 062C 064A 1.1.0
+FD1F compatibility 062E 0649 1.1.0
+FD20 compatibility 062E 064A 1.1.0
+FD21 compatibility 0635 0649 1.1.0
+FD22 compatibility 0635 064A 1.1.0
+FD23 compatibility 0636 0649 1.1.0
+FD24 compatibility 0636 064A 1.1.0
+FD25 compatibility 0634 062C 1.1.0
+FD26 compatibility 0634 062D 1.1.0
+FD27 compatibility 0634 062E 1.1.0
+FD28 compatibility 0634 0645 1.1.0
+FD29 compatibility 0634 0631 1.1.0
+FD2A compatibility 0633 0631 1.1.0
+FD2B compatibility 0635 0631 1.1.0
+FD2C compatibility 0636 0631 1.1.0
+FD2D compatibility 0634 062C 1.1.0
+FD2E compatibility 0634 062D 1.1.0
+FD2F compatibility 0634 062E 1.1.0
+FD30 compatibility 0634 0645 1.1.0
+FD31 compatibility 0633 0647 1.1.0
+FD32 compatibility 0634 0647 1.1.0
+FD33 compatibility 0637 0645 1.1.0
+FD34 compatibility 0633 062C 1.1.0
+FD35 compatibility 0633 062D 1.1.0
+FD36 compatibility 0633 062E 1.1.0
+FD37 compatibility 0634 062C 1.1.0
+FD38 compatibility 0634 062D 1.1.0
+FD39 compatibility 0634 062E 1.1.0
+FD3A compatibility 0637 0645 1.1.0
+FD3B compatibility 0638 0645 1.1.0
+FD3C compatibility 0627 064B 1.1.0
+FD3D compatibility 0627 064B 1.1.0
+FD50 compatibility 062A 062C 0645 1.1.0
+FD51 compatibility 062A 062D 062C 1.1.0
+FD52 compatibility 062A 062D 062C 1.1.0
+FD53 compatibility 062A 062D 0645 1.1.0
+FD54 compatibility 062A 062E 0645 1.1.0
+FD55 compatibility 062A 0645 062C 1.1.0
+FD56 compatibility 062A 0645 062D 1.1.0
+FD57 compatibility 062A 0645 062E 1.1.0
+FD58 compatibility 062C 0645 062D 1.1.0
+FD59 compatibility 062C 0645 062D 1.1.0
+FD5A compatibility 062D 0645 064A 1.1.0
+FD5B compatibility 062D 0645 0649 1.1.0
+FD5C compatibility 0633 062D 062C 1.1.0
+FD5D compatibility 0633 062C 062D 1.1.0
+FD5E compatibility 0633 062C 0649 1.1.0
+FD5F compatibility 0633 0645 062D 1.1.0
+FD60 compatibility 0633 0645 062D 1.1.0
+FD61 compatibility 0633 0645 062C 1.1.0
+FD62 compatibility 0633 0645 0645 1.1.0
+FD63 compatibility 0633 0645 0645 1.1.0
+FD64 compatibility 0635 062D 062D 1.1.0
+FD65 compatibility 0635 062D 062D 1.1.0
+FD66 compatibility 0635 0645 0645 1.1.0
+FD67 compatibility 0634 062D 0645 1.1.0
+FD68 compatibility 0634 062D 0645 1.1.0
+FD69 compatibility 0634 062C 064A 1.1.0
+FD6A compatibility 0634 0645 062E 1.1.0
+FD6B compatibility 0634 0645 062E 1.1.0
+FD6C compatibility 0634 0645 0645 1.1.0
+FD6D compatibility 0634 0645 0645 1.1.0
+FD6E compatibility 0636 062D 0649 1.1.0
+FD6F compatibility 0636 062E 0645 1.1.0
+FD70 compatibility 0636 062E 0645 1.1.0
+FD71 compatibility 0637 0645 062D 1.1.0
+FD72 compatibility 0637 0645 062D 1.1.0
+FD73 compatibility 0637 0645 0645 1.1.0
+FD74 compatibility 0637 0645 064A 1.1.0
+FD75 compatibility 0639 062C 0645 1.1.0
+FD76 compatibility 0639 0645 0645 1.1.0
+FD77 compatibility 0639 0645 0645 1.1.0
+FD78 compatibility 0639 0645 0649 1.1.0
+FD79 compatibility 063A 0645 0645 1.1.0
+FD7A compatibility 063A 0645 064A 1.1.0
+FD7B compatibility 063A 0645 0649 1.1.0
+FD7C compatibility 0641 062E 0645 1.1.0
+FD7D compatibility 0641 062E 0645 1.1.0
+FD7E compatibility 0642 0645 062D 1.1.0
+FD7F compatibility 0642 0645 0645 1.1.0
+FD80 compatibility 0644 062D 0645 1.1.0
+FD81 compatibility 0644 062D 064A 1.1.0
+FD82 compatibility 0644 062D 0649 1.1.0
+FD83 compatibility 0644 062C 062C 1.1.0
+FD84 compatibility 0644 062C 062C 1.1.0
+FD85 compatibility 0644 062E 0645 1.1.0
+FD86 compatibility 0644 062E 0645 1.1.0
+FD87 compatibility 0644 0645 062D 1.1.0
+FD88 compatibility 0644 0645 062D 1.1.0
+FD89 compatibility 0645 062D 062C 1.1.0
+FD8A compatibility 0645 062D 0645 1.1.0
+FD8B compatibility 0645 062D 064A 1.1.0
+FD8C compatibility 0645 062C 062D 1.1.0
+FD8D compatibility 0645 062C 0645 1.1.0
+FD8E compatibility 0645 062E 062C 1.1.0
+FD8F compatibility 0645 062E 0645 1.1.0
+FD92 compatibility 0645 062C 062E 1.1.0
+FD93 compatibility 0647 0645 062C 1.1.0
+FD94 compatibility 0647 0645 0645 1.1.0
+FD95 compatibility 0646 062D 0645 1.1.0
+FD96 compatibility 0646 062D 0649 1.1.0
+FD97 compatibility 0646 062C 0645 1.1.0
+FD98 compatibility 0646 062C 0645 1.1.0
+FD99 compatibility 0646 062C 0649 1.1.0
+FD9A compatibility 0646 0645 064A 1.1.0
+FD9B compatibility 0646 0645 0649 1.1.0
+FD9C compatibility 064A 0645 0645 1.1.0
+FD9D compatibility 064A 0645 0645 1.1.0
+FD9E compatibility 0628 062E 064A 1.1.0
+FD9F compatibility 062A 062C 064A 1.1.0
+FDA0 compatibility 062A 062C 0649 1.1.0
+FDA1 compatibility 062A 062E 064A 1.1.0
+FDA2 compatibility 062A 062E 0649 1.1.0
+FDA3 compatibility 062A 0645 064A 1.1.0
+FDA4 compatibility 062A 0645 0649 1.1.0
+FDA5 compatibility 062C 0645 064A 1.1.0
+FDA6 compatibility 062C 062D 0649 1.1.0
+FDA7 compatibility 062C 0645 0649 1.1.0
+FDA8 compatibility 0633 062E 0649 1.1.0
+FDA9 compatibility 0635 062D 064A 1.1.0
+FDAA compatibility 0634 062D 064A 1.1.0
+FDAB compatibility 0636 062D 064A 1.1.0
+FDAC compatibility 0644 062C 064A 1.1.0
+FDAD compatibility 0644 0645 064A 1.1.0
+FDAE compatibility 064A 062D 064A 1.1.0
+FDAF compatibility 064A 062C 064A 1.1.0
+FDB0 compatibility 064A 0645 064A 1.1.0
+FDB1 compatibility 0645 0645 064A 1.1.0
+FDB2 compatibility 0642 0645 064A 1.1.0
+FDB3 compatibility 0646 062D 064A 1.1.0
+FDB4 compatibility 0642 0645 062D 1.1.0
+FDB5 compatibility 0644 062D 0645 1.1.0
+FDB6 compatibility 0639 0645 064A 1.1.0
+FDB7 compatibility 0643 0645 064A 1.1.0
+FDB8 compatibility 0646 062C 062D 1.1.0
+FDB9 compatibility 0645 062E 064A 1.1.0
+FDBA compatibility 0644 062C 0645 1.1.0
+FDBB compatibility 0643 0645 0645 1.1.0
+FDBC compatibility 0644 062C 0645 1.1.0
+FDBD compatibility 0646 062C 062D 1.1.0
+FDBE compatibility 062C 062D 064A 1.1.0
+FDBF compatibility 062D 062C 064A 1.1.0
+FDC0 compatibility 0645 062C 064A 1.1.0
+FDC1 compatibility 0641 0645 064A 1.1.0
+FDC2 compatibility 0628 062D 064A 1.1.0
+FDC3 compatibility 0643 0645 0645 1.1.0
+FDC4 compatibility 0639 062C 0645 1.1.0
+FDC5 compatibility 0635 0645 0645 1.1.0
+FDC6 compatibility 0633 062E 064A 1.1.0
+FDC7 compatibility 0646 062C 064A 1.1.0
+FDF0 compatibility 0635 0644 06D2 1.1.0
+FDF1 compatibility 0642 0644 06D2 1.1.0
+FDF2 compatibility 0627 0644 0644 0647 1.1.0
+FDF3 compatibility 0627 0643 0628 0631 1.1.0
+FDF4 compatibility 0645 062D 0645 062F 1.1.0
+FDF5 compatibility 0635 0644 0639 0645 1.1.0
+FDF6 compatibility 0631 0633 0648 0644 1.1.0
+FDF7 compatibility 0639 0644 064A 0647 1.1.0
+FDF8 compatibility 0648 0633 0644 0645 1.1.0
+FDF9 compatibility 0635 0644 0649 1.1.0
+FDFA compatibility 0635 0644 0649 0020 0627 0644 0644 0647 0020 0639 0644 064A 0647 0020 0648 0633 0644 0645 1.1.0
+FDFB compatibility 062C 0644 0020 062C 0644 0627 0644 0647 1.1.0
+FDFC compatibility 0631 06CC 0627 0644 3.2.0
+FE10 compatibility 002C 4.1.0
+FE11 compatibility 3001 4.1.0
+FE12 compatibility 3002 4.1.0
+FE13 compatibility 003A 4.1.0
+FE14 compatibility 003B 4.1.0
+FE15 compatibility 0021 4.1.0
+FE16 compatibility 003F 4.1.0
+FE17 compatibility 3016 4.1.0
+FE18 compatibility 3017 4.1.0
+FE19 compatibility 2026 4.1.0
+FE30 compatibility 2025 1.1.0
+FE31 compatibility 2014 1.1.0
+FE32 compatibility 2013 1.1.0
+FE33 compatibility 005F 1.1.0
+FE34 compatibility 005F 1.1.0
+FE35 compatibility 0028 1.1.0
+FE36 compatibility 0029 1.1.0
+FE37 compatibility 007B 1.1.0
+FE38 compatibility 007D 1.1.0
+FE39 compatibility 3014 1.1.0
+FE3A compatibility 3015 1.1.0
+FE3B compatibility 3010 1.1.0
+FE3C compatibility 3011 1.1.0
+FE3D compatibility 300A 1.1.0
+FE3E compatibility 300B 1.1.0
+FE3F compatibility 3008 1.1.0
+FE40 compatibility 3009 1.1.0
+FE41 compatibility 300C 1.1.0
+FE42 compatibility 300D 1.1.0
+FE43 compatibility 300E 1.1.0
+FE44 compatibility 300F 1.1.0
+FE47 compatibility 005B 4.0.0
+FE48 compatibility 005D 4.0.0
+FE49 compatibility 203E 1.1.0
+FE4A compatibility 203E 1.1.0
+FE4B compatibility 203E 1.1.0
+FE4C compatibility 203E 1.1.0
+FE4D compatibility 005F 1.1.0
+FE4E compatibility 005F 1.1.0
+FE4F compatibility 005F 1.1.0
+FE50 compatibility 002C 1.1.0
+FE51 compatibility 3001 1.1.0
+FE52 compatibility 002E 1.1.0
+FE54 compatibility 003B 1.1.0
+FE55 compatibility 003A 1.1.0
+FE56 compatibility 003F 1.1.0
+FE57 compatibility 0021 1.1.0
+FE58 compatibility 2014 1.1.0
+FE59 compatibility 0028 1.1.0
+FE5A compatibility 0029 1.1.0
+FE5B compatibility 007B 1.1.0
+FE5C compatibility 007D 1.1.0
+FE5D compatibility 3014 1.1.0
+FE5E compatibility 3015 1.1.0
+FE5F compatibility 0023 1.1.0
+FE60 compatibility 0026 1.1.0
+FE61 compatibility 002A 1.1.0
+FE62 compatibility 002B 1.1.0
+FE63 compatibility 002D 1.1.0
+FE64 compatibility 003C 1.1.0
+FE65 compatibility 003E 1.1.0
+FE66 compatibility 003D 1.1.0
+FE68 compatibility 005C 1.1.0
+FE69 compatibility 0024 1.1.0
+FE6A compatibility 0025 1.1.0
+FE6B compatibility 0040 1.1.0
+FE70 compatibility 0020 064B 1.1.0
+FE71 compatibility 0640 064B 1.1.0
+FE72 compatibility 0020 064C 1.1.0
+FE74 compatibility 0020 064D 1.1.0
+FE76 compatibility 0020 064E 1.1.0
+FE77 compatibility 0640 064E 1.1.0
+FE78 compatibility 0020 064F 1.1.0
+FE79 compatibility 0640 064F 1.1.0
+FE7A compatibility 0020 0650 1.1.0
+FE7B compatibility 0640 0650 1.1.0
+FE7C compatibility 0020 0651 1.1.0
+FE7D compatibility 0640 0651 1.1.0
+FE7E compatibility 0020 0652 1.1.0
+FE7F compatibility 0640 0652 1.1.0
+FE80 compatibility 0621 1.1.0
+FE81 compatibility 0622 1.1.0
+FE82 compatibility 0622 1.1.0
+FE83 compatibility 0623 1.1.0
+FE84 compatibility 0623 1.1.0
+FE85 compatibility 0624 1.1.0
+FE86 compatibility 0624 1.1.0
+FE87 compatibility 0625 1.1.0
+FE88 compatibility 0625 1.1.0
+FE89 compatibility 0626 1.1.0
+FE8A compatibility 0626 1.1.0
+FE8B compatibility 0626 1.1.0
+FE8C compatibility 0626 1.1.0
+FE8D compatibility 0627 1.1.0
+FE8E compatibility 0627 1.1.0
+FE8F compatibility 0628 1.1.0
+FE90 compatibility 0628 1.1.0
+FE91 compatibility 0628 1.1.0
+FE92 compatibility 0628 1.1.0
+FE93 compatibility 0629 1.1.0
+FE94 compatibility 0629 1.1.0
+FE95 compatibility 062A 1.1.0
+FE96 compatibility 062A 1.1.0
+FE97 compatibility 062A 1.1.0
+FE98 compatibility 062A 1.1.0
+FE99 compatibility 062B 1.1.0
+FE9A compatibility 062B 1.1.0
+FE9B compatibility 062B 1.1.0
+FE9C compatibility 062B 1.1.0
+FE9D compatibility 062C 1.1.0
+FE9E compatibility 062C 1.1.0
+FE9F compatibility 062C 1.1.0
+FEA0 compatibility 062C 1.1.0
+FEA1 compatibility 062D 1.1.0
+FEA2 compatibility 062D 1.1.0
+FEA3 compatibility 062D 1.1.0
+FEA4 compatibility 062D 1.1.0
+FEA5 compatibility 062E 1.1.0
+FEA6 compatibility 062E 1.1.0
+FEA7 compatibility 062E 1.1.0
+FEA8 compatibility 062E 1.1.0
+FEA9 compatibility 062F 1.1.0
+FEAA compatibility 062F 1.1.0
+FEAB compatibility 0630 1.1.0
+FEAC compatibility 0630 1.1.0
+FEAD compatibility 0631 1.1.0
+FEAE compatibility 0631 1.1.0
+FEAF compatibility 0632 1.1.0
+FEB0 compatibility 0632 1.1.0
+FEB1 compatibility 0633 1.1.0
+FEB2 compatibility 0633 1.1.0
+FEB3 compatibility 0633 1.1.0
+FEB4 compatibility 0633 1.1.0
+FEB5 compatibility 0634 1.1.0
+FEB6 compatibility 0634 1.1.0
+FEB7 compatibility 0634 1.1.0
+FEB8 compatibility 0634 1.1.0
+FEB9 compatibility 0635 1.1.0
+FEBA compatibility 0635 1.1.0
+FEBB compatibility 0635 1.1.0
+FEBC compatibility 0635 1.1.0
+FEBD compatibility 0636 1.1.0
+FEBE compatibility 0636 1.1.0
+FEBF compatibility 0636 1.1.0
+FEC0 compatibility 0636 1.1.0
+FEC1 compatibility 0637 1.1.0
+FEC2 compatibility 0637 1.1.0
+FEC3 compatibility 0637 1.1.0
+FEC4 compatibility 0637 1.1.0
+FEC5 compatibility 0638 1.1.0
+FEC6 compatibility 0638 1.1.0
+FEC7 compatibility 0638 1.1.0
+FEC8 compatibility 0638 1.1.0
+FEC9 compatibility 0639 1.1.0
+FECA compatibility 0639 1.1.0
+FECB compatibility 0639 1.1.0
+FECC compatibility 0639 1.1.0
+FECD compatibility 063A 1.1.0
+FECE compatibility 063A 1.1.0
+FECF compatibility 063A 1.1.0
+FED0 compatibility 063A 1.1.0
+FED1 compatibility 0641 1.1.0
+FED2 compatibility 0641 1.1.0
+FED3 compatibility 0641 1.1.0
+FED4 compatibility 0641 1.1.0
+FED5 compatibility 0642 1.1.0
+FED6 compatibility 0642 1.1.0
+FED7 compatibility 0642 1.1.0
+FED8 compatibility 0642 1.1.0
+FED9 compatibility 0643 1.1.0
+FEDA compatibility 0643 1.1.0
+FEDB compatibility 0643 1.1.0
+FEDC compatibility 0643 1.1.0
+FEDD compatibility 0644 1.1.0
+FEDE compatibility 0644 1.1.0
+FEDF compatibility 0644 1.1.0
+FEE0 compatibility 0644 1.1.0
+FEE1 compatibility 0645 1.1.0
+FEE2 compatibility 0645 1.1.0
+FEE3 compatibility 0645 1.1.0
+FEE4 compatibility 0645 1.1.0
+FEE5 compatibility 0646 1.1.0
+FEE6 compatibility 0646 1.1.0
+FEE7 compatibility 0646 1.1.0
+FEE8 compatibility 0646 1.1.0
+FEE9 compatibility 0647 1.1.0
+FEEA compatibility 0647 1.1.0
+FEEB compatibility 0647 1.1.0
+FEEC compatibility 0647 1.1.0
+FEED compatibility 0648 1.1.0
+FEEE compatibility 0648 1.1.0
+FEEF compatibility 0649 1.1.0
+FEF0 compatibility 0649 1.1.0
+FEF1 compatibility 064A 1.1.0
+FEF2 compatibility 064A 1.1.0
+FEF3 compatibility 064A 1.1.0
+FEF4 compatibility 064A 1.1.0
+FEF5 compatibility 0644 0622 1.1.0
+FEF6 compatibility 0644 0622 1.1.0
+FEF7 compatibility 0644 0623 1.1.0
+FEF8 compatibility 0644 0623 1.1.0
+FEF9 compatibility 0644 0625 1.1.0
+FEFA compatibility 0644 0625 1.1.0
+FEFB compatibility 0644 0627 1.1.0
+FEFC compatibility 0644 0627 1.1.0
+FF01 compatibility 0021 1.1.0
+FF02 compatibility 0022 1.1.0
+FF03 compatibility 0023 1.1.0
+FF04 compatibility 0024 1.1.0
+FF05 compatibility 0025 1.1.0
+FF06 compatibility 0026 1.1.0
+FF07 compatibility 0027 1.1.0
+FF08 compatibility 0028 1.1.0
+FF09 compatibility 0029 1.1.0
+FF0A compatibility 002A 1.1.0
+FF0B compatibility 002B 1.1.0
+FF0C compatibility 002C 1.1.0
+FF0D compatibility 002D 1.1.0
+FF0E compatibility 002E 1.1.0
+FF0F compatibility 002F 1.1.0
+FF10 compatibility 0030 1.1.0
+FF11 compatibility 0031 1.1.0
+FF12 compatibility 0032 1.1.0
+FF13 compatibility 0033 1.1.0
+FF14 compatibility 0034 1.1.0
+FF15 compatibility 0035 1.1.0
+FF16 compatibility 0036 1.1.0
+FF17 compatibility 0037 1.1.0
+FF18 compatibility 0038 1.1.0
+FF19 compatibility 0039 1.1.0
+FF1A compatibility 003A 1.1.0
+FF1B compatibility 003B 1.1.0
+FF1C compatibility 003C 1.1.0
+FF1D compatibility 003D 1.1.0
+FF1E compatibility 003E 1.1.0
+FF1F compatibility 003F 1.1.0
+FF20 compatibility 0040 1.1.0
+FF21 compatibility 0041 1.1.0
+FF22 compatibility 0042 1.1.0
+FF23 compatibility 0043 1.1.0
+FF24 compatibility 0044 1.1.0
+FF25 compatibility 0045 1.1.0
+FF26 compatibility 0046 1.1.0
+FF27 compatibility 0047 1.1.0
+FF28 compatibility 0048 1.1.0
+FF29 compatibility 0049 1.1.0
+FF2A compatibility 004A 1.1.0
+FF2B compatibility 004B 1.1.0
+FF2C compatibility 004C 1.1.0
+FF2D compatibility 004D 1.1.0
+FF2E compatibility 004E 1.1.0
+FF2F compatibility 004F 1.1.0
+FF30 compatibility 0050 1.1.0
+FF31 compatibility 0051 1.1.0
+FF32 compatibility 0052 1.1.0
+FF33 compatibility 0053 1.1.0
+FF34 compatibility 0054 1.1.0
+FF35 compatibility 0055 1.1.0
+FF36 compatibility 0056 1.1.0
+FF37 compatibility 0057 1.1.0
+FF38 compatibility 0058 1.1.0
+FF39 compatibility 0059 1.1.0
+FF3A compatibility 005A 1.1.0
+FF3B compatibility 005B 1.1.0
+FF3C compatibility 005C 1.1.0
+FF3D compatibility 005D 1.1.0
+FF3E compatibility 005E 1.1.0
+FF3F compatibility 005F 1.1.0
+FF40 compatibility 0060 1.1.0
+FF41 compatibility 0061 1.1.0
+FF42 compatibility 0062 1.1.0
+FF43 compatibility 0063 1.1.0
+FF44 compatibility 0064 1.1.0
+FF45 compatibility 0065 1.1.0
+FF46 compatibility 0066 1.1.0
+FF47 compatibility 0067 1.1.0
+FF48 compatibility 0068 1.1.0
+FF49 compatibility 0069 1.1.0
+FF4A compatibility 006A 1.1.0
+FF4B compatibility 006B 1.1.0
+FF4C compatibility 006C 1.1.0
+FF4D compatibility 006D 1.1.0
+FF4E compatibility 006E 1.1.0
+FF4F compatibility 006F 1.1.0
+FF50 compatibility 0070 1.1.0
+FF51 compatibility 0071 1.1.0
+FF52 compatibility 0072 1.1.0
+FF53 compatibility 0073 1.1.0
+FF54 compatibility 0074 1.1.0
+FF55 compatibility 0075 1.1.0
+FF56 compatibility 0076 1.1.0
+FF57 compatibility 0077 1.1.0
+FF58 compatibility 0078 1.1.0
+FF59 compatibility 0079 1.1.0
+FF5A compatibility 007A 1.1.0
+FF5B compatibility 007B 1.1.0
+FF5C compatibility 007C 1.1.0
+FF5D compatibility 007D 1.1.0
+FF5E compatibility 007E 1.1.0
+FF5F compatibility 2985 3.2.0
+FF60 compatibility 2986 3.2.0
+FF61 compatibility 3002 1.1.0
+FF62 compatibility 300C 1.1.0
+FF63 compatibility 300D 1.1.0
+FF64 compatibility 3001 1.1.0
+FF65 compatibility 30FB 1.1.0
+FF66 compatibility 30F2 1.1.0
+FF67 compatibility 30A1 1.1.0
+FF68 compatibility 30A3 1.1.0
+FF69 compatibility 30A5 1.1.0
+FF6A compatibility 30A7 1.1.0
+FF6B compatibility 30A9 1.1.0
+FF6C compatibility 30E3 1.1.0
+FF6D compatibility 30E5 1.1.0
+FF6E compatibility 30E7 1.1.0
+FF6F compatibility 30C3 1.1.0
+FF70 compatibility 30FC 1.1.0
+FF71 compatibility 30A2 1.1.0
+FF72 compatibility 30A4 1.1.0
+FF73 compatibility 30A6 1.1.0
+FF74 compatibility 30A8 1.1.0
+FF75 compatibility 30AA 1.1.0
+FF76 compatibility 30AB 1.1.0
+FF77 compatibility 30AD 1.1.0
+FF78 compatibility 30AF 1.1.0
+FF79 compatibility 30B1 1.1.0
+FF7A compatibility 30B3 1.1.0
+FF7B compatibility 30B5 1.1.0
+FF7C compatibility 30B7 1.1.0
+FF7D compatibility 30B9 1.1.0
+FF7E compatibility 30BB 1.1.0
+FF7F compatibility 30BD 1.1.0
+FF80 compatibility 30BF 1.1.0
+FF81 compatibility 30C1 1.1.0
+FF82 compatibility 30C4 1.1.0
+FF83 compatibility 30C6 1.1.0
+FF84 compatibility 30C8 1.1.0
+FF85 compatibility 30CA 1.1.0
+FF86 compatibility 30CB 1.1.0
+FF87 compatibility 30CC 1.1.0
+FF88 compatibility 30CD 1.1.0
+FF89 compatibility 30CE 1.1.0
+FF8A compatibility 30CF 1.1.0
+FF8B compatibility 30D2 1.1.0
+FF8C compatibility 30D5 1.1.0
+FF8D compatibility 30D8 1.1.0
+FF8E compatibility 30DB 1.1.0
+FF8F compatibility 30DE 1.1.0
+FF90 compatibility 30DF 1.1.0
+FF91 compatibility 30E0 1.1.0
+FF92 compatibility 30E1 1.1.0
+FF93 compatibility 30E2 1.1.0
+FF94 compatibility 30E4 1.1.0
+FF95 compatibility 30E6 1.1.0
+FF96 compatibility 30E8 1.1.0
+FF97 compatibility 30E9 1.1.0
+FF98 compatibility 30EA 1.1.0
+FF99 compatibility 30EB 1.1.0
+FF9A compatibility 30EC 1.1.0
+FF9B compatibility 30ED 1.1.0
+FF9C compatibility 30EF 1.1.0
+FF9D compatibility 30F3 1.1.0
+FF9E compatibility 3099 1.1.0
+FF9F compatibility 309A 1.1.0
+FFA0 compatibility 3164 1.1.0
+FFA1 compatibility 3131 1.1.0
+FFA2 compatibility 3132 1.1.0
+FFA3 compatibility 3133 1.1.0
+FFA4 compatibility 3134 1.1.0
+FFA5 compatibility 3135 1.1.0
+FFA6 compatibility 3136 1.1.0
+FFA7 compatibility 3137 1.1.0
+FFA8 compatibility 3138 1.1.0
+FFA9 compatibility 3139 1.1.0
+FFAA compatibility 313A 1.1.0
+FFAB compatibility 313B 1.1.0
+FFAC compatibility 313C 1.1.0
+FFAD compatibility 313D 1.1.0
+FFAE compatibility 313E 1.1.0
+FFAF compatibility 313F 1.1.0
+FFB0 compatibility 3140 1.1.0
+FFB1 compatibility 3141 1.1.0
+FFB2 compatibility 3142 1.1.0
+FFB3 compatibility 3143 1.1.0
+FFB4 compatibility 3144 1.1.0
+FFB5 compatibility 3145 1.1.0
+FFB6 compatibility 3146 1.1.0
+FFB7 compatibility 3147 1.1.0
+FFB8 compatibility 3148 1.1.0
+FFB9 compatibility 3149 1.1.0
+FFBA compatibility 314A 1.1.0
+FFBB compatibility 314B 1.1.0
+FFBC compatibility 314C 1.1.0
+FFBD compatibility 314D 1.1.0
+FFBE compatibility 314E 1.1.0
+FFC2 compatibility 314F 1.1.0
+FFC3 compatibility 3150 1.1.0
+FFC4 compatibility 3151 1.1.0
+FFC5 compatibility 3152 1.1.0
+FFC6 compatibility 3153 1.1.0
+FFC7 compatibility 3154 1.1.0
+FFCA compatibility 3155 1.1.0
+FFCB compatibility 3156 1.1.0
+FFCC compatibility 3157 1.1.0
+FFCD compatibility 3158 1.1.0
+FFCE compatibility 3159 1.1.0
+FFCF compatibility 315A 1.1.0
+FFD2 compatibility 315B 1.1.0
+FFD3 compatibility 315C 1.1.0
+FFD4 compatibility 315D 1.1.0
+FFD5 compatibility 315E 1.1.0
+FFD6 compatibility 315F 1.1.0
+FFD7 compatibility 3160 1.1.0
+FFDA compatibility 3161 1.1.0
+FFDB compatibility 3162 1.1.0
+FFDC compatibility 3163 1.1.0
+FFE0 compatibility 00A2 1.1.0
+FFE1 compatibility 00A3 1.1.0
+FFE2 compatibility 00AC 1.1.0
+FFE3 compatibility 00AF 1.1.0
+FFE4 compatibility 00A6 1.1.0
+FFE5 compatibility 00A5 1.1.0
+FFE6 compatibility 20A9 1.1.0
+FFE8 compatibility 2502 1.1.0
+FFE9 compatibility 2190 1.1.0
+FFEA compatibility 2191 1.1.0
+FFEB compatibility 2192 1.1.0
+FFEC compatibility 2193 1.1.0
+FFED compatibility 25A0 1.1.0
+FFEE compatibility 25CB 1.1.0
+105C9 canonical 105D2 0307 16.0.0
+105E4 canonical 105DA 0307 16.0.0
+10781 compatibility 02D0 14.0.0
+10782 compatibility 02D1 14.0.0
+10783 compatibility 00E6 14.0.0
+10784 compatibility 0299 14.0.0
+10785 compatibility 0253 14.0.0
+10787 compatibility 02A3 14.0.0
+10788 compatibility AB66 14.0.0
+10789 compatibility 02A5 14.0.0
+1078A compatibility 02A4 14.0.0
+1078B compatibility 0256 14.0.0
+1078C compatibility 0257 14.0.0
+1078D compatibility 1D91 14.0.0
+1078E compatibility 0258 14.0.0
+1078F compatibility 025E 14.0.0
+10790 compatibility 02A9 14.0.0
+10791 compatibility 0264 14.0.0
+10792 compatibility 0262 14.0.0
+10793 compatibility 0260 14.0.0
+10794 compatibility 029B 14.0.0
+10795 compatibility 0127 14.0.0
+10796 compatibility 029C 14.0.0
+10797 compatibility 0267 14.0.0
+10798 compatibility 0284 14.0.0
+10799 compatibility 02AA 14.0.0
+1079A compatibility 02AB 14.0.0
+1079B compatibility 026C 14.0.0
+1079C compatibility 1DF04 14.0.0
+1079D compatibility A78E 14.0.0
+1079E compatibility 026E 14.0.0
+1079F compatibility 1DF05 14.0.0
+107A0 compatibility 028E 14.0.0
+107A1 compatibility 1DF06 14.0.0
+107A2 compatibility 00F8 14.0.0
+107A3 compatibility 0276 14.0.0
+107A4 compatibility 0277 14.0.0
+107A5 compatibility 0071 14.0.0
+107A6 compatibility 027A 14.0.0
+107A7 compatibility 1DF08 14.0.0
+107A8 compatibility 027D 14.0.0
+107A9 compatibility 027E 14.0.0
+107AA compatibility 0280 14.0.0
+107AB compatibility 02A8 14.0.0
+107AC compatibility 02A6 14.0.0
+107AD compatibility AB67 14.0.0
+107AE compatibility 02A7 14.0.0
+107AF compatibility 0288 14.0.0
+107B0 compatibility 2C71 14.0.0
+107B2 compatibility 028F 14.0.0
+107B3 compatibility 02A1 14.0.0
+107B4 compatibility 02A2 14.0.0
+107B5 compatibility 0298 14.0.0
+107B6 compatibility 01C0 14.0.0
+107B7 compatibility 01C1 14.0.0
+107B8 compatibility 01C2 14.0.0
+107B9 compatibility 1DF0A 14.0.0
+107BA compatibility 1DF1E 14.0.0
+1109A canonical 11099 110BA 5.2.0
+1109C canonical 1109B 110BA 5.2.0
+110AB canonical 110A5 110BA 5.2.0
+1112E canonical 11131 11127 6.1.0
+1112F canonical 11132 11127 6.1.0
+1134B canonical 11347 1133E 7.0.0
+1134C canonical 11347 11357 7.0.0
+11383 canonical 11382 113C9 16.0.0
+11385 canonical 11384 113BB 16.0.0
+1138E canonical 1138B 113C2 16.0.0
+11391 canonical 11390 113C9 16.0.0
+113C5 canonical 113C2 113C2 16.0.0
+113C7 canonical 113C2 113B8 16.0.0
+113C8 canonical 113C2 113C9 16.0.0
+114BB canonical 114B9 114BA 7.0.0
+114BC canonical 114B9 114B0 7.0.0
+114BE canonical 114B9 114BD 7.0.0
+115BA canonical 115B8 115AF 7.0.0
+115BB canonical 115B9 115AF 7.0.0
+11938 canonical 11935 11930 13.0.0
+16121 canonical 1611E 1611E 16.0.0
+16122 canonical 1611E 16129 16.0.0
+16123 canonical 1611E 1611F 16.0.0
+16124 canonical 16129 1611F 16.0.0
+16125 canonical 1611E 16120 16.0.0
+16126 canonical 16121 1611F 16.0.0
+16127 canonical 16122 1611F 16.0.0
+16128 canonical 16121 16120 16.0.0
+16D68 canonical 16D67 16D67 16.0.0
+16D69 canonical 16D63 16D67 16.0.0
+16D6A canonical 16D69 16D67 16.0.0
+1CCD6 compatibility 0041 16.0.0
+1CCD7 compatibility 0042 16.0.0
+1CCD8 compatibility 0043 16.0.0
+1CCD9 compatibility 0044 16.0.0
+1CCDA compatibility 0045 16.0.0
+1CCDB compatibility 0046 16.0.0
+1CCDC compatibility 0047 16.0.0
+1CCDD compatibility 0048 16.0.0
+1CCDE compatibility 0049 16.0.0
+1CCDF compatibility 004A 16.0.0
+1CCE0 compatibility 004B 16.0.0
+1CCE1 compatibility 004C 16.0.0
+1CCE2 compatibility 004D 16.0.0
+1CCE3 compatibility 004E 16.0.0
+1CCE4 compatibility 004F 16.0.0
+1CCE5 compatibility 0050 16.0.0
+1CCE6 compatibility 0051 16.0.0
+1CCE7 compatibility 0052 16.0.0
+1CCE8 compatibility 0053 16.0.0
+1CCE9 compatibility 0054 16.0.0
+1CCEA compatibility 0055 16.0.0
+1CCEB compatibility 0056 16.0.0
+1CCEC compatibility 0057 16.0.0
+1CCED compatibility 0058 16.0.0
+1CCEE compatibility 0059 16.0.0
+1CCEF compatibility 005A 16.0.0
+1CCF0 compatibility 0030 16.0.0
+1CCF1 compatibility 0031 16.0.0
+1CCF2 compatibility 0032 16.0.0
+1CCF3 compatibility 0033 16.0.0
+1CCF4 compatibility 0034 16.0.0
+1CCF5 compatibility 0035 16.0.0
+1CCF6 compatibility 0036 16.0.0
+1CCF7 compatibility 0037 16.0.0
+1CCF8 compatibility 0038 16.0.0
+1CCF9 compatibility 0039 16.0.0
+1D15E canonical 1D157 1D165 3.1.0
+1D15F canonical 1D158 1D165 3.1.0
+1D160 canonical 1D15F 1D16E 3.1.0
+1D161 canonical 1D15F 1D16F 3.1.0
+1D162 canonical 1D15F 1D170 3.1.0
+1D163 canonical 1D15F 1D171 3.1.0
+1D164 canonical 1D15F 1D172 3.1.0
+1D1BB canonical 1D1B9 1D165 3.1.0
+1D1BC canonical 1D1BA 1D165 3.1.0
+1D1BD canonical 1D1BB 1D16E 3.1.0
+1D1BE canonical 1D1BC 1D16E 3.1.0
+1D1BF canonical 1D1BB 1D16F 3.1.0
+1D1C0 canonical 1D1BC 1D16F 3.1.0
+1D400 compatibility 0041 3.1.0
+1D401 compatibility 0042 3.1.0
+1D402 compatibility 0043 3.1.0
+1D403 compatibility 0044 3.1.0
+1D404 compatibility 0045 3.1.0
+1D405 compatibility 0046 3.1.0
+1D406 compatibility 0047 3.1.0
+1D407 compatibility 0048 3.1.0
+1D408 compatibility 0049 3.1.0
+1D409 compatibility 004A 3.1.0
+1D40A compatibility 004B 3.1.0
+1D40B compatibility 004C 3.1.0
+1D40C compatibility 004D 3.1.0
+1D40D compatibility 004E 3.1.0
+1D40E compatibility 004F 3.1.0
+1D40F compatibility 0050 3.1.0
+1D410 compatibility 0051 3.1.0
+1D411 compatibility 0052 3.1.0
+1D412 compatibility 0053 3.1.0
+1D413 compatibility 0054 3.1.0
+1D414 compatibility 0055 3.1.0
+1D415 compatibility 0056 3.1.0
+1D416 compatibility 0057 3.1.0
+1D417 compatibility 0058 3.1.0
+1D418 compatibility 0059 3.1.0
+1D419 compatibility 005A 3.1.0
+1D41A compatibility 0061 3.1.0
+1D41B compatibility 0062 3.1.0
+1D41C compatibility 0063 3.1.0
+1D41D compatibility 0064 3.1.0
+1D41E compatibility 0065 3.1.0
+1D41F compatibility 0066 3.1.0
+1D420 compatibility 0067 3.1.0
+1D421 compatibility 0068 3.1.0
+1D422 compatibility 0069 3.1.0
+1D423 compatibility 006A 3.1.0
+1D424 compatibility 006B 3.1.0
+1D425 compatibility 006C 3.1.0
+1D426 compatibility 006D 3.1.0
+1D427 compatibility 006E 3.1.0
+1D428 compatibility 006F 3.1.0
+1D429 compatibility 0070 3.1.0
+1D42A compatibility 0071 3.1.0
+1D42B compatibility 0072 3.1.0
+1D42C compatibility 0073 3.1.0
+1D42D compatibility 0074 3.1.0
+1D42E compatibility 0075 3.1.0
+1D42F compatibility 0076 3.1.0
+1D430 compatibility 0077 3.1.0
+1D431 compatibility 0078 3.1.0
+1D432 compatibility 0079 3.1.0
+1D433 compatibility 007A 3.1.0
+1D434 compatibility 0041 3.1.0
+1D435 compatibility 0042 3.1.0
+1D436 compatibility 0043 3.1.0
+1D437 compatibility 0044 3.1.0
+1D438 compatibility 0045 3.1.0
+1D439 compatibility 0046 3.1.0
+1D43A compatibility 0047 3.1.0
+1D43B compatibility 0048 3.1.0
+1D43C compatibility 0049 3.1.0
+1D43D compatibility 004A 3.1.0
+1D43E compatibility 004B 3.1.0
+1D43F compatibility 004C 3.1.0
+1D440 compatibility 004D 3.1.0
+1D441 compatibility 004E 3.1.0
+1D442 compatibility 004F 3.1.0
+1D443 compatibility 0050 3.1.0
+1D444 compatibility 0051 3.1.0
+1D445 compatibility 0052 3.1.0
+1D446 compatibility 0053 3.1.0
+1D447 compatibility 0054 3.1.0
+1D448 compatibility 0055 3.1.0
+1D449 compatibility 0056 3.1.0
+1D44A compatibility 0057 3.1.0
+1D44B compatibility 0058 3.1.0
+1D44C compatibility 0059 3.1.0
+1D44D compatibility 005A 3.1.0
+1D44E compatibility 0061 3.1.0
+1D44F compatibility 0062 3.1.0
+1D450 compatibility 0063 3.1.0
+1D451 compatibility 0064 3.1.0
+1D452 compatibility 0065 3.1.0
+1D453 compatibility 0066 3.1.0
+1D454 compatibility 0067 3.1.0
+1D456 compatibility 0069 3.1.0
+1D457 compatibility 006A 3.1.0
+1D458 compatibility 006B 3.1.0
+1D459 compatibility 006C 3.1.0
+1D45A compatibility 006D 3.1.0
+1D45B compatibility 006E 3.1.0
+1D45C compatibility 006F 3.1.0
+1D45D compatibility 0070 3.1.0
+1D45E compatibility 0071 3.1.0
+1D45F compatibility 0072 3.1.0
+1D460 compatibility 0073 3.1.0
+1D461 compatibility 0074 3.1.0
+1D462 compatibility 0075 3.1.0
+1D463 compatibility 0076 3.1.0
+1D464 compatibility 0077 3.1.0
+1D465 compatibility 0078 3.1.0
+1D466 compatibility 0079 3.1.0
+1D467 compatibility 007A 3.1.0
+1D468 compatibility 0041 3.1.0
+1D469 compatibility 0042 3.1.0
+1D46A compatibility 0043 3.1.0
+1D46B compatibility 0044 3.1.0
+1D46C compatibility 0045 3.1.0
+1D46D compatibility 0046 3.1.0
+1D46E compatibility 0047 3.1.0
+1D46F compatibility 0048 3.1.0
+1D470 compatibility 0049 3.1.0
+1D471 compatibility 004A 3.1.0
+1D472 compatibility 004B 3.1.0
+1D473 compatibility 004C 3.1.0
+1D474 compatibility 004D 3.1.0
+1D475 compatibility 004E 3.1.0
+1D476 compatibility 004F 3.1.0
+1D477 compatibility 0050 3.1.0
+1D478 compatibility 0051 3.1.0
+1D479 compatibility 0052 3.1.0
+1D47A compatibility 0053 3.1.0
+1D47B compatibility 0054 3.1.0
+1D47C compatibility 0055 3.1.0
+1D47D compatibility 0056 3.1.0
+1D47E compatibility 0057 3.1.0
+1D47F compatibility 0058 3.1.0
+1D480 compatibility 0059 3.1.0
+1D481 compatibility 005A 3.1.0
+1D482 compatibility 0061 3.1.0
+1D483 compatibility 0062 3.1.0
+1D484 compatibility 0063 3.1.0
+1D485 compatibility 0064 3.1.0
+1D486 compatibility 0065 3.1.0
+1D487 compatibility 0066 3.1.0
+1D488 compatibility 0067 3.1.0
+1D489 compatibility 0068 3.1.0
+1D48A compatibility 0069 3.1.0
+1D48B compatibility 006A 3.1.0
+1D48C compatibility 006B 3.1.0
+1D48D compatibility 006C 3.1.0
+1D48E compatibility 006D 3.1.0
+1D48F compatibility 006E 3.1.0
+1D490 compatibility 006F 3.1.0
+1D491 compatibility 0070 3.1.0
+1D492 compatibility 0071 3.1.0
+1D493 compatibility 0072 3.1.0
+1D494 compatibility 0073 3.1.0
+1D495 compatibility 0074 3.1.0
+1D496 compatibility 0075 3.1.0
+1D497 compatibility 0076 3.1.0
+1D498 compatibility 0077 3.1.0
+1D499 compatibility 0078 3.1.0
+1D49A compatibility 0079 3.1.0
+1D49B compatibility 007A 3.1.0
+1D49C compatibility 0041 3.1.0
+1D49E compatibility 0043 3.1.0
+1D49F compatibility 0044 3.1.0
+1D4A2 compatibility 0047 3.1.0
+1D4A5 compatibility 004A 3.1.0
+1D4A6 compatibility 004B 3.1.0
+1D4A9 compatibility 004E 3.1.0
+1D4AA compatibility 004F 3.1.0
+1D4AB compatibility 0050 3.1.0
+1D4AC compatibility 0051 3.1.0
+1D4AE compatibility 0053 3.1.0
+1D4AF compatibility 0054 3.1.0
+1D4B0 compatibility 0055 3.1.0
+1D4B1 compatibility 0056 3.1.0
+1D4B2 compatibility 0057 3.1.0
+1D4B3 compatibility 0058 3.1.0
+1D4B4 compatibility 0059 3.1.0
+1D4B5 compatibility 005A 3.1.0
+1D4B6 compatibility 0061 3.1.0
+1D4B7 compatibility 0062 3.1.0
+1D4B8 compatibility 0063 3.1.0
+1D4B9 compatibility 0064 3.1.0
+1D4BB compatibility 0066 3.1.0
+1D4BD compatibility 0068 3.1.0
+1D4BE compatibility 0069 3.1.0
+1D4BF compatibility 006A 3.1.0
+1D4C0 compatibility 006B 3.1.0
+1D4C1 compatibility 006C 4.0.0
+1D4C2 compatibility 006D 3.1.0
+1D4C3 compatibility 006E 3.1.0
+1D4C5 compatibility 0070 3.1.0
+1D4C6 compatibility 0071 3.1.0
+1D4C7 compatibility 0072 3.1.0
+1D4C8 compatibility 0073 3.1.0
+1D4C9 compatibility 0074 3.1.0
+1D4CA compatibility 0075 3.1.0
+1D4CB compatibility 0076 3.1.0
+1D4CC compatibility 0077 3.1.0
+1D4CD compatibility 0078 3.1.0
+1D4CE compatibility 0079 3.1.0
+1D4CF compatibility 007A 3.1.0
+1D4D0 compatibility 0041 3.1.0
+1D4D1 compatibility 0042 3.1.0
+1D4D2 compatibility 0043 3.1.0
+1D4D3 compatibility 0044 3.1.0
+1D4D4 compatibility 0045 3.1.0
+1D4D5 compatibility 0046 3.1.0
+1D4D6 compatibility 0047 3.1.0
+1D4D7 compatibility 0048 3.1.0
+1D4D8 compatibility 0049 3.1.0
+1D4D9 compatibility 004A 3.1.0
+1D4DA compatibility 004B 3.1.0
+1D4DB compatibility 004C 3.1.0
+1D4DC compatibility 004D 3.1.0
+1D4DD compatibility 004E 3.1.0
+1D4DE compatibility 004F 3.1.0
+1D4DF compatibility 0050 3.1.0
+1D4E0 compatibility 0051 3.1.0
+1D4E1 compatibility 0052 3.1.0
+1D4E2 compatibility 0053 3.1.0
+1D4E3 compatibility 0054 3.1.0
+1D4E4 compatibility 0055 3.1.0
+1D4E5 compatibility 0056 3.1.0
+1D4E6 compatibility 0057 3.1.0
+1D4E7 compatibility 0058 3.1.0
+1D4E8 compatibility 0059 3.1.0
+1D4E9 compatibility 005A 3.1.0
+1D4EA compatibility 0061 3.1.0
+1D4EB compatibility 0062 3.1.0
+1D4EC compatibility 0063 3.1.0
+1D4ED compatibility 0064 3.1.0
+1D4EE compatibility 0065 3.1.0
+1D4EF compatibility 0066 3.1.0
+1D4F0 compatibility 0067 3.1.0
+1D4F1 compatibility 0068 3.1.0
+1D4F2 compatibility 0069 3.1.0
+1D4F3 compatibility 006A 3.1.0
+1D4F4 compatibility 006B 3.1.0
+1D4F5 compatibility 006C 3.1.0
+1D4F6 compatibility 006D 3.1.0
+1D4F7 compatibility 006E 3.1.0
+1D4F8 compatibility 006F 3.1.0
+1D4F9 compatibility 0070 3.1.0
+1D4FA compatibility 0071 3.1.0
+1D4FB compatibility 0072 3.1.0
+1D4FC compatibility 0073 3.1.0
+1D4FD compatibility 0074 3.1.0
+1D4FE compatibility 0075 3.1.0
+1D4FF compatibility 0076 3.1.0
+1D500 compatibility 0077 3.1.0
+1D501 compatibility 0078 3.1.0
+1D502 compatibility 0079 3.1.0
+1D503 compatibility 007A 3.1.0
+1D504 compatibility 0041 3.1.0
+1D505 compatibility 0042 3.1.0
+1D507 compatibility 0044 3.1.0
+1D508 compatibility 0045 3.1.0
+1D509 compatibility 0046 3.1.0
+1D50A compatibility 0047 3.1.0
+1D50D compatibility 004A 3.1.0
+1D50E compatibility 004B 3.1.0
+1D50F compatibility 004C 3.1.0
+1D510 compatibility 004D 3.1.0
+1D511 compatibility 004E 3.1.0
+1D512 compatibility 004F 3.1.0
+1D513 compatibility 0050 3.1.0
+1D514 compatibility 0051 3.1.0
+1D516 compatibility 0053 3.1.0
+1D517 compatibility 0054 3.1.0
+1D518 compatibility 0055 3.1.0
+1D519 compatibility 0056 3.1.0
+1D51A compatibility 0057 3.1.0
+1D51B compatibility 0058 3.1.0
+1D51C compatibility 0059 3.1.0
+1D51E compatibility 0061 3.1.0
+1D51F compatibility 0062 3.1.0
+1D520 compatibility 0063 3.1.0
+1D521 compatibility 0064 3.1.0
+1D522 compatibility 0065 3.1.0
+1D523 compatibility 0066 3.1.0
+1D524 compatibility 0067 3.1.0
+1D525 compatibility 0068 3.1.0
+1D526 compatibility 0069 3.1.0
+1D527 compatibility 006A 3.1.0
+1D528 compatibility 006B 3.1.0
+1D529 compatibility 006C 3.1.0
+1D52A compatibility 006D 3.1.0
+1D52B compatibility 006E 3.1.0
+1D52C compatibility 006F 3.1.0
+1D52D compatibility 0070 3.1.0
+1D52E compatibility 0071 3.1.0
+1D52F compatibility 0072 3.1.0
+1D530 compatibility 0073 3.1.0
+1D531 compatibility 0074 3.1.0
+1D532 compatibility 0075 3.1.0
+1D533 compatibility 0076 3.1.0
+1D534 compatibility 0077 3.1.0
+1D535 compatibility 0078 3.1.0
+1D536 compatibility 0079 3.1.0
+1D537 compatibility 007A 3.1.0
+1D538 compatibility 0041 3.1.0
+1D539 compatibility 0042 3.1.0
+1D53B compatibility 0044 3.1.0
+1D53C compatibility 0045 3.1.0
+1D53D compatibility 0046 3.1.0
+1D53E compatibility 0047 3.1.0
+1D540 compatibility 0049 3.1.0
+1D541 compatibility 004A 3.1.0
+1D542 compatibility 004B 3.1.0
+1D543 compatibility 004C 3.1.0
+1D544 compatibility 004D 3.1.0
+1D546 compatibility 004F 3.1.0
+1D54A compatibility 0053 3.1.0
+1D54B compatibility 0054 3.1.0
+1D54C compatibility 0055 3.1.0
+1D54D compatibility 0056 3.1.0
+1D54E compatibility 0057 3.1.0
+1D54F compatibility 0058 3.1.0
+1D550 compatibility 0059 3.1.0
+1D552 compatibility 0061 3.1.0
+1D553 compatibility 0062 3.1.0
+1D554 compatibility 0063 3.1.0
+1D555 compatibility 0064 3.1.0
+1D556 compatibility 0065 3.1.0
+1D557 compatibility 0066 3.1.0
+1D558 compatibility 0067 3.1.0
+1D559 compatibility 0068 3.1.0
+1D55A compatibility 0069 3.1.0
+1D55B compatibility 006A 3.1.0
+1D55C compatibility 006B 3.1.0
+1D55D compatibility 006C 3.1.0
+1D55E compatibility 006D 3.1.0
+1D55F compatibility 006E 3.1.0
+1D560 compatibility 006F 3.1.0
+1D561 compatibility 0070 3.1.0
+1D562 compatibility 0071 3.1.0
+1D563 compatibility 0072 3.1.0
+1D564 compatibility 0073 3.1.0
+1D565 compatibility 0074 3.1.0
+1D566 compatibility 0075 3.1.0
+1D567 compatibility 0076 3.1.0
+1D568 compatibility 0077 3.1.0
+1D569 compatibility 0078 3.1.0
+1D56A compatibility 0079 3.1.0
+1D56B compatibility 007A 3.1.0
+1D56C compatibility 0041 3.1.0
+1D56D compatibility 0042 3.1.0
+1D56E compatibility 0043 3.1.0
+1D56F compatibility 0044 3.1.0
+1D570 compatibility 0045 3.1.0
+1D571 compatibility 0046 3.1.0
+1D572 compatibility 0047 3.1.0
+1D573 compatibility 0048 3.1.0
+1D574 compatibility 0049 3.1.0
+1D575 compatibility 004A 3.1.0
+1D576 compatibility 004B 3.1.0
+1D577 compatibility 004C 3.1.0
+1D578 compatibility 004D 3.1.0
+1D579 compatibility 004E 3.1.0
+1D57A compatibility 004F 3.1.0
+1D57B compatibility 0050 3.1.0
+1D57C compatibility 0051 3.1.0
+1D57D compatibility 0052 3.1.0
+1D57E compatibility 0053 3.1.0
+1D57F compatibility 0054 3.1.0
+1D580 compatibility 0055 3.1.0
+1D581 compatibility 0056 3.1.0
+1D582 compatibility 0057 3.1.0
+1D583 compatibility 0058 3.1.0
+1D584 compatibility 0059 3.1.0
+1D585 compatibility 005A 3.1.0
+1D586 compatibility 0061 3.1.0
+1D587 compatibility 0062 3.1.0
+1D588 compatibility 0063 3.1.0
+1D589 compatibility 0064 3.1.0
+1D58A compatibility 0065 3.1.0
+1D58B compatibility 0066 3.1.0
+1D58C compatibility 0067 3.1.0
+1D58D compatibility 0068 3.1.0
+1D58E compatibility 0069 3.1.0
+1D58F compatibility 006A 3.1.0
+1D590 compatibility 006B 3.1.0
+1D591 compatibility 006C 3.1.0
+1D592 compatibility 006D 3.1.0
+1D593 compatibility 006E 3.1.0
+1D594 compatibility 006F 3.1.0
+1D595 compatibility 0070 3.1.0
+1D596 compatibility 0071 3.1.0
+1D597 compatibility 0072 3.1.0
+1D598 compatibility 0073 3.1.0
+1D599 compatibility 0074 3.1.0
+1D59A compatibility 0075 3.1.0
+1D59B compatibility 0076 3.1.0
+1D59C compatibility 0077 3.1.0
+1D59D compatibility 0078 3.1.0
+1D59E compatibility 0079 3.1.0
+1D59F compatibility 007A 3.1.0
+1D5A0 compatibility 0041 3.1.0
+1D5A1 compatibility 0042 3.1.0
+1D5A2 compatibility 0043 3.1.0
+1D5A3 compatibility 0044 3.1.0
+1D5A4 compatibility 0045 3.1.0
+1D5A5 compatibility 0046 3.1.0
+1D5A6 compatibility 0047 3.1.0
+1D5A7 compatibility 0048 3.1.0
+1D5A8 compatibility 0049 3.1.0
+1D5A9 compatibility 004A 3.1.0
+1D5AA compatibility 004B 3.1.0
+1D5AB compatibility 004C 3.1.0
+1D5AC compatibility 004D 3.1.0
+1D5AD compatibility 004E 3.1.0
+1D5AE compatibility 004F 3.1.0
+1D5AF compatibility 0050 3.1.0
+1D5B0 compatibility 0051 3.1.0
+1D5B1 compatibility 0052 3.1.0
+1D5B2 compatibility 0053 3.1.0
+1D5B3 compatibility 0054 3.1.0
+1D5B4 compatibility 0055 3.1.0
+1D5B5 compatibility 0056 3.1.0
+1D5B6 compatibility 0057 3.1.0
+1D5B7 compatibility 0058 3.1.0
+1D5B8 compatibility 0059 3.1.0
+1D5B9 compatibility 005A 3.1.0
+1D5BA compatibility 0061 3.1.0
+1D5BB compatibility 0062 3.1.0
+1D5BC compatibility 0063 3.1.0
+1D5BD compatibility 0064 3.1.0
+1D5BE compatibility 0065 3.1.0
+1D5BF compatibility 0066 3.1.0
+1D5C0 compatibility 0067 3.1.0
+1D5C1 compatibility 0068 3.1.0
+1D5C2 compatibility 0069 3.1.0
+1D5C3 compatibility 006A 3.1.0
+1D5C4 compatibility 006B 3.1.0
+1D5C5 compatibility 006C 3.1.0
+1D5C6 compatibility 006D 3.1.0
+1D5C7 compatibility 006E 3.1.0
+1D5C8 compatibility 006F 3.1.0
+1D5C9 compatibility 0070 3.1.0
+1D5CA compatibility 0071 3.1.0
+1D5CB compatibility 0072 3.1.0
+1D5CC compatibility 0073 3.1.0
+1D5CD compatibility 0074 3.1.0
+1D5CE compatibility 0075 3.1.0
+1D5CF compatibility 0076 3.1.0
+1D5D0 compatibility 0077 3.1.0
+1D5D1 compatibility 0078 3.1.0
+1D5D2 compatibility 0079 3.1.0
+1D5D3 compatibility 007A 3.1.0
+1D5D4 compatibility 0041 3.1.0
+1D5D5 compatibility 0042 3.1.0
+1D5D6 compatibility 0043 3.1.0
+1D5D7 compatibility 0044 3.1.0
+1D5D8 compatibility 0045 3.1.0
+1D5D9 compatibility 0046 3.1.0
+1D5DA compatibility 0047 3.1.0
+1D5DB compatibility 0048 3.1.0
+1D5DC compatibility 0049 3.1.0
+1D5DD compatibility 004A 3.1.0
+1D5DE compatibility 004B 3.1.0
+1D5DF compatibility 004C 3.1.0
+1D5E0 compatibility 004D 3.1.0
+1D5E1 compatibility 004E 3.1.0
+1D5E2 compatibility 004F 3.1.0
+1D5E3 compatibility 0050 3.1.0
+1D5E4 compatibility 0051 3.1.0
+1D5E5 compatibility 0052 3.1.0
+1D5E6 compatibility 0053 3.1.0
+1D5E7 compatibility 0054 3.1.0
+1D5E8 compatibility 0055 3.1.0
+1D5E9 compatibility 0056 3.1.0
+1D5EA compatibility 0057 3.1.0
+1D5EB compatibility 0058 3.1.0
+1D5EC compatibility 0059 3.1.0
+1D5ED compatibility 005A 3.1.0
+1D5EE compatibility 0061 3.1.0
+1D5EF compatibility 0062 3.1.0
+1D5F0 compatibility 0063 3.1.0
+1D5F1 compatibility 0064 3.1.0
+1D5F2 compatibility 0065 3.1.0
+1D5F3 compatibility 0066 3.1.0
+1D5F4 compatibility 0067 3.1.0
+1D5F5 compatibility 0068 3.1.0
+1D5F6 compatibility 0069 3.1.0
+1D5F7 compatibility 006A 3.1.0
+1D5F8 compatibility 006B 3.1.0
+1D5F9 compatibility 006C 3.1.0
+1D5FA compatibility 006D 3.1.0
+1D5FB compatibility 006E 3.1.0
+1D5FC compatibility 006F 3.1.0
+1D5FD compatibility 0070 3.1.0
+1D5FE compatibility 0071 3.1.0
+1D5FF compatibility 0072 3.1.0
+1D600 compatibility 0073 3.1.0
+1D601 compatibility 0074 3.1.0
+1D602 compatibility 0075 3.1.0
+1D603 compatibility 0076 3.1.0
+1D604 compatibility 0077 3.1.0
+1D605 compatibility 0078 3.1.0
+1D606 compatibility 0079 3.1.0
+1D607 compatibility 007A 3.1.0
+1D608 compatibility 0041 3.1.0
+1D609 compatibility 0042 3.1.0
+1D60A compatibility 0043 3.1.0
+1D60B compatibility 0044 3.1.0
+1D60C compatibility 0045 3.1.0
+1D60D compatibility 0046 3.1.0
+1D60E compatibility 0047 3.1.0
+1D60F compatibility 0048 3.1.0
+1D610 compatibility 0049 3.1.0
+1D611 compatibility 004A 3.1.0
+1D612 compatibility 004B 3.1.0
+1D613 compatibility 004C 3.1.0
+1D614 compatibility 004D 3.1.0
+1D615 compatibility 004E 3.1.0
+1D616 compatibility 004F 3.1.0
+1D617 compatibility 0050 3.1.0
+1D618 compatibility 0051 3.1.0
+1D619 compatibility 0052 3.1.0
+1D61A compatibility 0053 3.1.0
+1D61B compatibility 0054 3.1.0
+1D61C compatibility 0055 3.1.0
+1D61D compatibility 0056 3.1.0
+1D61E compatibility 0057 3.1.0
+1D61F compatibility 0058 3.1.0
+1D620 compatibility 0059 3.1.0
+1D621 compatibility 005A 3.1.0
+1D622 compatibility 0061 3.1.0
+1D623 compatibility 0062 3.1.0
+1D624 compatibility 0063 3.1.0
+1D625 compatibility 0064 3.1.0
+1D626 compatibility 0065 3.1.0
+1D627 compatibility 0066 3.1.0
+1D628 compatibility 0067 3.1.0
+1D629 compatibility 0068 3.1.0
+1D62A compatibility 0069 3.1.0
+1D62B compatibility 006A 3.1.0
+1D62C compatibility 006B 3.1.0
+1D62D compatibility 006C 3.1.0
+1D62E compatibility 006D 3.1.0
+1D62F compatibility 006E 3.1.0
+1D630 compatibility 006F 3.1.0
+1D631 compatibility 0070 3.1.0
+1D632 compatibility 0071 3.1.0
+1D633 compatibility 0072 3.1.0
+1D634 compatibility 0073 3.1.0
+1D635 compatibility 0074 3.1.0
+1D636 compatibility 0075 3.1.0
+1D637 compatibility 0076 3.1.0
+1D638 compatibility 0077 3.1.0
+1D639 compatibility 0078 3.1.0
+1D63A compatibility 0079 3.1.0
+1D63B compatibility 007A 3.1.0
+1D63C compatibility 0041 3.1.0
+1D63D compatibility 0042 3.1.0
+1D63E compatibility 0043 3.1.0
+1D63F compatibility 0044 3.1.0
+1D640 compatibility 0045 3.1.0
+1D641 compatibility 0046 3.1.0
+1D642 compatibility 0047 3.1.0
+1D643 compatibility 0048 3.1.0
+1D644 compatibility 0049 3.1.0
+1D645 compatibility 004A 3.1.0
+1D646 compatibility 004B 3.1.0
+1D647 compatibility 004C 3.1.0
+1D648 compatibility 004D 3.1.0
+1D649 compatibility 004E 3.1.0
+1D64A compatibility 004F 3.1.0
+1D64B compatibility 0050 3.1.0
+1D64C compatibility 0051 3.1.0
+1D64D compatibility 0052 3.1.0
+1D64E compatibility 0053 3.1.0
+1D64F compatibility 0054 3.1.0
+1D650 compatibility 0055 3.1.0
+1D651 compatibility 0056 3.1.0
+1D652 compatibility 0057 3.1.0
+1D653 compatibility 0058 3.1.0
+1D654 compatibility 0059 3.1.0
+1D655 compatibility 005A 3.1.0
+1D656 compatibility 0061 3.1.0
+1D657 compatibility 0062 3.1.0
+1D658 compatibility 0063 3.1.0
+1D659 compatibility 0064 3.1.0
+1D65A compatibility 0065 3.1.0
+1D65B compatibility 0066 3.1.0
+1D65C compatibility 0067 3.1.0
+1D65D compatibility 0068 3.1.0
+1D65E compatibility 0069 3.1.0
+1D65F compatibility 006A 3.1.0
+1D660 compatibility 006B 3.1.0
+1D661 compatibility 006C 3.1.0
+1D662 compatibility 006D 3.1.0
+1D663 compatibility 006E 3.1.0
+1D664 compatibility 006F 3.1.0
+1D665 compatibility 0070 3.1.0
+1D666 compatibility 0071 3.1.0
+1D667 compatibility 0072 3.1.0
+1D668 compatibility 0073 3.1.0
+1D669 compatibility 0074 3.1.0
+1D66A compatibility 0075 3.1.0
+1D66B compatibility 0076 3.1.0
+1D66C compatibility 0077 3.1.0
+1D66D compatibility 0078 3.1.0
+1D66E compatibility 0079 3.1.0
+1D66F compatibility 007A 3.1.0
+1D670 compatibility 0041 3.1.0
+1D671 compatibility 0042 3.1.0
+1D672 compatibility 0043 3.1.0
+1D673 compatibility 0044 3.1.0
+1D674 compatibility 0045 3.1.0
+1D675 compatibility 0046 3.1.0
+1D676 compatibility 0047 3.1.0
+1D677 compatibility 0048 3.1.0
+1D678 compatibility 0049 3.1.0
+1D679 compatibility 004A 3.1.0
+1D67A compatibility 004B 3.1.0
+1D67B compatibility 004C 3.1.0
+1D67C compatibility 004D 3.1.0
+1D67D compatibility 004E 3.1.0
+1D67E compatibility 004F 3.1.0
+1D67F compatibility 0050 3.1.0
+1D680 compatibility 0051 3.1.0
+1D681 compatibility 0052 3.1.0
+1D682 compatibility 0053 3.1.0
+1D683 compatibility 0054 3.1.0
+1D684 compatibility 0055 3.1.0
+1D685 compatibility 0056 3.1.0
+1D686 compatibility 0057 3.1.0
+1D687 compatibility 0058 3.1.0
+1D688 compatibility 0059 3.1.0
+1D689 compatibility 005A 3.1.0
+1D68A compatibility 0061 3.1.0
+1D68B compatibility 0062 3.1.0
+1D68C compatibility 0063 3.1.0
+1D68D compatibility 0064 3.1.0
+1D68E compatibility 0065 3.1.0
+1D68F compatibility 0066 3.1.0
+1D690 compatibility 0067 3.1.0
+1D691 compatibility 0068 3.1.0
+1D692 compatibility 0069 3.1.0
+1D693 compatibility 006A 3.1.0
+1D694 compatibility 006B 3.1.0
+1D695 compatibility 006C 3.1.0
+1D696 compatibility 006D 3.1.0
+1D697 compatibility 006E 3.1.0
+1D698 compatibility 006F 3.1.0
+1D699 compatibility 0070 3.1.0
+1D69A compatibility 0071 3.1.0
+1D69B compatibility 0072 3.1.0
+1D69C compatibility 0073 3.1.0
+1D69D compatibility 0074 3.1.0
+1D69E compatibility 0075 3.1.0
+1D69F compatibility 0076 3.1.0
+1D6A0 compatibility 0077 3.1.0
+1D6A1 compatibility 0078 3.1.0
+1D6A2 compatibility 0079 3.1.0
+1D6A3 compatibility 007A 3.1.0
+1D6A4 compatibility 0131 4.1.0
+1D6A5 compatibility 0237 4.1.0
+1D6A8 compatibility 0391 3.1.0
+1D6A9 compatibility 0392 3.1.0
+1D6AA compatibility 0393 3.1.0
+1D6AB compatibility 0394 3.1.0
+1D6AC compatibility 0395 3.1.0
+1D6AD compatibility 0396 3.1.0
+1D6AE compatibility 0397 3.1.0
+1D6AF compatibility 0398 3.1.0
+1D6B0 compatibility 0399 3.1.0
+1D6B1 compatibility 039A 3.1.0
+1D6B2 compatibility 039B 3.1.0
+1D6B3 compatibility 039C 3.1.0
+1D6B4 compatibility 039D 3.1.0
+1D6B5 compatibility 039E 3.1.0
+1D6B6 compatibility 039F 3.1.0
+1D6B7 compatibility 03A0 3.1.0
+1D6B8 compatibility 03A1 3.1.0
+1D6B9 compatibility 03F4 3.1.0
+1D6BA compatibility 03A3 3.1.0
+1D6BB compatibility 03A4 3.1.0
+1D6BC compatibility 03A5 3.1.0
+1D6BD compatibility 03A6 3.1.0
+1D6BE compatibility 03A7 3.1.0
+1D6BF compatibility 03A8 3.1.0
+1D6C0 compatibility 03A9 3.1.0
+1D6C1 compatibility 2207 3.1.0
+1D6C2 compatibility 03B1 3.1.0
+1D6C3 compatibility 03B2 3.1.0
+1D6C4 compatibility 03B3 3.1.0
+1D6C5 compatibility 03B4 3.1.0
+1D6C6 compatibility 03B5 3.1.0
+1D6C7 compatibility 03B6 3.1.0
+1D6C8 compatibility 03B7 3.1.0
+1D6C9 compatibility 03B8 3.1.0
+1D6CA compatibility 03B9 3.1.0
+1D6CB compatibility 03BA 3.1.0
+1D6CC compatibility 03BB 3.1.0
+1D6CD compatibility 03BC 3.1.0
+1D6CE compatibility 03BD 3.1.0
+1D6CF compatibility 03BE 3.1.0
+1D6D0 compatibility 03BF 3.1.0
+1D6D1 compatibility 03C0 3.1.0
+1D6D2 compatibility 03C1 3.1.0
+1D6D3 compatibility 03C2 3.1.0
+1D6D4 compatibility 03C3 3.1.0
+1D6D5 compatibility 03C4 3.1.0
+1D6D6 compatibility 03C5 3.1.0
+1D6D7 compatibility 03C6 3.1.0
+1D6D8 compatibility 03C7 3.1.0
+1D6D9 compatibility 03C8 3.1.0
+1D6DA compatibility 03C9 3.1.0
+1D6DB compatibility 2202 3.1.0
+1D6DC compatibility 03F5 3.1.0
+1D6DD compatibility 03D1 3.1.0
+1D6DE compatibility 03F0 3.1.0
+1D6DF compatibility 03D5 3.1.0
+1D6E0 compatibility 03F1 3.1.0
+1D6E1 compatibility 03D6 3.1.0
+1D6E2 compatibility 0391 3.1.0
+1D6E3 compatibility 0392 3.1.0
+1D6E4 compatibility 0393 3.1.0
+1D6E5 compatibility 0394 3.1.0
+1D6E6 compatibility 0395 3.1.0
+1D6E7 compatibility 0396 3.1.0
+1D6E8 compatibility 0397 3.1.0
+1D6E9 compatibility 0398 3.1.0
+1D6EA compatibility 0399 3.1.0
+1D6EB compatibility 039A 3.1.0
+1D6EC compatibility 039B 3.1.0
+1D6ED compatibility 039C 3.1.0
+1D6EE compatibility 039D 3.1.0
+1D6EF compatibility 039E 3.1.0
+1D6F0 compatibility 039F 3.1.0
+1D6F1 compatibility 03A0 3.1.0
+1D6F2 compatibility 03A1 3.1.0
+1D6F3 compatibility 03F4 3.1.0
+1D6F4 compatibility 03A3 3.1.0
+1D6F5 compatibility 03A4 3.1.0
+1D6F6 compatibility 03A5 3.1.0
+1D6F7 compatibility 03A6 3.1.0
+1D6F8 compatibility 03A7 3.1.0
+1D6F9 compatibility 03A8 3.1.0
+1D6FA compatibility 03A9 3.1.0
+1D6FB compatibility 2207 3.1.0
+1D6FC compatibility 03B1 3.1.0
+1D6FD compatibility 03B2 3.1.0
+1D6FE compatibility 03B3 3.1.0
+1D6FF compatibility 03B4 3.1.0
+1D700 compatibility 03B5 3.1.0
+1D701 compatibility 03B6 3.1.0
+1D702 compatibility 03B7 3.1.0
+1D703 compatibility 03B8 3.1.0
+1D704 compatibility 03B9 3.1.0
+1D705 compatibility 03BA 3.1.0
+1D706 compatibility 03BB 3.1.0
+1D707 compatibility 03BC 3.1.0
+1D708 compatibility 03BD 3.1.0
+1D709 compatibility 03BE 3.1.0
+1D70A compatibility 03BF 3.1.0
+1D70B compatibility 03C0 3.1.0
+1D70C compatibility 03C1 3.1.0
+1D70D compatibility 03C2 3.1.0
+1D70E compatibility 03C3 3.1.0
+1D70F compatibility 03C4 3.1.0
+1D710 compatibility 03C5 3.1.0
+1D711 compatibility 03C6 3.1.0
+1D712 compatibility 03C7 3.1.0
+1D713 compatibility 03C8 3.1.0
+1D714 compatibility 03C9 3.1.0
+1D715 compatibility 2202 3.1.0
+1D716 compatibility 03F5 3.1.0
+1D717 compatibility 03D1 3.1.0
+1D718 compatibility 03F0 3.1.0
+1D719 compatibility 03D5 3.1.0
+1D71A compatibility 03F1 3.1.0
+1D71B compatibility 03D6 3.1.0
+1D71C compatibility 0391 3.1.0
+1D71D compatibility 0392 3.1.0
+1D71E compatibility 0393 3.1.0
+1D71F compatibility 0394 3.1.0
+1D720 compatibility 0395 3.1.0
+1D721 compatibility 0396 3.1.0
+1D722 compatibility 0397 3.1.0
+1D723 compatibility 0398 3.1.0
+1D724 compatibility 0399 3.1.0
+1D725 compatibility 039A 3.1.0
+1D726 compatibility 039B 3.1.0
+1D727 compatibility 039C 3.1.0
+1D728 compatibility 039D 3.1.0
+1D729 compatibility 039E 3.1.0
+1D72A compatibility 039F 3.1.0
+1D72B compatibility 03A0 3.1.0
+1D72C compatibility 03A1 3.1.0
+1D72D compatibility 03F4 3.1.0
+1D72E compatibility 03A3 3.1.0
+1D72F compatibility 03A4 3.1.0
+1D730 compatibility 03A5 3.1.0
+1D731 compatibility 03A6 3.1.0
+1D732 compatibility 03A7 3.1.0
+1D733 compatibility 03A8 3.1.0
+1D734 compatibility 03A9 3.1.0
+1D735 compatibility 2207 3.1.0
+1D736 compatibility 03B1 3.1.0
+1D737 compatibility 03B2 3.1.0
+1D738 compatibility 03B3 3.1.0
+1D739 compatibility 03B4 3.1.0
+1D73A compatibility 03B5 3.1.0
+1D73B compatibility 03B6 3.1.0
+1D73C compatibility 03B7 3.1.0
+1D73D compatibility 03B8 3.1.0
+1D73E compatibility 03B9 3.1.0
+1D73F compatibility 03BA 3.1.0
+1D740 compatibility 03BB 3.1.0
+1D741 compatibility 03BC 3.1.0
+1D742 compatibility 03BD 3.1.0
+1D743 compatibility 03BE 3.1.0
+1D744 compatibility 03BF 3.1.0
+1D745 compatibility 03C0 3.1.0
+1D746 compatibility 03C1 3.1.0
+1D747 compatibility 03C2 3.1.0
+1D748 compatibility 03C3 3.1.0
+1D749 compatibility 03C4 3.1.0
+1D74A compatibility 03C5 3.1.0
+1D74B compatibility 03C6 3.1.0
+1D74C compatibility 03C7 3.1.0
+1D74D compatibility 03C8 3.1.0
+1D74E compatibility 03C9 3.1.0
+1D74F compatibility 2202 3.1.0
+1D750 compatibility 03F5 3.1.0
+1D751 compatibility 03D1 3.1.0
+1D752 compatibility 03F0 3.1.0
+1D753 compatibility 03D5 3.1.0
+1D754 compatibility 03F1 3.1.0
+1D755 compatibility 03D6 3.1.0
+1D756 compatibility 0391 3.1.0
+1D757 compatibility 0392 3.1.0
+1D758 compatibility 0393 3.1.0
+1D759 compatibility 0394 3.1.0
+1D75A compatibility 0395 3.1.0
+1D75B compatibility 0396 3.1.0
+1D75C compatibility 0397 3.1.0
+1D75D compatibility 0398 3.1.0
+1D75E compatibility 0399 3.1.0
+1D75F compatibility 039A 3.1.0
+1D760 compatibility 039B 3.1.0
+1D761 compatibility 039C 3.1.0
+1D762 compatibility 039D 3.1.0
+1D763 compatibility 039E 3.1.0
+1D764 compatibility 039F 3.1.0
+1D765 compatibility 03A0 3.1.0
+1D766 compatibility 03A1 3.1.0
+1D767 compatibility 03F4 3.1.0
+1D768 compatibility 03A3 3.1.0
+1D769 compatibility 03A4 3.1.0
+1D76A compatibility 03A5 3.1.0
+1D76B compatibility 03A6 3.1.0
+1D76C compatibility 03A7 3.1.0
+1D76D compatibility 03A8 3.1.0
+1D76E compatibility 03A9 3.1.0
+1D76F compatibility 2207 3.1.0
+1D770 compatibility 03B1 3.1.0
+1D771 compatibility 03B2 3.1.0
+1D772 compatibility 03B3 3.1.0
+1D773 compatibility 03B4 3.1.0
+1D774 compatibility 03B5 3.1.0
+1D775 compatibility 03B6 3.1.0
+1D776 compatibility 03B7 3.1.0
+1D777 compatibility 03B8 3.1.0
+1D778 compatibility 03B9 3.1.0
+1D779 compatibility 03BA 3.1.0
+1D77A compatibility 03BB 3.1.0
+1D77B compatibility 03BC 3.1.0
+1D77C compatibility 03BD 3.1.0
+1D77D compatibility 03BE 3.1.0
+1D77E compatibility 03BF 3.1.0
+1D77F compatibility 03C0 3.1.0
+1D780 compatibility 03C1 3.1.0
+1D781 compatibility 03C2 3.1.0
+1D782 compatibility 03C3 3.1.0
+1D783 compatibility 03C4 3.1.0
+1D784 compatibility 03C5 3.1.0
+1D785 compatibility 03C6 3.1.0
+1D786 compatibility 03C7 3.1.0
+1D787 compatibility 03C8 3.1.0
+1D788 compatibility 03C9 3.1.0
+1D789 compatibility 2202 3.1.0
+1D78A compatibility 03F5 3.1.0
+1D78B compatibility 03D1 3.1.0
+1D78C compatibility 03F0 3.1.0
+1D78D compatibility 03D5 3.1.0
+1D78E compatibility 03F1 3.1.0
+1D78F compatibility 03D6 3.1.0
+1D790 compatibility 0391 3.1.0
+1D791 compatibility 0392 3.1.0
+1D792 compatibility 0393 3.1.0
+1D793 compatibility 0394 3.1.0
+1D794 compatibility 0395 3.1.0
+1D795 compatibility 0396 3.1.0
+1D796 compatibility 0397 3.1.0
+1D797 compatibility 0398 3.1.0
+1D798 compatibility 0399 3.1.0
+1D799 compatibility 039A 3.1.0
+1D79A compatibility 039B 3.1.0
+1D79B compatibility 039C 3.1.0
+1D79C compatibility 039D 3.1.0
+1D79D compatibility 039E 3.1.0
+1D79E compatibility 039F 3.1.0
+1D79F compatibility 03A0 3.1.0
+1D7A0 compatibility 03A1 3.1.0
+1D7A1 compatibility 03F4 3.1.0
+1D7A2 compatibility 03A3 3.1.0
+1D7A3 compatibility 03A4 3.1.0
+1D7A4 compatibility 03A5 3.1.0
+1D7A5 compatibility 03A6 3.1.0
+1D7A6 compatibility 03A7 3.1.0
+1D7A7 compatibility 03A8 3.1.0
+1D7A8 compatibility 03A9 3.1.0
+1D7A9 compatibility 2207 3.1.0
+1D7AA compatibility 03B1 3.1.0
+1D7AB compatibility 03B2 3.1.0
+1D7AC compatibility 03B3 3.1.0
+1D7AD compatibility 03B4 3.1.0
+1D7AE compatibility 03B5 3.1.0
+1D7AF compatibility 03B6 3.1.0
+1D7B0 compatibility 03B7 3.1.0
+1D7B1 compatibility 03B8 3.1.0
+1D7B2 compatibility 03B9 3.1.0
+1D7B3 compatibility 03BA 3.1.0
+1D7B4 compatibility 03BB 3.1.0
+1D7B5 compatibility 03BC 3.1.0
+1D7B6 compatibility 03BD 3.1.0
+1D7B7 compatibility 03BE 3.1.0
+1D7B8 compatibility 03BF 3.1.0
+1D7B9 compatibility 03C0 3.1.0
+1D7BA compatibility 03C1 3.1.0
+1D7BB compatibility 03C2 3.1.0
+1D7BC compatibility 03C3 3.1.0
+1D7BD compatibility 03C4 3.1.0
+1D7BE compatibility 03C5 3.1.0
+1D7BF compatibility 03C6 3.1.0
+1D7C0 compatibility 03C7 3.1.0
+1D7C1 compatibility 03C8 3.1.0
+1D7C2 compatibility 03C9 3.1.0
+1D7C3 compatibility 2202 3.1.0
+1D7C4 compatibility 03F5 3.1.0
+1D7C5 compatibility 03D1 3.1.0
+1D7C6 compatibility 03F0 3.1.0
+1D7C7 compatibility 03D5 3.1.0
+1D7C8 compatibility 03F1 3.1.0
+1D7C9 compatibility 03D6 3.1.0
+1D7CA compatibility 03DC 5.0.0
+1D7CB compatibility 03DD 5.0.0
+1D7CE compatibility 0030 3.1.0
+1D7CF compatibility 0031 3.1.0
+1D7D0 compatibility 0032 3.1.0
+1D7D1 compatibility 0033 3.1.0
+1D7D2 compatibility 0034 3.1.0
+1D7D3 compatibility 0035 3.1.0
+1D7D4 compatibility 0036 3.1.0
+1D7D5 compatibility 0037 3.1.0
+1D7D6 compatibility 0038 3.1.0
+1D7D7 compatibility 0039 3.1.0
+1D7D8 compatibility 0030 3.1.0
+1D7D9 compatibility 0031 3.1.0
+1D7DA compatibility 0032 3.1.0
+1D7DB compatibility 0033 3.1.0
+1D7DC compatibility 0034 3.1.0
+1D7DD compatibility 0035 3.1.0
+1D7DE compatibility 0036 3.1.0
+1D7DF compatibility 0037 3.1.0
+1D7E0 compatibility 0038 3.1.0
+1D7E1 compatibility 0039 3.1.0
+1D7E2 compatibility 0030 3.1.0
+1D7E3 compatibility 0031 3.1.0
+1D7E4 compatibility 0032 3.1.0
+1D7E5 compatibility 0033 3.1.0
+1D7E6 compatibility 0034 3.1.0
+1D7E7 compatibility 0035 3.1.0
+1D7E8 compatibility 0036 3.1.0
+1D7E9 compatibility 0037 3.1.0
+1D7EA compatibility 0038 3.1.0
+1D7EB compatibility 0039 3.1.0
+1D7EC compatibility 0030 3.1.0
+1D7ED compatibility 0031 3.1.0
+1D7EE compatibility 0032 3.1.0
+1D7EF compatibility 0033 3.1.0
+1D7F0 compatibility 0034 3.1.0
+1D7F1 compatibility 0035 3.1.0
+1D7F2 compatibility 0036 3.1.0
+1D7F3 compatibility 0037 3.1.0
+1D7F4 compatibility 0038 3.1.0
+1D7F5 compatibility 0039 3.1.0
+1D7F6 compatibility 0030 3.1.0
+1D7F7 compatibility 0031 3.1.0
+1D7F8 compatibility 0032 3.1.0
+1D7F9 compatibility 0033 3.1.0
+1D7FA compatibility 0034 3.1.0
+1D7FB compatibility 0035 3.1.0
+1D7FC compatibility 0036 3.1.0
+1D7FD compatibility 0037 3.1.0
+1D7FE compatibility 0038 3.1.0
+1D7FF compatibility 0039 3.1.0
+1E030 compatibility 0430 15.0.0
+1E031 compatibility 0431 15.0.0
+1E032 compatibility 0432 15.0.0
+1E033 compatibility 0433 15.0.0
+1E034 compatibility 0434 15.0.0
+1E035 compatibility 0435 15.0.0
+1E036 compatibility 0436 15.0.0
+1E037 compatibility 0437 15.0.0
+1E038 compatibility 0438 15.0.0
+1E039 compatibility 043A 15.0.0
+1E03A compatibility 043B 15.0.0
+1E03B compatibility 043C 15.0.0
+1E03C compatibility 043E 15.0.0
+1E03D compatibility 043F 15.0.0
+1E03E compatibility 0440 15.0.0
+1E03F compatibility 0441 15.0.0
+1E040 compatibility 0442 15.0.0
+1E041 compatibility 0443 15.0.0
+1E042 compatibility 0444 15.0.0
+1E043 compatibility 0445 15.0.0
+1E044 compatibility 0446 15.0.0
+1E045 compatibility 0447 15.0.0
+1E046 compatibility 0448 15.0.0
+1E047 compatibility 044B 15.0.0
+1E048 compatibility 044D 15.0.0
+1E049 compatibility 044E 15.0.0
+1E04A compatibility A689 15.0.0
+1E04B compatibility 04D9 15.0.0
+1E04C compatibility 0456 15.0.0
+1E04D compatibility 0458 15.0.0
+1E04E compatibility 04E9 15.0.0
+1E04F compatibility 04AF 15.0.0
+1E050 compatibility 04CF 15.0.0
+1E051 compatibility 0430 15.0.0
+1E052 compatibility 0431 15.0.0
+1E053 compatibility 0432 15.0.0
+1E054 compatibility 0433 15.0.0
+1E055 compatibility 0434 15.0.0
+1E056 compatibility 0435 15.0.0
+1E057 compatibility 0436 15.0.0
+1E058 compatibility 0437 15.0.0
+1E059 compatibility 0438 15.0.0
+1E05A compatibility 043A 15.0.0
+1E05B compatibility 043B 15.0.0
+1E05C compatibility 043E 15.0.0
+1E05D compatibility 043F 15.0.0
+1E05E compatibility 0441 15.0.0
+1E05F compatibility 0443 15.0.0
+1E060 compatibility 0444 15.0.0
+1E061 compatibility 0445 15.0.0
+1E062 compatibility 0446 15.0.0
+1E063 compatibility 0447 15.0.0
+1E064 compatibility 0448 15.0.0
+1E065 compatibility 044A 15.0.0
+1E066 compatibility 044B 15.0.0
+1E067 compatibility 0491 15.0.0
+1E068 compatibility 0456 15.0.0
+1E069 compatibility 0455 15.0.0
+1E06A compatibility 045F 15.0.0
+1E06B compatibility 04AB 15.0.0
+1E06C compatibility A651 15.0.0
+1E06D compatibility 04B1 15.0.0
+1EE00 compatibility 0627 6.1.0
+1EE01 compatibility 0628 6.1.0
+1EE02 compatibility 062C 6.1.0
+1EE03 compatibility 062F 6.1.0
+1EE05 compatibility 0648 6.1.0
+1EE06 compatibility 0632 6.1.0
+1EE07 compatibility 062D 6.1.0
+1EE08 compatibility 0637 6.1.0
+1EE09 compatibility 064A 6.1.0
+1EE0A compatibility 0643 6.1.0
+1EE0B compatibility 0644 6.1.0
+1EE0C compatibility 0645 6.1.0
+1EE0D compatibility 0646 6.1.0
+1EE0E compatibility 0633 6.1.0
+1EE0F compatibility 0639 6.1.0
+1EE10 compatibility 0641 6.1.0
+1EE11 compatibility 0635 6.1.0
+1EE12 compatibility 0642 6.1.0
+1EE13 compatibility 0631 6.1.0
+1EE14 compatibility 0634 6.1.0
+1EE15 compatibility 062A 6.1.0
+1EE16 compatibility 062B 6.1.0
+1EE17 compatibility 062E 6.1.0
+1EE18 compatibility 0630 6.1.0
+1EE19 compatibility 0636 6.1.0
+1EE1A compatibility 0638 6.1.0
+1EE1B compatibility 063A 6.1.0
+1EE1C compatibility 066E 6.1.0
+1EE1D compatibility 06BA 6.1.0
+1EE1E compatibility 06A1 6.1.0
+1EE1F compatibility 066F 6.1.0
+1EE21 compatibility 0628 6.1.0
+1EE22 compatibility 062C 6.1.0
+1EE24 compatibility 0647 6.1.0
+1EE27 compatibility 062D 6.1.0
+1EE29 compatibility 064A 6.1.0
+1EE2A compatibility 0643 6.1.0
+1EE2B compatibility 0644 6.1.0
+1EE2C compatibility 0645 6.1.0
+1EE2D compatibility 0646 6.1.0
+1EE2E compatibility 0633 6.1.0
+1EE2F compatibility 0639 6.1.0
+1EE30 compatibility 0641 6.1.0
+1EE31 compatibility 0635 6.1.0
+1EE32 compatibility 0642 6.1.0
+1EE34 compatibility 0634 6.1.0
+1EE35 compatibility 062A 6.1.0
+1EE36 compatibility 062B 6.1.0
+1EE37 compatibility 062E 6.1.0
+1EE39 compatibility 0636 6.1.0
+1EE3B compatibility 063A 6.1.0
+1EE42 compatibility 062C 6.1.0
+1EE47 compatibility 062D 6.1.0
+1EE49 compatibility 064A 6.1.0
+1EE4B compatibility 0644 6.1.0
+1EE4D compatibility 0646 6.1.0
+1EE4E compatibility 0633 6.1.0
+1EE4F compatibility 0639 6.1.0
+1EE51 compatibility 0635 6.1.0
+1EE52 compatibility 0642 6.1.0
+1EE54 compatibility 0634 6.1.0
+1EE57 compatibility 062E 6.1.0
+1EE59 compatibility 0636 6.1.0
+1EE5B compatibility 063A 6.1.0
+1EE5D compatibility 06BA 6.1.0
+1EE5F compatibility 066F 6.1.0
+1EE61 compatibility 0628 6.1.0
+1EE62 compatibility 062C 6.1.0
+1EE64 compatibility 0647 6.1.0
+1EE67 compatibility 062D 6.1.0
+1EE68 compatibility 0637 6.1.0
+1EE69 compatibility 064A 6.1.0
+1EE6A compatibility 0643 6.1.0
+1EE6C compatibility 0645 6.1.0
+1EE6D compatibility 0646 6.1.0
+1EE6E compatibility 0633 6.1.0
+1EE6F compatibility 0639 6.1.0
+1EE70 compatibility 0641 6.1.0
+1EE71 compatibility 0635 6.1.0
+1EE72 compatibility 0642 6.1.0
+1EE74 compatibility 0634 6.1.0
+1EE75 compatibility 062A 6.1.0
+1EE76 compatibility 062B 6.1.0
+1EE77 compatibility 062E 6.1.0
+1EE79 compatibility 0636 6.1.0
+1EE7A compatibility 0638 6.1.0
+1EE7B compatibility 063A 6.1.0
+1EE7C compatibility 066E 6.1.0
+1EE7E compatibility 06A1 6.1.0
+1EE80 compatibility 0627 6.1.0
+1EE81 compatibility 0628 6.1.0
+1EE82 compatibility 062C 6.1.0
+1EE83 compatibility 062F 6.1.0
+1EE84 compatibility 0647 6.1.0
+1EE85 compatibility 0648 6.1.0
+1EE86 compatibility 0632 6.1.0
+1EE87 compatibility 062D 6.1.0
+1EE88 compatibility 0637 6.1.0
+1EE89 compatibility 064A 6.1.0
+1EE8B compatibility 0644 6.1.0
+1EE8C compatibility 0645 6.1.0
+1EE8D compatibility 0646 6.1.0
+1EE8E compatibility 0633 6.1.0
+1EE8F compatibility 0639 6.1.0
+1EE90 compatibility 0641 6.1.0
+1EE91 compatibility 0635 6.1.0
+1EE92 compatibility 0642 6.1.0
+1EE93 compatibility 0631 6.1.0
+1EE94 compatibility 0634 6.1.0
+1EE95 compatibility 062A 6.1.0
+1EE96 compatibility 062B 6.1.0
+1EE97 compatibility 062E 6.1.0
+1EE98 compatibility 0630 6.1.0
+1EE99 compatibility 0636 6.1.0
+1EE9A compatibility 0638 6.1.0
+1EE9B compatibility 063A 6.1.0
+1EEA1 compatibility 0628 6.1.0
+1EEA2 compatibility 062C 6.1.0
+1EEA3 compatibility 062F 6.1.0
+1EEA5 compatibility 0648 6.1.0
+1EEA6 compatibility 0632 6.1.0
+1EEA7 compatibility 062D 6.1.0
+1EEA8 compatibility 0637 6.1.0
+1EEA9 compatibility 064A 6.1.0
+1EEAB compatibility 0644 6.1.0
+1EEAC compatibility 0645 6.1.0
+1EEAD compatibility 0646 6.1.0
+1EEAE compatibility 0633 6.1.0
+1EEAF compatibility 0639 6.1.0
+1EEB0 compatibility 0641 6.1.0
+1EEB1 compatibility 0635 6.1.0
+1EEB2 compatibility 0642 6.1.0
+1EEB3 compatibility 0631 6.1.0
+1EEB4 compatibility 0634 6.1.0
+1EEB5 compatibility 062A 6.1.0
+1EEB6 compatibility 062B 6.1.0
+1EEB7 compatibility 062E 6.1.0
+1EEB8 compatibility 0630 6.1.0
+1EEB9 compatibility 0636 6.1.0
+1EEBA compatibility 0638 6.1.0
+1EEBB compatibility 063A 6.1.0
+1F100 compatibility 0030 002E 5.2.0
+1F101 compatibility 0030 002C 5.2.0
+1F102 compatibility 0031 002C 5.2.0
+1F103 compatibility 0032 002C 5.2.0
+1F104 compatibility 0033 002C 5.2.0
+1F105 compatibility 0034 002C 5.2.0
+1F106 compatibility 0035 002C 5.2.0
+1F107 compatibility 0036 002C 5.2.0
+1F108 compatibility 0037 002C 5.2.0
+1F109 compatibility 0038 002C 5.2.0
+1F10A compatibility 0039 002C 5.2.0
+1F110 compatibility 0028 0041 0029 5.2.0
+1F111 compatibility 0028 0042 0029 5.2.0
+1F112 compatibility 0028 0043 0029 5.2.0
+1F113 compatibility 0028 0044 0029 5.2.0
+1F114 compatibility 0028 0045 0029 5.2.0
+1F115 compatibility 0028 0046 0029 5.2.0
+1F116 compatibility 0028 0047 0029 5.2.0
+1F117 compatibility 0028 0048 0029 5.2.0
+1F118 compatibility 0028 0049 0029 5.2.0
+1F119 compatibility 0028 004A 0029 5.2.0
+1F11A compatibility 0028 004B 0029 5.2.0
+1F11B compatibility 0028 004C 0029 5.2.0
+1F11C compatibility 0028 004D 0029 5.2.0
+1F11D compatibility 0028 004E 0029 5.2.0
+1F11E compatibility 0028 004F 0029 5.2.0
+1F11F compatibility 0028 0050 0029 5.2.0
+1F120 compatibility 0028 0051 0029 5.2.0
+1F121 compatibility 0028 0052 0029 5.2.0
+1F122 compatibility 0028 0053 0029 5.2.0
+1F123 compatibility 0028 0054 0029 5.2.0
+1F124 compatibility 0028 0055 0029 5.2.0
+1F125 compatibility 0028 0056 0029 5.2.0
+1F126 compatibility 0028 0057 0029 5.2.0
+1F127 compatibility 0028 0058 0029 5.2.0
+1F128 compatibility 0028 0059 0029 5.2.0
+1F129 compatibility 0028 005A 0029 5.2.0
+1F12A compatibility 3014 0053 3015 5.2.0
+1F12B compatibility 0043 5.2.0
+1F12C compatibility 0052 5.2.0
+1F12D compatibility 0043 0044 5.2.0
+1F12E compatibility 0057 005A 5.2.0
+1F130 compatibility 0041 6.0.0
+1F131 compatibility 0042 5.2.0
+1F132 compatibility 0043 6.0.0
+1F133 compatibility 0044 6.0.0
+1F134 compatibility 0045 6.0.0
+1F135 compatibility 0046 6.0.0
+1F136 compatibility 0047 6.0.0
+1F137 compatibility 0048 6.0.0
+1F138 compatibility 0049 6.0.0
+1F139 compatibility 004A 6.0.0
+1F13A compatibility 004B 6.0.0
+1F13B compatibility 004C 6.0.0
+1F13C compatibility 004D 6.0.0
+1F13D compatibility 004E 5.2.0
+1F13E compatibility 004F 6.0.0
+1F13F compatibility 0050 5.2.0
+1F140 compatibility 0051 6.0.0
+1F141 compatibility 0052 6.0.0
+1F142 compatibility 0053 5.2.0
+1F143 compatibility 0054 6.0.0
+1F144 compatibility 0055 6.0.0
+1F145 compatibility 0056 6.0.0
+1F146 compatibility 0057 5.2.0
+1F147 compatibility 0058 6.0.0
+1F148 compatibility 0059 6.0.0
+1F149 compatibility 005A 6.0.0
+1F14A compatibility 0048 0056 5.2.0
+1F14B compatibility 004D 0056 5.2.0
+1F14C compatibility 0053 0044 5.2.0
+1F14D compatibility 0053 0053 5.2.0
+1F14E compatibility 0050 0050 0056 5.2.0
+1F14F compatibility 0057 0043 6.0.0
+1F16A compatibility 004D 0043 6.1.0
+1F16B compatibility 004D 0044 6.1.0
+1F16C compatibility 004D 0052 12.0.0
+1F190 compatibility 0044 004A 5.2.0
+1F200 compatibility 307B 304B 5.2.0
+1F201 compatibility 30B3 30B3 6.0.0
+1F202 compatibility 30B5 6.0.0
+1F210 compatibility 624B 5.2.0
+1F211 compatibility 5B57 5.2.0
+1F212 compatibility 53CC 5.2.0
+1F213 compatibility 30C7 5.2.0
+1F214 compatibility 4E8C 5.2.0
+1F215 compatibility 591A 5.2.0
+1F216 compatibility 89E3 5.2.0
+1F217 compatibility 5929 5.2.0
+1F218 compatibility 4EA4 5.2.0
+1F219 compatibility 6620 5.2.0
+1F21A compatibility 7121 5.2.0
+1F21B compatibility 6599 5.2.0
+1F21C compatibility 524D 5.2.0
+1F21D compatibility 5F8C 5.2.0
+1F21E compatibility 518D 5.2.0
+1F21F compatibility 65B0 5.2.0
+1F220 compatibility 521D 5.2.0
+1F221 compatibility 7D42 5.2.0
+1F222 compatibility 751F 5.2.0
+1F223 compatibility 8CA9 5.2.0
+1F224 compatibility 58F0 5.2.0
+1F225 compatibility 5439 5.2.0
+1F226 compatibility 6F14 5.2.0
+1F227 compatibility 6295 5.2.0
+1F228 compatibility 6355 5.2.0
+1F229 compatibility 4E00 5.2.0
+1F22A compatibility 4E09 5.2.0
+1F22B compatibility 904A 5.2.0
+1F22C compatibility 5DE6 5.2.0
+1F22D compatibility 4E2D 5.2.0
+1F22E compatibility 53F3 5.2.0
+1F22F compatibility 6307 5.2.0
+1F230 compatibility 8D70 5.2.0
+1F231 compatibility 6253 5.2.0
+1F232 compatibility 7981 6.0.0
+1F233 compatibility 7A7A 6.0.0
+1F234 compatibility 5408 6.0.0
+1F235 compatibility 6E80 6.0.0
+1F236 compatibility 6709 6.0.0
+1F237 compatibility 6708 6.0.0
+1F238 compatibility 7533 6.0.0
+1F239 compatibility 5272 6.0.0
+1F23A compatibility 55B6 6.0.0
+1F23B compatibility 914D 9.0.0
+1F240 compatibility 3014 672C 3015 5.2.0
+1F241 compatibility 3014 4E09 3015 5.2.0
+1F242 compatibility 3014 4E8C 3015 5.2.0
+1F243 compatibility 3014 5B89 3015 5.2.0
+1F244 compatibility 3014 70B9 3015 5.2.0
+1F245 compatibility 3014 6253 3015 5.2.0
+1F246 compatibility 3014 76D7 3015 5.2.0
+1F247 compatibility 3014 52DD 3015 5.2.0
+1F248 compatibility 3014 6557 3015 5.2.0
+1F250 compatibility 5F97 6.0.0
+1F251 compatibility 53EF 6.0.0
+1FBF0 compatibility 0030 13.0.0
+1FBF1 compatibility 0031 13.0.0
+1FBF2 compatibility 0032 13.0.0
+1FBF3 compatibility 0033 13.0.0
+1FBF4 compatibility 0034 13.0.0
+1FBF5 compatibility 0035 13.0.0
+1FBF6 compatibility 0036 13.0.0
+1FBF7 compatibility 0037 13.0.0
+1FBF8 compatibility 0038 13.0.0
+1FBF9 compatibility 0039 13.0.0
+2F800 canonical 4E3D 3.1.0
+2F801 canonical 4E38 3.1.0
+2F802 canonical 4E41 3.1.0
+2F803 canonical 20122 3.1.0
+2F804 canonical 4F60 3.1.0
+2F805 canonical 4FAE 3.1.0
+2F806 canonical 4FBB 3.1.0
+2F807 canonical 5002 3.1.0
+2F808 canonical 507A 3.1.0
+2F809 canonical 5099 3.1.0
+2F80A canonical 50E7 3.1.0
+2F80B canonical 50CF 3.1.0
+2F80C canonical 349E 3.1.0
+2F80D canonical 2063A 3.1.0
+2F80E canonical 514D 3.1.0
+2F80F canonical 5154 3.1.0
+2F810 canonical 5164 3.1.0
+2F811 canonical 5177 3.1.0
+2F812 canonical 2051C 3.1.0
+2F813 canonical 34B9 3.1.0
+2F814 canonical 5167 3.1.0
+2F815 canonical 518D 3.1.0
+2F816 canonical 2054B 3.1.0
+2F817 canonical 5197 3.1.0
+2F818 canonical 51A4 3.1.0
+2F819 canonical 4ECC 3.1.0
+2F81A canonical 51AC 3.1.0
+2F81B canonical 51B5 3.1.0
+2F81C canonical 291DF 3.1.0
+2F81D canonical 51F5 3.1.0
+2F81E canonical 5203 3.1.0
+2F81F canonical 34DF 3.1.0
+2F820 canonical 523B 3.1.0
+2F821 canonical 5246 3.1.0
+2F822 canonical 5272 3.1.0
+2F823 canonical 5277 3.1.0
+2F824 canonical 3515 3.1.0
+2F825 canonical 52C7 3.1.0
+2F826 canonical 52C9 3.1.0
+2F827 canonical 52E4 3.1.0
+2F828 canonical 52FA 3.1.0
+2F829 canonical 5305 3.1.0
+2F82A canonical 5306 3.1.0
+2F82B canonical 5317 3.1.0
+2F82C canonical 5349 3.1.0
+2F82D canonical 5351 3.1.0
+2F82E canonical 535A 3.1.0
+2F82F canonical 5373 3.1.0
+2F830 canonical 537D 3.1.0
+2F831 canonical 537F 3.1.0
+2F832 canonical 537F 3.1.0
+2F833 canonical 537F 3.1.0
+2F834 canonical 20A2C 3.1.0
+2F835 canonical 7070 3.1.0
+2F836 canonical 53CA 3.1.0
+2F837 canonical 53DF 3.1.0
+2F838 canonical 20B63 3.1.0
+2F839 canonical 53EB 3.1.0
+2F83A canonical 53F1 3.1.0
+2F83B canonical 5406 3.1.0
+2F83C canonical 549E 3.1.0
+2F83D canonical 5438 3.1.0
+2F83E canonical 5448 3.1.0
+2F83F canonical 5468 3.1.0
+2F840 canonical 54A2 3.1.0
+2F841 canonical 54F6 3.1.0
+2F842 canonical 5510 3.1.0
+2F843 canonical 5553 3.1.0
+2F844 canonical 5563 3.1.0
+2F845 canonical 5584 3.1.0
+2F846 canonical 5584 3.1.0
+2F847 canonical 5599 3.1.0
+2F848 canonical 55AB 3.1.0
+2F849 canonical 55B3 3.1.0
+2F84A canonical 55C2 3.1.0
+2F84B canonical 5716 3.1.0
+2F84C canonical 5606 3.1.0
+2F84D canonical 5717 3.1.0
+2F84E canonical 5651 3.1.0
+2F84F canonical 5674 3.1.0
+2F850 canonical 5207 3.1.0
+2F851 canonical 58EE 3.1.0
+2F852 canonical 57CE 3.1.0
+2F853 canonical 57F4 3.1.0
+2F854 canonical 580D 3.1.0
+2F855 canonical 578B 3.1.0
+2F856 canonical 5832 3.1.0
+2F857 canonical 5831 3.1.0
+2F858 canonical 58AC 3.1.0
+2F859 canonical 214E4 3.1.0
+2F85A canonical 58F2 3.1.0
+2F85B canonical 58F7 3.1.0
+2F85C canonical 5906 3.1.0
+2F85D canonical 591A 3.1.0
+2F85E canonical 5922 3.1.0
+2F85F canonical 5962 3.1.0
+2F860 canonical 216A8 3.1.0
+2F861 canonical 216EA 3.1.0
+2F862 canonical 59EC 3.1.0
+2F863 canonical 5A1B 3.1.0
+2F864 canonical 5A27 3.1.0
+2F865 canonical 59D8 3.1.0
+2F866 canonical 5A66 3.1.0
+2F867 canonical 36EE 3.1.0
+2F868 canonical 36FC 3.1.0
+2F869 canonical 5B08 3.1.0
+2F86A canonical 5B3E 3.1.0
+2F86B canonical 5B3E 3.1.0
+2F86C canonical 219C8 3.1.0
+2F86D canonical 5BC3 3.1.0
+2F86E canonical 5BD8 3.1.0
+2F86F canonical 5BE7 3.1.0
+2F870 canonical 5BF3 3.1.0
+2F871 canonical 21B18 3.1.0
+2F872 canonical 5BFF 3.1.0
+2F873 canonical 5C06 3.1.0
+2F874 canonical 5F53 3.1.0
+2F875 canonical 5C22 3.1.0
+2F876 canonical 3781 3.1.0
+2F877 canonical 5C60 3.1.0
+2F878 canonical 5C6E 3.1.0
+2F879 canonical 5CC0 3.1.0
+2F87A canonical 5C8D 3.1.0
+2F87B canonical 21DE4 3.1.0
+2F87C canonical 5D43 3.1.0
+2F87D canonical 21DE6 3.1.0
+2F87E canonical 5D6E 3.1.0
+2F87F canonical 5D6B 3.1.0
+2F880 canonical 5D7C 3.1.0
+2F881 canonical 5DE1 3.1.0
+2F882 canonical 5DE2 3.1.0
+2F883 canonical 382F 3.1.0
+2F884 canonical 5DFD 3.1.0
+2F885 canonical 5E28 3.1.0
+2F886 canonical 5E3D 3.1.0
+2F887 canonical 5E69 3.1.0
+2F888 canonical 3862 3.1.0
+2F889 canonical 22183 3.1.0
+2F88A canonical 387C 3.1.0
+2F88B canonical 5EB0 3.1.0
+2F88C canonical 5EB3 3.1.0
+2F88D canonical 5EB6 3.1.0
+2F88E canonical 5ECA 3.1.0
+2F88F canonical 2A392 3.1.0
+2F890 canonical 5EFE 3.1.0
+2F891 canonical 22331 3.1.0
+2F892 canonical 22331 3.1.0
+2F893 canonical 8201 3.1.0
+2F894 canonical 5F22 3.1.0
+2F895 canonical 5F22 3.1.0
+2F896 canonical 38C7 3.1.0
+2F897 canonical 232B8 3.1.0
+2F898 canonical 261DA 3.1.0
+2F899 canonical 5F62 3.1.0
+2F89A canonical 5F6B 3.1.0
+2F89B canonical 38E3 3.1.0
+2F89C canonical 5F9A 3.1.0
+2F89D canonical 5FCD 3.1.0
+2F89E canonical 5FD7 3.1.0
+2F89F canonical 5FF9 3.1.0
+2F8A0 canonical 6081 3.1.0
+2F8A1 canonical 393A 3.1.0
+2F8A2 canonical 391C 3.1.0
+2F8A3 canonical 6094 3.1.0
+2F8A4 canonical 226D4 3.1.0
+2F8A5 canonical 60C7 3.1.0
+2F8A6 canonical 6148 3.1.0
+2F8A7 canonical 614C 3.1.0
+2F8A8 canonical 614E 3.1.0
+2F8A9 canonical 614C 3.1.0
+2F8AA canonical 617A 3.1.0
+2F8AB canonical 618E 3.1.0
+2F8AC canonical 61B2 3.1.0
+2F8AD canonical 61A4 3.1.0
+2F8AE canonical 61AF 3.1.0
+2F8AF canonical 61DE 3.1.0
+2F8B0 canonical 61F2 3.1.0
+2F8B1 canonical 61F6 3.1.0
+2F8B2 canonical 6210 3.1.0
+2F8B3 canonical 621B 3.1.0
+2F8B4 canonical 625D 3.1.0
+2F8B5 canonical 62B1 3.1.0
+2F8B6 canonical 62D4 3.1.0
+2F8B7 canonical 6350 3.1.0
+2F8B8 canonical 22B0C 3.1.0
+2F8B9 canonical 633D 3.1.0
+2F8BA canonical 62FC 3.1.0
+2F8BB canonical 6368 3.1.0
+2F8BC canonical 6383 3.1.0
+2F8BD canonical 63E4 3.1.0
+2F8BE canonical 22BF1 3.1.0
+2F8BF canonical 6422 3.1.0
+2F8C0 canonical 63C5 3.1.0
+2F8C1 canonical 63A9 3.1.0
+2F8C2 canonical 3A2E 3.1.0
+2F8C3 canonical 6469 3.1.0
+2F8C4 canonical 647E 3.1.0
+2F8C5 canonical 649D 3.1.0
+2F8C6 canonical 6477 3.1.0
+2F8C7 canonical 3A6C 3.1.0
+2F8C8 canonical 654F 3.1.0
+2F8C9 canonical 656C 3.1.0
+2F8CA canonical 2300A 3.1.0
+2F8CB canonical 65E3 3.1.0
+2F8CC canonical 66F8 3.1.0
+2F8CD canonical 6649 3.1.0
+2F8CE canonical 3B19 3.1.0
+2F8CF canonical 6691 3.1.0
+2F8D0 canonical 3B08 3.1.0
+2F8D1 canonical 3AE4 3.1.0
+2F8D2 canonical 5192 3.1.0
+2F8D3 canonical 5195 3.1.0
+2F8D4 canonical 6700 3.1.0
+2F8D5 canonical 669C 3.1.0
+2F8D6 canonical 80AD 3.1.0
+2F8D7 canonical 43D9 3.1.0
+2F8D8 canonical 6717 3.1.0
+2F8D9 canonical 671B 3.1.0
+2F8DA canonical 6721 3.1.0
+2F8DB canonical 675E 3.1.0
+2F8DC canonical 6753 3.1.0
+2F8DD canonical 233C3 3.1.0
+2F8DE canonical 3B49 3.1.0
+2F8DF canonical 67FA 3.1.0
+2F8E0 canonical 6785 3.1.0
+2F8E1 canonical 6852 3.1.0
+2F8E2 canonical 6885 3.1.0
+2F8E3 canonical 2346D 3.1.0
+2F8E4 canonical 688E 3.1.0
+2F8E5 canonical 681F 3.1.0
+2F8E6 canonical 6914 3.1.0
+2F8E7 canonical 3B9D 3.1.0
+2F8E8 canonical 6942 3.1.0
+2F8E9 canonical 69A3 3.1.0
+2F8EA canonical 69EA 3.1.0
+2F8EB canonical 6AA8 3.1.0
+2F8EC canonical 236A3 3.1.0
+2F8ED canonical 6ADB 3.1.0
+2F8EE canonical 3C18 3.1.0
+2F8EF canonical 6B21 3.1.0
+2F8F0 canonical 238A7 3.1.0
+2F8F1 canonical 6B54 3.1.0
+2F8F2 canonical 3C4E 3.1.0
+2F8F3 canonical 6B72 3.1.0
+2F8F4 canonical 6B9F 3.1.0
+2F8F5 canonical 6BBA 3.1.0
+2F8F6 canonical 6BBB 3.1.0
+2F8F7 canonical 23A8D 3.1.0
+2F8F8 canonical 21D0B 3.1.0
+2F8F9 canonical 23AFA 3.1.0
+2F8FA canonical 6C4E 3.1.0
+2F8FB canonical 23CBC 3.1.0
+2F8FC canonical 6CBF 3.1.0
+2F8FD canonical 6CCD 3.1.0
+2F8FE canonical 6C67 3.1.0
+2F8FF canonical 6D16 3.1.0
+2F900 canonical 6D3E 3.1.0
+2F901 canonical 6D77 3.1.0
+2F902 canonical 6D41 3.1.0
+2F903 canonical 6D69 3.1.0
+2F904 canonical 6D78 3.1.0
+2F905 canonical 6D85 3.1.0
+2F906 canonical 23D1E 3.1.0
+2F907 canonical 6D34 3.1.0
+2F908 canonical 6E2F 3.1.0
+2F909 canonical 6E6E 3.1.0
+2F90A canonical 3D33 3.1.0
+2F90B canonical 6ECB 3.1.0
+2F90C canonical 6EC7 3.1.0
+2F90D canonical 23ED1 3.1.0
+2F90E canonical 6DF9 3.1.0
+2F90F canonical 6F6E 3.1.0
+2F910 canonical 23F5E 3.1.0
+2F911 canonical 23F8E 3.1.0
+2F912 canonical 6FC6 3.1.0
+2F913 canonical 7039 3.1.0
+2F914 canonical 701E 3.1.0
+2F915 canonical 701B 3.1.0
+2F916 canonical 3D96 3.1.0
+2F917 canonical 704A 3.1.0
+2F918 canonical 707D 3.1.0
+2F919 canonical 7077 3.1.0
+2F91A canonical 70AD 3.1.0
+2F91B canonical 20525 3.1.0
+2F91C canonical 7145 3.1.0
+2F91D canonical 24263 3.1.0
+2F91E canonical 719C 3.1.0
+2F91F canonical 243AB 3.1.0
+2F920 canonical 7228 3.1.0
+2F921 canonical 7235 3.1.0
+2F922 canonical 7250 3.1.0
+2F923 canonical 24608 3.1.0
+2F924 canonical 7280 3.1.0
+2F925 canonical 7295 3.1.0
+2F926 canonical 24735 3.1.0
+2F927 canonical 24814 3.1.0
+2F928 canonical 737A 3.1.0
+2F929 canonical 738B 3.1.0
+2F92A canonical 3EAC 3.1.0
+2F92B canonical 73A5 3.1.0
+2F92C canonical 3EB8 3.1.0
+2F92D canonical 3EB8 3.1.0
+2F92E canonical 7447 3.1.0
+2F92F canonical 745C 3.1.0
+2F930 canonical 7471 3.1.0
+2F931 canonical 7485 3.1.0
+2F932 canonical 74CA 3.1.0
+2F933 canonical 3F1B 3.1.0
+2F934 canonical 7524 3.1.0
+2F935 canonical 24C36 3.1.0
+2F936 canonical 753E 3.1.0
+2F937 canonical 24C92 3.1.0
+2F938 canonical 7570 3.1.0
+2F939 canonical 2219F 3.1.0
+2F93A canonical 7610 3.1.0
+2F93B canonical 24FA1 3.1.0
+2F93C canonical 24FB8 3.1.0
+2F93D canonical 25044 3.1.0
+2F93E canonical 3FFC 3.1.0
+2F93F canonical 4008 3.1.0
+2F940 canonical 76F4 3.1.0
+2F941 canonical 250F3 3.1.0
+2F942 canonical 250F2 3.1.0
+2F943 canonical 25119 3.1.0
+2F944 canonical 25133 3.1.0
+2F945 canonical 771E 3.1.0
+2F946 canonical 771F 3.1.0
+2F947 canonical 771F 3.1.0
+2F948 canonical 774A 3.1.0
+2F949 canonical 4039 3.1.0
+2F94A canonical 778B 3.1.0
+2F94B canonical 4046 3.1.0
+2F94C canonical 4096 3.1.0
+2F94D canonical 2541D 3.1.0
+2F94E canonical 784E 3.1.0
+2F94F canonical 788C 3.1.0
+2F950 canonical 78CC 3.1.0
+2F951 canonical 40E3 3.1.0
+2F952 canonical 25626 3.1.0
+2F953 canonical 7956 3.1.0
+2F954 canonical 2569A 3.1.0
+2F955 canonical 256C5 3.1.0
+2F956 canonical 798F 3.1.0
+2F957 canonical 79EB 3.1.0
+2F958 canonical 412F 3.1.0
+2F959 canonical 7A40 3.1.0
+2F95A canonical 7A4A 3.1.0
+2F95B canonical 7A4F 3.1.0
+2F95C canonical 2597C 3.1.0
+2F95D canonical 25AA7 3.1.0
+2F95E canonical 25AA7 3.1.0
+2F95F canonical 7AEE 3.1.0
+2F960 canonical 4202 3.1.0
+2F961 canonical 25BAB 3.1.0
+2F962 canonical 7BC6 3.1.0
+2F963 canonical 7BC9 3.1.0
+2F964 canonical 4227 3.1.0
+2F965 canonical 25C80 3.1.0
+2F966 canonical 7CD2 3.1.0
+2F967 canonical 42A0 3.1.0
+2F968 canonical 7CE8 3.1.0
+2F969 canonical 7CE3 3.1.0
+2F96A canonical 7D00 3.1.0
+2F96B canonical 25F86 3.1.0
+2F96C canonical 7D63 3.1.0
+2F96D canonical 4301 3.1.0
+2F96E canonical 7DC7 3.1.0
+2F96F canonical 7E02 3.1.0
+2F970 canonical 7E45 3.1.0
+2F971 canonical 4334 3.1.0
+2F972 canonical 26228 3.1.0
+2F973 canonical 26247 3.1.0
+2F974 canonical 4359 3.1.0
+2F975 canonical 262D9 3.1.0
+2F976 canonical 7F7A 3.1.0
+2F977 canonical 2633E 3.1.0
+2F978 canonical 7F95 3.1.0
+2F979 canonical 7FFA 3.1.0
+2F97A canonical 8005 3.1.0
+2F97B canonical 264DA 3.1.0
+2F97C canonical 26523 3.1.0
+2F97D canonical 8060 3.1.0
+2F97E canonical 265A8 3.1.0
+2F97F canonical 8070 3.1.0
+2F980 canonical 2335F 3.1.0
+2F981 canonical 43D5 3.1.0
+2F982 canonical 80B2 3.1.0
+2F983 canonical 8103 3.1.0
+2F984 canonical 440B 3.1.0
+2F985 canonical 813E 3.1.0
+2F986 canonical 5AB5 3.1.0
+2F987 canonical 267A7 3.1.0
+2F988 canonical 267B5 3.1.0
+2F989 canonical 23393 3.1.0
+2F98A canonical 2339C 3.1.0
+2F98B canonical 8201 3.1.0
+2F98C canonical 8204 3.1.0
+2F98D canonical 8F9E 3.1.0
+2F98E canonical 446B 3.1.0
+2F98F canonical 8291 3.1.0
+2F990 canonical 828B 3.1.0
+2F991 canonical 829D 3.1.0
+2F992 canonical 52B3 3.1.0
+2F993 canonical 82B1 3.1.0
+2F994 canonical 82B3 3.1.0
+2F995 canonical 82BD 3.1.0
+2F996 canonical 82E6 3.1.0
+2F997 canonical 26B3C 3.1.0
+2F998 canonical 82E5 3.1.0
+2F999 canonical 831D 3.1.0
+2F99A canonical 8363 3.1.0
+2F99B canonical 83AD 3.1.0
+2F99C canonical 8323 3.1.0
+2F99D canonical 83BD 3.1.0
+2F99E canonical 83E7 3.1.0
+2F99F canonical 8457 3.1.0
+2F9A0 canonical 8353 3.1.0
+2F9A1 canonical 83CA 3.1.0
+2F9A2 canonical 83CC 3.1.0
+2F9A3 canonical 83DC 3.1.0
+2F9A4 canonical 26C36 3.1.0
+2F9A5 canonical 26D6B 3.1.0
+2F9A6 canonical 26CD5 3.1.0
+2F9A7 canonical 452B 3.1.0
+2F9A8 canonical 84F1 3.1.0
+2F9A9 canonical 84F3 3.1.0
+2F9AA canonical 8516 3.1.0
+2F9AB canonical 273CA 3.1.0
+2F9AC canonical 8564 3.1.0
+2F9AD canonical 26F2C 3.1.0
+2F9AE canonical 455D 3.1.0
+2F9AF canonical 4561 3.1.0
+2F9B0 canonical 26FB1 3.1.0
+2F9B1 canonical 270D2 3.1.0
+2F9B2 canonical 456B 3.1.0
+2F9B3 canonical 8650 3.1.0
+2F9B4 canonical 865C 3.1.0
+2F9B5 canonical 8667 3.1.0
+2F9B6 canonical 8669 3.1.0
+2F9B7 canonical 86A9 3.1.0
+2F9B8 canonical 8688 3.1.0
+2F9B9 canonical 870E 3.1.0
+2F9BA canonical 86E2 3.1.0
+2F9BB canonical 8779 3.1.0
+2F9BC canonical 8728 3.1.0
+2F9BD canonical 876B 3.1.0
+2F9BE canonical 8786 3.1.0
+2F9BF canonical 45D7 3.1.0
+2F9C0 canonical 87E1 3.1.0
+2F9C1 canonical 8801 3.1.0
+2F9C2 canonical 45F9 3.1.0
+2F9C3 canonical 8860 3.1.0
+2F9C4 canonical 8863 3.1.0
+2F9C5 canonical 27667 3.1.0
+2F9C6 canonical 88D7 3.1.0
+2F9C7 canonical 88DE 3.1.0
+2F9C8 canonical 4635 3.1.0
+2F9C9 canonical 88FA 3.1.0
+2F9CA canonical 34BB 3.1.0
+2F9CB canonical 278AE 3.1.0
+2F9CC canonical 27966 3.1.0
+2F9CD canonical 46BE 3.1.0
+2F9CE canonical 46C7 3.1.0
+2F9CF canonical 8AA0 3.1.0
+2F9D0 canonical 8AED 3.1.0
+2F9D1 canonical 8B8A 3.1.0
+2F9D2 canonical 8C55 3.1.0
+2F9D3 canonical 27CA8 3.1.0
+2F9D4 canonical 8CAB 3.1.0
+2F9D5 canonical 8CC1 3.1.0
+2F9D6 canonical 8D1B 3.1.0
+2F9D7 canonical 8D77 3.1.0
+2F9D8 canonical 27F2F 3.1.0
+2F9D9 canonical 20804 3.1.0
+2F9DA canonical 8DCB 3.1.0
+2F9DB canonical 8DBC 3.1.0
+2F9DC canonical 8DF0 3.1.0
+2F9DD canonical 208DE 3.1.0
+2F9DE canonical 8ED4 3.1.0
+2F9DF canonical 8F38 3.1.0
+2F9E0 canonical 285D2 3.1.0
+2F9E1 canonical 285ED 3.1.0
+2F9E2 canonical 9094 3.1.0
+2F9E3 canonical 90F1 3.1.0
+2F9E4 canonical 9111 3.1.0
+2F9E5 canonical 2872E 3.1.0
+2F9E6 canonical 911B 3.1.0
+2F9E7 canonical 9238 3.1.0
+2F9E8 canonical 92D7 3.1.0
+2F9E9 canonical 92D8 3.1.0
+2F9EA canonical 927C 3.1.0
+2F9EB canonical 93F9 3.1.0
+2F9EC canonical 9415 3.1.0
+2F9ED canonical 28BFA 3.1.0
+2F9EE canonical 958B 3.1.0
+2F9EF canonical 4995 3.1.0
+2F9F0 canonical 95B7 3.1.0
+2F9F1 canonical 28D77 3.1.0
+2F9F2 canonical 49E6 3.1.0
+2F9F3 canonical 96C3 3.1.0
+2F9F4 canonical 5DB2 3.1.0
+2F9F5 canonical 9723 3.1.0
+2F9F6 canonical 29145 3.1.0
+2F9F7 canonical 2921A 3.1.0
+2F9F8 canonical 4A6E 3.1.0
+2F9F9 canonical 4A76 3.1.0
+2F9FA canonical 97E0 3.1.0
+2F9FB canonical 2940A 3.1.0
+2F9FC canonical 4AB2 3.1.0
+2F9FD canonical 29496 3.1.0
+2F9FE canonical 980B 3.1.0
+2F9FF canonical 980B 3.1.0
+2FA00 canonical 9829 3.1.0
+2FA01 canonical 295B6 3.1.0
+2FA02 canonical 98E2 3.1.0
+2FA03 canonical 4B33 3.1.0
+2FA04 canonical 9929 3.1.0
+2FA05 canonical 99A7 3.1.0
+2FA06 canonical 99C2 3.1.0
+2FA07 canonical 99FE 3.1.0
+2FA08 canonical 4BCE 3.1.0
+2FA09 canonical 29B30 3.1.0
+2FA0A canonical 9B12 3.1.0
+2FA0B canonical 9C40 3.1.0
+2FA0C canonical 9CFD 3.1.0
+2FA0D canonical 4CCE 3.1.0
+2FA0E canonical 4CED 3.1.0
+2FA0F canonical 9D67 3.1.0
+2FA10 canonical 2A0CE 3.1.0
+2FA11 canonical 4CF8 3.1.0
+2FA12 canonical 2A105 3.1.0
+2FA13 canonical 2A20E 3.1.0
+2FA14 canonical 2A291 3.1.0
+2FA15 canonical 9EBB 3.1.0
+2FA16 canonical 4D56 3.1.0
+2FA17 canonical 9EF9 3.1.0
+2FA18 canonical 9EFE 3.1.0
+2FA19 canonical 9F05 3.1.0
+2FA1A canonical 9F0F 3.1.0
+2FA1B canonical 9F16 3.1.0
+2FA1C canonical 9F3B 3.1.0
+2FA1D canonical 2A600 3.1.0

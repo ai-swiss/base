@@ -1,5 +1,7 @@
-# Code ownership — GitHub auto-requests this reviewer on a matching pull request,
-# so every change is seen by the maintainer (see GOVERNANCE.md). Add more owners or
-# per-path lines as the maintainer team grows.
+# GitHub requests a review from this owner on every pull request opened by someone else (GOVERNANCE.md).
+# The request becomes a condition of merging only with the branch protection rule of main "Require a pull request
+# before merging" with "Require review from Code Owners". It covers neither the owner's own pull requests nor a
+# direct push to main.
+# Add owners, or lines by path, as co-maintainers join.
 
 * @cbardyn

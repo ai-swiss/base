@@ -1,0 +1,3561 @@
+{
+  "about": "Ceilings of scripts/check-rules.mjs: per check, the number of violations each file may have; a file that is not listed has ceiling 0. A number only goes down (node scripts/check-rules.mjs --lower). A rise needs an entry in exceptions with check, path, ceiling and reason, and CI compares this file with the base branch (--against).",
+  "checks": {
+    "bare-json-parse": {
+      "src/core/facts.mjs": 1,
+      "src/core/m/page.mjs": 1,
+      "src/core/safe-json.mjs": 2,
+      "src/from-1/last-step.mjs": 1,
+      "src/server/export.mjs": 1
+    },
+    "bounded-call": {
+      "scripts/build-catalogs.mjs": 2,
+      "simulations/base-call.mjs": 1,
+      "src/core/subprocess.mjs": 1,
+      "ui/studio/src/rpc.js": 1
+    },
+    "byte-order": {},
+    "cognitive-complexity": {
+      "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs": 9,
+      "assets/guide/pages/work/run-a-work-ledger/prog.mjs": 11,
+      "contrib/conversation-adapter.mjs": 6,
+      "contrib/counterfactual-diff.mjs": 8,
+      "contrib/find-bm25f.mjs": 2,
+      "contrib/find-llm.mjs": 1,
+      "contrib/lib/cli.mjs": 1,
+      "contrib/lib/model.mjs": 4,
+      "contrib/studio-cothinker/backend.mjs": 1,
+      "contrib/sync-feedback.mjs": 4,
+      "scripts/bench/answers.mjs": 1,
+      "scripts/bench/play.mjs": 4,
+      "scripts/bench/run-store.mjs": 1,
+      "scripts/bench/scenarios.mjs": 1,
+      "scripts/catalogs/markdown.mjs": 1,
+      "scripts/catalogs/portal-page.mjs": 1,
+      "scripts/catalogs/schema.mjs": 1,
+      "scripts/catalogs/validate.mjs": 2,
+      "scripts/envelope-schema.mjs": 2,
+      "scripts/extract-data.mjs": 6,
+      "scripts/licences.mjs": 1,
+      "scripts/portal-client.js": 1,
+      "scripts/program-markdown.mjs": 2,
+      "simulations/live.mjs": 1,
+      "simulations/run.mjs": 3,
+      "src/base-from-1.mjs": 1,
+      "src/cli.mjs": 3,
+      "src/core/config.mjs": 3,
+      "src/core/consent.mjs": 1,
+      "src/core/diff.mjs": 3,
+      "src/core/facts.mjs": 1,
+      "src/core/fsport.mjs": 2,
+      "src/core/git.mjs": 2,
+      "src/core/gitbind.mjs": 2,
+      "src/core/header.mjs": 1,
+      "src/core/hints.mjs": 3,
+      "src/core/inforce.mjs": 2,
+      "src/core/m/fields.mjs": 1,
+      "src/core/m/header.mjs": 1,
+      "src/core/messages.mjs": 1,
+      "src/core/paths.mjs": 2,
+      "src/core/plain.mjs": 1,
+      "src/core/run-store.mjs": 1,
+      "src/core/sources.mjs": 3,
+      "src/core/text-form.mjs": 2,
+      "src/core/text.mjs": 1,
+      "src/core/tool-script.mjs": 1,
+      "src/core/waiting.mjs": 1,
+      "src/from-1/carry.mjs": 1,
+      "src/from-1/folder.mjs": 1,
+      "src/from-1/header.mjs": 3,
+      "src/from-1/plan.mjs": 1,
+      "src/from-1/questions.mjs": 2,
+      "src/ops/allow.mjs": 1,
+      "src/ops/apply/before.mjs": 1,
+      "src/ops/apply/change.mjs": 1,
+      "src/ops/apply/editor.mjs": 1,
+      "src/ops/apply/edits/convert.mjs": 1,
+      "src/ops/apply/edits/drop.mjs": 1,
+      "src/ops/apply/edits/move.mjs": 2,
+      "src/ops/apply/edits/record.mjs": 1,
+      "src/ops/apply/edits/set.mjs": 2,
+      "src/ops/apply/plan.mjs": 1,
+      "src/ops/apply/references.mjs": 2,
+      "src/ops/apply/result.mjs": 1,
+      "src/ops/at/one.mjs": 1,
+      "src/ops/at/several.mjs": 1,
+      "src/ops/change.mjs": 2,
+      "src/ops/check/packages.mjs": 1,
+      "src/ops/check/remarks.mjs": 3,
+      "src/ops/find.mjs": 1,
+      "src/ops/find/things.mjs": 1,
+      "src/ops/find/words-1.mjs": 1,
+      "src/ops/proposal.mjs": 2,
+      "src/ops/run.mjs": 1,
+      "src/ops/start.mjs": 1,
+      "src/ops/test/examples.mjs": 1,
+      "src/ops/undo.mjs": 1,
+      "src/server/core.mjs": 2,
+      "src/server/http-helpers.mjs": 1,
+      "src/server/http.mjs": 2,
+      "src/server/stdio.mjs": 1,
+      "src/server/tools.mjs": 2,
+      "test/cases/agreed-state.mjs": 1,
+      "test/cases/consent-crash.mjs": 1,
+      "test/cases/examples-shipped.mjs": 1,
+      "test/cases/find-two-layers.mjs": 1,
+      "test/cases/format-byte-order.mjs": 1,
+      "test/cases/format-grammar.mjs": 4,
+      "test/cases/format-line-difference.mjs": 1,
+      "test/cases/release-chain.mjs": 1,
+      "test/consent/check.mjs": 3,
+      "test/e2e/journeys/j17-one-filled-whole-bar.mjs": 1,
+      "test/e2e/journeys/s1-portal.mjs": 1,
+      "test/e2e/lib/invariants.mjs": 3,
+      "test/kernel-port.mjs": 2,
+      "test/lib/css.mjs": 1,
+      "test/lib/harness.mjs": 1,
+      "test/lib/js-strings.mjs": 2,
+      "test/lib/woff2-cmap.mjs": 2,
+      "test/needs.mjs": 2,
+      "test/probes.mjs": 1,
+      "test/properties.mjs": 1,
+      "test/quickstart-play.mjs": 2,
+      "test/run-conformance.mjs": 5,
+      "test/test-all.mjs": 1,
+      "test/test-contrib.mjs": 1,
+      "test/test-studio-units.mjs": 4,
+      "test/test-surfaces.mjs": 4,
+      "test/verify-docs.mjs": 9,
+      "ui/studio/build.mjs": 1,
+      "ui/studio/src/bar-fit.js": 1,
+      "ui/studio/src/cli-command.js": 1,
+      "ui/studio/src/components/doc-reader.js": 1,
+      "ui/studio/src/components/document-diff.js": 1,
+      "ui/studio/src/components/refusal.js": 2,
+      "ui/studio/src/diff.js": 2,
+      "ui/studio/src/dom.js": 1,
+      "ui/studio/src/envelope.js": 2,
+      "ui/studio/src/fragment.js": 1,
+      "ui/studio/src/main.js": 1,
+      "ui/studio/src/render.js": 1,
+      "ui/studio/src/screens/change.js": 1,
+      "ui/studio/src/screens/docs.js": 1,
+      "ui/studio/src/screens/runs-compare.js": 1,
+      "ui/studio/src/screens/thing-details.js": 1,
+      "ui/studio/src/screens/thing-text.js": 1,
+      "ui/studio/src/screens/try-run.js": 1,
+      "ui/tokens/build-tokens.mjs": 1
+    },
+    "complexity": {
+      "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs": 7,
+      "assets/guide/pages/work/run-a-work-ledger/prog.mjs": 10,
+      "contrib/attest-relay.mjs": 3,
+      "contrib/ci-impact.mjs": 1,
+      "contrib/conversation-adapter.mjs": 7,
+      "contrib/counterfactual-diff.mjs": 5,
+      "contrib/find-bm25f.mjs": 2,
+      "contrib/find-llm.mjs": 1,
+      "contrib/lib/model.mjs": 1,
+      "contrib/lib/program.mjs": 1,
+      "contrib/studio-cothinker/backend.mjs": 1,
+      "contrib/sync-feedback.mjs": 3,
+      "scripts/bench/answers.mjs": 1,
+      "scripts/bench/play.mjs": 1,
+      "scripts/bench/scenarios.mjs": 1,
+      "scripts/catalogs/portal-page.mjs": 1,
+      "scripts/catalogs/schema.mjs": 1,
+      "scripts/envelope-schema.mjs": 2,
+      "scripts/extract-data.mjs": 6,
+      "scripts/portal-client.js": 1,
+      "simulations/live.mjs": 1,
+      "simulations/run.mjs": 3,
+      "src/base-from-1.mjs": 1,
+      "src/cli.mjs": 3,
+      "src/core/config.mjs": 3,
+      "src/core/consent.mjs": 1,
+      "src/core/envelope.mjs": 1,
+      "src/core/facts.mjs": 2,
+      "src/core/fsport.mjs": 1,
+      "src/core/git.mjs": 2,
+      "src/core/gitbind.mjs": 1,
+      "src/core/header.mjs": 1,
+      "src/core/hints.mjs": 1,
+      "src/core/inforce.mjs": 2,
+      "src/core/m/fields.mjs": 1,
+      "src/core/messages.mjs": 1,
+      "src/core/paths.mjs": 1,
+      "src/core/plain.mjs": 1,
+      "src/core/run-store.mjs": 1,
+      "src/core/sources.mjs": 2,
+      "src/core/text-form.mjs": 1,
+      "src/core/text.mjs": 1,
+      "src/core/tool-script.mjs": 1,
+      "src/from-1/carry.mjs": 1,
+      "src/from-1/header.mjs": 2,
+      "src/from-1/plan.mjs": 1,
+      "src/ops/allow.mjs": 1,
+      "src/ops/apply/before.mjs": 1,
+      "src/ops/apply/edits/convert.mjs": 1,
+      "src/ops/apply/edits/drop.mjs": 1,
+      "src/ops/apply/edits/move.mjs": 1,
+      "src/ops/apply/edits/set.mjs": 2,
+      "src/ops/apply/edits/write.mjs": 1,
+      "src/ops/apply/lines.mjs": 1,
+      "src/ops/apply/plan.mjs": 2,
+      "src/ops/apply/references.mjs": 1,
+      "src/ops/at/one.mjs": 1,
+      "src/ops/change.mjs": 2,
+      "src/ops/check/packages.mjs": 1,
+      "src/ops/connect.mjs": 1,
+      "src/ops/find.mjs": 1,
+      "src/ops/find/configured.mjs": 1,
+      "src/ops/find/things.mjs": 1,
+      "src/ops/find/words-1.mjs": 2,
+      "src/ops/keep.mjs": 1,
+      "src/ops/next-lines.mjs": 1,
+      "src/ops/proposal.mjs": 3,
+      "src/ops/run.mjs": 1,
+      "src/ops/start.mjs": 1,
+      "src/ops/test.mjs": 1,
+      "src/ops/test/examples.mjs": 1,
+      "src/ops/undo.mjs": 2,
+      "src/server/core.mjs": 3,
+      "src/server/drafts.mjs": 1,
+      "src/server/export-audit.mjs": 1,
+      "src/server/http.mjs": 2,
+      "src/server/tools.mjs": 2,
+      "test/cases/connect-start-completions.mjs": 1,
+      "test/cases/consent-crash.mjs": 1,
+      "test/cases/find-two-layers.mjs": 1,
+      "test/cases/format-grammar.mjs": 4,
+      "test/cases/format-line-difference.mjs": 1,
+      "test/cases/run-attest-languages.mjs": 1,
+      "test/consent/check.mjs": 3,
+      "test/e2e/journeys/j09-try-modes.mjs": 1,
+      "test/e2e/journeys/j17-one-filled-whole-bar.mjs": 1,
+      "test/e2e/journeys/s1-portal.mjs": 1,
+      "test/e2e/lib/invariants.mjs": 3,
+      "test/kernel-port.mjs": 1,
+      "test/lib/css.mjs": 1,
+      "test/lib/git-https.mjs": 1,
+      "test/lib/harness.mjs": 2,
+      "test/lib/js-strings.mjs": 2,
+      "test/lib/woff2-cmap.mjs": 1,
+      "test/properties.mjs": 1,
+      "test/run-conformance.mjs": 6,
+      "test/test-all.mjs": 1,
+      "test/test-studio-units.mjs": 1,
+      "test/test-surfaces.mjs": 2,
+      "test/verify-docs.mjs": 8,
+      "ui/studio/src/bar-fit.js": 1,
+      "ui/studio/src/cli-command.js": 1,
+      "ui/studio/src/components/refusal.js": 1,
+      "ui/studio/src/diff.js": 1,
+      "ui/studio/src/dom.js": 1,
+      "ui/studio/src/envelope.js": 1,
+      "ui/studio/src/extensions.js": 2,
+      "ui/studio/src/fragment.js": 1,
+      "ui/studio/src/main.js": 1,
+      "ui/studio/src/markdown.js": 1,
+      "ui/studio/src/render.js": 1,
+      "ui/studio/src/rpc.js": 1,
+      "ui/studio/src/screens/change.js": 1,
+      "ui/studio/src/screens/docs.js": 1,
+      "ui/studio/src/screens/folder-model.js": 1,
+      "ui/studio/src/screens/folder.js": 1,
+      "ui/studio/src/screens/runs.js": 1,
+      "ui/studio/src/screens/thing-details.js": 2,
+      "ui/studio/src/screens/thing-middle.js": 1,
+      "ui/studio/src/screens/thing-text.js": 2,
+      "ui/studio/src/screens/thing.js": 1,
+      "ui/studio/src/screens/try-model.js": 1,
+      "ui/studio/src/screens/try-tests.js": 1,
+      "ui/studio/src/titles.js": 1,
+      "ui/tokens/build-tokens.mjs": 2
+    },
+    "css": {
+      "scripts/portal.css": 124,
+      "ui/studio/src/styles/components.css": 7,
+      "ui/studio/src/styles/controls.css": 4,
+      "ui/studio/src/styles/screens.css": 7,
+      "ui/studio/src/styles/shell.css": 6,
+      "ui/tokens/base.css": 2,
+      "ui/tokens/tokens.css": 37
+    },
+    "dead-code": {
+      "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs": 6,
+      "assets/guide/pages/work/run-a-work-ledger/prog.mjs": 4,
+      "contrib/attest-relay.mjs": 2,
+      "contrib/conversation-adapter.mjs": 2,
+      "contrib/lib/facts.mjs": 1,
+      "contrib/lib/net.mjs": 1,
+      "contrib/lib/program.mjs": 1,
+      "contrib/studio-cothinker/backend.mjs": 1,
+      "package.json": 1,
+      "scripts/catalogs/markdown.mjs": 1,
+      "scripts/catalogs/portal-page.mjs": 2,
+      "scripts/extract-data.mjs": 1,
+      "scripts/harness-table.mjs": 1,
+      "scripts/licences.mjs": 2,
+      "scripts/program-markdown.mjs": 1,
+      "scripts/withdrawn-options.mjs": 1,
+      "src/base-from-1.mjs": 1,
+      "src/core/git.mjs": 2,
+      "src/from-1/questions.mjs": 1,
+      "src/ops/check.mjs": 1,
+      "src/server/export.mjs": 2,
+      "src/server/http.mjs": 1,
+      "src/server/stdio.mjs": 1,
+      "test/cases/format-grammar.mjs": 2,
+      "test/e2e/journeys/flow.mjs": 1,
+      "test/e2e/journeys/j17-one-filled-whole-bar.mjs": 1,
+      "test/e2e/lib/invariants.mjs": 1,
+      "test/e2e/lib/runner.mjs": 1,
+      "test/fixtures/contrib-stubs/base-2-0.mjs": 1,
+      "test/fixtures/contrib-stubs/conversation-base.mjs": 1,
+      "test/fixtures/contrib-stubs/feedback-base.mjs": 1,
+      "test/lib/js-strings.mjs": 1,
+      "test/lib/terms.mjs": 1,
+      "test/run-conformance.mjs": 4,
+      "ui/studio/build.mjs": 1,
+      "ui/studio/src/banners.js": 1,
+      "ui/studio/src/components/ai-bridge.js": 2,
+      "ui/studio/src/components/document-diff.js": 1,
+      "ui/studio/src/components/palette.js": 1,
+      "ui/studio/src/components/refusal.js": 1,
+      "ui/studio/src/components/tabs.js": 1,
+      "ui/studio/src/components/toast.js": 1,
+      "ui/studio/src/components/view-table.js": 2,
+      "ui/studio/src/diff.js": 1,
+      "ui/studio/src/docs.js": 1,
+      "ui/studio/src/dom.js": 1,
+      "ui/studio/src/envelope.js": 4,
+      "ui/studio/src/extensions.js": 3,
+      "ui/studio/src/find-all.js": 3,
+      "ui/studio/src/fragment.js": 9,
+      "ui/studio/src/render.js": 2,
+      "ui/studio/src/rpc.js": 5,
+      "ui/studio/src/screens/change-compare.js": 3,
+      "ui/studio/src/screens/change-disk.js": 1,
+      "ui/studio/src/screens/change-impact.js": 1,
+      "ui/studio/src/screens/change.js": 5,
+      "ui/studio/src/screens/docs.js": 6,
+      "ui/studio/src/screens/folder-actions.js": 1,
+      "ui/studio/src/screens/folder-filter.js": 1,
+      "ui/studio/src/screens/folder.js": 3,
+      "ui/studio/src/screens/runs-compare.js": 1,
+      "ui/studio/src/screens/runs-detail.js": 1,
+      "ui/studio/src/screens/runs-format.js": 2,
+      "ui/studio/src/screens/runs-trace.js": 1,
+      "ui/studio/src/screens/runs.js": 7,
+      "ui/studio/src/screens/thing-details.js": 2,
+      "ui/studio/src/screens/thing-tabs.js": 2,
+      "ui/studio/src/screens/thing-text.js": 1,
+      "ui/studio/src/screens/try-answer.js": 3,
+      "ui/studio/src/screens/try-model.js": 1,
+      "ui/studio/src/screens/try-save.js": 1,
+      "ui/studio/src/screens/try-tests.js": 3,
+      "ui/studio/src/screens/try.js": 4,
+      "ui/studio/src/thing-facts.js": 3,
+      "ui/studio/src/titles.js": 1,
+      "ui/studio/src/write.js": 1,
+      "ui/tokens/contrast.mjs": 3
+    },
+    "duplication": {
+      "assets/guide/pages/start/propose-adoption/proposition.html": 29,
+      "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs": 13,
+      "assets/guide/pages/work/run-a-work-ledger/prog.mjs": 13,
+      "contrib/conversation-adapter.mjs": 14,
+      "contrib/studio-cothinker/backend.mjs": 14,
+      "contrib/studio-cothinker/panel.html": 29,
+      "scripts/portal.css": 93,
+      "test/cases/run-answers.mjs": 11,
+      "test/cases/run-coverage-allowances.mjs": 11,
+      "test/cases/studio-folder-screens.mjs": 67,
+      "test/cases/studio-races.mjs": 42,
+      "test/cases/studio-runs-docs-screens.mjs": 46,
+      "test/cases/studio-thing-try-change-screens.mjs": 23,
+      "test/e2e/journeys/page0.mjs": 11,
+      "test/e2e/journeys/readonly-change.mjs": 11,
+      "test/probes.mjs": 47,
+      "test/simulations.mjs": 16,
+      "test/test-surfaces.mjs": 31,
+      "ui/studio/src/styles/controls.css": 71,
+      "ui/studio/src/styles/shell.css": 44
+    },
+    "file-length": {
+      "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs": 1,
+      "assets/guide/pages/work/run-a-work-ledger/prog.mjs": 1,
+      "contrib/attest-relay.mjs": 1,
+      "contrib/conversation-adapter.mjs": 1,
+      "contrib/counterfactual-diff.mjs": 1,
+      "contrib/find-bm25f.mjs": 1,
+      "contrib/sync-feedback.mjs": 1,
+      "scripts/check-rules.mjs": 1,
+      "scripts/extract-data.mjs": 1,
+      "scripts/portal-client.js": 1,
+      "src/cli.mjs": 1,
+      "src/core/agreed.mjs": 1,
+      "src/core/config.mjs": 1,
+      "src/core/consent.mjs": 1,
+      "src/core/facts.mjs": 1,
+      "src/core/fsport.mjs": 1,
+      "src/core/gitbind.mjs": 1,
+      "src/server/core.mjs": 1,
+      "test/cases/agreed-state.mjs": 1,
+      "test/cases/contrib-modules.mjs": 1,
+      "test/cases/core-modules.mjs": 1,
+      "test/cases/git-binding.mjs": 1,
+      "test/cases/packages-pin-fetch.mjs": 1,
+      "test/cases/server-tools.mjs": 1,
+      "test/cases/studio-folder-screens.mjs": 1,
+      "test/cases/studio-interface.mjs": 1,
+      "test/cases/studio-races.mjs": 1,
+      "test/consent/check.mjs": 1,
+      "test/e2e/run.mjs": 1,
+      "test/interface/vectors/q.mjs": 1,
+      "test/kernel-port.mjs": 1,
+      "test/lib/harness.mjs": 1,
+      "test/needs.mjs": 1,
+      "test/probes.mjs": 1,
+      "test/promises.mjs": 1,
+      "test/run-conformance.mjs": 1,
+      "test/simulations.mjs": 1,
+      "test/test-all.mjs": 1,
+      "test/test-build-scripts.mjs": 1,
+      "test/test-contrib.mjs": 1,
+      "test/test-from-1.mjs": 1,
+      "test/test-guide-assets.mjs": 1,
+      "test/test-studio-units.mjs": 1,
+      "test/test-surfaces.mjs": 1,
+      "test/verify-docs.mjs": 1,
+      "ui/studio/src/screens/thing-edit.js": 1
+    },
+    "file-number": {},
+    "fs-write-barrier": {},
+    "function-length": {
+      "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs": 4,
+      "assets/guide/pages/work/run-a-work-ledger/prog.mjs": 7,
+      "contrib/attest-relay.mjs": 2,
+      "contrib/conversation-adapter.mjs": 4,
+      "contrib/counterfactual-diff.mjs": 2,
+      "contrib/find-bm25f.mjs": 2,
+      "contrib/find-llm.mjs": 1,
+      "contrib/studio-cothinker/backend.mjs": 1,
+      "contrib/sync-feedback.mjs": 6,
+      "scripts/bench/answers.mjs": 1,
+      "scripts/bench/play.mjs": 1,
+      "scripts/bench/sandbox.mjs": 1,
+      "scripts/build-catalogs.mjs": 1,
+      "scripts/catalogs/markdown.mjs": 1,
+      "scripts/catalogs/portal-page.mjs": 1,
+      "scripts/envelope-schema.mjs": 2,
+      "scripts/inline-modules.mjs": 1,
+      "scripts/licences.mjs": 1,
+      "simulations/run.mjs": 2,
+      "src/cli.mjs": 3,
+      "src/core/agreed.mjs": 1,
+      "src/core/consent.mjs": 1,
+      "src/core/diff.mjs": 1,
+      "src/core/facts.mjs": 2,
+      "src/core/git.mjs": 1,
+      "src/core/gitbind.mjs": 2,
+      "src/core/plain.mjs": 2,
+      "src/core/run-store.mjs": 1,
+      "src/core/sources.mjs": 2,
+      "src/core/subprocess.mjs": 2,
+      "src/core/text.mjs": 1,
+      "src/core/tool-script.mjs": 1,
+      "src/ops/apply/edits/set.mjs": 1,
+      "src/ops/check/packages.mjs": 1,
+      "src/ops/find/fold.mjs": 1,
+      "src/ops/find/score-1.mjs": 1,
+      "src/ops/find/things.mjs": 1,
+      "src/ops/find/words-1.mjs": 2,
+      "src/ops/proposal.mjs": 1,
+      "src/ops/run.mjs": 1,
+      "src/ops/test/examples.mjs": 1,
+      "src/server/core.mjs": 3,
+      "src/server/http.mjs": 2,
+      "src/server/stdio.mjs": 2,
+      "src/server/tools.mjs": 1,
+      "test/cases/answer-format.mjs": 2,
+      "test/cases/format-grammar.mjs": 6,
+      "test/cases/languages.mjs": 1,
+      "test/cases/platform-windows.mjs": 1,
+      "test/cases/run-audit-log.mjs": 1,
+      "test/cases/studio-interface.mjs": 2,
+      "test/consent/check.mjs": 2,
+      "test/e2e/fixtures.mjs": 1,
+      "test/e2e/journeys/folder-lists.mjs": 1,
+      "test/e2e/journeys/j02-repairs.mjs": 1,
+      "test/e2e/journeys/j04-palette.mjs": 1,
+      "test/e2e/journeys/j05-thing-edit.mjs": 1,
+      "test/e2e/journeys/j06-table-row.mjs": 1,
+      "test/e2e/journeys/j07-errors.mjs": 1,
+      "test/e2e/journeys/j08-batch.mjs": 1,
+      "test/e2e/journeys/j09-try-modes.mjs": 1,
+      "test/e2e/journeys/j10-docs.mjs": 1,
+      "test/e2e/journeys/j11-export.mjs": 1,
+      "test/e2e/journeys/j15-extensions.mjs": 1,
+      "test/e2e/journeys/j17-one-filled-whole-bar.mjs": 1,
+      "test/e2e/journeys/j18-menus-dialogs.mjs": 1,
+      "test/e2e/journeys/keyboard.mjs": 1,
+      "test/e2e/journeys/layout.mjs": 1,
+      "test/e2e/journeys/regions.mjs": 1,
+      "test/e2e/journeys/s1-portal.mjs": 1,
+      "test/e2e/journeys/s2-proposition.mjs": 1,
+      "test/e2e/journeys/s3-decision-sheet.mjs": 1,
+      "test/e2e/journeys/s4-panel.mjs": 1,
+      "test/e2e/journeys/try.mjs": 1,
+      "test/e2e/journeys/typed-text.mjs": 1,
+      "test/e2e/lib/invariants.mjs": 2,
+      "test/e2e/run.mjs": 3,
+      "test/lib/css.mjs": 2,
+      "test/lib/git-https.mjs": 2,
+      "test/lib/harness.mjs": 2,
+      "test/lib/js-strings.mjs": 3,
+      "test/needs.mjs": 1,
+      "test/probes.mjs": 10,
+      "test/properties.mjs": 1,
+      "test/run-conformance.mjs": 2,
+      "test/simulations.mjs": 12,
+      "test/test-all.mjs": 2,
+      "test/test-contrib.mjs": 19,
+      "test/test-from-1.mjs": 2,
+      "test/test-studio-units.mjs": 2,
+      "test/test-surfaces.mjs": 11,
+      "test/verify-docs.mjs": 5,
+      "ui/studio/build.mjs": 1,
+      "ui/studio/src/components/confirm-sheet.js": 1,
+      "ui/studio/src/extensions.js": 1,
+      "ui/studio/src/fragment.js": 1,
+      "ui/studio/src/markdown.js": 1
+    },
+    "harness-table": {},
+    "html": {
+      "contrib/studio-cothinker/panel.html": 2,
+      "docs/mechanisms.html": 1
+    },
+    "layering": {
+      "simulations/live.mjs": 2
+    },
+    "licence": {},
+    "lint": {
+      "assets/guide/pages/work/run-a-work-ledger/prog.mjs": 2,
+      "contrib/attest-relay.mjs": 1,
+      "scripts/extract-data.mjs": 2,
+      "scripts/licences.mjs": 1,
+      "simulations/live.mjs": 1,
+      "src/core/data.mjs": 1,
+      "src/core/git.mjs": 1,
+      "src/core/text-form.mjs": 1,
+      "src/from-1/carry.mjs": 1,
+      "src/from-1/folder.mjs": 1,
+      "test/cases/core-modules.mjs": 1,
+      "test/cases/paths-containment.mjs": 1,
+      "test/cases/release-chain.mjs": 3,
+      "test/cases/studio-folder-screens.mjs": 1,
+      "test/cases/studio-races.mjs": 2,
+      "test/cases/studio-thing-try-change-screens.mjs": 2,
+      "test/probes.mjs": 1,
+      "test/simulations.mjs": 4,
+      "test/test-guide-assets.mjs": 1,
+      "test/test-studio-units.mjs": 1,
+      "test/test-surfaces.mjs": 4,
+      "ui/studio/build.mjs": 1,
+      "ui/studio/src/components/call-details.js": 1,
+      "ui/studio/src/components/dialog.js": 1,
+      "ui/studio/src/components/palette.js": 1,
+      "ui/studio/src/dom.js": 4,
+      "ui/studio/src/envelope.js": 1,
+      "ui/studio/src/extensions.js": 3,
+      "ui/studio/src/feedback.js": 1,
+      "ui/studio/src/fragment.js": 1,
+      "ui/studio/src/messages.js": 2,
+      "ui/studio/src/recorded.js": 1,
+      "ui/studio/src/render.js": 2,
+      "ui/studio/src/rpc.js": 4,
+      "ui/studio/src/screens/docs.js": 1,
+      "ui/studio/src/screens/runs-format.js": 1,
+      "ui/studio/src/screens/runs.js": 2,
+      "ui/studio/src/screens/thing-text.js": 1,
+      "ui/studio/src/screens/try-answer.js": 1,
+      "ui/studio/src/screens/try-run.js": 1,
+      "ui/studio/src/screens/try-tests.js": 1,
+      "ui/tokens/build-tokens.mjs": 1
+    },
+    "markdown": {
+      "CHANGELOG.fr.md": 8,
+      "CHANGELOG.md": 8,
+      "CLAUDE.md": 1,
+      "README.fr.md": 1,
+      "README.md": 1,
+      "assets/guide/pages/AGENTS.md": 1,
+      "assets/guide/pages/examples.md": 1,
+      "assets/guide/pages/kind-choice.md": 1,
+      "assets/guide/pages/reading-a-print/SKILL.md": 1,
+      "assets/guide/pages/shape-this-folder/SKILL.md": 1,
+      "assets/guide/pages/shape/add-a-rule/SKILL.md": 1,
+      "assets/guide/pages/shape/add-a-way-of-working/SKILL.md": 1,
+      "assets/guide/pages/shape/bring-in-a-table/SKILL.md": 1,
+      "assets/guide/pages/shape/change-one-line/SKILL.md": 1,
+      "assets/guide/pages/shape/configure-studio/SKILL.md": 1,
+      "assets/guide/pages/shape/correct-a-mistake/SKILL.md": 1,
+      "assets/guide/pages/shape/integrate-a-tool/SKILL.md": 1,
+      "assets/guide/pages/shape/move-rename-split/SKILL.md": 1,
+      "assets/guide/pages/shape/put-a-figure-in-a-table/SKILL.md": 1,
+      "assets/guide/pages/shape/structure-documents/SKILL.md": 1,
+      "assets/guide/pages/shape/tidy-up/SKILL.md": 1,
+      "assets/guide/pages/speaking-and-consent/SKILL.md": 1,
+      "assets/guide/pages/start/come-from-the-last-release/SKILL.md": 1,
+      "assets/guide/pages/start/propose-adoption/SKILL.md": 1,
+      "assets/guide/pages/start/start-from-documents/SKILL.md": 1,
+      "assets/guide/pages/start/start-from-nothing/SKILL.md": 1,
+      "assets/guide/pages/verify/bring-in-a-package/SKILL.md": 1,
+      "assets/guide/pages/verify/lock-down-for-end-users/SKILL.md": 1,
+      "assets/guide/pages/verify/pre-commit-and-review/SKILL.md": 2,
+      "assets/guide/pages/verify/test-a-lock/SKILL.md": 1,
+      "assets/guide/pages/work/create-a-decision-sheet/SKILL.md": 1,
+      "assets/guide/pages/work/delegate-to-branches/SKILL.md": 1,
+      "assets/guide/pages/work/keep-a-journal/SKILL.md": 1,
+      "assets/guide/pages/work/run-a-work-ledger/SKILL.md": 1,
+      "assets/guide/pages/work/run-a-work-ledger/templates/DECISIONS.md": 1,
+      "assets/guide/pages/work/run-a-work-ledger/templates/LEDGER.md": 18,
+      "assets/guide/pages/work/run-a-work-ledger/templates/STATE.md": 5,
+      "assets/guide/pages/work/run-a-work-ledger/templates/brief.md": 4,
+      "docs/archive/CHANGELOG-1.x.md": 54,
+      "docs/co-thinking.md": 10,
+      "docs/demo-60-seconds.md": 5,
+      "docs/discovery.md": 1,
+      "docs/fr/co-pensee.md": 10,
+      "docs/fr/decouverte.md": 1,
+      "docs/fr/demo-60-secondes.md": 5,
+      "docs/fr/echelle-entreprise.md": 4,
+      "docs/fr/equipe.md": 1,
+      "docs/public/assets/README.md": 1,
+      "docs/scaling.md": 4,
+      "docs/team.md": 1,
+      "examples/cabinet-morel/AGENTS.md": 1,
+      "examples/cabinet-morel/facturer-des-seances/SKILL.md": 1,
+      "examples/cabinet-morel/tarifs.md": 1,
+      "examples/dupont-quotes/AGENTS.md": 2,
+      "examples/dupont-quotes/dispatch/SKILL.md": 1,
+      "examples/dupont-quotes/vat.md": 1,
+      "examples/mountain-hut/AGENTS.md": 3,
+      "examples/mountain-hut/kitchen/AGENTS.md": 2,
+      "examples/mountain-hut/policy.md": 1,
+      "examples/mountain-hut/reception/AGENTS.md": 1,
+      "examples/mountain-hut/reception/prices.md": 1,
+      "examples/mountain-hut/reception/pricing-tools/SKILL.md": 2,
+      "examples/packs/co-thinking/AGENTS.md": 3,
+      "examples/packs/co-thinking/calibration.md": 2,
+      "examples/packs/co-thinking/triage-task/SKILL.md": 2,
+      "examples/packs/incident-hygiene/AGENTS.md": 3,
+      "examples/packs/incident-hygiene/severity.md": 2,
+      "examples/packs/incident-hygiene/triage-incident/SKILL.md": 2,
+      "specs/format.md": 4,
+      "specs/program.md": 132
+    },
+    "no-shadow": {
+      "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs": 1,
+      "contrib/attest-relay.mjs": 1,
+      "contrib/ci-impact.mjs": 3,
+      "contrib/sync-feedback.mjs": 8,
+      "scripts/bundle.mjs": 1,
+      "test/cases/core-modules.mjs": 1,
+      "test/cases/studio-thing-try-change-screens.mjs": 1,
+      "test/e2e/journeys/keyboard.mjs": 1,
+      "test/e2e/journeys/s4-panel.mjs": 1,
+      "test/e2e/lib/invariants.mjs": 1,
+      "test/e2e/run.mjs": 2,
+      "test/kernel-port.mjs": 1,
+      "test/test-build-scripts.mjs": 2,
+      "test/test-contrib.mjs": 1,
+      "test/test-surfaces.mjs": 16,
+      "test/verify-docs.mjs": 3,
+      "ui/studio/src/docs.js": 1,
+      "ui/studio/src/main.js": 1,
+      "ui/studio/src/screens/change.js": 1,
+      "ui/studio/src/screens/docs.js": 6,
+      "ui/studio/src/screens/thing-edit.js": 1
+    },
+    "open-checks": {
+      "data/checks.json#statements.known": 1,
+      "data/checks.json#statements.pending": 20
+    },
+    "page-size": {
+      "assets/guide/pages/start/propose-adoption/proposition.html#fonts": 64576,
+      "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs#fonts": 64576,
+      "data/guide.edits#fonts": 129152,
+      "data/studio.html": 740394
+    },
+    "pinned-count": {},
+    "python-lint": {},
+    "python-types": {},
+    "shell-text": {},
+    "sonarjs": {
+      "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs": 4,
+      "assets/guide/pages/work/run-a-work-ledger/prog.mjs": 8,
+      "contrib/attest-relay.mjs": 9,
+      "contrib/ci-impact.mjs": 7,
+      "contrib/conversation-adapter.mjs": 3,
+      "contrib/counterfactual-diff.mjs": 19,
+      "contrib/find-bm25f.mjs": 6,
+      "contrib/find-llm.mjs": 1,
+      "contrib/lib/cli.mjs": 3,
+      "contrib/lib/model.mjs": 1,
+      "contrib/sync-feedback.mjs": 20,
+      "examples/cabinet-morel/facturer-des-seances/serie.mjs": 3,
+      "examples/mountain-hut/reception/pricing-tools/calc.mjs": 3,
+      "examples/packs/co-thinking/triage-task/score.mjs": 1,
+      "examples/packs/incident-hygiene/triage-incident/sla.mjs": 1,
+      "scripts/bench/play.mjs": 1,
+      "scripts/build-catalogs.mjs": 1,
+      "scripts/build-checks.mjs": 11,
+      "scripts/bundle.mjs": 1,
+      "scripts/catalogs/markdown.mjs": 3,
+      "scripts/catalogs/portal-page.mjs": 2,
+      "scripts/catalogs/schema.mjs": 1,
+      "scripts/catalogs/validate.mjs": 4,
+      "scripts/extract-data.mjs": 12,
+      "scripts/inline-modules.mjs": 2,
+      "scripts/licences.mjs": 5,
+      "scripts/portal-client.js": 4,
+      "scripts/suite/report.mjs": 1,
+      "scripts/verify-reproducible.mjs": 3,
+      "simulations/live.mjs": 1,
+      "simulations/run.mjs": 4,
+      "src/cli.mjs": 2,
+      "src/core/config.mjs": 1,
+      "src/core/hints.mjs": 2,
+      "src/core/print.mjs": 3,
+      "src/core/text-form.mjs": 1,
+      "src/core/tool-script.mjs": 1,
+      "src/from-1/carry.mjs": 5,
+      "src/from-1/convert.mjs": 2,
+      "src/from-1/plan.mjs": 6,
+      "src/from-1/questions.mjs": 6,
+      "src/from-1/texts.mjs": 1,
+      "src/from-1/tools.mjs": 1,
+      "src/ops/apply/edits/set.mjs": 2,
+      "src/ops/apply/edits/start.mjs": 1,
+      "src/ops/apply/edits/write.mjs": 1,
+      "src/ops/apply/lines.mjs": 1,
+      "src/ops/apply/plan.mjs": 2,
+      "src/ops/at/one.mjs": 1,
+      "src/ops/change.mjs": 6,
+      "src/ops/check.mjs": 1,
+      "src/ops/find/score-1.mjs": 2,
+      "src/ops/test.mjs": 1,
+      "src/ops/test/examples.mjs": 2,
+      "src/server/tools.mjs": 1,
+      "test/cases/core-modules.mjs": 2,
+      "test/cases/find-two-layers.mjs": 1,
+      "test/cases/format-byte-order.mjs": 1,
+      "test/cases/format-grammar.mjs": 8,
+      "test/cases/format-line-difference.mjs": 1,
+      "test/cases/instrument-honest-gates.mjs": 1,
+      "test/cases/instrument-test-libs.mjs": 1,
+      "test/cases/paths-containment.mjs": 1,
+      "test/cases/release-chain.mjs": 8,
+      "test/cases/run-answers.mjs": 2,
+      "test/cases/studio-folder-screens.mjs": 1,
+      "test/cases/studio-races.mjs": 2,
+      "test/cases/studio-runs-docs-screens.mjs": 1,
+      "test/consent/check.mjs": 11,
+      "test/e2e/journeys/j12-readonly.mjs": 1,
+      "test/e2e/journeys/j13-roots.mjs": 1,
+      "test/e2e/lib/browser.mjs": 2,
+      "test/e2e/lib/invariants.mjs": 2,
+      "test/e2e/run.mjs": 5,
+      "test/fixtures/contrib-stubs/feedback-base.mjs": 2,
+      "test/kernel-port.mjs": 1,
+      "test/lib/css.mjs": 5,
+      "test/lib/doc-checks.mjs": 1,
+      "test/lib/fake-dom.mjs": 6,
+      "test/lib/harness.mjs": 6,
+      "test/lib/js-strings.mjs": 3,
+      "test/probes.mjs": 2,
+      "test/promises.mjs": 4,
+      "test/quickstart-play.mjs": 5,
+      "test/run-conformance.mjs": 2,
+      "test/simulations.mjs": 2,
+      "test/test-all.mjs": 1,
+      "test/test-build-scripts.mjs": 1,
+      "test/test-contrib.mjs": 10,
+      "test/test-from-1.mjs": 1,
+      "test/test-guide-assets.mjs": 2,
+      "test/test-studio-units.mjs": 10,
+      "test/test-surfaces.mjs": 29,
+      "test/test-tokens.mjs": 3,
+      "test/verify-docs.mjs": 23,
+      "ui/studio/build.mjs": 2,
+      "ui/studio/src/change-lines.js": 1,
+      "ui/studio/src/chrome.js": 1,
+      "ui/studio/src/components/view-table.js": 5,
+      "ui/studio/src/dom.js": 1,
+      "ui/studio/src/envelope.js": 5,
+      "ui/studio/src/feedback.js": 2,
+      "ui/studio/src/markdown.js": 8,
+      "ui/studio/src/messages.js": 2,
+      "ui/studio/src/recorded.js": 1,
+      "ui/studio/src/render.js": 1,
+      "ui/studio/src/screens/change.js": 2,
+      "ui/studio/src/screens/folder-attention.js": 3,
+      "ui/studio/src/screens/folder-packages.js": 1,
+      "ui/studio/src/screens/page0.js": 1,
+      "ui/studio/src/screens/runs-trace.js": 1,
+      "ui/studio/src/screens/runs.js": 3,
+      "ui/studio/src/screens/thing-edit.js": 1,
+      "ui/studio/src/screens/thing-middle.js": 1,
+      "ui/studio/src/screens/thing-text.js": 3,
+      "ui/studio/src/screens/thing.js": 3,
+      "ui/studio/src/screens/try-answer.js": 2,
+      "ui/studio/src/screens/try-fields.js": 1,
+      "ui/studio/src/screens/try-model.js": 1,
+      "ui/studio/src/screens/try-request.js": 2,
+      "ui/studio/src/screens/try-save.js": 2,
+      "ui/studio/src/screens/try-tool.js": 1,
+      "ui/studio/src/screens/try.js": 1,
+      "ui/tokens/build-tokens.mjs": 3,
+      "ui/tokens/contrast.mjs": 2
+    },
+    "suppressions": {},
+    "types": {
+      "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs": 235,
+      "assets/guide/pages/work/run-a-work-ledger/prog.mjs": 321,
+      "contrib/attest-relay.mjs": 129,
+      "contrib/ci-impact.mjs": 37,
+      "contrib/conversation-adapter.mjs": 42,
+      "contrib/counterfactual-diff.mjs": 79,
+      "contrib/find-bm25f.mjs": 55,
+      "contrib/find-llm.mjs": 12,
+      "contrib/lib/cli.mjs": 21,
+      "contrib/lib/facts.mjs": 10,
+      "contrib/lib/model.mjs": 28,
+      "contrib/lib/net.mjs": 7,
+      "contrib/lib/program.mjs": 17,
+      "contrib/studio-cothinker/backend.mjs": 6,
+      "contrib/sync-feedback.mjs": 148,
+      "examples/cabinet-morel/facturer-des-seances/serie.mjs": 1,
+      "examples/mountain-hut/reception/pricing-tools/calc.mjs": 2,
+      "scripts/bench/answers.mjs": 6,
+      "scripts/bench/bench-test.mjs": 31,
+      "scripts/bench/play.mjs": 72,
+      "scripts/bench/run-store.mjs": 31,
+      "scripts/bench/sandbox.mjs": 10,
+      "scripts/bench/scenarios.mjs": 11,
+      "scripts/build-catalogs.mjs": 15,
+      "scripts/bundle.mjs": 8,
+      "scripts/catalogs/docs.mjs": 22,
+      "scripts/catalogs/markdown.mjs": 23,
+      "scripts/catalogs/portal-page.mjs": 23,
+      "scripts/catalogs/schema.mjs": 9,
+      "scripts/catalogs/validate.mjs": 68,
+      "scripts/extract-data.mjs": 76,
+      "scripts/inline-modules.mjs": 49,
+      "scripts/licences.mjs": 33,
+      "scripts/portal-client.js": 230,
+      "scripts/program-markdown.mjs": 23,
+      "scripts/verify-reproducible.mjs": 21,
+      "simulations/base-call.mjs": 21,
+      "simulations/live.mjs": 19,
+      "simulations/run.mjs": 100,
+      "simulations/walks.mjs": 30,
+      "src/cli.mjs": 87,
+      "src/core/addresses.mjs": 16,
+      "src/core/agreed.mjs": 58,
+      "src/core/allowances.mjs": 15,
+      "src/core/collections.mjs": 6,
+      "src/core/config.mjs": 39,
+      "src/core/consent.mjs": 121,
+      "src/core/data.mjs": 7,
+      "src/core/diff.mjs": 17,
+      "src/core/effect.mjs": 7,
+      "src/core/envelope.mjs": 13,
+      "src/core/facts.mjs": 37,
+      "src/core/fsport.mjs": 57,
+      "src/core/git.mjs": 30,
+      "src/core/gitbind.mjs": 110,
+      "src/core/hash.mjs": 3,
+      "src/core/header.mjs": 8,
+      "src/core/hints.mjs": 25,
+      "src/core/inforce.mjs": 2,
+      "src/core/lock.mjs": 5,
+      "src/core/messages.mjs": 20,
+      "src/core/met.mjs": 16,
+      "src/core/order.mjs": 2,
+      "src/core/paths.mjs": 25,
+      "src/core/plain.mjs": 51,
+      "src/core/run-clause.mjs": 16,
+      "src/core/run-store.mjs": 5,
+      "src/core/sources.mjs": 25,
+      "src/core/subprocess.mjs": 21,
+      "src/core/text-form.mjs": 35,
+      "src/core/text.mjs": 5,
+      "src/core/tool-script.mjs": 12,
+      "src/core/witness.mjs": 1,
+      "src/from-1/carry.mjs": 59,
+      "src/from-1/convert.mjs": 13,
+      "src/from-1/folder.mjs": 6,
+      "src/from-1/header.mjs": 17,
+      "src/from-1/plan.mjs": 13,
+      "src/from-1/questions.mjs": 14,
+      "src/from-1/texts.mjs": 12,
+      "src/from-1/words.mjs": 5,
+      "src/ops/allow.mjs": 7,
+      "src/ops/apply/before.mjs": 8,
+      "src/ops/apply/change.mjs": 27,
+      "src/ops/apply/context.mjs": 7,
+      "src/ops/apply/editor.mjs": 77,
+      "src/ops/apply/edits.mjs": 8,
+      "src/ops/apply/edits/convert.mjs": 25,
+      "src/ops/apply/edits/drop.mjs": 19,
+      "src/ops/apply/edits/fetch.mjs": 5,
+      "src/ops/apply/edits/move.mjs": 31,
+      "src/ops/apply/edits/pin.mjs": 20,
+      "src/ops/apply/edits/record.mjs": 14,
+      "src/ops/apply/edits/replace.mjs": 9,
+      "src/ops/apply/edits/row.mjs": 15,
+      "src/ops/apply/edits/set.mjs": 37,
+      "src/ops/apply/edits/start.mjs": 4,
+      "src/ops/apply/edits/write.mjs": 42,
+      "src/ops/apply/lines.mjs": 3,
+      "src/ops/apply/paths.mjs": 7,
+      "src/ops/apply/plan.mjs": 34,
+      "src/ops/apply/references.mjs": 27,
+      "src/ops/apply/result.mjs": 1,
+      "src/ops/at.mjs": 1,
+      "src/ops/at/row.mjs": 4,
+      "src/ops/at/several.mjs": 2,
+      "src/ops/at/texts.mjs": 3,
+      "src/ops/at/walk.mjs": 1,
+      "src/ops/change.mjs": 11,
+      "src/ops/check.mjs": 21,
+      "src/ops/check/packages.mjs": 14,
+      "src/ops/check/remarks.mjs": 49,
+      "src/ops/facts.mjs": 6,
+      "src/ops/keep.mjs": 1,
+      "src/ops/proposal.mjs": 5,
+      "src/ops/run.mjs": 3,
+      "src/ops/test.mjs": 19,
+      "src/ops/test/answers.mjs": 3,
+      "src/ops/test/examples.mjs": 28,
+      "src/ops/undo.mjs": 4,
+      "src/ops/why.mjs": 3,
+      "src/server/core.mjs": 50,
+      "src/server/export.mjs": 7,
+      "src/server/http.mjs": 15,
+      "src/server/stdio.mjs": 7,
+      "src/server/tools.mjs": 12,
+      "test/cases/agreed-state.mjs": 45,
+      "test/cases/at-why.mjs": 5,
+      "test/cases/consent-crash.mjs": 19,
+      "test/cases/consent-model.mjs": 2,
+      "test/cases/core-modules.mjs": 11,
+      "test/cases/cross-cutting-rulings.mjs": 13,
+      "test/cases/examples-hut-deposit.mjs": 6,
+      "test/cases/examples-shipped.mjs": 7,
+      "test/cases/examples-tools.mjs": 3,
+      "test/cases/find-two-layers.mjs": 36,
+      "test/cases/format-byte-order.mjs": 8,
+      "test/cases/format-facts-input.mjs": 25,
+      "test/cases/format-grammar.mjs": 54,
+      "test/cases/format-line-difference.mjs": 12,
+      "test/cases/instrument-e2e-harness.mjs": 3,
+      "test/cases/instrument-honest-gates.mjs": 4,
+      "test/cases/instrument-test-libs.mjs": 36,
+      "test/cases/lookups-in-force.mjs": 26,
+      "test/cases/operations.mjs": 14,
+      "test/cases/packages-check.mjs": 17,
+      "test/cases/paths-containment.mjs": 46,
+      "test/cases/release-chain.mjs": 39,
+      "test/cases/run-answers.mjs": 15,
+      "test/cases/run-at-refusals.mjs": 5,
+      "test/cases/run-coverage-allowances.mjs": 13,
+      "test/cases/server-hardening.mjs": 29,
+      "test/cases/server-protocol-eras.mjs": 35,
+      "test/cases/studio-folder-screens.mjs": 58,
+      "test/cases/studio-races.mjs": 84,
+      "test/cases/studio-runs-docs-screens.mjs": 65,
+      "test/cases/studio-thing-try-change-screens.mjs": 38,
+      "test/checks.mjs": 1,
+      "test/consent/check.mjs": 88,
+      "test/consent/crashrun.mjs": 1,
+      "test/consent/memfs.mjs": 51,
+      "test/consent/release.mjs": 7,
+      "test/consent/volume-exfat.mjs": 7,
+      "test/e2e/fixtures.mjs": 49,
+      "test/e2e/journeys/axe.mjs": 10,
+      "test/e2e/journeys/fields.mjs": 8,
+      "test/e2e/journeys/flow.mjs": 27,
+      "test/e2e/journeys/folder-lists.mjs": 15,
+      "test/e2e/journeys/frames.mjs": 8,
+      "test/e2e/journeys/index.mjs": 4,
+      "test/e2e/journeys/j02-repairs.mjs": 2,
+      "test/e2e/journeys/j04-palette.mjs": 9,
+      "test/e2e/journeys/j05-thing-edit.mjs": 15,
+      "test/e2e/journeys/j06-table-row.mjs": 8,
+      "test/e2e/journeys/j07-errors.mjs": 7,
+      "test/e2e/journeys/j08-batch.mjs": 8,
+      "test/e2e/journeys/j09-try-modes.mjs": 9,
+      "test/e2e/journeys/j10-docs.mjs": 12,
+      "test/e2e/journeys/j11-export.mjs": 10,
+      "test/e2e/journeys/j12-readonly.mjs": 1,
+      "test/e2e/journeys/j13-roots.mjs": 3,
+      "test/e2e/journeys/j14-runs.mjs": 4,
+      "test/e2e/journeys/j15-extensions.mjs": 30,
+      "test/e2e/journeys/j16-packages-dates.mjs": 2,
+      "test/e2e/journeys/j17-one-filled-whole-bar.mjs": 22,
+      "test/e2e/journeys/j18-menus-dialogs.mjs": 18,
+      "test/e2e/journeys/j19-open-work-proposal.mjs": 10,
+      "test/e2e/journeys/j20-runs-played.mjs": 2,
+      "test/e2e/journeys/j21-copy-assistant.mjs": 1,
+      "test/e2e/journeys/keyboard.mjs": 4,
+      "test/e2e/journeys/layout.mjs": 26,
+      "test/e2e/journeys/narrow.mjs": 4,
+      "test/e2e/journeys/page0.mjs": 8,
+      "test/e2e/journeys/readonly-change.mjs": 6,
+      "test/e2e/journeys/references.mjs": 6,
+      "test/e2e/journeys/regions.mjs": 12,
+      "test/e2e/journeys/rich.mjs": 5,
+      "test/e2e/journeys/s1-portal.mjs": 60,
+      "test/e2e/journeys/s2-proposition.mjs": 27,
+      "test/e2e/journeys/s3-decision-sheet.mjs": 24,
+      "test/e2e/journeys/s4-panel.mjs": 44,
+      "test/e2e/journeys/smoke.mjs": 1,
+      "test/e2e/journeys/themes-languages.mjs": 11,
+      "test/e2e/journeys/title32.mjs": 1,
+      "test/e2e/journeys/try.mjs": 21,
+      "test/e2e/journeys/typed-text.mjs": 7,
+      "test/e2e/lib/browser.mjs": 12,
+      "test/e2e/lib/invariants.mjs": 50,
+      "test/e2e/lib/look-pages.mjs": 1,
+      "test/e2e/lib/server.mjs": 2,
+      "test/e2e/run.mjs": 167,
+      "test/e2e/states.mjs": 22,
+      "test/fixtures/contrib-stubs/feedback-base.mjs": 7,
+      "test/lib/css.mjs": 37,
+      "test/lib/doc-checks.mjs": 11,
+      "test/lib/fake-dom.mjs": 85,
+      "test/lib/harness.mjs": 78,
+      "test/lib/js-strings.mjs": 19,
+      "test/lib/woff2-cmap.mjs": 18,
+      "test/needs.mjs": 376,
+      "test/probes.mjs": 86,
+      "test/promises.mjs": 73,
+      "test/run-conformance.mjs": 42,
+      "test/simulations.mjs": 72,
+      "test/test-all.mjs": 30,
+      "test/test-build-scripts.mjs": 19,
+      "test/test-contrib.mjs": 230,
+      "test/test-from-1.mjs": 25,
+      "test/test-guide-assets.mjs": 32,
+      "test/test-simulation-bench.mjs": 35,
+      "test/test-studio-units.mjs": 192,
+      "test/test-surfaces.mjs": 355,
+      "test/test-tokens.mjs": 45,
+      "test/verify-docs.mjs": 173,
+      "ui/studio/build.mjs": 8,
+      "ui/studio/src/actions.js": 11,
+      "ui/studio/src/banners.js": 3,
+      "ui/studio/src/bar-fit.js": 16,
+      "ui/studio/src/change-lines.js": 13,
+      "ui/studio/src/chrome.js": 55,
+      "ui/studio/src/components/ai-bridge.js": 14,
+      "ui/studio/src/components/ask-dialog.js": 3,
+      "ui/studio/src/components/call-details.js": 7,
+      "ui/studio/src/components/dialog.js": 3,
+      "ui/studio/src/components/doc-reader.js": 23,
+      "ui/studio/src/components/document-diff.js": 16,
+      "ui/studio/src/components/guide-drawer.js": 17,
+      "ui/studio/src/components/help-tip.js": 5,
+      "ui/studio/src/components/icons.js": 2,
+      "ui/studio/src/components/palette.js": 24,
+      "ui/studio/src/components/pills.js": 2,
+      "ui/studio/src/components/refusal.js": 7,
+      "ui/studio/src/components/tabs.js": 9,
+      "ui/studio/src/components/thing-anchor.js": 6,
+      "ui/studio/src/components/toast.js": 7,
+      "ui/studio/src/components/view-table.js": 49,
+      "ui/studio/src/diff.js": 11,
+      "ui/studio/src/docs.js": 13,
+      "ui/studio/src/dom.js": 13,
+      "ui/studio/src/envelope.js": 62,
+      "ui/studio/src/extensions.js": 26,
+      "ui/studio/src/failures.js": 2,
+      "ui/studio/src/feedback.js": 7,
+      "ui/studio/src/find-all.js": 18,
+      "ui/studio/src/focus.js": 4,
+      "ui/studio/src/fragment.js": 31,
+      "ui/studio/src/main.js": 37,
+      "ui/studio/src/markdown.js": 40,
+      "ui/studio/src/measure.js": 6,
+      "ui/studio/src/messages.js": 33,
+      "ui/studio/src/navigation.js": 26,
+      "ui/studio/src/overlays.js": 28,
+      "ui/studio/src/recorded.js": 6,
+      "ui/studio/src/render.js": 37,
+      "ui/studio/src/rpc.js": 49,
+      "ui/studio/src/screens/change-compare.js": 20,
+      "ui/studio/src/screens/change.js": 65,
+      "ui/studio/src/screens/docs.js": 35,
+      "ui/studio/src/screens/folder-actions.js": 12,
+      "ui/studio/src/screens/folder-all.js": 9,
+      "ui/studio/src/screens/folder-attention.js": 46,
+      "ui/studio/src/screens/folder-cards.js": 13,
+      "ui/studio/src/screens/folder-filter.js": 30,
+      "ui/studio/src/screens/folder-filters.js": 37,
+      "ui/studio/src/screens/folder-look.js": 19,
+      "ui/studio/src/screens/folder-model.js": 22,
+      "ui/studio/src/screens/folder-packages.js": 18,
+      "ui/studio/src/screens/folder-ways.js": 14,
+      "ui/studio/src/screens/folder.js": 38,
+      "ui/studio/src/screens/page0.js": 26,
+      "ui/studio/src/screens/runs-compare.js": 9,
+      "ui/studio/src/screens/runs-detail.js": 42,
+      "ui/studio/src/screens/runs-format.js": 32,
+      "ui/studio/src/screens/runs-trace.js": 40,
+      "ui/studio/src/screens/runs.js": 71,
+      "ui/studio/src/screens/thing-details.js": 45,
+      "ui/studio/src/screens/thing-drawer.js": 6,
+      "ui/studio/src/screens/thing-edit.js": 103,
+      "ui/studio/src/screens/thing-links.js": 10,
+      "ui/studio/src/screens/thing-middle.js": 72,
+      "ui/studio/src/screens/thing-tabs.js": 27,
+      "ui/studio/src/screens/thing-text.js": 61,
+      "ui/studio/src/screens/thing.js": 73,
+      "ui/studio/src/screens/try-actions.js": 7,
+      "ui/studio/src/screens/try-answer.js": 34,
+      "ui/studio/src/screens/try-fields.js": 31,
+      "ui/studio/src/screens/try-found.js": 10,
+      "ui/studio/src/screens/try-model.js": 48,
+      "ui/studio/src/screens/try-rail.js": 22,
+      "ui/studio/src/screens/try-request.js": 27,
+      "ui/studio/src/screens/try-run.js": 13,
+      "ui/studio/src/screens/try-save.js": 34,
+      "ui/studio/src/screens/try-tests.js": 41,
+      "ui/studio/src/screens/try-tool.js": 29,
+      "ui/studio/src/screens/try.js": 21,
+      "ui/studio/src/shell.js": 6,
+      "ui/studio/src/state.js": 17,
+      "ui/studio/src/titles.js": 22,
+      "ui/studio/src/write.js": 1,
+      "ui/tokens/build-tokens.mjs": 18,
+      "ui/tokens/contrast.mjs": 21
+    },
+    "withdrawn-options": {},
+    "workflow-audit": {},
+    "workflow-lint": {},
+    "workflow-timeout": {}
+  },
+  "exceptions": [
+    {
+      "check": "file-length",
+      "path": "scripts/check-rules.mjs",
+      "ceiling": 1,
+      "reason": "the list of checks is one table; the open-checks ratchet took it one line past 400"
+    },
+    {
+      "check": "file-length",
+      "path": "test/needs.mjs",
+      "ceiling": 1,
+      "reason": "one suite of 126 cases, one per need check, as test/probes.mjs"
+    },
+    {
+      "check": "types",
+      "path": "scripts/build-checks.mjs",
+      "ceiling": 69,
+      "reason": "untyped test or build JavaScript, as its neighbours: the index of checks grew a kind need"
+    },
+    {
+      "check": "types",
+      "path": "test/checks.mjs",
+      "ceiling": 63,
+      "reason": "untyped test or build JavaScript, as its neighbours: the index of checks grew a kind need"
+    },
+    {
+      "check": "types",
+      "path": "test/e2e/run.mjs",
+      "ceiling": 167,
+      "reason": "untyped test JavaScript, as its neighbours: test/e2e/states.mjs is the one list of states (53 states, 674 screens), and the journeys loops moved into declared states"
+    },
+    {
+      "check": "types",
+      "path": "test/e2e/states.mjs",
+      "ceiling": 22,
+      "reason": "untyped test JavaScript, as its neighbours: test/e2e/states.mjs is the one list of states (53 states, 674 screens), and the journeys loops moved into declared states"
+    },
+    {
+      "check": "types",
+      "path": "test/e2e/journeys/s1-portal.mjs",
+      "ceiling": 60,
+      "reason": "untyped test JavaScript, as its neighbours: test/e2e/states.mjs is the one list of states (53 states, 674 screens), and the journeys loops moved into declared states"
+    },
+    {
+      "check": "types",
+      "path": "test/e2e/journeys/s2-proposition.mjs",
+      "ceiling": 27,
+      "reason": "untyped test JavaScript, as its neighbours: test/e2e/states.mjs is the one list of states (53 states, 674 screens), and the journeys loops moved into declared states"
+    },
+    {
+      "check": "types",
+      "path": "test/e2e/journeys/s3-decision-sheet.mjs",
+      "ceiling": 24,
+      "reason": "untyped test JavaScript, as its neighbours: test/e2e/states.mjs is the one list of states (53 states, 674 screens), and the journeys loops moved into declared states"
+    },
+    {
+      "check": "types",
+      "path": "test/e2e/journeys/s4-panel.mjs",
+      "ceiling": 44,
+      "reason": "untyped test JavaScript, as its neighbours: test/e2e/states.mjs is the one list of states (53 states, 674 screens), and the journeys loops moved into declared states"
+    },
+    {
+      "check": "types",
+      "path": "test/e2e/lib/server.mjs",
+      "ceiling": 5,
+      "reason": "untyped test JavaScript, as its neighbours: test/e2e/states.mjs is the one list of states (53 states, 674 screens), and the journeys loops moved into declared states"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/test-contrib.mjs",
+      "ceiling": 13,
+      "reason": "sonarjs/code-eval: the script of studio-cothinker/panel.html is run in node:vm against the fake document of test/lib/fake-dom.mjs, as test/test-guide-assets.mjs runs the proposition sheet, so that its history cap and its second init are played, not read"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/examples.md",
+      "ceiling": 1,
+      "reason": "a page of the guide moved out of data/guide.change as it stands, printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/kind-choice.md",
+      "ceiling": 1,
+      "reason": "a page of the guide moved out of data/guide.change as it stands, printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/change-one-line/SKILL.md",
+      "ceiling": 1,
+      "reason": "a page of the guide moved out of data/guide.change as it stands, printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/configure-studio/SKILL.md",
+      "ceiling": 1,
+      "reason": "a page of the guide moved out of data/guide.change as it stands, printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/start/propose-adoption/SKILL.md",
+      "ceiling": 1,
+      "reason": "a page of the guide moved out of data/guide.change as it stands, printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/verify/pre-commit-and-review/SKILL.md",
+      "ceiling": 2,
+      "reason": "a page of the guide moved out of data/guide.change as it stands, printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/SKILL.md",
+      "ceiling": 1,
+      "reason": "a page of the guide moved out of data/guide.change as it stands, printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/work/run-a-work-ledger/SKILL.md",
+      "ceiling": 1,
+      "reason": "a page of the guide moved out of data/guide.change as it stands, printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/work/run-a-work-ledger/templates/DECISIONS.md",
+      "ceiling": 1,
+      "reason": "a template of the ledger runner: its {{#list}} and {{/list}} lines stand where markdownlint expects blank lines and table rows; the page is printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/work/run-a-work-ledger/templates/LEDGER.md",
+      "ceiling": 18,
+      "reason": "a template of the ledger runner: its {{#list}} and {{/list}} lines stand where markdownlint expects blank lines and table rows; the page is printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/work/run-a-work-ledger/templates/STATE.md",
+      "ceiling": 5,
+      "reason": "a template of the ledger runner: its {{#list}} and {{/list}} lines stand where markdownlint expects blank lines and table rows; the page is printed byte for byte in Annex B"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/work/run-a-work-ledger/templates/brief.md",
+      "ceiling": 4,
+      "reason": "a template of the ledger runner: its {{#list}} and {{/list}} lines stand where markdownlint expects blank lines and table rows; the page is printed byte for byte in Annex B"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/cases/format-grammar.mjs",
+      "ceiling": 8,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/test-surfaces.mjs",
+      "ceiling": 29,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "function-length",
+      "path": "test/test-surfaces.mjs",
+      "ceiling": 12,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here; the case of R04 not read plays the alias apply_write of the server as keep, print then yes; the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file"
+    },
+    {
+      "check": "no-shadow",
+      "path": "test/test-surfaces.mjs",
+      "ceiling": 16,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "src/core/facts.mjs",
+      "ceiling": 38,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "src/core/text-form.mjs",
+      "ceiling": 39,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here; the head lines and next: lines of an answer, and the print of change, keep and undo; `at <part>` prints the page, `--brief` replaces `--instructions`, `why` takes the rule alone; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "src/from-1/tools.mjs",
+      "ceiling": 9,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/apply/edits/pin.mjs",
+      "ceiling": 20,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/find.mjs",
+      "ceiling": 0,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/test.mjs",
+      "ceiling": 30,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/format-grammar.mjs",
+      "ceiling": 54,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "test/e2e/fixtures.mjs",
+      "ceiling": 49,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "test/probes.mjs",
+      "ceiling": 86,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here; the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file; the cases ported to the result members of Part 1 read JSON envelopes typed any, as the cases beside them; the cases ported from apply to change and keep, written as the rest of the file"
+    },
+    {
+      "check": "types",
+      "path": "test/test-surfaces.mjs",
+      "ceiling": 363,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here; raised by the cases of find in two layers; the cases ported to the result members of Part 1 read JSON envelopes typed any, as the cases beside them"
+    },
+    {
+      "check": "types",
+      "path": "ui/studio/src/markdown.js",
+      "ceiling": 40,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "ui/studio/src/screens/folder-attention.js",
+      "ceiling": 46,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "ui/studio/src/screens/folder-cards.js",
+      "ceiling": 13,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "ui/studio/src/screens/folder-look.js",
+      "ceiling": 19,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "ui/studio/src/screens/folder-model.js",
+      "ceiling": 22,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "types",
+      "path": "ui/studio/src/screens/folder.js",
+      "ceiling": 43,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here; raised by the cases of find in two layers"
+    },
+    {
+      "check": "dead-code",
+      "path": "test/run-conformance.mjs",
+      "ceiling": 4,
+      "reason": "the move to the 2.0 reader: the file takes the 2.0 forms and the answers on a partial state; measured at that move, it only goes down from here"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/reading-a-print/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape-this-folder/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/add-a-rule/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/add-a-way-of-working/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/bring-in-a-table/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4), as its sibling guide skills"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/correct-a-mistake/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/integrate-a-tool/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/move-rename-split/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/put-a-figure-in-a-table/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/structure-documents/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/shape/tidy-up/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/start/come-from-the-last-release/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/start/start-from-documents/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/start/start-from-nothing/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/verify/bring-in-a-package/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/verify/lock-down-for-end-users/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/verify/test-a-lock/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/work/delegate-to-branches/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/work/keep-a-journal/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/speaking-and-consent/SKILL.md",
+      "ceiling": 1,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "markdown",
+      "path": "examples/mountain-hut/reception/pricing-tools/SKILL.md",
+      "ceiling": 2,
+      "reason": "in the 2.0 form the field block (`Use when: (followed only)`, `Follows:`) stands directly under its heading, which markdownlint MD022 counts (format 3.4)"
+    },
+    {
+      "check": "types",
+      "path": "contrib/find-bm25f.mjs",
+      "ceiling": 55,
+      "reason": "untyped JavaScript or Python as its neighbours: the reader of four kinds maps an information object with a Table: line back to the word table for the consumers that print it"
+    },
+    {
+      "check": "types",
+      "path": "test/test-studio-units.mjs",
+      "ceiling": 213,
+      "reason": "untyped JavaScript or Python as its neighbours: the reader of four kinds maps an information object with a Table: line back to the word table for the consumers that print it; and the Studio units of find (the find rows with label, title, matched and the first line), untyped as the rest of the file; the cases ported to the result members of Part 1 read JSON envelopes typed any, as the cases beside them"
+    },
+    {
+      "check": "types",
+      "path": "ui/studio/src/envelope.js",
+      "ceiling": 65,
+      "reason": "untyped JavaScript or Python as its neighbours: the reader of four kinds maps an information object with a Table: line back to the word table for the consumers that print it"
+    },
+    {
+      "check": "file-length",
+      "path": "test/test-from-1.mjs",
+      "ceiling": 1,
+      "reason": "one suite for the one converter, as program section 9 is one section; the line 1 folder, the print and the yes, tools, texts and the pins of the last step added six cases, and the helpers left for test/lib/from-1.mjs"
+    },
+    {
+      "check": "markdown",
+      "path": "assets/guide/pages/AGENTS.md",
+      "ceiling": 1,
+      "reason": "the guide ships as a BASE folder, so its root face carries the head line `BASE: 2.0.` directly under its title (format 3.7), which markdownlint MD022 counts"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "assets/guide/pages/work/run-a-work-ledger/prog.mjs",
+      "ceiling": 11,
+      "reason": "assets/guide/prog.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/prog.mjs"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs",
+      "ceiling": 9,
+      "reason": "assets/guide/render-decision-sheet.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/render-decision-sheet.mjs"
+    },
+    {
+      "check": "complexity",
+      "path": "assets/guide/pages/work/run-a-work-ledger/prog.mjs",
+      "ceiling": 10,
+      "reason": "assets/guide/prog.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/prog.mjs"
+    },
+    {
+      "check": "complexity",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs",
+      "ceiling": 7,
+      "reason": "assets/guide/render-decision-sheet.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/render-decision-sheet.mjs"
+    },
+    {
+      "check": "dead-code",
+      "path": "assets/guide/pages/work/run-a-work-ledger/prog.mjs",
+      "ceiling": 4,
+      "reason": "assets/guide/prog.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/prog.mjs; patternsOverlap is read by test/cases/cross-cutting-rulings.mjs"
+    },
+    {
+      "check": "dead-code",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs",
+      "ceiling": 6,
+      "reason": "assets/guide/render-decision-sheet.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/render-decision-sheet.mjs"
+    },
+    {
+      "check": "duplication",
+      "path": "assets/guide/pages/work/run-a-work-ledger/prog.mjs",
+      "ceiling": 13,
+      "reason": "assets/guide/prog.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/prog.mjs"
+    },
+    {
+      "check": "duplication",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs",
+      "ceiling": 13,
+      "reason": "assets/guide/render-decision-sheet.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/render-decision-sheet.mjs"
+    },
+    {
+      "check": "duplication",
+      "path": "assets/guide/pages/start/propose-adoption/proposition.html",
+      "ceiling": 29,
+      "reason": "assets/guide/proposition.html moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/proposition.html"
+    },
+    {
+      "check": "file-length",
+      "path": "assets/guide/pages/work/run-a-work-ledger/prog.mjs",
+      "ceiling": 1,
+      "reason": "assets/guide/prog.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/prog.mjs"
+    },
+    {
+      "check": "file-length",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs",
+      "ceiling": 1,
+      "reason": "assets/guide/render-decision-sheet.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/render-decision-sheet.mjs"
+    },
+    {
+      "check": "function-length",
+      "path": "assets/guide/pages/work/run-a-work-ledger/prog.mjs",
+      "ceiling": 7,
+      "reason": "assets/guide/prog.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/prog.mjs"
+    },
+    {
+      "check": "function-length",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs",
+      "ceiling": 4,
+      "reason": "assets/guide/render-decision-sheet.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/render-decision-sheet.mjs"
+    },
+    {
+      "check": "lint",
+      "path": "assets/guide/pages/work/run-a-work-ledger/prog.mjs",
+      "ceiling": 2,
+      "reason": "assets/guide/prog.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/prog.mjs"
+    },
+    {
+      "check": "no-shadow",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs",
+      "ceiling": 1,
+      "reason": "assets/guide/render-decision-sheet.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/render-decision-sheet.mjs"
+    },
+    {
+      "check": "sonarjs",
+      "path": "assets/guide/pages/work/run-a-work-ledger/prog.mjs",
+      "ceiling": 8,
+      "reason": "assets/guide/prog.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/prog.mjs"
+    },
+    {
+      "check": "sonarjs",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs",
+      "ceiling": 4,
+      "reason": "assets/guide/render-decision-sheet.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/render-decision-sheet.mjs"
+    },
+    {
+      "check": "types",
+      "path": "assets/guide/pages/work/run-a-work-ledger/prog.mjs",
+      "ceiling": 323,
+      "reason": "assets/guide/prog.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/prog.mjs"
+    },
+    {
+      "check": "types",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs",
+      "ceiling": 235,
+      "reason": "assets/guide/render-decision-sheet.mjs moved by git mv, bytes unchanged, into the guide folder at the place the guide installs it, so that the folder that ships is the guide whole; the ceiling is the one the file had at assets/guide/render-decision-sheet.mjs"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/consent/check.mjs",
+      "ceiling": 12,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/gitbind.mjs",
+      "ceiling": 1,
+      "reason": "the agreed-state layer, new code: a store or a step machine is one table of steps, each making at most one call of the port so that the model checker of test/consent/ explores it; split, the order the checker reads would be hidden"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/plain.mjs",
+      "ceiling": 1,
+      "reason": "the agreed-state layer, new code: a store or a step machine is one table of steps, each making at most one call of the port so that the model checker of test/consent/ explores it; split, the order the checker reads would be hidden"
+    },
+    {
+      "check": "complexity",
+      "path": "test/cases/consent-crash.mjs",
+      "ceiling": 1,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "complexity",
+      "path": "test/consent/check.mjs",
+      "ceiling": 3,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "scripts/extract-data.mjs",
+      "ceiling": 7,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/fsport.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/gitbind.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/plain.mjs",
+      "ceiling": 1,
+      "reason": "the agreed-state layer, new code: a store or a step machine is one table of steps, each making at most one call of the port so that the model checker of test/consent/ explores it; split, the order the checker reads would be hidden"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/cases/agreed-state.mjs",
+      "ceiling": 1,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/cases/consent-crash.mjs",
+      "ceiling": 1,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/consent/check.mjs",
+      "ceiling": 3,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "function-length",
+      "path": "src/core/consent.mjs",
+      "ceiling": 1,
+      "reason": "the agreed-state layer, new code: a store or a step machine is one table of steps, each making at most one call of the port so that the model checker of test/consent/ explores it; split, the order the checker reads would be hidden"
+    },
+    {
+      "check": "function-length",
+      "path": "src/core/gitbind.mjs",
+      "ceiling": 2,
+      "reason": "the agreed-state layer, new code: a store or a step machine is one table of steps, each making at most one call of the port so that the model checker of test/consent/ explores it; split, the order the checker reads would be hidden"
+    },
+    {
+      "check": "function-length",
+      "path": "src/core/plain.mjs",
+      "ceiling": 2,
+      "reason": "the agreed-state layer, new code: a store or a step machine is one table of steps, each making at most one call of the port so that the model checker of test/consent/ explores it; split, the order the checker reads would be hidden"
+    },
+    {
+      "check": "function-length",
+      "path": "test/consent/check.mjs",
+      "ceiling": 2,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "file-length",
+      "path": "src/core/consent.mjs",
+      "ceiling": 1,
+      "reason": "the agreed-state layer, new code: a store or a step machine is one table of steps, each making at most one call of the port so that the model checker of test/consent/ explores it; split, the order the checker reads would be hidden"
+    },
+    {
+      "check": "file-length",
+      "path": "src/core/gitbind.mjs",
+      "ceiling": 1,
+      "reason": "the agreed-state layer, new code: a store or a step machine is one table of steps, each making at most one call of the port so that the model checker of test/consent/ explores it; split, the order the checker reads would be hidden"
+    },
+    {
+      "check": "file-length",
+      "path": "test/cases/agreed-state.mjs",
+      "ceiling": 1,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "file-length",
+      "path": "test/promises.mjs",
+      "ceiling": 1,
+      "reason": "promise C12 reads the rows of data/platforms.tsv"
+    },
+    {
+      "check": "types",
+      "path": "scripts/extract-data.mjs",
+      "ceiling": 78,
+      "reason": "data/platforms.tsv is taken from data/ and compared with Annex C.8 of the program text"
+    },
+    {
+      "check": "types",
+      "path": "src/core/agreed.mjs",
+      "ceiling": 74,
+      "reason": "the agreed-state layer, new code: its steps keep their locals in one object L and take the port and the store as plain objects, untyped; the JSDoc types follow once the interface that keep and undo call is fixed"
+    },
+    {
+      "check": "types",
+      "path": "src/core/commit.mjs",
+      "ceiling": 41,
+      "reason": "every call of git goes through gitSession of src/core/git.mjs (hooks disabled, GIT_* removed), whose answers are untyped spawnSync results"
+    },
+    {
+      "check": "types",
+      "path": "src/core/consent.mjs",
+      "ceiling": 214,
+      "reason": "the agreed-state layer, new code: its steps keep their locals in one object L and take the port and the store as plain objects, untyped; the JSDoc types follow once the interface that keep and undo call is fixed; the steps of the layer under consent (undone store, return after a tool, tests of step 1, syncs) take (L, fs) untyped, as every step of the machine does"
+    },
+    {
+      "check": "types",
+      "path": "src/core/fsport.mjs",
+      "ceiling": 67,
+      "reason": "the agreed-state layer, new code: its steps keep their locals in one object L and take the port and the store as plain objects, untyped; the JSDoc types follow once the interface that keep and undo call is fixed; append and readNoFollow of the disk port, untyped as the port's other methods; probeLinks says a side store that is no folder, written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "src/core/git.mjs",
+      "ceiling": 35,
+      "reason": "every call of git goes through gitSession of src/core/git.mjs (hooks disabled, GIT_* removed), whose answers are untyped spawnSync results; the registers, the French table and the next: lines: untyped parameters of the new cases and helpers, as the file's others"
+    },
+    {
+      "check": "types",
+      "path": "src/core/gitbind.mjs",
+      "ceiling": 125,
+      "reason": "the agreed-state layer, new code: its steps keep their locals in one object L and take the port and the store as plain objects, untyped; the JSDoc types follow once the interface that keep and undo call is fixed"
+    },
+    {
+      "check": "types",
+      "path": "src/core/met.mjs",
+      "ceiling": 16,
+      "reason": "the agreed-state layer, new code: its steps keep their locals in one object L and take the port and the store as plain objects, untyped; the JSDoc types follow once the interface that keep and undo call is fixed"
+    },
+    {
+      "check": "types",
+      "path": "src/core/plain.mjs",
+      "ceiling": 63,
+      "reason": "the agreed-state layer, new code: its steps keep their locals in one object L and take the port and the store as plain objects, untyped; the JSDoc types follow once the interface that keep and undo call is fixed"
+    },
+    {
+      "check": "types",
+      "path": "src/core/run-store.mjs",
+      "ceiling": 5,
+      "reason": "every call of git goes through gitSession of src/core/git.mjs (hooks disabled, GIT_* removed), whose answers are untyped spawnSync results"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/apply/result.mjs",
+      "ceiling": 11,
+      "reason": "every call of git goes through gitSession of src/core/git.mjs (hooks disabled, GIT_* removed), whose answers are untyped spawnSync results"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/agreed-state.mjs",
+      "ceiling": 67,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/consent-crash.mjs",
+      "ceiling": 22,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/consent-model.mjs",
+      "ceiling": 2,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "types",
+      "path": "test/consent/check.mjs",
+      "ceiling": 96,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "types",
+      "path": "test/consent/crashrun.mjs",
+      "ceiling": 2,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "types",
+      "path": "test/consent/memfs.mjs",
+      "ceiling": 54,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them; append of the model file system, untyped as its other methods"
+    },
+    {
+      "check": "types",
+      "path": "test/consent/release.mjs",
+      "ceiling": 7,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "types",
+      "path": "test/consent/volume-exfat.mjs",
+      "ceiling": 7,
+      "reason": "the model checker and the crash tests of the agreed state, ported from a prototype with its three scenarios: one search over every interleaving, its invariants written as the prototype wrote them"
+    },
+    {
+      "check": "types",
+      "path": "test/lib/harness.mjs",
+      "ceiling": 83,
+      "reason": "the cases of the agreed state (CH05, CH24, CH28, CH31) and the private HOME of the harness, untyped as the rest of the file; the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file"
+    },
+    {
+      "check": "types",
+      "path": "test/needs.mjs",
+      "ceiling": 381,
+      "reason": "the cases of the agreed state (CH05, CH24, CH28, CH31) and the private HOME of the harness, untyped as the rest of the file; and the cases of find in two layers (RT12, RT13, RT15, RT16, B2-K10, B2-S08), untyped as the rest of the file; and the case of the audit record of the server (C10, RT22); and the cases of change, keep and undo through preview, write and previewAndWrite (CH04b, CH09, B2-V31, B2-V34, B2-P08); the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file; the registers, the French table and the next: lines: untyped parameters of the new cases and helpers, as the file's others; RT21 and KN13 read JSON answers of the program, typed any; the cases ported from apply to change and keep, written as the rest of the file"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/ops/find/score-1.mjs",
+      "ceiling": 2,
+      "reason": "the finder score-1 written as its rules read, one function per rule set and order, so that a reader checks it against the text clause by clause"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/bench/replay-find.mjs",
+      "ceiling": 0,
+      "reason": "untyped test JavaScript, as its neighbours: the cases of find in two layers and the gate of finding"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/cases/find-two-layers.mjs",
+      "ceiling": 1,
+      "reason": "untyped test JavaScript, as its neighbours: the cases of find in two layers and the gate of finding"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/find/things.mjs",
+      "ceiling": 1,
+      "reason": "the finder score-1 written as its rules read, one function per rule set and order, so that a reader checks it against the text clause by clause"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/find/words-1.mjs",
+      "ceiling": 2,
+      "reason": "the finder score-1 written as its rules read, one function per rule set and order, so that a reader checks it against the text clause by clause"
+    },
+    {
+      "check": "complexity",
+      "path": "test/bench/replay-find.mjs",
+      "ceiling": 0,
+      "reason": "untyped test JavaScript, as its neighbours: the cases of find in two layers and the gate of finding"
+    },
+    {
+      "check": "complexity",
+      "path": "test/cases/find-two-layers.mjs",
+      "ceiling": 1,
+      "reason": "untyped test JavaScript, as its neighbours: the cases of find in two layers and the gate of finding"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/find/things.mjs",
+      "ceiling": 1,
+      "reason": "the finder score-1 written as its rules read, one function per rule set and order, so that a reader checks it against the text clause by clause"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/find/words-1.mjs",
+      "ceiling": 1,
+      "reason": "the finder score-1 written as its rules read, one function per rule set and order, so that a reader checks it against the text clause by clause"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/bench/replay-find.mjs",
+      "ceiling": 0,
+      "reason": "untyped test JavaScript, as its neighbours: the cases of find in two layers and the gate of finding"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/cases/find-two-layers.mjs",
+      "ceiling": 1,
+      "reason": "untyped test JavaScript, as its neighbours: the cases of find in two layers and the gate of finding"
+    },
+    {
+      "check": "function-length",
+      "path": "src/ops/find/fold.mjs",
+      "ceiling": 1,
+      "reason": "the finder score-1 written as its rules read, one function per rule set and order, so that a reader checks it against the text clause by clause"
+    },
+    {
+      "check": "function-length",
+      "path": "src/ops/find/score-1.mjs",
+      "ceiling": 1,
+      "reason": "the finder score-1 written as its rules read, one function per rule set and order, so that a reader checks it against the text clause by clause"
+    },
+    {
+      "check": "function-length",
+      "path": "src/ops/find/things.mjs",
+      "ceiling": 1,
+      "reason": "the finder score-1 written as its rules read, one function per rule set and order, so that a reader checks it against the text clause by clause"
+    },
+    {
+      "check": "function-length",
+      "path": "src/ops/find/words-1.mjs",
+      "ceiling": 2,
+      "reason": "the finder score-1 written as its rules read, one function per rule set and order, so that a reader checks it against the text clause by clause"
+    },
+    {
+      "check": "types",
+      "path": "src/server/export.mjs",
+      "ceiling": 10,
+      "reason": "the export records the five calls of the full list that Studio makes; the list is exported for the unit case that holds the two equal"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/find-two-layers.mjs",
+      "ceiling": 37,
+      "reason": "untyped test JavaScript, as its neighbours: the cases of find in two layers and the gate of finding"
+    },
+    {
+      "check": "types",
+      "path": "ui/studio/src/find-all.js",
+      "ceiling": 22,
+      "reason": "Studio calls find with options its screens still use"
+    },
+    {
+      "check": "types",
+      "path": "ui/studio/src/screens/try-model.js",
+      "ceiling": 49,
+      "reason": "Studio calls find with options its screens still use"
+    },
+    {
+      "check": "dead-code",
+      "path": "src/server/export.mjs",
+      "ceiling": 2,
+      "reason": "the export records the five calls of the full list and the call of facts of a thing that Studio makes; each list is exported for the unit case that holds the two equal"
+    },
+    {
+      "check": "dead-code",
+      "path": "ui/studio/src/screens/folder.js",
+      "ceiling": 3,
+      "reason": "Studio calls find with options its screens still use"
+    },
+    {
+      "check": "dead-code",
+      "path": "src/core/git.mjs",
+      "ceiling": 2,
+      "reason": "revParseTopLevel served find --changed alone, which 2.0 withdrew"
+    },
+    {
+      "check": "dead-code",
+      "path": "ui/studio/src/find-all.js",
+      "ceiling": 3,
+      "reason": "Studio calls find with options its screens still use"
+    },
+    {
+      "check": "types",
+      "path": "src/cli.mjs",
+      "ceiling": 94,
+      "reason": "the command line reads the text of --edits and standard input once for change, keep and start; the operations change, keep, undo and start stand on the command line beside the server options, untyped as the rest of the file"
+    },
+    {
+      "check": "types",
+      "path": "src/server/allowances.mjs",
+      "ceiling": 0,
+      "reason": "the server (allowance file, audit record, pin, folders, both protocol eras, loopback or socket bind), untyped as the rest of the server; most counts are the argument of RefusalError, whose JSDoc infers null"
+    },
+    {
+      "check": "types",
+      "path": "src/server/audit.mjs",
+      "ceiling": 1,
+      "reason": "the server (allowance file, audit record, pin, folders, both protocol eras, loopback or socket bind), untyped as the rest of the server; most counts are the argument of RefusalError, whose JSDoc infers null"
+    },
+    {
+      "check": "types",
+      "path": "src/server/bind.mjs",
+      "ceiling": 0,
+      "reason": "the server (allowance file, audit record, pin, folders, both protocol eras, loopback or socket bind), untyped as the rest of the server; most counts are the argument of RefusalError, whose JSDoc infers null"
+    },
+    {
+      "check": "types",
+      "path": "src/server/core.mjs",
+      "ceiling": 73,
+      "reason": "the server (allowance file, audit record, pin, folders, both protocol eras, loopback or socket bind), untyped as the rest of the server; most counts are the argument of RefusalError, whose JSDoc infers null; runOverServer passes the server's runOptions to OPERATION_CALLS.run, a member CallContext does not declare, so that the server's run takes the form and next lines of the command line"
+    },
+    {
+      "check": "types",
+      "path": "src/server/http.mjs",
+      "ceiling": 33,
+      "reason": "the server (allowance file, audit record, pin, folders, both protocol eras, loopback or socket bind), untyped as the rest of the server; most counts are the argument of RefusalError, whose JSDoc infers null"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/server-protocol-eras.mjs",
+      "ceiling": 35,
+      "reason": "the server (allowance file, audit record, pin, folders, both protocol eras, loopback or socket bind), untyped as the rest of the server; most counts are the argument of RefusalError, whose JSDoc infers null; the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file; the cases ported to the result members of Part 1 read JSON envelopes typed any, as the cases beside them; the value as the argument of R01 form in one more assertion"
+    },
+    {
+      "check": "types",
+      "path": "ui/studio/src/screens/try-answer.js",
+      "ceiling": 34,
+      "reason": "the Try screen says R06 no allowance with the line to add, untyped as the rest of the screen; Studio shows the line that would allow a tool and reads a refusal of the run clause by its members, as the rest of the page; the run answer is read in the members of Part 1 (closure, allowance as an object), untyped as the rest of the screen"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/core/inforce.mjs",
+      "ceiling": 1,
+      "reason": "new code: the agreed set and the state in force, from the facts of the disk and of K"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/core/print.mjs",
+      "ceiling": 4,
+      "reason": "new code: the text form of change, keep and undo, one line per member in the order the program text gives"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/core/witness.mjs",
+      "ceiling": 1,
+      "reason": "the witness v3 of a proposal beside the v2 witnesses that apply and run keep"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/ops/change.mjs",
+      "ceiling": 14,
+      "reason": "new code: the print of change in the order the program text gives, one member per line of the print, and the unified hunks of the member patch"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/ops/keep.mjs",
+      "ceiling": 1,
+      "reason": "new code: keep and its four outcomes over the layer under consent, the replay test, the pages exempt from the disk test and the one target of a case-only rename"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/ops/undo.mjs",
+      "ceiling": 1,
+      "reason": "new code: undo, undo --list and undo --drop over the undone store and the replaced manifests"
+    },
+    {
+      "check": "complexity",
+      "path": "src/cli.mjs",
+      "ceiling": 4,
+      "reason": "the command line reads the text of --edits and standard input once for change, keep and start"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/envelope.mjs",
+      "ceiling": 2,
+      "reason": "the members head and next of an envelope, present where an answer has one"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/inforce.mjs",
+      "ceiling": 2,
+      "reason": "new code: the agreed set and the state in force, from the facts of the disk and of K"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/print.mjs",
+      "ceiling": 3,
+      "reason": "new code: the text form of change, keep and undo, one line per member in the order the program text gives"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/change.mjs",
+      "ceiling": 4,
+      "reason": "new code: the print of change in the order the program text gives, one member per line of the print, and the unified hunks of the member patch"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/keep.mjs",
+      "ceiling": 1,
+      "reason": "new code: keep and its four outcomes over the layer under consent, the replay test, the pages exempt from the disk test and the one target of a case-only rename"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/proposal.mjs",
+      "ceiling": 3,
+      "reason": "new code: the proposed state from its six sources, its pages, its two lists and the ratchet, shared by change and keep"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/undo.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/cli.mjs",
+      "ceiling": 3,
+      "reason": "the command line reads the text of --edits and standard input once for change, keep and start"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/inforce.mjs",
+      "ceiling": 2,
+      "reason": "new code: the agreed set and the state in force, from the facts of the disk and of K"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/print.mjs",
+      "ceiling": 1,
+      "reason": "new code: the text form of change, keep and undo, one line per member in the order the program text gives"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/change.mjs",
+      "ceiling": 5,
+      "reason": "new code: the print of change in the order the program text gives, one member per line of the print, and the unified hunks of the member patch"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/keep.mjs",
+      "ceiling": 0,
+      "reason": "new code: keep and its four outcomes over the layer under consent, the replay test, the pages exempt from the disk test and the one target of a case-only rename"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/proposal.mjs",
+      "ceiling": 2,
+      "reason": "new code: the proposed state from its six sources, its pages, its two lists and the ratchet, shared by change and keep"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/undo.mjs",
+      "ceiling": 1,
+      "reason": "new code: undo, undo --list and undo --drop over the undone store and the replaced manifests"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/needs.mjs",
+      "ceiling": 2,
+      "reason": "the write path through change and keep, the cases of CH04b, CH09, B2-V31, B2-V34 and B2-P08 rewritten to their answer; the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file"
+    },
+    {
+      "check": "function-length",
+      "path": "src/ops/keep.mjs",
+      "ceiling": 1,
+      "reason": "new code: keep and its four outcomes over the layer under consent, the replay test, the pages exempt from the disk test and the one target of a case-only rename"
+    },
+    {
+      "check": "function-length",
+      "path": "src/ops/proposal.mjs",
+      "ceiling": 1,
+      "reason": "new code: the proposed state from its six sources, its pages, its two lists and the ratchet, shared by change and keep"
+    },
+    {
+      "check": "function-length",
+      "path": "src/ops/undo.mjs",
+      "ceiling": 1,
+      "reason": "new code: undo, undo --list and undo --drop over the undone store and the replaced manifests"
+    },
+    {
+      "check": "function-length",
+      "path": "test/needs.mjs",
+      "ceiling": 1,
+      "reason": "the write path through change and keep, the cases of CH04b, CH09, B2-V31, B2-V34 and B2-P08 rewritten to their answer"
+    },
+    {
+      "check": "file-length",
+      "path": "test/lib/harness.mjs",
+      "ceiling": 1,
+      "reason": "the harness gives a copy its first agreement"
+    },
+    {
+      "check": "types",
+      "path": "src/core/envelope.mjs",
+      "ceiling": 19,
+      "reason": "the members head and next of an envelope, present where an answer has one; the registers, the French table and the next: lines: untyped parameters of the new cases and helpers, as the file's others"
+    },
+    {
+      "check": "types",
+      "path": "src/core/inforce.mjs",
+      "ceiling": 2,
+      "reason": "new code: the agreed set and the state in force, from the facts of the disk and of K"
+    },
+    {
+      "check": "types",
+      "path": "src/core/witness.mjs",
+      "ceiling": 10,
+      "reason": "the witness v3 of a proposal beside the v2 witnesses that apply and run keep"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/apply/context.mjs",
+      "ceiling": 7,
+      "reason": "the engine reads its lines against the state in force, a partial state included"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/change.mjs",
+      "ceiling": 11,
+      "reason": "new code: the print of change in the order the program text gives, one member per line of the print, and the unified hunks of the member patch"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/index.mjs",
+      "ceiling": 4,
+      "reason": "the calls of change, keep, undo, start and the aliases apply and apply_write of the server; the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours; the call of connect, typed as the call of start"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/keep.mjs",
+      "ceiling": 1,
+      "reason": "new code: keep and its four outcomes over the layer under consent, the replay test, the pages exempt from the disk test and the one target of a case-only rename"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/lookup.mjs",
+      "ceiling": 1,
+      "reason": "new code: the lookups answer on the state in force"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/proposal.mjs",
+      "ceiling": 8,
+      "reason": "new code: the proposed state from its six sources, its pages, its two lists and the ratchet, shared by change and keep"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/start.mjs",
+      "ceiling": 1,
+      "reason": "new code: start spells the edit line and answers as change --edits"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/undo.mjs",
+      "ceiling": 4,
+      "reason": "new code: undo, undo --list and undo --drop over the undone store and the replaced manifests"
+    },
+    {
+      "check": "sonarjs",
+      "path": "scripts/bench/play.mjs",
+      "ceiling": 1,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "sonarjs",
+      "path": "scripts/extract-data.mjs",
+      "ceiling": 12,
+      "reason": "the program text gains the count words to ninety-nine and the tables of the run clause, as the rest of the script; the registers, the French table and the next: lines: the register checks of extract-data (regular expressions of the counted sentences of C.3 and C.4)"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/core/text-form.mjs",
+      "ceiling": 3,
+      "reason": "`at <part>` prints the page, `--brief` replaces `--instructions`, `why` takes the rule alone; written as its neighbours"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/core/wrote.mjs",
+      "ceiling": 1,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/ops/at/one.mjs",
+      "ceiling": 1,
+      "reason": "`at <part>` prints the page, `--brief` replaces `--instructions`, `why` takes the rule alone; written as its neighbours"
+    },
+    {
+      "check": "sonarjs",
+      "path": "src/ops/test/examples.mjs",
+      "ceiling": 2,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/cases/packages-check.mjs",
+      "ceiling": 0,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file"
+    },
+    {
+      "check": "sonarjs",
+      "path": "ui/studio/src/screens/try-answer.js",
+      "ceiling": 2,
+      "reason": "Studio shows the line that would allow a tool and reads a refusal of the run clause by its members, as the rest of the page"
+    },
+    {
+      "check": "complexity",
+      "path": "scripts/bench/answers.mjs",
+      "ceiling": 1,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "complexity",
+      "path": "scripts/bench/play.mjs",
+      "ceiling": 1,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "complexity",
+      "path": "scripts/bench/scenarios.mjs",
+      "ceiling": 1,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/tool-script.mjs",
+      "ceiling": 1,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/wrote.mjs",
+      "ceiling": 1,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/allow.mjs",
+      "ceiling": 1,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/at/one.mjs",
+      "ceiling": 1,
+      "reason": "`at <part>` prints the page, `--brief` replaces `--instructions`, `why` takes the rule alone; written as its neighbours"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/check/packages.mjs",
+      "ceiling": 1,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/test/examples.mjs",
+      "ceiling": 1,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "complexity",
+      "path": "ui/studio/src/cli-command.js",
+      "ceiling": 1,
+      "reason": "Studio shows the line that would allow a tool and reads a refusal of the run clause by its members, as the rest of the page"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "scripts/bench/answers.mjs",
+      "ceiling": 1,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "scripts/bench/play.mjs",
+      "ceiling": 4,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "scripts/bench/run-store.mjs",
+      "ceiling": 1,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "scripts/bench/scenarios.mjs",
+      "ceiling": 1,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/wrote.mjs",
+      "ceiling": 2,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/allow.mjs",
+      "ceiling": 1,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/at/one.mjs",
+      "ceiling": 1,
+      "reason": "`at <part>` prints the page, `--brief` replaces `--instructions`, `why` takes the rule alone; written as its neighbours"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/check/packages.mjs",
+      "ceiling": 1,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "ui/studio/src/cli-command.js",
+      "ceiling": 1,
+      "reason": "Studio shows the line that would allow a tool and reads a refusal of the run clause by its members, as the rest of the page"
+    },
+    {
+      "check": "function-length",
+      "path": "scripts/bench/answers.mjs",
+      "ceiling": 1,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "function-length",
+      "path": "scripts/bench/play.mjs",
+      "ceiling": 1,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "function-length",
+      "path": "scripts/bench/sandbox.mjs",
+      "ceiling": 1,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "function-length",
+      "path": "src/core/tool-script.mjs",
+      "ceiling": 1,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "function-length",
+      "path": "src/ops/check/packages.mjs",
+      "ceiling": 1,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "scripts/bench/answers.mjs",
+      "ceiling": 6,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "types",
+      "path": "scripts/bench/bench-test.mjs",
+      "ceiling": 32,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "types",
+      "path": "scripts/bench/play.mjs",
+      "ceiling": 74,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "types",
+      "path": "scripts/bench/run-store.mjs",
+      "ceiling": 31,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "types",
+      "path": "scripts/bench/sandbox.mjs",
+      "ceiling": 10,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "types",
+      "path": "scripts/bench/scenarios.mjs",
+      "ceiling": 11,
+      "reason": "the six bench options left `test` for the bench tool under scripts/bench/, whose code moved there as it was"
+    },
+    {
+      "check": "types",
+      "path": "simulations/walks.mjs",
+      "ceiling": 34,
+      "reason": "the walks give the allowance line and the values by name, as the rest of the file"
+    },
+    {
+      "check": "types",
+      "path": "src/core/allowances.mjs",
+      "ceiling": 17,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "src/core/config.mjs",
+      "ceiling": 69,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours; the registers, the French table and the next: lines: untyped parameters of the new cases and helpers, as the file's others"
+    },
+    {
+      "check": "types",
+      "path": "src/core/run-clause.mjs",
+      "ceiling": 18,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "src/core/wrote.mjs",
+      "ceiling": 2,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/allow.mjs",
+      "ceiling": 9,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/at/one.mjs",
+      "ceiling": 0,
+      "reason": "`at <part>` prints the page, `--brief` replaces `--instructions`, `why` takes the rule alone; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/at/several.mjs",
+      "ceiling": 2,
+      "reason": "`at <part>` prints the page, `--brief` replaces `--instructions`, `why` takes the rule alone; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/at/texts.mjs",
+      "ceiling": 3,
+      "reason": "`at <part>` prints the page, `--brief` replaces `--instructions`, `why` takes the rule alone; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/check/packages.mjs",
+      "ceiling": 14,
+      "reason": "the run clause, the allowance lines and `allow` (promise T16), values by name, the private copy of a tool's code, `wrote:` and `check --packages`; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "src/ops/why.mjs",
+      "ceiling": 16,
+      "reason": "`at <part>` prints the page, `--brief` replaces `--instructions`, `why` takes the rule alone; written as its neighbours"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/core-modules.mjs",
+      "ceiling": 12,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file; the registers, the French table and the next: lines: untyped parameters of the new cases and helpers, as the file's others"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/at-why.mjs",
+      "ceiling": 15,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/packages-check.mjs",
+      "ceiling": 19,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/run-coverage-allowances.mjs",
+      "ceiling": 13,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file; the cases ported to the result members of Part 1 read JSON envelopes typed any, as the cases beside them"
+    },
+    {
+      "check": "types",
+      "path": "test/simulations.mjs",
+      "ceiling": 72,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file; the cases ported to the result members of Part 1 read JSON envelopes typed any, as the cases beside them; the cases ported from apply to change and keep, written as the rest of the file"
+    },
+    {
+      "check": "types",
+      "path": "test/verify-docs.mjs",
+      "ceiling": 176,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file; the checks of START-HERE, the quickstart and the examples on the 2.0 pages"
+    },
+    {
+      "check": "duplication",
+      "path": "test/cases/operations.mjs",
+      "ceiling": 23,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file; the helpers of the case suites (the program called with --json, the options a server starts with) copied from one suite to the next, as operations and packages-check already do; cli-withdrawn and server-tools stand beside server-protocol-eras"
+    },
+    {
+      "check": "duplication",
+      "path": "test/cases/packages-check.mjs",
+      "ceiling": 11,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file"
+    },
+    {
+      "check": "duplication",
+      "path": "test/cases/server-hardening.mjs",
+      "ceiling": 0,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file"
+    },
+    {
+      "check": "types",
+      "path": "test/promises.mjs",
+      "ceiling": 75,
+      "reason": "the cases of the run clause, allowance lines, values by name, the bench tool and the server's allowance file, written as the rest of the file; the case of D1 reads the rows of kernels.tsv"
+    },
+    {
+      "check": "complexity",
+      "path": "scripts/extract-data.mjs",
+      "ceiling": 6,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "test/test-build-scripts.mjs",
+      "ceiling": 1,
+      "reason": "the registers, the French table and the next: lines: the case of the register rules of extract-data"
+    },
+    {
+      "check": "types",
+      "path": "src/core/lock.mjs",
+      "ceiling": 12,
+      "reason": "the registers, the French table and the next: lines: untyped parameters of the new cases and helpers, as the file's others"
+    },
+    {
+      "check": "types",
+      "path": "test/test-build-scripts.mjs",
+      "ceiling": 19,
+      "reason": "the registers, the French table and the next: lines: untyped parameters of the new cases and helpers, as the file's others"
+    },
+    {
+      "check": "markdown",
+      "path": "specs/program.md",
+      "ceiling": 139,
+      "reason": "the program text is in two parts, each with a top-level heading (Part 1, the interface; Part 2, the reference program), between the two marker lines of scripts/program-parts.mjs: MD025 counts the two headings"
+    },
+    {
+      "check": "file-length",
+      "path": "src/core/fsport.mjs",
+      "ceiling": 1,
+      "reason": "the disk port gains append and the read that undone.mjs shares (406 lines of code)"
+    },
+    {
+      "check": "page-size",
+      "path": "data/studio.html",
+      "ceiling": 836878,
+      "reason": "the build leaves out of the page script every line that is only a comment (ui/studio/build.mjs), which holds the page at 741285 bytes with the Studio of 2.0 (change, keep, undo and the files not yet agreed); 743347 bytes with the label of a view or an extension in the language of the page"
+    },
+    {
+      "check": "dead-code",
+      "path": "ui/studio/src/thing-facts.js",
+      "ceiling": 3,
+      "reason": "THING_RELATIONS, rowDecision and completeThing are exported for the unit cases of test/test-studio-units.mjs, which hold the call the export records and the reading of a row"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/studio-races.mjs",
+      "ceiling": 84,
+      "reason": "the cases ported to the result members of Part 1 read JSON envelopes typed any, as the cases beside them"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/lookups-in-force.mjs",
+      "ceiling": 26,
+      "reason": "the suite of the forms of find, at and why reads JSON envelopes typed any"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/run-answers.mjs",
+      "ceiling": 15,
+      "reason": "the suite of the form of run reads JSON envelopes typed any"
+    },
+    {
+      "check": "types",
+      "path": "test/test-all.mjs",
+      "ceiling": 31,
+      "reason": "the cases ported to the result members of Part 1 read JSON envelopes typed any, as the cases beside them"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/cases/run-answers.mjs",
+      "ceiling": 2,
+      "reason": "the terminal case starts python3 from PATH to open a terminal pair, as the attest cases of run-coverage-allowances do"
+    },
+    {
+      "check": "duplication",
+      "path": "test/cases/run-coverage-allowances.mjs",
+      "ceiling": 11,
+      "reason": "run-coverage-allowances and run-answers each build an allowed hut tool with the same eleven lines of setup"
+    },
+    {
+      "check": "duplication",
+      "path": "test/cases/run-answers.mjs",
+      "ceiling": 11,
+      "reason": "run-coverage-allowances and run-answers each build an allowed hut tool with the same eleven lines of setup"
+    },
+    {
+      "check": "dead-code",
+      "path": "ui/studio/src/screens/try-answer.js",
+      "ceiling": 3,
+      "reason": "grantOfEffect is exported for test/test-studio-units.mjs"
+    },
+    {
+      "check": "dead-code",
+      "path": "test/fixtures/contrib-stubs/base-2-0.mjs",
+      "ceiling": 1,
+      "reason": "a stand-in program that test-contrib and contrib-modules start by path, which knip cannot follow, as its two sibling stubs"
+    },
+    {
+      "check": "markdown",
+      "path": "data/kernel.en.md",
+      "ceiling": 1,
+      "reason": "a kernel is the head text of a face, five paragraphs with no title of its own (MD041), as the kernels of draft 2 it replaces"
+    },
+    {
+      "check": "markdown",
+      "path": "data/kernel.fr.md",
+      "ceiling": 1,
+      "reason": "a kernel is the head text of a face, five paragraphs with no title of its own (MD041), as the kernels of draft 2 it replaces"
+    },
+    {
+      "check": "markdown",
+      "path": "data/kernel.pages.en.md",
+      "ceiling": 1,
+      "reason": "a kernel is the head text of a face, five paragraphs with no title of its own (MD041), as the kernels of draft 2 it replaces"
+    },
+    {
+      "check": "markdown",
+      "path": "data/kernel.pages.fr.md",
+      "ceiling": 1,
+      "reason": "a kernel is the head text of a face, five paragraphs with no title of its own (MD041), as the kernels of draft 2 it replaces"
+    },
+    {
+      "check": "markdown",
+      "path": "data/kernel.server.en.md",
+      "ceiling": 1,
+      "reason": "a server kernel is five paragraphs sent as MCP instructions with no title of its own (MD041), as its four sibling kernels"
+    },
+    {
+      "check": "markdown",
+      "path": "data/kernel.server.fr.md",
+      "ceiling": 1,
+      "reason": "a server kernel is five paragraphs sent as MCP instructions with no title of its own (MD041), as its four sibling kernels"
+    },
+    {
+      "check": "markdown",
+      "path": "data/card.en.md",
+      "ceiling": 1,
+      "reason": "the grammar card is twelve list lines that START-HERE carries whole, with no title of its own (MD041)"
+    },
+    {
+      "check": "markdown",
+      "path": "data/card.fr.md",
+      "ceiling": 1,
+      "reason": "the grammar card is twelve list lines that START-HERE carries whole, with no title of its own (MD041)"
+    },
+    {
+      "check": "markdown",
+      "path": "examples/cabinet-morel/AGENTS.md",
+      "ceiling": 1,
+      "reason": "the format puts a field line (BASE:, Table:, Script:) directly under its heading (MD022), as in the other examples"
+    },
+    {
+      "check": "markdown",
+      "path": "examples/cabinet-morel/facturer-des-seances/SKILL.md",
+      "ceiling": 1,
+      "reason": "the format puts a field line (BASE:, Table:, Script:) directly under its heading (MD022), as in the other examples"
+    },
+    {
+      "check": "markdown",
+      "path": "examples/cabinet-morel/tarifs.md",
+      "ceiling": 1,
+      "reason": "the format puts a field line (BASE:, Table:, Script:) directly under its heading (MD022), as in the other examples"
+    },
+    {
+      "check": "sonarjs",
+      "path": "examples/cabinet-morel/facturer-des-seances/serie.mjs",
+      "ceiling": 3,
+      "reason": "a tool script of an example, written plainly for a person who reads it (digits as [0-9], no JSDoc), as the other example scripts"
+    },
+    {
+      "check": "types",
+      "path": "examples/cabinet-morel/facturer-des-seances/serie.mjs",
+      "ceiling": 1,
+      "reason": "a tool script of an example, written plainly for a person who reads it (digits as [0-9], no JSDoc), as the other example scripts"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/kernel-port.mjs",
+      "ceiling": 1,
+      "reason": "the release test of the ported kernel; eleven checks with a self-test of each break in one file"
+    },
+    {
+      "check": "complexity",
+      "path": "test/kernel-port.mjs",
+      "ceiling": 1,
+      "reason": "the release test of the ported kernel; eleven checks with a self-test of each break in one file"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/kernel-port.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "test/kernel-port.mjs",
+      "ceiling": 1,
+      "reason": "the release test of the ported kernel; eleven checks with a self-test of each break in one file"
+    },
+    {
+      "check": "no-shadow",
+      "path": "test/kernel-port.mjs",
+      "ceiling": 1,
+      "reason": "the release test of the ported kernel; eleven checks with a self-test of each break in one file"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/quickstart-play.mjs",
+      "ceiling": 5,
+      "reason": "the player of the quickstart pages reads commands, here-documents and shown lines in one pass, and runs sh with this tree's base first on the PATH on purpose"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/quickstart-play.mjs",
+      "ceiling": 2,
+      "reason": "the player of the quickstart pages reads commands, here-documents and shown lines in one pass, and runs sh with this tree's base first on the PATH on purpose"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/cases/examples-shipped.mjs",
+      "ceiling": 1,
+      "reason": "one case agrees, allows and tests each example in a copy"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/examples-shipped.mjs",
+      "ceiling": 7,
+      "reason": "the cases parse JSON answers of the program, typed any"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "contrib/README.md",
+      "ceiling": 1,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/foundations.md",
+      "ceiling": 1,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/fr/confiance-et-donnees.md",
+      "ceiling": 7,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/fr/echelle-entreprise.md",
+      "ceiling": 5,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/fr/equipe.md",
+      "ceiling": 3,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/fr/fondements.md",
+      "ceiling": 1,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/fr/glossaire.md",
+      "ceiling": 2,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/fr/limites.md",
+      "ceiling": 9,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/fr/vue-d-ensemble.md",
+      "ceiling": 5,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/glossary.md",
+      "ceiling": 2,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/limits.md",
+      "ceiling": 9,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/mechanisms.fr.json",
+      "ceiling": 4,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/mechanisms.json",
+      "ceiling": 25,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/mechanisms.md",
+      "ceiling": 20,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/overview.md",
+      "ceiling": 5,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/scaling.md",
+      "ceiling": 5,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/simulations.md",
+      "ceiling": 2,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/team.md",
+      "ceiling": 3,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/trust.md",
+      "ceiling": 7,
+      "reason": "known: names options withdrawn in 2.0, which the pages of docs/ and contrib/ are to drop; 2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/cross-cutting-rulings.mjs",
+      "ceiling": 13,
+      "reason": "a case file that drives the server, git and the configuration in this process, as server-protocol-eras does"
+    },
+    {
+      "check": "types",
+      "path": "test/cases/run-at-refusals.mjs",
+      "ceiling": 5,
+      "reason": "a case file of run and at, written as the ported suites are"
+    },
+    {
+      "check": "sonarjs",
+      "path": "test/cases/core-modules.mjs",
+      "ceiling": 2,
+      "reason": "a nested ternary in the interpreter case"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/tool-script.mjs",
+      "ceiling": 1,
+      "reason": "executeToolScript names the extension, the script path or the program path in R06 no interpreter"
+    },
+    {
+      "check": "dead-code",
+      "path": "scripts/harness-table.mjs",
+      "ceiling": 1,
+      "reason": "harnessTable is read dynamically by test/cases/cross-cutting-rulings.mjs"
+    },
+    {
+      "check": "dead-code",
+      "path": "scripts/withdrawn-options.mjs",
+      "ceiling": 2,
+      "reason": "withdrawnOptions and withdrawnCalls are read by test/cases/cross-cutting-rulings.mjs"
+    },
+    {
+      "check": "file-length",
+      "path": "test/consent/check.mjs",
+      "ceiling": 1,
+      "reason": "the model checker gains the scenarios of a path another program holds open: 16 lines over 400; one file holds the scenarios, the search and the invariants that judge them"
+    },
+    {
+      "check": "types",
+      "path": "src/core/kernels.mjs",
+      "ceiling": 0,
+      "reason": "a kernel file the build lacks is R09 defect naming the file (in kernelRows), the argument of RefusalError, whose JSDoc infers null"
+    },
+    {
+      "check": "function-length",
+      "path": "test/verify-docs.mjs",
+      "ceiling": 6,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "duplication",
+      "path": "test/cases/cli-withdrawn.mjs",
+      "ceiling": 12,
+      "reason": "the helpers of the case suites (the program called with --json, the options a server starts with) copied from one suite to the next, as operations and packages-check already do; cli-withdrawn and server-tools stand beside server-protocol-eras"
+    },
+    {
+      "check": "duplication",
+      "path": "test/cases/server-tools.mjs",
+      "ceiling": 11,
+      "reason": "the helpers of the case suites (the program called with --json, the options a server starts with) copied from one suite to the next, as operations and packages-check already do; cli-withdrawn and server-tools stand beside server-protocol-eras"
+    },
+    {
+      "check": "duplication",
+      "path": "test/cases/server-protocol-eras.mjs",
+      "ceiling": 11,
+      "reason": "the helpers of the case suites (the program called with --json, the options a server starts with) copied from one suite to the next, as operations and packages-check already do; cli-withdrawn and server-tools stand beside server-protocol-eras"
+    },
+    {
+      "check": "dead-code",
+      "path": "ui/studio/src/envelope.js",
+      "ceiling": 4,
+      "reason": "exports that test/test-studio-units.mjs alone reads (filesOfPatch of envelope.js, diskFiles of change-disk.js), as the other Studio modules export what their units test"
+    },
+    {
+      "check": "dead-code",
+      "path": "ui/studio/src/screens/change-disk.js",
+      "ceiling": 1,
+      "reason": "exports that test/test-studio-units.mjs alone reads (filesOfPatch of envelope.js, diskFiles of change-disk.js), as the other Studio modules export what their units test"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/fr/positionnement.md",
+      "ceiling": 1,
+      "reason": "2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "withdrawn-options",
+      "path": "docs/positioning.md",
+      "ceiling": 1,
+      "reason": "2.0 withdrew apply, impact and check --report from the command line: the calls of this page that name them count"
+    },
+    {
+      "check": "sonarjs",
+      "path": "scripts/suite/report.mjs",
+      "ceiling": 1,
+      "reason": "reads the base's vectors with git show; git is found on PATH, as by every git call of the scripts"
+    },
+    {
+      "check": "page-size",
+      "path": "assets/guide/pages/start/propose-adoption/proposition.html#fonts",
+      "ceiling": 64576,
+      "reason": "the guide embeds the Inter typeface (woff2, Latin, variable weight) so that the page opens offline in its own type (the fonts are embedded on purpose); this is its weight in base64, one copy per file that draws text"
+    },
+    {
+      "check": "page-size",
+      "path": "assets/guide/pages/work/create-a-decision-sheet/render-decision-sheet.mjs#fonts",
+      "ceiling": 64576,
+      "reason": "the guide embeds the Inter typeface (woff2, Latin, variable weight) so that the page opens offline in its own type (the fonts are embedded on purpose); this is its weight in base64, one copy per file that draws text"
+    },
+    {
+      "check": "page-size",
+      "path": "data/guide.edits#fonts",
+      "ceiling": 129152,
+      "reason": "the build of the guide carries the two pages of the guide that embed the Inter typeface (the proposition page and the decision sheet renderer), each with its copy of the font, so that base data guide installs them whole (the fonts are embedded on purpose)"
+    },
+    {
+      "check": "complexity",
+      "path": "scripts/envelope-schema.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/consent.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/fsport.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/m/fields.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/sources.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/core/waiting.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/apply/lines.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/connect.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/find/configured.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/next-lines.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/ops/start.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/server/drafts.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "src/server/export-audit.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "test/cases/connect-start-completions.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "test/cases/run-attest-languages.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "test/e2e/journeys/j09-try-modes.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "test/lib/git-https.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "test/properties.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "test/test-surfaces.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "complexity",
+      "path": "ui/studio/src/screens/docs.js",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "scripts/envelope-schema.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/consent.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/m/fields.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/m/header.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/sources.mjs",
+      "ceiling": 3,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/text-form.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/core/waiting.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/find.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/ops/start.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/server/http-helpers.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "src/server/tools.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/interface/differences.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "test/properties.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "cognitive-complexity",
+      "path": "ui/studio/src/screens/docs.js",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "scripts/envelope-schema.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "src/core/agreed.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "src/core/waiting.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "src/ops/connect.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/cases/write-path-faults.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/cases/answer-format.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/cases/run-audit-log.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/cases/studio-interface.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/cases/languages.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/cases/platform-windows.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/e2e/fixtures.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/e2e/run.mjs",
+      "ceiling": 3,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/lib/git-https.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/properties.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "function-length",
+      "path": "test/test-studio-units.mjs",
+      "ceiling": 2,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "src/core/agreed.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "src/core/config.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "src/server/core.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "test/cases/studio-interface.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "test/cases/core-modules.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "test/cases/server-tools.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "test/cases/contrib-modules.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "test/cases/git-binding.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "test/cases/packages-pin-fetch.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "file-length",
+      "path": "test/interface/vectors/q.mjs",
+      "ceiling": 1,
+      "reason": "the 2.0 code was reviewed as it stands; it is split after the release, so that reviewed paths at risk are not touched again"
+    },
+    {
+      "check": "bare-json-parse",
+      "path": "src/core/facts.mjs",
+      "ceiling": 1,
+      "reason": "new check bare-json-parse: parseFacts reads the facts text M wrote in this process, or one validateFactsText already read with the strict reader (comment at the site)"
+    },
+    {
+      "check": "bare-json-parse",
+      "path": "src/core/m/page.mjs",
+      "ceiling": 1,
+      "reason": "new check bare-json-parse: the facts text of a state is M's own in this process, or one validateFactsText already read with the strict reader (comment at the site)"
+    },
+    {
+      "check": "bare-json-parse",
+      "path": "src/core/safe-json.mjs",
+      "ceiling": 2,
+      "reason": "new check bare-json-parse: the strict reader itself decodes one string literal and one number it has already delimited"
+    },
+    {
+      "check": "bare-json-parse",
+      "path": "src/from-1/last-step.mjs",
+      "ceiling": 1,
+      "reason": "new check bare-json-parse: the facts M writes in this call of the folder the converter wrote (comment at the site)"
+    },
+    {
+      "check": "bare-json-parse",
+      "path": "src/server/export.mjs",
+      "ceiling": 1,
+      "reason": "new check bare-json-parse: the lines of a result facts gave in this call (comment at the site)"
+    }
+  ]
+}

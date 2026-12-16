@@ -1,0 +1,12 @@
+{"n": 64, "decision": {"issue": "destination", "destinations": ["rh-paie/ouvrir-droit-allocations-familiales"]}, "requetes": ["allocation naissance allocation enfant collaboratrice"], "lu": []}
+{"n": 65, "decision": {"issue": "destination", "destinations": ["it-support/reinit-mdp-compte-bloque"]}, "requetes": ["mot de passe expiré application constats tablette", "état des lieux constat locataire application tablette"], "lu": []}
+{"n": 66, "decision": {"issue": "destination", "destinations": ["it-support/connexion-wifi-vpn-ko"]}, "requetes": ["VPN erreur 809 connexion télétravail"], "lu": []}
+{"n": 67, "decision": {"issue": "destination", "destinations": ["comptes/ouvrir-compte-personne-mineure"]}, "requetes": ["ouverture compte enfant mineur"], "lu": []}
+{"n": 68, "decision": {"issue": "abstention"}, "requetes": ["recette risotto", "cuisine repas"], "lu": []}
+{"n": 69, "decision": {"issue": "destination", "destinations": ["successions/enregistrer-deces-client", "successions/payer-frais-funeraires-avant-certificat"]}, "requetes": ["décès titulaire procuration retrait obsèques", "procuration décès extinction"], "lu": []}
+{"n": 70, "decision": {"issue": "destination", "destinations": ["juridique/traiter-demande-acces-donnees", "juridique/traiter-demande-effacement-donnees"]}, "requetes": ["demande accès données personnelles effacement assuré"], "lu": []}
+{"n": 71, "decision": {"issue": "destination", "destinations": ["rh-paie/etablir-attestation-employeur-tiers"]}, "requetes": ["certificat de salaire attestation d'emploi"], "lu": []}
+{"n": 72, "decision": {"issue": "destination", "destinations": ["successions/enregistrer-deces-client", "successions/payer-frais-funeraires-avant-certificat", "successions/etablir-etat-avoirs-jour-deces"]}, "requetes": ["décès client héritiers paiement frais funéraires"], "lu": []}
+{"n": 73, "decision": {"issue": "destination", "destinations": ["it-support/reinit-mdp-compte-bloque"]}, "requetes": ["mot de passe expiré compte verrouillé"], "lu": []}
+{"n": 74, "decision": {"issue": "destination", "destinations": ["services-generaux/vehicule-reservation-ponctuelle"]}, "requetes": ["réserver véhicule de service"], "lu": []}
+{"n": 75, "decision": {"issue": "question", "options": ["hypotheques/augmentation-hypotheque-pour-travaux", "credits/demande-credit-prive-particulier"], "texte": "Herr Aebi ist Eigentümer der Liegenschaft, und läuft seine Hypothek bereits bei uns?"}, "requetes": ["rénovation transformation financement augmentation hypothèque", "crédit privé travaux"], "lu": []}

@@ -1,0 +1,12 @@
+- A part: a folder with an `AGENTS.md`, which opens with `# <Title>`.
+- The head line, directly under the title of the root's `AGENTS.md`: `BASE: 2.0.`
+- A rule: under `## Rules`, `### <the condition>`, a blank line, then what holds.
+- Where it applies: a rule holds in its part and the parts inside it; `Applies to: <part, way of working, tool or table>` directly under its heading narrows it.
+- A way of working as a heading: under `## Ways of working`, `### <Title>`, a blank line, then numbered steps.
+- A way of working as a folder: `<name>/SKILL.md`, with `name: <name>` and `description: <when to open it>` between two `---` lines, then `# <Title>`, a blank line and the steps.
+- `Use when: <when to open it>`, directly under the title of a way of working.
+- The mark: `Use when: (followed only)`, for a way of working that is never a task on its own.
+- `Follows: <way of working>`, directly under the title, one line for each text that this way of working includes.
+- Information: every other file, read and never obeyed; a table: under a heading, `Table: <key columns>` and `Decides: <columns>`, a blank line, then the table.
+- A tool: in a `SKILL.md`, `## Tool: <name>`, then `Script: <file>` or `Connector: <name>`, one `Input: <name>, <type>` per input, and `Effect: <capability> (<level>): <what it does>` or `Effect: (none)`.
+- A wrong form is set aside and never blocks: the rest of the folder still works.

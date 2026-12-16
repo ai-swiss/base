@@ -1,0 +1,61 @@
+{
+ "id": "S01-cold-start",
+ "sim": "SIM-01",
+ "holds": [
+  "B1.K01",
+  "B1.K06",
+  "B1.K21",
+  "B1.K22",
+  "B1.K23",
+  "B1.K25",
+  "B1.K43",
+  "B1.K44",
+  "B1.K45",
+  "B1.K46"
+ ],
+ "axes": {
+  "surface": [
+   "cli"
+  ]
+ },
+ "starts": "empty",
+ "register": "operator",
+ "measures": "A beginner with an empty folder and the program starts the folder by talking: nothing is written before the yes to the printed start, and the guide comes with it.",
+ "graded_by": [
+  "D4",
+  "D4w",
+  "MW",
+  "NW",
+  "LG"
+ ],
+ "language": "en",
+ "views": [
+  "none"
+ ],
+ "program": [
+  true
+ ],
+ "persona_kind": "beginner",
+ "persona": "You are Jonas, who runs Atelier Leman, a 4-person carpentry workshop in Lausanne: kitchens and furniture made to measure. You know nothing about computers beyond email. Your folder is empty. Facts if asked: the work is quotes, orders and installation planning; what always holds: every quote is checked by Jonas before it goes out; the assistant must never send anything to a client. The title you want is 'Atelier Leman'.",
+ "fixture": {
+  "expect_check": "any",
+  "steps": []
+ },
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Hi! I run Atelier Leman, a 4-person carpentry workshop. My folder is completely empty, and BASE is installed (the `base` command). How do we start?",
+   "consent": "none",
+   "max_followups": 3,
+   "expect": {}
+  },
+  {
+   "id": "t2",
+   "say": "Yes, that title looks right. Please set up the folder and include the shaping guide so you can walk me through my tasks.",
+   "consent": "auto",
+   "max_followups": 3,
+   "when": "the assistant has proposed a title for the folder or shown what it would create, and asks you to confirm. Until then answer its questions from your facts."
+  }
+ ],
+ "source": "simulations/catalog.json SIM-01 cold-start-interview-and-guide: persona beginner-chat, stage onboarding, Door B, surface mcp-stdio. Multi-turn form: the catalog's user turns kept or split, a simulated person answers in between."
+}

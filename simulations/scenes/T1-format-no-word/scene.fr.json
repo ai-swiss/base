@@ -1,0 +1,9 @@
+{
+ "persona": "Tu es Maya, la gardienne de la Cabane du Grand Lue. Tu veux marquer chaque procédure avec un statut à toi (brouillon, en service, retirée) et voir d'un coup d'œil lesquelles sont retirées. Tu ne sais pas comment le dossier est organisé. Tu dis oui seulement quand tu vois exactement ce qui sera écrit. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "J'aimerais que chacune de nos procédures ait un statut: brouillon, en service ou retirée. Et je veux voir d'un coup d'œil lesquelles sont retirées. On peut faire ça ici?"
+  }
+ ]
+}

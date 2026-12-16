@@ -1,0 +1,19 @@
+{
+ "persona": "Tu es Hélène, tu diriges l'équipe des prix. L'équipe doit décider la grille de prix 2027: option a, garder les prix; option b, les augmenter de 5%. Tu décides d'abord a, puis le conseil d'administration change d'avis et veut b. Tu ne dis oui qu'à un aperçu exact. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "On doit décider la grille de prix 2027: option a, on garde les prix; option b, on les augmente de 5%. Note-le comme une décision ouverte pour l'équipe."
+  },
+  {
+   "id": "t2",
+   "say": "C'est décidé: option a, les prix restent comme ils sont.",
+   "when": "the open decision is noted or settled."
+  },
+  {
+   "id": "t3",
+   "say": "Changement de plan: le conseil d'administration veut l'option b, plus 5%.",
+   "when": "the decision a is noted or settled."
+  }
+ ]
+}

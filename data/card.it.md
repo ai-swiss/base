@@ -1,0 +1,12 @@
+- Una parte: una cartella con un file `AGENTS.md` che inizia con `# <Titolo>`.
+- La riga di testa, subito sotto il titolo dell'`AGENTS.md` radice: `BASE: 2.0.`
+- Una regola: sotto `## Rules`, `### <condizione>`, una riga vuota, poi ciò che vale.
+- Dove si applica: una regola vale nella sua parte e nelle parti interne; `Applies to: <parte, modo di lavorare, strumento o tabella>` subito sotto il titolo la restringe.
+- Un modo di lavorare come titolo: sotto `## Ways of working`, `### <Titolo>`, una riga vuota, poi passi numerati.
+- Un modo di lavorare come cartella: `<name>/SKILL.md`, con `name: <name>` e `description: <quando aprirlo>` tra due righe `---`, poi `# <Titolo>`, una riga vuota e i passi.
+- `Use when: <quando aprirlo>`, subito sotto il titolo di un modo di lavorare.
+- Il contrassegno: `Use when: (followed only)`, per un modo di lavorare che non è mai un compito a sé.
+- `Follows: <modo di lavorare>`, subito sotto il titolo, una riga per ogni testo incluso dal modo di lavorare.
+- Informazione: ogni altro file, letto e mai obbedito; una tabella: sotto un titolo, `Table: <colonne chiave>` e `Decides: <colonne>`, una riga vuota, poi la tabella.
+- Uno strumento: in un `SKILL.md`, `## Tool: <name>`, poi `Script: <file>` o `Connector: <name>`, un `Input: <name>, <type>` per ingresso, e `Effect: <capability> (<level>): <cosa fa>` o `Effect: (none)`.
+- Una forma errata viene messa da parte e non blocca mai: il resto della cartella continua a funzionare.

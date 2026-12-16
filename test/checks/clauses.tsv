@@ -1,0 +1,82 @@
+clause	file	mechanisms	holds
+3.1 Classes of files	vectors.jsonl	recursive-parts ways-of-working information-citable-passages	B2.P01 B2.P02 B2.P04
+3.1 Entries that are no regular files	vectors.jsonl	recursive-parts	
+3.1 F' and X'	vectors.jsonl	folder-exclusion-ignore	B2.V13
+3.1 Lines	vectors.jsonl	recursive-parts	
+3.1 Maps that are no state	nostate.jsonl	recursive-parts	
+3.1 Names	vectors.jsonl	recursive-parts	B2.P03 B2.V01 B2.V02 B2.V04
+3.1 Names that are not UTF-8	names.tsv	recursive-parts	
+3.1 Stage 0: what is ignored	vectors.jsonl	folder-exclusion-ignore	B2.V13
+3.1 State	vectors.jsonl	recursive-parts	
+3.1 Taking a state	vectors.jsonl	recursive-parts	
+3.1 Text	vectors.jsonl	recursive-parts	
+3.2 A state that is invalid in stage 4	vectors.jsonl	recursive-parts	
+3.2 Containment	vectors.jsonl	recursive-parts sound-incremental-verification	
+3.2 F2. One code per cause	vectors.jsonl	recursive-parts	
+3.2 F6. No limit on size	vectors.jsonl	recursive-parts	B2.K02 B2.K05b B2.K08
+3.2 Gaps	vectors.jsonl	recursive-parts sound-incremental-verification	
+3.2 Mounted folders stay closed	vectors.jsonl	pinned-external-packages	
+3.2 Stages	vectors.jsonl	recursive-parts	B2.V37
+3.2 The property of reach	vectors.jsonl	recursive-parts sound-incremental-verification	
+3.2 The resolver in stratum 3b has three outcomes	vectors.jsonl	recursive-parts information-citable-passages	
+3.2 The rule of carried text	vectors.jsonl	recursive-parts custom-metadata	
+3.2 The unit of a code, by place	vectors.jsonl	recursive-parts sound-incremental-verification	
+3.2 Units	vectors.jsonl	recursive-parts sound-incremental-verification	
+3.3 A reader normalises with the suite's tables, never with its runtime's	vectors.jsonl	recursive-parts	
+3.3 Reserved words exist in four languages	vectors.jsonl	recursive-parts ways-of-working	
+3.3 The facts name the table they needed	vectors.jsonl	recursive-parts	
+3.3 The table is cumulative and says which class it means	vectors.jsonl	recursive-parts	
+3.3 The three functions	vectors.jsonl	recursive-parts	
+3.4 A face	vectors.jsonl	recursive-parts scoped-rules	B2.K01 B2.K30 B2.S06 B2.V07
+3.4 A skill file	vectors.jsonl	ways-of-working followed-ways-of-working executable-script-tools	B2.S06 B2.V24
+3.4 A table	vectors.jsonl	exhaustive-decision-tables	B2.V11
+3.4 An example of a tool	tools.jsonl	executable-script-tools	
+3.4 An examples file	vectors.jsonl	sandboxed-evaluation-run-store	B2.S14 B2.V26
+3.4 An information file	vectors.jsonl	information-citable-passages custom-metadata stale-record-freshness	
+3.4 Comment	vectors.jsonl	recursive-parts	B2.V10
+3.4 Fence	vectors.jsonl	recursive-parts	B2.V10
+3.4 Field lines	vectors.jsonl	custom-metadata	
+3.4 Heading	vectors.jsonl	recursive-parts	B2.V06
+3.4 Heading-like line	vectors.jsonl	recursive-parts	
+3.4 Inline scan	vectors.jsonl	recursive-parts	
+3.4 Paths in code spans	vectors.jsonl	recursive-parts	
+3.4 Reference definition	vectors.jsonl	recursive-parts	
+3.4 The Markdown subset	vectors.jsonl	recursive-parts	
+3.4 The field block	vectors.jsonl	custom-metadata	B2.S06
+3.4 The field zone	vectors.jsonl	custom-metadata scoped-rules	
+3.4 The grammar of each value	vectors.jsonl	custom-metadata scoped-rules structured-capability-effects stale-record-freshness	B2.P01 B2.P02
+3.4 The header scanner	vectors.jsonl	ways-of-working custom-metadata	
+3.4 The level of a tool	vectors.jsonl	executable-script-tools structured-capability-effects	
+3.4 The lexical pass	vectors.jsonl	recursive-parts	
+3.4 The lines of a thing	vectors.jsonl	ways-of-working	
+3.4 The run under a heading	vectors.jsonl	recursive-parts	
+3.4 The witness of a decision table	vectors.jsonl	exhaustive-decision-tables	
+3.4 Tokens in a heading	vectors.jsonl	recursive-parts	
+3.4 Tokens out of place	vectors.jsonl	recursive-parts	
+3.4 Underline	vectors.jsonl	recursive-parts	
+3.4 Would-be links	vectors.jsonl	recursive-parts	
+3.5 A package means the same wherever it is mounted	vectors.jsonl	pinned-external-packages	
+3.5 Addresses	vectors.jsonl	exact-lookup	B2.V05
+3.5 Packages	vectors.jsonl	pinned-external-packages generated-navigation-maps	B2.P14 B2.S16 B2.V08 B2.V09 B2.V23 B2.V40 B2.V44
+3.5 The `Follows:` line	vectors.jsonl	ways-of-working followed-ways-of-working deterministic-delivery-walk	
+3.5 The resolver	vectors.jsonl	scoped-rules rule-precedence-replacement cross-part-adoption	B2.P04 B2.V11 B2.V21 P.T8
+3.5 What each use accepts	vectors.jsonl	scoped-rules cross-part-adoption	B2.K03 B2.S16 B2.V03 B2.V21 B2.V43
+3.6 A followed text is governed by its caller	vectors.jsonl	followed-ways-of-working deterministic-delivery-walk	
+3.6 Digests	vectors.jsonl	stale-record-freshness deterministic-delivery-walk	
+3.6 Notices	vectors.jsonl	deterministic-delivery-walk	B2.K03 B2.K05b B2.K06 B2.K08 B2.V16 B2.V18
+3.6 Proposed for a task	vectors.jsonl	ways-of-working followed-ways-of-working	
+3.6 Stage 4 errors	vectors.jsonl	rule-precedence-replacement cross-part-adoption	B2.V08 B2.V19 B2.V20 B2.V21 B2.V22 B2.V40 B2.V41 P.T8 P.T9
+3.6 The code closure of a tool	vectors.jsonl	executable-script-tools deterministic-delivery-walk	
+3.6 The mark	vectors.jsonl	ways-of-working followed-ways-of-working	
+3.6 What is delivered	vectors.jsonl	deterministic-delivery-walk scoped-rules rule-precedence-replacement cross-part-adoption recursive-parts ways-of-working	B1.K09 B1.K51 B1.R06 B1.R23 B2.K01 B2.K02 B2.K03 B2.K05 B2.K14 B2.K30 B2.K32 B2.S01 B2.S03 B2.S04 B2.S05 B2.S07 B2.S09 B2.S10 B2.S11 B2.S12 B2.S13 B2.S15 B2.S18 B2.S19 B2.S21 B2.V12 B2.V15 B2.V21 P.T4 P.T8 P.T9
+3.7 M	vectors.jsonl	recursive-parts	
+3.7 The `meta` line	vectors.jsonl	custom-metadata	
+3.7 The facts	vectors.jsonl	deterministic-delivery-walk recursive-parts ways-of-working	B2.S01 B2.S03 B2.S04 B2.S05 B2.S07 B2.S09 B2.S10 B2.S13 B2.S15 B2.S18 B2.S19 B2.S21
+3.9 On a partial state	vectors.jsonl	generated-navigation-maps sound-incremental-verification	
+3.9 Pages of a package	vectors.jsonl	generated-navigation-maps pinned-external-packages	
+3.9 The declaration	vectors.jsonl	generated-navigation-maps	
+3.9 The view notices	vectors.jsonl	generated-navigation-maps	
+3.9 Views	vectors.jsonl	generated-navigation-maps	B2.P01 B2.P02 B2.P11 B2.P12 B2.P24 B2.S17
+3.9 What a page contains	vectors.jsonl	generated-navigation-maps	
+3.9 Where a page stands	vectors.jsonl	generated-navigation-maps	B2.P07 B2.P08 B2.P11 B2.P24 B2.V31
+3.1 Outside the format	vectors.jsonl	recursive-parts pinned-external-packages	

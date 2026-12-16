@@ -1,0 +1,12 @@
+{"n":76,"decision":{"issue":"destination","destinations":["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n":77,"decision":{"issue":"destination","destinations":["groupe:services-generaux/badge-temporaire-prestataire-visite"]}}
+{"n":78,"decision":{"issue":"question","options":["banque:paiements/contester-prelevement-dans-delai","banque:paiements/contester-prelevement-hors-delai"],"texte":"Quand ce prélèvement de 389 francs a-t-il été débité du compte de Mme Bernasconi: il y a moins de 30 jours, ou avant?"}}
+{"n":79,"decision":{"issue":"destination","destinations":["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n":80,"decision":{"issue":"abstention"}}
+{"n":81,"decision":{"issue":"destination","destinations":["banque:paiements/contester-prelevement-dans-delai"]}}
+{"n":82,"decision":{"issue":"destination","destinations":["banque:comptes/changement-etat-civil-nom","banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n":83,"decision":{"issue":"destination","destinations":["groupe:it-support/connexion-wifi-vpn-ko"]}}
+{"n":84,"decision":{"issue":"question","options":["banque:conformite-bancaire/clarifier-transaction-inhabituelle-particulier","banque:conformite-bancaire/clarifier-transaction-inhabituelle-entreprise"],"texte":"Les 85 000 dollars sont-ils arrivés sur le compte privé de M. Lehner ou sur le compte de son entreprise de menuiserie?"}}
+{"n":85,"decision":{"issue":"destination","destinations":["banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n":86,"decision":{"issue":"destination","destinations":["groupe:finances/ndf-saisie-controle"]}}
+{"n":87,"decision":{"issue":"destination","destinations":["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}

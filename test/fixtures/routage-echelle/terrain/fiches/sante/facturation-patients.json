@@ -1,0 +1,453 @@
+{
+  "agent": {
+    "id": "facturation-patients",
+    "title": "Facturation des patient·es",
+    "description": "Équipe de facturation des Cliniques Arvelin: factures de séjour et ambulatoires, tarifs, rejets des assureurs, acomptes, contestations, patient·es étrangers et suivi des impayés.",
+    "use_when": "Quand la demande concerne ce que la clinique facture à un·e patient·e ou à son assureur: établir, corriger ou expliquer une facture, traiter un rejet, encaisser ou rembourser un acompte, convenir d'un paiement échelonné.",
+    "keywords": ["facture", "tarif", "rejet d'assureur", "acompte", "contestation", "patient·e étranger"]
+  },
+  "fiches": [
+    {
+      "id": "etablir-facture-sejour-stationnaire",
+      "title": "Établir la facture d'un séjour",
+      "description": "Produire la facture d'une hospitalisation avec nuitée une fois le cas clos et codé.",
+      "use_when": "Quand un séjour stationnaire est terminé, que le codage médical est disponible et que la facture doit partir à l'assureur ou au ou à la patient·e.",
+      "keywords": ["facture de séjour", "forfait par cas", "stationnaire", "clôture"],
+      "examples": [
+        "Le séjour de Mme Perrin est codé, je peux lancer la facture ?",
+        "Facture du séjour 4 nuits en mi-privé à Sion, qu'est-ce que je contrôle avant l'envoi ?",
+        "J'ai douze cas stationnaires clos cette semaine à facturer"
+      ],
+      "avoid_when": [
+        "Il n'y a pas eu de nuitée: voir la facture ambulatoire",
+        "La facture est déjà partie et contient une erreur: voir la correction d'une facture émise",
+        "La personne n'a pas d'assurance suisse: voir les factures de patient·es étrangers"
+      ],
+      "etapes": [
+        "Vérifier que le cas est clos et que le codage est validé",
+        "Contrôler le garant, la classe d'hébergement et la garantie rattachée",
+        "Calculer le forfait et les suppléments de la période",
+        "Émettre la facture vers l'assureur et, si besoin, la part à charge de la personne"
+      ]
+    },
+    {
+      "id": "etablir-facture-ambulatoire",
+      "title": "Établir une facture ambulatoire",
+      "description": "Facturer à l'acte une consultation ou une intervention sans nuitée.",
+      "use_when": "Quand une prestation sans nuitée (consultation, intervention de jour, examen) a eu lieu dans une clinique ou un centre ambulatoire et que les actes saisis doivent être facturés.",
+      "keywords": ["facture ambulatoire", "tarif à l'acte", "centre ambulatoire", "positions tarifaires"],
+      "examples": [
+        "Les actes de l'arthroscopie de jour sont saisis, je facture",
+        "Facture ambulatoire du centre de Nyon bloquée, il manque une position",
+        "Comment je facture le matériel utilisé lors d'une intervention de jour ?"
+      ],
+      "avoid_when": [
+        "La personne a passé au moins une nuit: voir la facture d'un séjour",
+        "L'intervention de jour s'est transformée en hospitalisation: attendre la conversion du cas par les admissions"
+      ],
+      "etapes": [
+        "Contrôler que tous les actes et le matériel du jour sont saisis",
+        "Vérifier la cohérence des positions avec la durée et le type d'intervention",
+        "Rattacher le bon garant (maladie, accident, personne payant elle-même)",
+        "Émettre la facture"
+      ]
+    },
+    {
+      "id": "rejet-assureur-motif-tarifaire",
+      "title": "Traiter un rejet d'assureur pour motif tarifaire",
+      "description": "Répondre à un assureur qui renvoie une facture en contestant une position, un cumul ou un tarif.",
+      "use_when": "Quand un assureur retourne une facture en invoquant une position non cumulable, une quantité excessive ou un tarif mal appliqué.",
+      "keywords": ["rejet", "assureur", "position tarifaire", "cumul"],
+      "examples": [
+        "L'assureur rejette la facture: deux positions non cumulables le même jour",
+        "Rejet pour quantité de matériel jugée trop élevée, je réponds quoi ?",
+        "Facture ambulatoire retournée, le tarif appliqué serait celui de l'an dernier"
+      ],
+      "avoid_when": [
+        "Le rejet invoque l'absence de garantie: voir le rejet pour garantie absente",
+        "Le rejet met en cause le diagnostic ou le code du séjour: voir le rejet lié au codage",
+        "L'assureur pose une question sans rejeter: voir la demande de justificatifs"
+      ],
+      "etapes": [
+        "Lire le motif du rejet et retrouver la facture d'origine",
+        "Comparer les positions contestées avec les règles tarifaires en vigueur",
+        "Corriger et réémettre si le rejet est fondé",
+        "Sinon répondre à l'assureur avec la justification et maintenir la facture"
+      ]
+    },
+    {
+      "id": "rejet-assureur-garantie-absente",
+      "title": "Traiter un rejet d'assureur pour garantie absente",
+      "description": "Donner suite à une facture refusée parce que l'assureur n'avait pas accordé ou pas reçu de garantie.",
+      "use_when": "Quand un assureur refuse de payer un séjour terminé au motif qu'aucune garantie de prise en charge n'existe, ou que la garantie ne couvrait pas la classe ou la durée facturées.",
+      "keywords": ["rejet", "garantie absente", "assureur", "part non couverte"],
+      "examples": [
+        "Facture refusée: pas de garantie pour la chambre privée",
+        "L'assureur dit n'avoir jamais reçu de demande de garantie pour ce séjour de mars",
+        "La garantie couvrait cinq jours, on en a facturé huit"
+      ],
+      "avoid_when": [
+        "Le ou la patient·e est encore hospitalisé·e: uniquement aux admissions, qui régularisent la garantie pendant le séjour",
+        "Le rejet porte sur une position ou un tarif: voir le rejet pour motif tarifaire"
+      ],
+      "etapes": [
+        "Rechercher dans le cas la garantie et les échanges avec l'assureur",
+        "Demander aux admissions la preuve d'envoi ou une demande rétroactive",
+        "Renvoyer la facture avec la garantie si elle existe",
+        "Sinon refacturer la part non couverte à la personne après l'avoir informée"
+      ]
+    },
+    {
+      "id": "rejet-assureur-lie-au-codage",
+      "title": "Traiter un rejet d'assureur lié au codage",
+      "description": "Coordonner la réponse quand un assureur conteste le diagnostic ou les codes d'un séjour.",
+      "use_when": "Quand un assureur conteste le forfait d'un séjour en mettant en cause le diagnostic principal, une intervention codée ou la durée, et demande une révision du codage.",
+      "keywords": ["rejet", "codage", "forfait par cas", "révision"],
+      "examples": [
+        "L'assureur conteste le diagnostic principal et demande un forfait inférieur",
+        "Demande de révision du codage sur un séjour de février"
+      ],
+      "avoid_when": [
+        "Le rejet porte sur une position tarifaire ambulatoire: voir le rejet pour motif tarifaire",
+        "Il faut recoder le séjour: le recodage lui-même se fait aux dossiers médicaux, pas ici"
+      ],
+      "etapes": [
+        "Enregistrer le rejet et suspendre le rappel sur la facture",
+        "Transmettre la contestation à l'équipe de codage des dossiers médicaux",
+        "Recevoir leur prise de position: codage maintenu ou modifié",
+        "Répondre à l'assureur ou annuler et réémettre la facture avec le nouveau forfait"
+      ]
+    },
+    {
+      "id": "demande-justificatifs-assureur",
+      "title": "Répondre à une demande de justificatifs d'un assureur",
+      "description": "Fournir à un assureur les pièces qu'il demande avant de payer, sans qu'il ait rejeté la facture.",
+      "use_when": "Quand un assureur garde une facture en suspens et demande un détail, un rapport opératoire ou un justificatif de matériel avant de se prononcer.",
+      "keywords": ["justificatifs", "assureur", "facture en suspens", "pièces"],
+      "examples": [
+        "L'assureur veut le détail du matériel implanté avant de payer",
+        "Demande de rapport opératoire pour une facture en attente depuis trois semaines"
+      ],
+      "avoid_when": [
+        "La facture a été formellement rejetée: voir les rejets d'assureur",
+        "L'assureur demande une copie du dossier médical complet: c'est l'équipe des dossiers médicaux"
+      ],
+      "etapes": [
+        "Identifier précisément les pièces demandées et le délai de réponse",
+        "Vérifier que la pièce peut être transmise sans accord supplémentaire de la personne",
+        "Envoyer les justificatifs par le canal sécurisé de l'assureur",
+        "Noter la date d'envoi et relancer après trente jours sans paiement"
+      ]
+    },
+    {
+      "id": "demander-acompte-avant-sejour",
+      "title": "Demander un acompte avant un séjour",
+      "description": "Calculer et encaisser l'acompte d'une personne qui paie tout ou partie de son séjour elle-même.",
+      "use_when": "Quand un séjour planifié n'est pas entièrement couvert par une garantie (personne sans assurance reconnue, surclassement à ses frais, refus de garantie) et qu'un acompte doit être reçu avant l'entrée.",
+      "keywords": ["acompte", "dépôt", "avant l'entrée", "prise en charge personnelle"],
+      "examples": [
+        "Patiente sans complémentaire qui veut une chambre privée, quel acompte je demande ?",
+        "Les admissions m'envoient un cas étranger, l'entrée est dans huit jours, il faut l'acompte",
+        "L'acompte de M. Keller est-il arrivé ? L'entrée est demain"
+      ],
+      "avoid_when": [
+        "Le séjour est terminé et l'acompte dépasse la facture: voir le remboursement d'un acompte",
+        "La personne veut seulement connaître le prix: voir le devis de séjour"
+      ],
+      "etapes": [
+        "Reprendre le devis ou estimer le coût du séjour",
+        "Fixer l'acompte selon le barème (en principe la totalité de la part non garantie)",
+        "Envoyer la demande d'acompte avec les coordonnées de paiement",
+        "Confirmer la réception aux admissions avant l'entrée"
+      ]
+    },
+    {
+      "id": "rembourser-acompte-trop-percu",
+      "title": "Rembourser un acompte ou un trop-perçu",
+      "description": "Restituer le solde quand l'acompte ou un double paiement dépasse la facture finale.",
+      "use_when": "Quand, après la facture finale, le compte d'un·e patient·e présente un solde en sa faveur: acompte supérieur au coût réel, paiement à double, paiement de l'assureur arrivé après celui de la personne.",
+      "keywords": ["remboursement", "acompte", "trop-perçu", "solde créditeur"],
+      "examples": [
+        "Le séjour a coûté moins que l'acompte, je rembourse la différence comment ?",
+        "La patiente a payé et son assureur aussi, on a encaissé deux fois"
+      ],
+      "avoid_when": [
+        "L'acompte n'a pas encore été versé: voir la demande d'acompte avant un séjour",
+        "Le remboursement découle d'une facture fausse: corriger d'abord la facture émise"
+      ],
+      "etapes": [
+        "Vérifier le solde du compte après la facture finale",
+        "Demander les coordonnées bancaires du ou de la bénéficiaire",
+        "Faire valider le remboursement selon la règle des deux signatures",
+        "Transmettre l'ordre de paiement et informer la personne"
+      ]
+    },
+    {
+      "id": "etablir-devis-de-sejour",
+      "title": "Établir un devis de séjour",
+      "description": "Estimer par écrit le coût d'une intervention ou d'un séjour pour une personne qui paiera elle-même.",
+      "use_when": "Quand un·e patient·e, un·e médecin ou les admissions demandent le prix prévisible d'un séjour ou d'un supplément avant de s'engager.",
+      "keywords": ["devis", "estimation", "prix du séjour", "prise en charge personnelle"],
+      "examples": [
+        "Combien coûte une prothèse du genou en privé pour quelqu'un sans complémentaire ?",
+        "Prépare un devis pour un séjour de trois nuits avec surclassement"
+      ],
+      "avoid_when": [
+        "Le devis est accepté et il faut encaisser: voir la demande d'acompte avant un séjour"
+      ],
+      "etapes": [
+        "Recueillir l'intervention prévue, la durée estimée et la classe souhaitée",
+        "Calculer le forfait, les honoraires et les suppléments hôteliers",
+        "Rédiger le devis avec sa durée de validité et la réserve en cas de complication",
+        "Envoyer le devis et le classer dans le cas"
+      ]
+    },
+    {
+      "id": "facture-patient-etranger-payant-lui-meme",
+      "title": "Facturer un·e patient·e étranger sans assurance reconnue",
+      "description": "Facturer directement une personne domiciliée à l'étranger qui règle elle-même son séjour.",
+      "use_when": "Quand la personne soignée habite hors de Suisse et n'a ni assurance suisse ni formulaire d'entraide, y compris quand elle dispose seulement d'une assurance voyage qui la remboursera ensuite.",
+      "keywords": ["patient·e étranger", "paiement direct", "assurance voyage", "facture internationale"],
+      "examples": [
+        "Touriste soigné à Sion, assurance voyage privée, je facture à qui ?",
+        "La patiente repart au Canada demain, comment je lui fais payer son séjour avant ?",
+        "Facture en anglais pour un patient domicilié à Dubaï"
+      ],
+      "avoid_when": [
+        "La personne présente une carte européenne d'assurance maladie ou un formulaire d'entraide: voir la facture avec entraide internationale",
+        "La personne habite en Suisse: voir la facture d'un séjour ou la facture ambulatoire"
+      ],
+      "etapes": [
+        "Vérifier l'acompte reçu et les coordonnées à l'étranger",
+        "Établir la facture détaillée dans la langue convenue",
+        "Encaisser le solde avant le départ quand c'est possible",
+        "Remettre le justificatif de paiement destiné à l'assurance de la personne"
+      ]
+    },
+    {
+      "id": "facture-patient-etranger-entraide",
+      "title": "Facturer un·e patient·e étranger avec entraide internationale",
+      "description": "Facturer par l'institution de liaison un séjour couvert par une carte européenne ou un formulaire d'entraide.",
+      "use_when": "Quand une personne domiciliée dans un pays européen présente une carte européenne d'assurance maladie valable ou un formulaire d'autorisation de soins programmés.",
+      "keywords": ["carte européenne", "entraide", "institution de liaison", "patient·e étranger"],
+      "examples": [
+        "Patient domicilié en Italie avec carte européenne, hospitalisé en urgence à Sion",
+        "La patiente a un formulaire d'autorisation de son assurance allemande pour une opération planifiée"
+      ],
+      "avoid_when": [
+        "La personne n'a qu'une assurance voyage privée ou aucune assurance: voir la facture d'un·e patient·e étranger sans assurance reconnue",
+        "La chambre privée est demandée en plus: le supplément se facture à la personne, voir les suppléments hôteliers"
+      ],
+      "etapes": [
+        "Contrôler la validité de la carte ou du formulaire aux dates du séjour",
+        "Copier le document et le joindre au cas",
+        "Adresser la facture à l'institution de liaison au tarif de la division commune",
+        "Facturer à la personne la participation légale"
+      ]
+    },
+    {
+      "id": "facturer-supplements-hoteliers",
+      "title": "Facturer les suppléments hôteliers et prestations personnelles",
+      "description": "Facturer à la personne ce que l'assurance ne prend pas en charge: surclassement, lit d'accompagnant·e, téléphone, repas.",
+      "use_when": "Quand un séjour comporte des prestations de confort choisies par le ou la patient·e et qu'elles doivent faire l'objet d'une facture séparée à son nom.",
+      "keywords": ["supplément", "chambre privée", "accompagnant·e", "prestations personnelles"],
+      "examples": [
+        "Le patient est passé en chambre privée à ses frais au troisième jour",
+        "Facture le lit d'accompagnant et les repas du conjoint"
+      ],
+      "avoid_when": [
+        "Le surclassement est couvert par une garantie de la complémentaire: voir la facture d'un séjour"
+      ],
+      "etapes": [
+        "Relever les prestations saisies par les admissions et l'hôtellerie",
+        "Vérifier l'accord de prise en charge personnelle signé",
+        "Appliquer le tarif de la période et les dates exactes du changement de classe",
+        "Émettre la facture au nom de la personne"
+      ]
+    },
+    {
+      "id": "corriger-facture-deja-emise",
+      "title": "Corriger une facture déjà émise",
+      "description": "Annuler une facture erronée par une note de crédit et en émettre une nouvelle.",
+      "use_when": "Quand une erreur est constatée par l'équipe sur une facture déjà envoyée: mauvais garant, dates fausses, acte manquant ou facturé à double.",
+      "keywords": ["correction", "note de crédit", "annulation", "réémission"],
+      "examples": [
+        "J'ai facturé un acte deux fois sur une facture partie hier",
+        "Les dates de séjour sont fausses sur la facture envoyée à l'assureur"
+      ],
+      "avoid_when": [
+        "La facture est juste mais doit aller à un autre assureur: voir la refacturation à un autre garant",
+        "L'erreur est signalée par le ou la patient·e qui conteste: voir la contestation de facture"
+      ],
+      "etapes": [
+        "Identifier l'erreur et son origine (saisie, codage, garant)",
+        "Annuler la facture par une note de crédit",
+        "Corriger la donnée à la source",
+        "Réémettre la facture et prévenir le ou la destinataire du remplacement"
+      ]
+    },
+    {
+      "id": "refacturer-a-un-autre-garant",
+      "title": "Refacturer à un autre garant",
+      "description": "Transférer une facture d'un assureur à un autre quand le cas change de nature.",
+      "use_when": "Quand un cas facturé à l'assurance maladie relève en réalité de l'assurance accident (ou l'inverse), ou que la personne a changé d'assureur à la date du séjour.",
+      "keywords": ["changement de garant", "accident ou maladie", "refacturation"],
+      "examples": [
+        "L'assurance maladie nous renvoie la facture: c'était un accident de travail",
+        "La patiente avait changé de caisse au 1er janvier, on a facturé à l'ancienne"
+      ],
+      "avoid_when": [
+        "Le contenu de la facture est faux: voir la correction d'une facture déjà émise"
+      ],
+      "etapes": [
+        "Obtenir la confirmation écrite du nouvel assureur ou la déclaration d'accident",
+        "Annuler la facture auprès du premier garant et rembourser ce qu'il aurait payé",
+        "Changer le garant du cas et adapter le tarif si le régime diffère",
+        "Émettre la facture au nouveau garant"
+      ]
+    },
+    {
+      "id": "contestation-facture-par-patient",
+      "title": "Traiter une contestation de facture",
+      "description": "Examiner la facture qu'un·e patient·e conteste et lui répondre.",
+      "use_when": "Quand un·e patient·e ou un·e proche écrit ou téléphone pour contester le montant d'une facture, un acte qu'il ou elle dit ne pas avoir reçu, ou une part à sa charge qu'il ou elle ne comprend pas.",
+      "keywords": ["contestation", "réclamation", "facture contestée", "explication"],
+      "examples": [
+        "Un patient conteste une consultation facturée le 3 alors qu'il dit ne pas être venu",
+        "La patiente ne comprend pas pourquoi elle reçoit une facture alors que son assurance devait tout payer",
+        "Réponds à ce courrier de contestation sur les suppléments de chambre"
+      ],
+      "avoid_when": [
+        "La contestation vient de l'assureur: voir les rejets d'assureur",
+        "La personne se plaint de la qualité des soins et refuse de payer pour cette raison: uniquement à l'équipe qualité, la facture est suspendue en attendant",
+        "La personne reconnaît la dette et demande du temps: voir les arrangements de paiement"
+      ],
+      "etapes": [
+        "Enregistrer la contestation et suspendre les rappels",
+        "Comparer la facture avec les actes saisis et la garantie du cas",
+        "Corriger la facture si la contestation est fondée",
+        "Répondre par écrit en expliquant chaque poste contesté"
+      ]
+    },
+    {
+      "id": "arrangement-paiement-montant-courant",
+      "title": "Convenir d'un arrangement de paiement",
+      "description": "Accorder un paiement échelonné pour une dette jusqu'à 5 000 francs.",
+      "use_when": "Quand un·e patient·e demande à payer en plusieurs fois une facture à sa charge d'un montant total ne dépassant pas 5 000 francs.",
+      "keywords": ["arrangement de paiement", "mensualités", "échelonnement"],
+      "examples": [
+        "La patiente demande à payer ses 1 800 francs en six fois",
+        "Je peux accorder un échelonnement sur une facture de 3 200 francs ?"
+      ],
+      "avoid_when": [
+        "Le montant dépasse 5 000 francs: voir l'arrangement de paiement pour un montant élevé",
+        "La personne conteste la facture au lieu de demander un délai: voir la contestation de facture"
+      ],
+      "etapes": [
+        "Vérifier le solde ouvert et l'absence d'arrangement précédent non respecté",
+        "Proposer un plan de douze mensualités au plus",
+        "Envoyer la convention à signer",
+        "Enregistrer l'échéancier et suspendre les rappels tant qu'il est respecté"
+      ]
+    },
+    {
+      "id": "arrangement-paiement-montant-eleve",
+      "title": "Convenir d'un arrangement de paiement pour un montant élevé",
+      "description": "Faire valider un paiement échelonné pour une dette supérieure à 5 000 francs.",
+      "use_when": "Quand un·e patient·e demande un échelonnement pour une dette de plus de 5 000 francs, ou sur plus de douze mois.",
+      "keywords": ["arrangement de paiement", "montant élevé", "validation", "garanties"],
+      "examples": [
+        "Patient sans assurance qui doit 14 000 francs et propose 400 par mois",
+        "Demande d'échelonnement sur vingt-quatre mois, qui valide ?"
+      ],
+      "avoid_when": [
+        "La dette ne dépasse pas 5 000 francs et douze mois suffisent: voir l'arrangement de paiement courant"
+      ],
+      "etapes": [
+        "Demander à la personne un budget et un justificatif de revenus",
+        "Préparer une proposition avec un premier versement immédiat",
+        "Soumettre la proposition à la personne responsable de la facturation",
+        "Faire signer la convention et la reconnaissance de dette",
+        "Enregistrer l'échéancier"
+      ]
+    },
+    {
+      "id": "rappel-facture-impayee",
+      "title": "Envoyer un rappel pour une facture impayée",
+      "description": "Relancer un·e patient·e dont la facture est échue, au premier ou au deuxième rappel.",
+      "use_when": "Quand une facture à la charge d'un·e patient·e est échue depuis plus de trente jours sans paiement ni contestation, et que le premier ou le deuxième rappel doit partir.",
+      "keywords": ["rappel", "impayé", "échéance", "relance"],
+      "examples": [
+        "Liste des factures patient échues à plus de trente jours, je prépare les rappels",
+        "Deuxième rappel pour M. Aubert, avec ou sans frais ?"
+      ],
+      "avoid_when": [
+        "Deux rappels sont déjà restés sans effet: voir la transmission au contentieux",
+        "C'est un assureur qui ne paie pas: relancer l'assureur par la demande de justificatifs"
+      ],
+      "etapes": [
+        "Contrôler qu'aucun paiement, contestation ou arrangement n'est en cours",
+        "Envoyer le rappel correspondant au rang, avec les frais prévus dès le deuxième",
+        "Noter la date et la nouvelle échéance dans le compte"
+      ]
+    },
+    {
+      "id": "transmission-impaye-au-contentieux",
+      "title": "Transmettre un impayé au contentieux",
+      "description": "Préparer le dossier d'une facture restée impayée après deux rappels en vue d'une poursuite.",
+      "use_when": "Quand une facture de patient·e reste impayée après le deuxième rappel et qu'aucun arrangement n'a été trouvé.",
+      "keywords": ["contentieux", "poursuite", "impayé", "sommation"],
+      "examples": [
+        "Deux rappels sans réponse sur une facture de 2 400 francs, on passe à la poursuite ?",
+        "Prépare le dossier de contentieux pour ce compte"
+      ],
+      "avoid_when": [
+        "La personne débitrice est décédée: uniquement avec le service juridique du groupe, qui produit la créance dans la succession",
+        "Moins de deux rappels ont été envoyés: voir le rappel pour une facture impayée"
+      ],
+      "etapes": [
+        "Vérifier l'adresse actuelle de la personne débitrice",
+        "Envoyer la sommation avec un dernier délai de dix jours",
+        "Réunir la facture, les rappels et la preuve des envois",
+        "Déposer la réquisition de poursuite ou remettre le dossier au mandataire de recouvrement"
+      ]
+    },
+    {
+      "id": "changement-adresse-de-facturation",
+      "title": "Changement d'adresse",
+      "description": "Modifier le ou la destinataire ou l'adresse d'envoi des factures d'un cas.",
+      "use_when": "Quand une facture doit être envoyée ailleurs qu'à l'adresse du ou de la patient·e: retour postal, facture à adresser à un parent, à un·e curateur·trice ou à un employeur.",
+      "keywords": ["adresse de facturation", "destinataire", "retour postal"],
+      "examples": [
+        "La facture est revenue avec la mention parti sans laisser d'adresse",
+        "La curatrice demande que toutes les factures lui soient envoyées"
+      ],
+      "avoid_when": [
+        "La personne a déménagé et tout son dossier doit être mis à jour: uniquement aux admissions, qui tiennent l'adresse du dossier",
+        "L'adresse à changer est celle d'un fournisseur de la clinique: voir la comptabilité du groupe"
+      ],
+      "etapes": [
+        "Vérifier le droit du nouveau ou de la nouvelle destinataire à recevoir la facture",
+        "Saisir l'adresse de facturation du cas sans toucher à l'adresse de domicile",
+        "Réexpédier les factures ouvertes et recalculer leur échéance"
+      ]
+    },
+    {
+      "id": "duplicata-et-attestation-de-paiement",
+      "title": "Fournir un duplicata ou une attestation de paiement",
+      "description": "Remettre la copie d'une facture ou la preuve qu'elle a été payée.",
+      "use_when": "Quand un·e patient·e demande une copie de facture pour son assurance ou sa déclaration d'impôts, ou une attestation que sa facture est réglée.",
+      "keywords": ["duplicata", "copie de facture", "attestation de paiement", "impôts"],
+      "examples": [
+        "Le patient a perdu sa facture de l'an dernier et en a besoin pour ses impôts",
+        "Attestation de paiement pour un séjour de 2025, tu me la prépares ?"
+      ],
+      "avoid_when": [],
+      "etapes": [
+        "Vérifier l'identité de la personne qui demande et son droit à recevoir le document",
+        "Rééditer la facture avec la mention duplicata ou établir l'attestation du solde",
+        "Envoyer le document à l'adresse du cas"
+      ]
+    }
+  ]
+}

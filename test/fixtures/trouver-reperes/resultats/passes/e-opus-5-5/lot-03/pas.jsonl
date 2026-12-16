@@ -1,0 +1,7 @@
+{"n":42,"geste":"ouvrir","arg":"groupe:rh-paie/etablir-attestation-employeur-tiers","octets":626}
+{"n":44,"geste":"chercher","arg":"badge visiteur non rendu à désactiver, carte d'accès parking pas restituée","octets":5015}
+{"n":46,"geste":"chercher","arg":"compte compromis, mot de passe saisi sur un lien d'hameçonnage, connexions suspectes depuis l'étranger, incident de sécurité","octets":5263}
+{"n":49,"geste":"chercher","arg":"imprimante à bracelets patients de l'accueil de la clinique en panne","octets":4771}
+{"n":54,"geste":"chercher","arg":"mot de passe saisi sur un faux lien d'hameçonnage, compte compromis, incident de sécurité","octets":4709}
+{"n":57,"geste":"ouvrir","arg":"banque:conformite-bancaire/identifier-pep-entree-relation","octets":630}
+{"n":59,"geste":"chercher","arg":"réserver un véhicule de service, voiture du pool pour un déplacement professionnel","octets":4769}

@@ -1,0 +1,12 @@
+{"n": 101, "decision": {"issue": "question", "texte": "Que voulez-vous lancer pour ce départ: le remplacement de Karim Bensaïd sur son poste, la fermeture de son compte et de ses accès, ou le décompte final de sa paie?", "options": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart", "groupe:it-support/desactiver-compte-depart", "groupe:rh-paie/traiter-depart-fin-contrat"]}}
+{"n": 102, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/traiter-conge-maternite"]}}
+{"n": 103, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-nouvelle-creation"]}}
+{"n": 104, "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 105, "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 106, "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 107, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 108, "decision": {"issue": "destination", "destinations": ["groupe:it-support/reinit-mdp-compte-bloque"]}}
+{"n": 109, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 110, "decision": {"issue": "destination", "destinations": ["banque:guichets/difference-caisse-importante"]}}
+{"n": 111, "decision": {"issue": "destination", "destinations": ["groupe:rh-developpement/ouvrir-poste-remplacement-depart"]}}
+{"n": 112, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}

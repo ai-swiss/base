@@ -1,0 +1,556 @@
+{
+  "fichiers": [
+    {
+      "chemin": "comite.md",
+      "utiliser_quand": "Organisation et pouvoirs du comité et de l'assemblée générale (AG) de la coopérative : membres, réunions, qui décide quoi, procès-verbaux (PV).",
+      "questions": [
+        {"q": "Combien de personnes siègent au comité et pour combien de temps sont-elles élues ?", "section": "Composition"},
+        {"q": "Une personne salariée peut-elle assister aux réunions du comité ?", "section": "Composition"},
+        {"q": "Quand le comité se réunit-il ?", "section": "Séances"},
+        {"q": "Combien de membres faut-il pour que le comité puisse décider ?", "section": "Séances"},
+        {"q": "Jusqu'à quand peut-on ajouter un point à l'ordre du jour d'une réunion du comité ?", "section": "Séances"},
+        {"q": "Qui doit approuver une dépense qui n'était pas prévue au budget ?", "section": "Qui décide quoi"},
+        {"q": "Qui décide d'une embauche ou d'un changement de prix ?", "section": "Qui décide quoi"},
+        {"q": "Quand a lieu l'assemblée générale et quand reçoit-on la convocation ?", "section": "AG"},
+        {"q": "Peut-on voter à l'assemblée générale pour une personne absente ?", "section": "AG"},
+        {"q": "Qui rédige le compte rendu des réunions du comité et où le trouver ?", "section": "À savoir"},
+        {"q": "Les membres du comité sont-ils payés ?", "section": "À savoir"},
+        {"q": "Quel suivi régulier le comité a-t-il demandé sur le budget des gestes commerciaux ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "règles et budget des gestes commerciaux", "voir": "atelier/geste-commercial.md"},
+        {"si": "remboursement d'une part sociale", "voir": "admin/remboursement.md"},
+        {"si": "prix d'une part sociale et nombre de coopérateur·ices", "voir": "lisez-moi.md"}
+      ]
+    },
+    {
+      "chemin": "lisez-moi.md",
+      "utiliser_quand": "Présentation générale de la coopérative des Ateliers du Seyon : adresse, horaires d'ouverture, postes (CoGe, RA, RL, CoBé), abréviations maison (BT, LC, LL, GC, Rayon, le Carnet, la Cage, le Quai).",
+      "questions": [
+        {"q": "Où se trouve l'atelier et par où accède-t-on à la zone de retour des vélos loués ?", "section": "Qui on est"},
+        {"q": "Combien de personnes travaillent à la coopérative ?", "section": "Qui on est"},
+        {"q": "Combien coûte une part de la coopérative ?", "section": "Qui on est"},
+        {"q": "À quelle heure ouvre et ferme le magasin le samedi ?", "section": "Horaires d'ouverture"},
+        {"q": "Quand la coopérative est-elle fermée pour les fêtes de fin d'année ?", "section": "Horaires d'ouverture"},
+        {"q": "Que veulent dire les sigles des postes comme RA ou CoGe ?", "section": "Les postes"},
+        {"q": "À quel taux travaille la personne qui coordonne les bénévoles ?", "section": "Les postes"},
+        {"q": "Que signifient BT, LC ou FdC ?", "section": "Abréviations maison"},
+        {"q": "Comment s'appelle le logiciel de caisse, d'atelier et de location ?", "section": "Abréviations maison"},
+        {"q": "Où sont rangés les anciens procès-verbaux papier, et peut-on les jeter ?", "section": "À savoir"}
+      ],
+      "eviter_si": [
+        {"si": "heures de travail et vacances des salarié·es", "voir": "admin/rh-horaires.md"},
+        {"si": "heures limites pour rendre un vélo loué", "voir": "location/retour.md"},
+        {"si": "fonctionnement du comité et de l'AG", "voir": "comite.md"}
+      ]
+    },
+    {
+      "chemin": "contacts.md",
+      "utiliser_quand": "Fournisseurs et partenaires : pièces (Rouages Romands, Atelier Fabre), reprise des batteries (Cellule Volt), fiduciaire, subvention de la Ville, serrurerie ; jours de livraison, délais, conditions.",
+      "questions": [
+        {"q": "Avant quelle heure faut-il commander chez le fournisseur principal pour être livré ?", "section": "Pièces"},
+        {"q": "À partir de quel montant la livraison des pièces est-elle gratuite ?", "section": "Pièces"},
+        {"q": "Combien de temps faut-il pour recevoir des pièces de vélo-cargo ?", "section": "Pièces"},
+        {"q": "Qui reprend nos batteries de vélo électrique usagées, et vient-il les chercher ?", "section": "Batteries"},
+        {"q": "Quand faut-il envoyer les pièces comptables à la fiduciaire ?", "section": "Autres"},
+        {"q": "Quand rendre le rapport pour la subvention de la Ville ?", "section": "Autres"},
+        {"q": "Où faire faire un double de clé d'antivol ?", "section": "Autres"},
+        {"q": "Qui consulter avant de travailler avec un nouveau fournisseur ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "numéros de téléphone des fournisseurs", "voir": null},
+        {"si": "que faire d'une batterie abîmée à l'atelier", "voir": "atelier/vae-batteries.md"},
+        {"si": "jour de la commande hebdomadaire et seuils de stock", "voir": "atelier/pieces-stock.md"}
+      ]
+    },
+    {
+      "chemin": "notes-caisse.md",
+      "utiliser_quand": "Tenue de la caisse du comptoir : fond de caisse (FdC), encaissement dans Rayon, moyens de paiement acceptés, clôture, écarts, dépôts à la banque.",
+      "questions": [
+        {"q": "Combien d'argent met-on dans la caisse du comptoir le matin ?", "section": "Ouverture"},
+        {"q": "Que faire si le terminal de paiement n'affiche pas la bonne date ?", "section": "Ouverture"},
+        {"q": "À partir de quel montant peut-on payer par carte ?", "section": "Pendant la journée"},
+        {"q": "Accepte-t-on les euros ou les chèques ?", "section": "Pendant la journée"},
+        {"q": "Quelle formation faut-il pour qu'une personne bénévole puisse tenir la caisse ?", "section": "Pendant la journée"},
+        {"q": "Quel écart de caisse est toléré le soir, et que faire au-delà ?", "section": "Clôture"},
+        {"q": "Où va l'argent en trop à la fermeture ?", "section": "Clôture"},
+        {"q": "Quels jours porte-t-on l'argent à la banque, et avec qui ?", "section": "Dépôts banque"},
+        {"q": "Que faire quand le terminal carte tombe en panne ?", "section": "Cas particuliers"},
+        {"q": "Un client peut-il payer au comptoir la facture de son abonnement vélo ?", "section": "Cas particuliers"},
+        {"q": "Le tiroir-caisse coince, comment l'ouvrir ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "petite caisse du bureau", "voir": "admin/notes-frais.md"},
+        {"si": "règles d'utilisation des bons cadeaux et avoirs", "voir": "admin/avoir.md"},
+        {"si": "caution d'une location", "voir": "location/caution-courte.md"}
+      ]
+    },
+    {
+      "chemin": "atelier/pieces-stock.md",
+      "utiliser_quand": "Stock de pièces de l'atelier : seuils de réapprovisionnement (réappro), commandes, pièces commandées pour un client, inventaire, bac Récup.",
+      "questions": [
+        {"q": "En dessous de combien de chambres à air faut-il recommander ?", "section": "Seuils de réappro"},
+        {"q": "Où note-t-on une pièce qui manque ?", "section": "Seuils de réappro"},
+        {"q": "Quel jour passe-t-on la commande de pièces de la semaine ?", "section": "Commandes"},
+        {"q": "Qui peut commander une pièce en urgence ?", "section": "Commandes"},
+        {"q": "Faut-il demander un acompte pour une pièce commandée pour un client ?", "section": "Pièces commandées pour un client"},
+        {"q": "Que devient une pièce commandée que le client ne vient pas chercher ?", "section": "Pièces commandées pour un client"},
+        {"q": "Quand a lieu l'inventaire, et l'atelier est-il ouvert ce jour-là ?", "section": "Inventaire"},
+        {"q": "Que fait-on des pièces démontées encore en bon état ?", "section": "Bac Récup"},
+        {"q": "Peut-on monter une pièce récupérée sur le vélo d'un client ?", "section": "Bac Récup"},
+        {"q": "Où ranger les pièces de vélo-cargo ?", "section": "À savoir"},
+        {"q": "Garde-t-on toutes les tailles de pneus en stock ?", "section": "À savoir"}
+      ],
+      "eviter_si": [
+        {"si": "coordonnées et délais des fournisseurs", "voir": "contacts.md"},
+        {"si": "prix des réparations", "voir": "atelier/tarifs-reparation.md"}
+      ]
+    },
+    {
+      "chemin": "atelier/tarifs-reparation.md",
+      "utiliser_quand": "Prix des réparations à l'atelier : tarif horaire, forfaits (crevaison, révision, diagnostic VAE), devis, remises coopérateur·ices, vélos non récupérés.",
+      "questions": [
+        {"q": "Combien coûte une heure de travail à l'atelier ?", "section": "Main d'œuvre"},
+        {"q": "Comment arrondit-on le temps de travail facturé ?", "section": "Main d'œuvre"},
+        {"q": "Combien coûte une révision de vélo ?", "section": "Forfaits"},
+        {"q": "Combien coûte la réparation d'une crevaison à l'atelier ?", "section": "Forfaits"},
+        {"q": "Combien coûte un diagnostic de vélo électrique ?", "section": "Forfaits"},
+        {"q": "Quand faut-il faire un devis ?", "section": "Devis"},
+        {"q": "Que faire si la réparation coûte plus cher que le devis ?", "section": "Devis"},
+        {"q": "Les coopérateur·ices ont-ils une réduction sur les réparations ?", "section": "Remises"},
+        {"q": "Que se passe-t-il si un client ne vient jamais chercher son vélo réparé ?", "section": "Vélos non récupérés"},
+        {"q": "Un client peut-il apporter ses propres pièces à monter ?", "section": "Divers"},
+        {"q": "Peut-on faire un prix d'ami ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "prix de location des vélos", "voir": "location/reservations.md"},
+        {"si": "réparation à refaire gratuitement sous garantie", "voir": "atelier/garantie.md"},
+        {"si": "prix d'un test de batterie", "voir": "atelier/vae-batteries.md"}
+      ]
+    },
+    {
+      "chemin": "atelier/garantie.md",
+      "utiliser_quand": "Garantie sur nos réparations et nos vélos d'occasion : durées, exclusions, démarche dans Rayon (BT code GAR), pièces défectueuses du fabricant, contestation.",
+      "questions": [
+        {"q": "Combien de temps une réparation est-elle garantie ?", "section": "Ce qu'on garantit"},
+        {"q": "Un vélo d'occasion acheté chez nous est-il garanti ?", "section": "Ce qu'on garantit"},
+        {"q": "Des pneus ou une chaîne usés sont-ils pris en garantie ?", "section": "Ce qui n'est pas couvert"},
+        {"q": "Que faire quand un client revient avec un problème sur une réparation ?", "section": "Comment on fait"},
+        {"q": "Qui décide si une panne est prise en garantie ?", "section": "Comment on fait"},
+        {"q": "Combien de temps prend le retour d'une pièce défectueuse au fabricant ?", "section": "Pièces défectueuses fabricant"},
+        {"q": "Le client a-t-il droit à un vélo de prêt pendant qu'il attend une pièce sous garantie ?", "section": "Pièces défectueuses fabricant"},
+        {"q": "Que peut faire un client à qui on refuse la garantie ?", "section": "Cas particuliers"},
+        {"q": "Que faire quand la même panne revient pour la troisième fois ?", "section": "Cas particuliers"}
+      ],
+      "eviter_si": [
+        {"si": "geste commercial sans obligation", "voir": "atelier/geste-commercial.md"},
+        {"si": "dégâts sur un vélo de location", "voir": "location/degats.md"},
+        {"si": "rendre de l'argent à un client", "voir": "admin/remboursement.md"}
+      ]
+    },
+    {
+      "chemin": "atelier/vae-batteries.md",
+      "utiliser_quand": "Sécurité des batteries de vélos électriques (VAE) : local grillagé des batteries (la Cage), charge des batteries clients, stockage des batteries de la flotte, batterie abîmée, moteurs.",
+      "questions": [
+        {"q": "Où ranger une batterie démontée ?", "section": "La Cage"},
+        {"q": "Quelle température maximale dans le local des batteries ?", "section": "La Cage"},
+        {"q": "Où se trouve la clé du local des batteries ?", "section": "La Cage"},
+        {"q": "Peut-on laisser charger la batterie d'un client pendant la nuit ?", "section": "Batteries clients"},
+        {"q": "Combien coûte un test de capacité de batterie ?", "section": "Batteries clients"},
+        {"q": "Comment conserver les batteries des vélos de location en hiver ?", "section": "Batteries de la flotte"},
+        {"q": "Que faire d'une batterie gonflée ou fissurée ?", "section": "Batterie abîmée"},
+        {"q": "L'atelier répare-t-il les moteurs de vélo électrique ?", "section": "À savoir"}
+      ],
+      "eviter_si": [
+        {"si": "qui reprend les batteries usagées", "voir": "contacts.md"},
+        {"si": "batterie cassée sur un vélo loué, montant facturé", "voir": "location/degats.md"},
+        {"si": "prix d'un diagnostic de vélo électrique", "voir": "atelier/tarifs-reparation.md"}
+      ]
+    },
+    {
+      "chemin": "atelier/rendez-vous.md",
+      "utiliser_quand": "Rendez-vous (RDV) à l'atelier pour les vélos clients : prise de rendez-vous dans Rayon, dépôt sans rendez-vous, délais, urgences « pendulaires », annulation.",
+      "questions": [
+        {"q": "Comment un client prend-il rendez-vous pour une réparation ?", "section": "Prise de RDV"},
+        {"q": "Combien de vélos peut-on accepter par demi-journée ?", "section": "Prise de RDV"},
+        {"q": "Peut-on déposer son vélo à l'atelier sans rendez-vous ?", "section": "Sans RDV"},
+        {"q": "En combien de jours un vélo est-il réparé ?", "section": "Délais"},
+        {"q": "Mon vélo peut-il être réparé dans la journée parce que j'en ai besoin pour aller travailler ?", "section": "Urgences « pendulaires »"},
+        {"q": "Combien coûte une réparation express le jour même ?", "section": "Urgences « pendulaires »"},
+        {"q": "Comment le client apprend-il que son vélo est prêt ?", "section": "Fin de réparation"},
+        {"q": "Que se passe-t-il si un client annule ou ne vient pas à son rendez-vous d'atelier ?", "section": "Annulation"},
+        {"q": "Combien de créneaux faut-il pour déposer un vélo-cargo ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "vélo réparé que le client ne vient pas chercher", "voir": "atelier/tarifs-reparation.md"},
+        {"si": "compensation quand on est en retard sur le délai", "voir": "atelier/geste-commercial.md"},
+        {"si": "réservation d'un vélo de location", "voir": "location/reservations.md"}
+      ]
+    },
+    {
+      "chemin": "atelier/geste-commercial.md",
+      "utiliser_quand": "Geste commercial (GC) envers un client mécontent : qui peut l'accorder selon le montant, ce qu'on peut offrir, saisie dans Rayon, budget annuel et limites.",
+      "questions": [
+        {"q": "Qui peut accorder une réduction à un client mécontent, selon le montant ?", "section": "Qui peut accorder quoi"},
+        {"q": "Que peut-on offrir à un client pour s'excuser ?", "section": "Formes possibles"},
+        {"q": "Comment enregistrer un geste commercial dans le logiciel ?", "section": "Dans Rayon"},
+        {"q": "Combien de gestes commerciaux un même client peut-il recevoir par an ?", "section": "Limites"},
+        {"q": "Quel budget annuel avons-nous pour les gestes commerciaux ?", "section": "Limites"},
+        {"q": "Une personne salariée peut-elle s'accorder un geste commercial ?", "section": "Cas particuliers"},
+        {"q": "Que doit-on au client quand son vélo est rendu bien après le délai promis ?", "section": "Cas particuliers"},
+        {"q": "Faut-il garder une marge du budget des gestes commerciaux pour l'automne ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "garantie sur une réparation", "voir": "atelier/garantie.md"},
+        {"si": "annulation d'une pénalité de retard de location", "voir": "location/retard.md"},
+        {"si": "rendre de l'argent à un client", "voir": "admin/remboursement.md"}
+      ]
+    },
+    {
+      "chemin": "atelier/entretien-cargos.md",
+      "utiliser_quand": "Entretien de la flotte de location (vélos-cargos VC, VAE, classiques) : composition, rythme des révisions, fiche Flotte dans Rayon, étiquettes de couleur, checklist de révision VC.",
+      "questions": [
+        {"q": "Combien de vélos compte la flotte de location ?", "section": "La flotte (état janvier 2026)"},
+        {"q": "Tous les combien révise-t-on un vélo de location ?", "section": "Rythme d'entretien"},
+        {"q": "Quand faut-il changer les pneus d'un vélo de location ?", "section": "Rythme d'entretien"},
+        {"q": "Où noter une intervention faite sur un vélo de location ?", "section": "Fiche Flotte"},
+        {"q": "Comment sont numérotés les vélos de location ?", "section": "Fiche Flotte"},
+        {"q": "Que signifient les couleurs des étiquettes au guidon ?", "section": "Étiquettes"},
+        {"q": "Qui peut débloquer un vélo marqué en rouge ?", "section": "Étiquettes"},
+        {"q": "Que faut-il contrôler pendant la révision d'un vélo-cargo ?", "section": "Checklist révision VC"},
+        {"q": "Que faire quand un vélo-cargo reste longtemps hors service ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "réparation des vélos des clients", "voir": "atelier/rendez-vous.md"},
+        {"si": "stockage des batteries de la flotte", "voir": "atelier/vae-batteries.md"},
+        {"si": "contrôle d'un vélo rendu par un client", "voir": "location/retour.md"}
+      ]
+    },
+    {
+      "chemin": "benevoles/mineurs.md",
+      "utiliser_quand": "Règles pour les jeunes bénévoles de moins de 18 ans (mineur·es) : âge minimum, autorisation parentale, durée et heures de présence, tâches permises et interdites.",
+      "questions": [
+        {"q": "À partir de quel âge un jeune peut-il venir aider comme bénévole ?", "section": "Âge"},
+        {"q": "Quels papiers faut-il avant qu'un·e adolescent·e vienne aider la première fois ?", "section": "Avant la première présence"},
+        {"q": "Combien de temps et jusqu'à quelle heure un·e jeune bénévole peut-il rester ?", "section": "Pendant la présence"},
+        {"q": "Un·e jeune bénévole peut-il rester seul·e dans un local ?", "section": "Pendant la présence"},
+        {"q": "Quelles machines un·e jeune bénévole n'a pas le droit d'utiliser ?", "section": "Interdit"},
+        {"q": "Quelles tâches peut-on confier à un·e jeune bénévole ?", "section": "Autorisé"},
+        {"q": "Qui signe le passeport bénévolat de l'école, et à quel rythme ?", "section": "Divers"},
+        {"q": "Les jeunes bénévoles ont-ils droit aux mêmes avantages que les adultes ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "stages scolaires et préapprentissage", "voir": "benevoles/stagiaires.md"},
+        {"si": "âge minimum pour louer un vélo", "voir": "location/reservations.md"},
+        {"si": "accueil des bénévoles adultes", "voir": "benevoles/accueil-benevoles.md"}
+      ]
+    },
+    {
+      "chemin": "benevoles/accueil-benevoles.md",
+      "utiliser_quand": "Arrivée et vie des bénévoles adultes, suivis par la coordination bénévoles (CoBé) : étapes d'accueil, tâches, avantages offerts, présences notées dans le Carnet.",
+      "questions": [
+        {"q": "Comment se passe l'arrivée d'une nouvelle personne bénévole ?", "section": "Les étapes"},
+        {"q": "À quelles tâches peut-on aider comme bénévole ?", "section": "Ce que les bénévoles font"},
+        {"q": "Une personne bénévole peut-elle décider d'une pénalité ou d'une caution ?", "section": "Ce qu'ils ne font pas"},
+        {"q": "Qu'est-ce que les bénévoles reçoivent en échange de leur aide ?", "section": "Ce qu'on leur offre"},
+        {"q": "Quelle réduction ont les bénévoles sur les pièces ?", "section": "Ce qu'on leur offre"},
+        {"q": "Faut-il noter chaque présence, même courte ?", "section": "Présence"},
+        {"q": "Que devient le compte d'une personne bénévole qui ne vient plus ?", "section": "Présence"},
+        {"q": "Quand a lieu l'entretien annuel avec chaque bénévole ?", "section": "À savoir"}
+      ],
+      "eviter_si": [
+        {"si": "bénévoles de moins de 18 ans", "voir": "benevoles/mineurs.md"},
+        {"si": "stagiaires", "voir": "benevoles/stagiaires.md"},
+        {"si": "remboursement des frais des bénévoles", "voir": "admin/notes-frais.md"}
+      ]
+    },
+    {
+      "chemin": "benevoles/stagiaires.md",
+      "utiliser_quand": "Accueil des stagiaires à l'atelier (observation, préapprentissage, insertion) : âge, durée, rémunération, nombre, encadrement par la RA, tâches, horaires.",
+      "questions": [
+        {"q": "Quels stages propose-t-on, et à partir de quel âge ?", "section": "Les types de stages"},
+        {"q": "Un stage est-il payé ?", "section": "Les types de stages"},
+        {"q": "Combien de stagiaires peut-on accueillir en même temps ?", "section": "Combien"},
+        {"q": "À quelle période de l'année ne prend-on pas de stagiaires ?", "section": "Combien"},
+        {"q": "Qui encadre une personne en stage ?", "section": "Encadrement"},
+        {"q": "Que faut-il faire le premier jour d'un stage ?", "section": "Encadrement"},
+        {"q": "Quelles tâches peut-on donner à un·e stagiaire ?", "section": "Ce qu'un·e stagiaire fait"},
+        {"q": "Combien d'heures par jour un·e stagiaire peut-il travailler ?", "section": "Horaires"},
+        {"q": "Un stage réussi donne-t-il droit à la place d'apprentissage ?", "section": "À savoir"},
+        {"q": "Que préparer pour l'appel de l'office d'insertion en fin de stage ?", "section": "À savoir"}
+      ],
+      "eviter_si": [
+        {"si": "accueil des bénévoles", "voir": "benevoles/accueil-benevoles.md"},
+        {"si": "horaires de l'apprenti·e", "voir": "admin/rh-horaires.md"},
+        {"si": "assurance des stagiaires", "voir": "admin/assurances.md"}
+      ]
+    },
+    {
+      "chemin": "benevoles/ateliers-autoreparation.md",
+      "utiliser_quand": "Atelier d'autoréparation du mercredi soir (Clé libre) et cours « Mécanique de base » : horaires, prix, places, encadrement par les bénévoles, règles.",
+      "questions": [
+        {"q": "Quand peut-on venir réparer son vélo soi-même avec vos outils ?", "section": "Clé libre (atelier d'autoréparation)"},
+        {"q": "Combien coûte une soirée de réparation libre ?", "section": "Clé libre (atelier d'autoréparation)"},
+        {"q": "Combien de bénévoles faut-il pour tenir une soirée de réparation libre ?", "section": "Clé libre (atelier d'autoréparation)"},
+        {"q": "Combien coûte le cours de mécanique et quand a-t-il lieu ?", "section": "Cours « Mécanique de base »"},
+        {"q": "Que se passe-t-il si on annule son inscription au cours de mécanique ?", "section": "Cours « Mécanique de base »"},
+        {"q": "Une école peut-elle réserver une soirée de réparation pour son groupe ?", "section": "Cas particuliers"}
+      ],
+      "eviter_si": [
+        {"si": "jeunes bénévoles aux soirées", "voir": "benevoles/mineurs.md"},
+        {"si": "réparation faite par l'atelier", "voir": "atelier/rendez-vous.md"}
+      ]
+    },
+    {
+      "chemin": "location/cargos-entreprises.md",
+      "utiliser_quand": "Location de vélos-cargos aux entreprises et institutions (contrats pro, VC entreprises) : clients actuels, prix mensuels, entretien inclus, dégâts, autocollants.",
+      "questions": [
+        {"q": "Quelles entreprises louent déjà des vélos-cargos chez nous ?", "section": "Clients actuels (février 2026)"},
+        {"q": "Combien coûte par mois un vélo-cargo loué par une entreprise ?", "section": "Conditions"},
+        {"q": "Comment une entreprise met-elle fin à son contrat ?", "section": "Conditions"},
+        {"q": "Que se passe-t-il si le vélo d'une entreprise tombe en panne ?", "section": "Maintenance incluse"},
+        {"q": "Que paie une entreprise quand un vélo loué est endommagé ?", "section": "Dégâts côté pro"},
+        {"q": "Une entreprise peut-elle mettre son logo sur le vélo ?", "section": "Habillage"},
+        {"q": "Combien de vélos-cargos peut-on louer au maximum aux entreprises ?", "section": "À savoir"}
+      ],
+      "eviter_si": [
+        {"si": "abonnement de plusieurs mois pour un particulier", "voir": "location/caution-longue.md"},
+        {"si": "envoi et relance des factures", "voir": "admin/factures-relances.md"},
+        {"si": "assurance de la flotte", "voir": "admin/assurances.md"}
+      ]
+    },
+    {
+      "chemin": "location/retard.md",
+      "utiliser_quand": "Vélos de location rendus en retard (LC et LL) : pénalités, client sans nouvelles, exceptions, qui peut annuler une pénalité.",
+      "questions": [
+        {"q": "Que coûte un vélo loué pour la journée rendu avec quelques heures de retard ?", "section": "LC"},
+        {"q": "Comment facture-t-on un abonnement vélo rendu après la fin du contrat ?", "section": "LL"},
+        {"q": "Que faire quand un client ne rend pas le vélo et ne répond pas ?", "section": "Sans nouvelles"},
+        {"q": "Au bout de combien de temps signale-t-on à la police un vélo loué jamais rendu ?", "section": "Sans nouvelles"},
+        {"q": "Le client paie-t-il le retard s'il a eu une panne en route ?", "section": "Exceptions"},
+        {"q": "Qui peut renoncer à faire payer un retard ?", "section": "Qui peut annuler une pénalité"},
+        {"q": "Comment la pénalité de retard est-elle encaissée ?", "section": "À savoir"}
+      ],
+      "eviter_si": [
+        {"si": "heures limites de retour", "voir": "location/retour.md"},
+        {"si": "dégâts ou vol du vélo loué", "voir": "location/degats.md"},
+        {"si": "retard de l'atelier sur une réparation", "voir": "atelier/geste-commercial.md"}
+      ]
+    },
+    {
+      "chemin": "location/reservations.md",
+      "utiliser_quand": "Location courte (LC) de vélos : tarifs, réservation dans Rayon Résa, annulation, âge minimum, prise en main au départ.",
+      "questions": [
+        {"q": "Combien coûte la location d'un vélo pour une journée ou une semaine ?", "section": "Tarifs LC"},
+        {"q": "Quelles heures couvre une location pour le week-end ?", "section": "Tarifs LC"},
+        {"q": "Comment réserver un vélo, et combien de temps à l'avance ?", "section": "Réserver"},
+        {"q": "Que paie-t-on si on annule une location au dernier moment ?", "section": "Annulation"},
+        {"q": "À partir de quel âge peut-on louer un vélo ?", "section": "Âge"},
+        {"q": "Faut-il une initiation avant de partir avec un vélo-cargo ?", "section": "Au départ"},
+        {"q": "Le casque est-il fourni avec la location ?", "section": "Au départ"},
+        {"q": "Peut-on réserver par SMS ou sur les réseaux sociaux ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "montant de la caution", "voir": "location/caution-courte.md"},
+        {"si": "location de plusieurs mois", "voir": "location/caution-longue.md"},
+        {"si": "location pour une entreprise", "voir": "location/cargos-entreprises.md"}
+      ]
+    },
+    {
+      "chemin": "location/caution-longue.md",
+      "utiliser_quand": "Location longue (LL), abonnement vélo de 1 à 12 mois : caution, tarifs mensuels, ce qui est inclus, préavis et renouvellement.",
+      "questions": [
+        {"q": "Quelle caution faut-il pour un abonnement vélo de plusieurs mois ?", "section": "Caution"},
+        {"q": "Quand récupère-t-on la caution d'un abonnement vélo ?", "section": "Caution"},
+        {"q": "Combien coûte par mois un abonnement à un vélo électrique ?", "section": "Tarifs mensuels"},
+        {"q": "Y a-t-il un prix réduit pour un abonnement long ?", "section": "Tarifs mensuels"},
+        {"q": "Qu'est-ce qui est compris dans l'abonnement vélo ?", "section": "Inclus"},
+        {"q": "Comment arrêter un abonnement vélo, et se renouvelle-t-il tout seul ?", "section": "Fin de contrat"},
+        {"q": "Peut-on partir à l'étranger avec un vélo en abonnement ?", "section": "À savoir"},
+        {"q": "Peut-on passer son abonnement vélo à quelqu'un d'autre ?", "section": "À savoir"}
+      ],
+      "eviter_si": [
+        {"si": "location de quelques jours", "voir": "location/caution-courte.md"},
+        {"si": "location pour une entreprise", "voir": "location/cargos-entreprises.md"},
+        {"si": "factures impayées et relances", "voir": "admin/factures-relances.md"}
+      ]
+    },
+    {
+      "chemin": "location/retour.md",
+      "utiliser_quand": "Retour d'un vélo de location au Quai (zone de retour, cour arrière) : heures limites, contrôle à faire, nettoyage, boîte hors horaires.",
+      "questions": [
+        {"q": "Jusqu'à quelle heure peut-on rendre un vélo de location ?", "section": "Horaires de retour"},
+        {"q": "Que vérifie-t-on quand un client rend un vélo loué ?", "section": "Contrôle"},
+        {"q": "Fait-on payer un vélo rendu très sale ?", "section": "Nettoyage"},
+        {"q": "Peut-on rendre un vélo loué quand tout est fermé ?", "section": "Boîte hors horaires"},
+        {"q": "Que fait-on du vélo une fois le contrôle de retour terminé ?", "section": "Après le contrôle"},
+        {"q": "Que faire s'il pleut au moment du contrôle de retour ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "pénalités de retard", "voir": "location/retard.md"},
+        {"si": "montants facturés pour un dégât", "voir": "location/degats.md"},
+        {"si": "restitution de la caution", "voir": "location/caution-courte.md"}
+      ]
+    },
+    {
+      "chemin": "location/caution-courte.md",
+      "utiliser_quand": "Caution de la location courte (LC, 1 à 7 jours) : montants, réduction coopérateur·ices, encaissement par carte ou espèces, restitution, cas de groupe.",
+      "questions": [
+        {"q": "Quelle caution demande-t-on pour louer un vélo quelques jours ?", "section": "Montants"},
+        {"q": "Les coopérateur·ices paient-ils une caution plus petite pour une location de quelques jours ?", "section": "Montants"},
+        {"q": "Comment le client dépose-t-il la caution d'une location de quelques jours ?", "section": "Comment on l'encaisse"},
+        {"q": "Faut-il une pièce d'identité pour louer un vélo ?", "section": "Comment on l'encaisse"},
+        {"q": "Combien de temps la caution par carte reste-t-elle visible sur le relevé du client ?", "section": "Restitution"},
+        {"q": "Quelle caution pour un groupe qui loue beaucoup de vélos ?", "section": "Cas particuliers"},
+        {"q": "Un touriste sans carte bancaire peut-il louer ?", "section": "Cas particuliers"},
+        {"q": "Peut-on laisser son passeport à la place de la caution ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "caution d'un abonnement de plusieurs mois", "voir": "location/caution-longue.md"},
+        {"si": "prix de la location", "voir": "location/reservations.md"}
+      ]
+    },
+    {
+      "chemin": "location/degats.md",
+      "utiliser_quand": "Dégâts et vol d'un vélo loué (LC et LL) : barème des montants facturés, vol, procédure de facturation, contestation.",
+      "questions": [
+        {"q": "Combien facture-t-on un dérailleur cassé sur un vélo loué ?", "section": "Barème"},
+        {"q": "Les rayures sur un vélo loué sont-elles facturées ?", "section": "Barème"},
+        {"q": "Que doit payer un client à qui on a volé le vélo loué ?", "section": "Vol"},
+        {"q": "Comment se passe la facturation d'un dégât après une location ?", "section": "Procédure"},
+        {"q": "Un client peut-il contester le montant facturé pour un dégât ?", "section": "Contestation"},
+        {"q": "Facture-t-on un dégât qui existait déjà au départ mais n'avait pas été noté ?", "section": "Cas particuliers"}
+      ],
+      "eviter_si": [
+        {"si": "dégâts sur un vélo loué par une entreprise", "voir": "location/cargos-entreprises.md"},
+        {"si": "assurance de la flotte et déclaration de sinistre", "voir": "admin/assurances.md"},
+        {"si": "vélo loué jamais rendu, sans nouvelles", "voir": "location/retard.md"}
+      ]
+    },
+    {
+      "chemin": "admin/assurances.md",
+      "utiliser_quand": "Assurances de la coopérative (Mutuelle du Plateau) : responsabilité civile (RC), flotte vol et casco, vélos clients en dépôt, bénévoles, déclaration d'un sinistre.",
+      "questions": [
+        {"q": "Sommes-nous assurés si une de nos réparations cause un accident ?", "section": "RC entreprise"},
+        {"q": "Les vélos de location sont-ils assurés contre le vol ?", "section": "Flotte (vol et casco)"},
+        {"q": "Le vélo d'un client est-il assuré pendant qu'il est chez nous ?", "section": "Vélos clients en dépôt"},
+        {"q": "Les bénévoles sont-ils assurés en cas d'accident ?", "section": "Bénévoles"},
+        {"q": "Comment déclarer un sinistre à l'assurance ?", "section": "Déclarer un sinistre"},
+        {"q": "Que faire si un client ou un enfant se blesse avec un de nos vélos ?", "section": "À savoir"},
+        {"q": "Quand les contrats d'assurance sont-ils renouvelés ?", "section": "À savoir"}
+      ],
+      "eviter_si": [
+        {"si": "montant facturé au client pour un dégât", "voir": "location/degats.md"},
+        {"si": "assurance accident des salarié·es (LAA)", "voir": null}
+      ]
+    },
+    {
+      "chemin": "admin/remboursement.md",
+      "utiliser_quand": "Rendre de l'argent à un client (remboursement) : quand oui, quand non, moyen et délai, visas de l'Admin et de la CoGe.",
+      "questions": [
+        {"q": "Dans quels cas rend-on de l'argent à un client ?", "section": "Quand on rembourse"},
+        {"q": "Un client qui rend un vélo loué plus tôt récupère-t-il l'argent des jours restants ?", "section": "Quand on ne rembourse pas"},
+        {"q": "Par quel moyen et dans quel délai rembourse-t-on un client ?", "section": "Comment"},
+        {"q": "Qui doit approuver un remboursement ?", "section": "Visas"},
+        {"q": "Peut-on rembourser en liquide un achat payé par carte ?", "section": "Cas particuliers"},
+        {"q": "Comment récupère-t-on l'argent de sa part de coopérateur·ice ?", "section": "Cas particuliers"},
+        {"q": "Combien de remboursements avons-nous faits en 2025 ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "avoir donné à la place d'un remboursement", "voir": "admin/avoir.md"},
+        {"si": "geste commercial", "voir": "atelier/geste-commercial.md"},
+        {"si": "remboursement des frais d'une personne salariée", "voir": "admin/notes-frais.md"}
+      ]
+    },
+    {
+      "chemin": "admin/notes-frais.md",
+      "utiliser_quand": "Petite caisse du bureau et notes de frais des salarié·es et bénévoles : montants, délais, barème kilométrique et repas.",
+      "questions": [
+        {"q": "Combien d'argent y a-t-il dans la petite caisse du bureau, et à quoi sert-elle ?", "section": "Petite caisse du bureau"},
+        {"q": "Avant quelle date rendre sa note de frais du mois ?", "section": "Notes de frais salarié·es"},
+        {"q": "Quand est-on remboursé de ses frais ?", "section": "Notes de frais salarié·es"},
+        {"q": "Combien rembourse-t-on par kilomètre en voiture ?", "section": "Barème"},
+        {"q": "Quel montant maximum pour un repas pendant une formation ?", "section": "Barème"},
+        {"q": "Les bénévoles peuvent-ils se faire rembourser leurs frais ?", "section": "Bénévoles"},
+        {"q": "Comment payer un achat important pour la coopérative ?", "section": "Cas particuliers"}
+      ],
+      "eviter_si": [
+        {"si": "caisse du comptoir", "voir": "notes-caisse.md"},
+        {"si": "rendre de l'argent à un client", "voir": "admin/remboursement.md"}
+      ]
+    },
+    {
+      "chemin": "admin/factures-relances.md",
+      "utiliser_quand": "Factures (abonnements LL, contrats pro, réparations sur facture) et relances des impayés : délais, frais, mise en demeure, poursuite, paiement échelonné.",
+      "questions": [
+        {"q": "Quel est le délai de paiement d'une facture ?", "section": "Facturer"},
+        {"q": "Un client peut-il recevoir une facture pour une réparation au lieu de payer sur place ?", "section": "Facturer"},
+        {"q": "Quand envoie-t-on les rappels à un client qui n'a pas payé, et combien coûtent-ils ?", "section": "Relances"},
+        {"q": "Engage-t-on des poursuites pour une petite facture impayée ?", "section": "Après la mise en demeure"},
+        {"q": "Un client peut-il payer sa facture en plusieurs fois ?", "section": "Paiement échelonné"},
+        {"q": "Que fait-on si un client conteste sa facture ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "paiement au comptoir", "voir": "notes-caisse.md"},
+        {"si": "rendre de l'argent à un client", "voir": "admin/remboursement.md"},
+        {"si": "pouvoirs du comité", "voir": "comite.md"}
+      ]
+    },
+    {
+      "chemin": "admin/avoir.md",
+      "utiliser_quand": "Avoirs (crédit au nom du client, code AV) et bons cadeaux (code BC) : validité, prolongation, utilisation, bon perdu, différences entre les deux.",
+      "questions": [
+        {"q": "Combien de temps un avoir est-il valable, et peut-on le prolonger ?", "section": "Avoir"},
+        {"q": "Peut-on payer une caution avec un avoir ?", "section": "Avoir"},
+        {"q": "Comment connaître le solde restant d'un avoir ?", "section": "Avoir"},
+        {"q": "Combien de temps un bon cadeau est-il valable ?", "section": "Bon cadeau"},
+        {"q": "Que faire si on a perdu un bon cadeau ?", "section": "Bon cadeau"},
+        {"q": "Quelle différence entre un avoir et un bon cadeau ?", "section": "Ne pas confondre"},
+        {"q": "Peut-on offrir son avoir à quelqu'un sous forme de bon cadeau ?", "section": "Cas particuliers"},
+        {"q": "Peut-on utiliser un avoir et un bon cadeau pour le même achat ?", "section": "Cas particuliers"}
+      ],
+      "eviter_si": [
+        {"si": "remboursement en argent", "voir": "admin/remboursement.md"},
+        {"si": "vente d'un bon cadeau à la caisse", "voir": "notes-caisse.md"}
+      ]
+    },
+    {
+      "chemin": "admin/rh-horaires.md",
+      "utiliser_quand": "Temps de travail des salarié·es (RH) : horaires, timbrage dans Rayon Temps, samedis, heures supplémentaires, vacances, absences, apprenti·e.",
+      "questions": [
+        {"q": "Combien d'heures par semaine travaille-t-on à plein temps ?", "section": "Horaires"},
+        {"q": "Comment enregistre-t-on ses heures de travail ?", "section": "Horaires"},
+        {"q": "Combien de samedis doit-on travailler ?", "section": "Samedis"},
+        {"q": "Qu'apporte le fait de travailler un samedi ?", "section": "Samedis"},
+        {"q": "Les heures supplémentaires sont-elles payées ?", "section": "Heures supplémentaires"},
+        {"q": "Combien de semaines de vacances a-t-on ?", "section": "Vacances"},
+        {"q": "Quand demander ses vacances d'été ?", "section": "Vacances"},
+        {"q": "Que faire quand on est malade ?", "section": "Absences"},
+        {"q": "Quel jour l'apprenti·e va-t-il à l'école ?", "section": "Apprenti·e"},
+        {"q": "Quand le planning du mois suivant est-il validé ?", "section": "Divers"}
+      ],
+      "eviter_si": [
+        {"si": "horaires d'ouverture au public", "voir": "lisez-moi.md"},
+        {"si": "notes de frais", "voir": "admin/notes-frais.md"},
+        {"si": "horaires des stagiaires", "voir": "benevoles/stagiaires.md"}
+      ]
+    }
+  ],
+  "remarques": [
+    "Le titre « Divers » ne dit rien de son contenu. Il apparaît dans comite.md, contacts.md, notes-caisse.md, atelier/tarifs-reparation.md, atelier/rendez-vous.md, atelier/geste-commercial.md, atelier/entretien-cargos.md, benevoles/mineurs.md, location/reservations.md, location/retour.md, location/caution-courte.md, admin/remboursement.md, admin/factures-relances.md et admin/rh-horaires.md.",
+    "Les titres « À savoir » et « Cas particuliers » disent peu de leur contenu non plus. Ils reviennent dans la plupart des fichiers.",
+    "comite.md, section « Divers » : elle contient une demande du comité (point trimestriel sur le budget GC), qui irait plutôt avec le reste des décisions.",
+    "Doublon : l'interdiction des batteries pour les mineur·es et stagiaires figure dans atelier/vae-batteries.md (« À savoir ») et dans benevoles/mineurs.md (« Interdit »).",
+    "Doublon : le sens des étiquettes verte, orange et rouge figure dans atelier/entretien-cargos.md (« Étiquettes ») et dans location/retour.md (« Après le contrôle »).",
+    "Doublon : le relevé du compteur km au retour figure dans atelier/entretien-cargos.md (« Fiche Flotte ») et dans location/retour.md (« Contrôle »).",
+    "Doublon : la conduite à tenir quand un enfant ou un client est blessé figure dans location/degats.md (« Cas particuliers ») et dans admin/assurances.md (« À savoir »).",
+    "Doublon : la décision de poursuite par la CoGe figure dans comite.md (« Qui décide quoi ») et dans admin/factures-relances.md (« Après la mise en demeure »).",
+    "Doublon : la fermeture de fin d'année figure dans lisez-moi.md (« Horaires d'ouverture ») et dans admin/rh-horaires.md (« Vacances »).",
+    "Doublon : la caution libérée seulement après le contrôle du lendemain, pour un retour par la boîte, figure dans location/retour.md et location/caution-courte.md.",
+    "Doublon : la réduction coopérateur·ices sur la caution LC est mentionnée dans location/reservations.md et détaillée dans location/caution-courte.md.",
+    "Doublon interne : admin/remboursement.md, « Quand on rembourse », cite deux fois la location annulée par nous.",
+    "Doublon interne : admin/avoir.md, le tableau « Ne pas confondre » reprend les faits des sections « Avoir » et « Bon cadeau ».",
+    "Le nom atelier/entretien-cargos.md annonce les vélos-cargos, mais le fichier couvre toute la flotte de location (VAE et vélos classiques compris).",
+    "benevoles/stagiaires.md est rangé chez les bénévoles alors que le fichier précise que les stagiaires n'en sont pas."
+  ]
+}

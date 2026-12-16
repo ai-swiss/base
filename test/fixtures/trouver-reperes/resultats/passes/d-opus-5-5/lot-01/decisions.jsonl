@@ -1,0 +1,20 @@
+{"n": 1, "decision": {"issue": "destination", "destinations": ["groupe:achats/renouveler-contrat-cadre-echeance"]}}
+{"n": 2, "decision": {"issue": "question", "texte": "Quel âge a Selina: est-elle mineure ou majeure?", "options": ["banque:comptes/ouvrir-compte-personne-mineure", "banque:comptes/ouvrir-compte-prive-majeur"]}}
+{"n": 3, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 4, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 5, "decision": {"issue": "destination", "destinations": ["groupe:finances/rie-contestation-entite"]}}
+{"n": 6, "decision": {"issue": "destination", "destinations": ["banque:paiements/contester-prelevement-dans-delai"]}}
+{"n": 7, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 8, "decision": {"issue": "destination", "destinations": ["banque:prevoyance/ral-amortissement-hypotheque"]}}
+{"n": 9, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 10, "decision": {"issue": "destination", "destinations": ["groupe:juridique/repondre-mise-en-demeure-recue"]}}
+{"n": 11, "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 12, "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 13, "decision": {"issue": "destination", "destinations": ["groupe:it-support/connexion-wifi-vpn-ko"]}}
+{"n": 14, "decision": {"issue": "destination", "destinations": ["banque:comptes/enregistrer-procuration-compte-prive"]}}
+{"n": 15, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 16, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 17, "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 18, "decision": {"issue": "destination", "destinations": ["groupe:it-support/remplacer-poste-en-panne"]}}
+{"n": 19, "decision": {"issue": "destination", "destinations": ["banque:guichets/carte-retenue-automate", "banque:guichets/automate-hors-service"]}}
+{"n": 20, "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/enregistrer-entree-nouvelle-personne"]}}

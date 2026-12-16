@@ -1,0 +1,1259 @@
+/*
+ * What belongs to one screen: Page 0, the Folder, a Thing, Try, Runs, Changes, Docs. Layer `screens`, the last.
+ *
+ * A screen is one column of blocks. Where a screen has a side column (the filters of the Folder, the modes of
+ * Try, the pages of Docs, the context of a Thing), that column stands beside the content from 1024px and above
+ * it under.
+ *
+ * Breakpoints: 640px and 1024px, one block each at the end of the file.
+ */
+
+.screen-folder,
+.screen-thing,
+.screen-runs,
+.screen-change,
+.screen-try,
+.screen-docs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+/* ---------- Page 0 ---------- */
+
+.page0-wrap {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+
+.page0-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+  max-width: 40rem;
+  min-width: 0;
+  padding: var(--space-5) var(--space-4);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.page0-adds {
+  color: var(--ink-soft);
+}
+
+.page0-inventory {
+  margin: 0;
+  padding: 0;
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  list-style: none;
+  overflow: hidden;
+}
+
+.page0-inventory-row + .page0-inventory-row {
+  border-top: var(--border-w) solid var(--line);
+}
+
+.page0-row-btn > .icon {
+  color: var(--muted);
+}
+
+.page0-file-name {
+  padding: 0;
+  background: none;
+  font-weight: var(--weight-semibold);
+}
+
+.page0-file-job {
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+.page0-preview {
+  margin: 0;
+  padding: var(--space-3);
+  border: 0;
+  border-top: var(--border-w) solid var(--line);
+  border-radius: 0;
+  background: var(--sunken);
+  font-size: var(--text-sm);
+  line-height: var(--leading-md);
+  overflow-x: auto;
+}
+
+.page0-guarantee {
+  color: var(--ink-soft);
+}
+
+.page0-check-row {
+  padding-top: var(--space-3);
+  border-top: var(--border-w) solid var(--line);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* ---------- Folder ---------- */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(17.5rem, 100%), 1fr));
+  gap: var(--space-3);
+}
+
+/* A card is one link to its thing: the link covers the card, and Try stands above it. */
+.thing-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: var(--space-4);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  transition: border-color var(--dur-fast) var(--ease);
+}
+
+.thing-card:hover {
+  border-color: var(--ink);
+}
+
+.thing-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-2);
+  width: 100%;
+}
+
+.thing-card-part {
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+}
+
+.thing-card h3 {
+  max-width: 100%;
+  font-size: var(--text-base);
+  line-height: var(--leading-base);
+  overflow-wrap: anywhere;
+}
+
+.thing-card-link {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.thing-card-link::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  content: "";
+}
+
+.thing-card-text {
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+.thing-card-counts {
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.thing-card-try {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+}
+
+/* The parts stand side by side where the window has the room: each takes the room of its cards, so a part
+   with one way of working does not leave a line of the page empty beside it. */
+.part-groups {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-5) var(--space-4);
+}
+
+.part-group {
+  display: flex;
+  flex: 1 1 100%;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.part-group-1 {
+  flex: 1 1 17.5rem;
+}
+
+.part-group-2 {
+  flex: 2 1 36rem;
+}
+
+.part-group-3 {
+  flex: 1 1 100%;
+}
+
+.part-group-head {
+  padding-bottom: var(--space-1-5);
+  border-bottom: var(--border-w) solid var(--line);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* What needs attention. */
+.repair-item,
+.open-work-item,
+.look-item,
+.pkg-row,
+.strip-row,
+.found-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+  min-width: 0;
+  padding-block: var(--space-2);
+  border-bottom: var(--border-w) solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.repair-item:last-child,
+.open-work-item:last-child,
+.look-item:last-child,
+.pkg-row:last-child,
+.strip-row:last-child,
+.found-item:last-child {
+  border-bottom: 0;
+}
+
+/* A finding reads top to bottom: its sentence and code, its place, then its actions at the left under them, the
+   same at every width. */
+.repair-item {
+  flex-direction: column;
+  align-items: flex-start;
+  border-bottom-color: var(--danger);
+}
+
+.repair-main {
+  min-width: 0;
+}
+
+/* Where a finding lies, as the program writes it, with the button that copies it. The path breaks at its slashes;
+   its last segment keeps the copy control on its line. */
+.repair-place {
+  padding: 0;
+  background: none;
+  overflow-wrap: anywhere;
+}
+
+.repair-place-end {
+  white-space: nowrap;
+}
+
+/* An address in segments (dom.js addressNodes): each segment is one atom of the line, so the line breaks at a `/` or
+   a `#`; a segment wider than the line alone breaks inside. */
+.addr-seg {
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* The table layout of the Folder: the title is the link, its address stands under it. */
+.thing-row-address {
+  display: block;
+  font-size: var(--text-sm);
+}
+
+/* The sort of the Folder with its visible name; it grows to the end of its line when the layout switch wraps
+   under it, in either language. */
+.sort-field {
+  display: inline-flex;
+  flex: 1 1 12rem;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.sort-field .select {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.sort-field-label {
+  color: var(--muted);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+}
+
+/* The count of a part heading, in its own words after the title. */
+.part-group-count {
+  font-weight: var(--weight-regular);
+}
+
+.finding-code {
+  font-size: var(--text-sm);
+}
+
+.repair-where {
+  display: block;
+  margin-top: var(--space-0-5);
+}
+
+.open-work-item {
+  padding-block: 0;
+}
+
+.open-work-link {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  min-height: var(--control-md);
+  padding-block: var(--space-2);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.open-work-age,
+.waiting-kind {
+  min-width: 7em;
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.open-work-thing {
+  font-weight: var(--weight-semibold);
+}
+
+/* The underline says a link: a line that is text (a file of edit lines, a line of an export) has none. */
+:any-link .open-work-thing {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* The path of a thing named by its words, under them. */
+.open-work-path {
+  display: block;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  text-decoration: none;
+}
+
+.look-summary {
+  color: var(--ink);
+}
+
+.look-link,
+.found-link {
+  overflow-wrap: anywhere;
+}
+
+.pkg-name {
+  font-weight: var(--weight-semibold);
+}
+
+/* Everything else: the filters, then the list. */
+.folder-split {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.folder-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.folder-results {
+  min-width: 0;
+}
+
+/* Under 1024px the filters are folded behind their button. */
+.folder-sidebar {
+  display: none;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+  padding: var(--space-3);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.folder-sidebar-open {
+  display: flex;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1-5);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.filter-group > h3 {
+  flex: 1 0 100%;
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+}
+
+/* ---------- Thing ---------- */
+
+/* The head of a screen: its title, and one line that says what the screen is for. */
+.page-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+  min-width: 0;
+}
+
+.thing-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* The head of a thing stands on the page, not in a box: its kind and its address, its title, what it is for,
+   then what a person can do with it. */
+.thing-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-4);
+  min-width: 0;
+}
+
+.thing-header-main {
+  display: flex;
+  flex: 1 1 20rem;
+  flex-direction: column;
+  gap: var(--space-1-5);
+  min-width: 0;
+}
+
+.thing-kicker,
+.edit-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+  min-width: 0;
+}
+
+/* An address is for a tool and for a copy: it is said once, small, beside the kind. */
+.thing-address,
+.text-file {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  overflow-wrap: anywhere;
+}
+
+.strip-row {
+  justify-content: space-between;
+}
+
+/* The panel of a tab: the page itself, under the line of the tabs. */
+.thing-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.text-head {
+  padding-bottom: var(--space-2);
+  border-bottom: var(--border-w) solid var(--line);
+}
+
+/* The editor stands where the reader stood, as wide as the text it replaces. */
+.text-editor {
+  max-width: 52rem;
+}
+
+.textarea-code {
+  font-family: var(--font-mono);
+  font-size: var(--text-md);
+  line-height: var(--leading-prose);
+  font-weight: var(--weight-regular);
+  white-space: pre-wrap;
+}
+
+/* One line of help under what it explains. */
+.hint {
+  max-width: var(--measure);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* What the page answers, in one sentence. */
+.answer-line {
+  max-width: var(--measure);
+  font-size: var(--text-prose);
+  line-height: var(--leading-prose);
+  font-weight: var(--weight-semibold);
+}
+
+.thing-split-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.thing-context-rail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.context-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+  padding-top: var(--space-3);
+  border-top: var(--border-w) solid var(--line);
+}
+
+.context-card > h3 {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.count {
+  font-weight: var(--weight-regular);
+  font-variant-numeric: tabular-nums;
+}
+
+.thing-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.thing-section + .thing-section {
+  margin-top: var(--space-3);
+}
+
+.text-entry + .text-entry {
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: var(--border-w) solid var(--line);
+}
+
+.text-entry-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* Text a model reads, shown as it is written: a frame says it is information and not an instruction. */
+.info-frame {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-bottom: var(--space-3);
+  border: var(--border-w) solid var(--line);
+  border-inline-start: var(--focus-w) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.info-frame > * {
+  margin-inline: var(--space-3);
+}
+
+.info-frame > .info-frame-label {
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: var(--border-w) solid var(--line);
+  background: var(--sunken);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-semibold);
+}
+
+.numbered-text {
+  padding-block: var(--space-1-5);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+}
+
+.numbered-line {
+  display: grid;
+  grid-template-columns: 3.6em minmax(0, 1fr);
+  gap: var(--space-3);
+  padding: var(--space-0-5) var(--space-3);
+}
+
+.numbered-line:hover {
+  background: var(--hover);
+}
+
+.line-no {
+  padding-inline-end: var(--space-2);
+  border-inline-end: var(--border-w) solid var(--line);
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+  user-select: none;
+}
+
+.line-text {
+  min-width: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.walk-list {
+  display: grid;
+  gap: var(--space-1-5);
+  margin: 0;
+  padding-inline-start: var(--space-6);
+}
+
+.walk-step {
+  overflow-wrap: anywhere;
+}
+
+.kind-word,
+.reason,
+.found-desc {
+  color: var(--muted);
+}
+
+/* The description of a thing found stands under its title, for every thing, never on the line of a short title. */
+.found-desc {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.effect-line {
+  font-weight: var(--weight-semibold);
+}
+
+.field-values {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+
+.why-result,
+.change-impact,
+.try-result,
+.record-panel,
+.trace-viewer,
+.save-example,
+.thing-from-diff {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+/* What a change does is a few lines of text: its card keeps the reading measure, while the difference above it
+   takes the width of the screen. */
+.change-impact {
+  max-width: var(--measure);
+}
+
+/* The output of a tool is what the person ran it for: first, at the size of the text. */
+.try-output-text {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* A verdict: its mark, then its word. Red only for what failed. */
+.verdict {
+  white-space: nowrap;
+}
+
+.verdict-mark {
+  display: inline-block;
+  min-width: 1ch;
+  font-weight: var(--weight-bold);
+}
+
+.verdict-ok .verdict-mark {
+  color: var(--ok);
+}
+
+.verdict-bad .verdict-mark {
+  color: var(--ink);
+}
+
+.verdict-none {
+  color: var(--muted);
+}
+
+/* In a narrow window each piece after the title of a step (its file, its reason, the words a thing holds) takes a
+   line of its own, without the separator, so that no line starts with it; from 640px they follow on one line. */
+.walk-piece {
+  display: block;
+}
+
+.walk-sep {
+  display: none;
+}
+
+/* A table of results in a narrow window: each row is a block, each value under the heading of its column, so that
+   no column is cut at the right edge; from 640px it is a table again. */
+.stack-narrow thead {
+  display: none;
+}
+
+.stack-narrow tr {
+  display: block;
+  padding-block: var(--space-2);
+  border-bottom: var(--border-w) solid var(--line);
+}
+
+.stack-narrow td {
+  display: block;
+  border: 0;
+}
+
+.stack-narrow td::before {
+  content: attr(data-label);
+  display: block;
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+}
+
+/* The examples of a tool: the values wrap between values inside their cell, so that the button of each row stays
+   inside the table at any width and in the longest language. */
+.examples-table .example-value {
+  white-space: normal;
+}
+
+.examples-table td:last-child {
+  width: 1%;
+  white-space: nowrap;
+}
+
+/* A link of a text that the program did not resolve: its words, with no look of a link nor of code. */
+.unresolved-link {
+  color: inherit;
+}
+
+/* While the bar of an edit stands at the foot of the window, a field that takes the focus scrolls clear of it. */
+html:has(.draft-bar) {
+  scroll-padding-block-end: calc(var(--control-lg) * 2 + var(--space-6));
+}
+
+/* What waits to be written: it stays in view at the foot of the window while the page scrolls. */
+.draft-bar {
+  position: sticky;
+  bottom: var(--space-3);
+  z-index: var(--z-chrome);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-1);
+}
+
+/* ---------- Try ---------- */
+
+.try-rail,
+.docs-rail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.rail-group-title {
+  padding: var(--space-2) var(--space-3) var(--space-1);
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  font-weight: var(--weight-semibold);
+}
+
+/* Above the panel the modes fold behind the button that names the one shown: the heading, the field and Run stay in
+   the first screen. From 1024px the rail stands beside the panel, whole, and the button goes. */
+.try-rail-toggle {
+  justify-content: space-between;
+  width: 100%;
+}
+
+.try-rail-toggle::after {
+  content: "\25BE";
+  color: var(--muted);
+}
+
+.try-rail-toggle[aria-expanded="true"]::after {
+  content: "\25B4";
+}
+
+.try-rail-toggle[aria-expanded="false"] ~ * {
+  display: none;
+}
+
+.try-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.try-form {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.save-example {
+  justify-items: start;
+}
+
+.try-grid-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr));
+  gap: var(--space-3);
+}
+
+/* A choice among things: its label, then the chips, on the page with no box of their own. */
+.try-picker,
+.try-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+  min-width: 0;
+}
+
+/* A chip of a picker holds a sentence or an address: in a narrow window it takes lines, never the width of the page. */
+.try-picker .filter-chip {
+  flex: 0 1 auto;
+  max-width: 100%;
+  padding-block: var(--space-1);
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+/* A word of the format quoted as the file writes it, beside its name in the words of the page. */
+.field-token {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-xs);
+}
+
+.facts-dl dt .field-token {
+  display: block;
+  inline-size: fit-content;
+}
+
+.field-hint {
+  margin-inline-start: var(--space-2);
+  color: var(--muted);
+  font-weight: var(--weight-regular);
+}
+
+.compare-box,
+.trace-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: var(--space-3);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--sunken);
+}
+
+/* A tool with an effect outside the folder: the person confirms before it runs. */
+.effect-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--sunken);
+}
+
+/* The title of an answer takes the focus so that a screen reader starts there: it is no control and draws no ring. */
+.answer-focus:focus {
+  outline: none;
+}
+
+/* A sentence of a finding or of what a change does keeps the reading measure. */
+.repair-main,
+.impact-list > li {
+  max-width: var(--measure);
+}
+
+.try-result {
+  padding-top: var(--space-4);
+  border-top: var(--border-w) solid var(--line);
+}
+
+/* An example or a way of working named in a table of a result, with its address under its name: a short line
+   wide at least, at every width of the window. */
+.named-cell {
+  display: block;
+  min-width: 14rem;
+}
+
+/* A declared example's values in a table: a line breaks between values, never inside a number or a name; its
+   table scrolls in its own box when the window is narrower than the longest value. */
+.data-table .example-value {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.card-address {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Runs ---------- */
+
+.runs-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.trend-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-2);
+  padding: var(--space-1-5) var(--space-0-5);
+  overflow-x: auto;
+}
+
+.trend-bar-track {
+  display: flex;
+  align-items: flex-end;
+  width: var(--space-6);
+  height: var(--space-12);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-xs);
+  background: var(--sunken);
+  overflow: hidden;
+}
+
+/* One colour: the height says how many examples held. */
+.trend-bar-fill {
+  width: 100%;
+  background: var(--ink-soft);
+}
+
+.trend-bar-label {
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  white-space: nowrap;
+}
+
+.trend-bar-label-long {
+  display: none;
+}
+
+.trace-grid {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.trace-row h3,
+.trace-row h4 {
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+/* ---------- Changes ---------- */
+
+/* One edit of the change: a line of a list, parted from the next by a rule, with no box of its own. */
+.edit-item {
+  display: flex;
+  flex-wrap: wrap;
+
+  /* The Discard of an edit stands on the line of its title, never between the title and the address. */
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-3);
+  min-width: 0;
+  padding-block: var(--space-2);
+  border-bottom: var(--border-w) solid var(--line);
+}
+
+.edit-item > .edit-label {
+  flex: 1 1 min(20rem, 100%);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.edit-label > * {
+  overflow-wrap: anywhere;
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* The last control of a row of actions that ends it: Discard all, at the far end of Preview and Write. */
+.row-actions > .row-actions-end {
+  margin-inline-start: auto;
+}
+
+/* A file written with no line to show: its name, then why, in one line. */
+.diff-file-reason {
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+}
+
+.edit-target {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* `Compare with revision`: a quiet form under the change, on one line. */
+.compare-form {
+  padding-top: var(--space-4);
+  border-top: var(--border-w) solid var(--line);
+}
+
+.field-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.field-row > .input {
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+/* The compare field shows its whole placeholder: in a window too narrow for both, the button goes under it. */
+.compare-form .field-row > .input {
+  flex-basis: 21rem;
+}
+
+/* ---------- Docs ---------- */
+
+.docs-article {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+/* The title of a document takes the focus when it opens: it is brought to the top under the bar, not behind it. */
+.docs-article h1 {
+  scroll-margin-top: calc(var(--space-16) + var(--space-4));
+}
+
+/* Where the rail stands above the article, it is one control named after the document open; opened, it lists all. */
+.docs-rail-fold > .docs-rail-summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--control-lg);
+  padding: 0 var(--space-3);
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+}
+
+.docs-rail-fold[open] > .docs-rail-summary {
+  margin-bottom: var(--space-2);
+}
+
+.docs-rail-fold,
+.docs-rail-list,
+.rail-fold {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.rail-fold > summary {
+  cursor: pointer;
+}
+
+/* What the column Passed counts, said once under the list of the runs. */
+.runs-counted-note {
+  max-width: var(--measure);
+  margin-top: var(--space-2);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+@media (min-width: 640px) {
+  .page0-card {
+    padding: var(--space-8);
+  }
+
+  .trend-bar-label-long {
+    display: inline;
+  }
+
+  .trend-bar-label-short {
+    display: none;
+  }
+
+  .walk-piece {
+    display: inline;
+  }
+
+  .walk-sep {
+    display: inline;
+  }
+
+  .stack-narrow thead {
+    display: table-header-group;
+  }
+
+  .stack-narrow tr {
+    display: table-row;
+    padding: 0;
+    border: 0;
+  }
+
+  .stack-narrow td {
+    display: table-cell;
+  }
+
+  .stack-narrow td::before {
+    content: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .folder-split {
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: var(--space-5);
+    align-items: start;
+  }
+
+  .folder-sidebar {
+    display: flex;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+
+  /* In the column the choices stand one per line, as a list that is read down. */
+  .filter-group {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+  }
+
+  .filter-trigger {
+    display: none;
+  }
+
+  .try-rail-toggle {
+    display: none;
+  }
+
+  .try-rail-toggle[aria-expanded="false"] ~ * {
+    display: flex;
+  }
+
+  .try-rail-toggle[aria-expanded="false"] ~ .rail-group-title {
+    display: block;
+  }
+
+  .thing-split-layout {
+    grid-template-columns: minmax(0, 1fr) 17rem;
+    gap: var(--space-8);
+  }
+
+  /* Beside the drawer the text keeps its measure: the context goes under it. */
+  .drawer-docked .thing-split-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .screen-try,
+  .screen-docs {
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  /* Beside the article the rail stays in view with its own scroll, so that a long document keeps its list on screen
+     and the page ends where the article ends. */
+  .docs-rail {
+    position: sticky;
+    top: calc(var(--space-16) + var(--space-4));
+    max-height: calc(100vh - var(--space-16) - var(--space-8));
+    max-height: calc(100dvh - var(--space-16) - var(--space-8));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}

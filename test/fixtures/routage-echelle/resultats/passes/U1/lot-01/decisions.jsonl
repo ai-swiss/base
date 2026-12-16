@@ -1,0 +1,1 @@
+{"n": 1, "ouverts": ["agents/sante__facturation-patients.md", "agents/sante__qualite.md", "agents/sante__hotellerie-logistique.md"], "decision": {"issue": "destination", "destinations": ["sante:facturation-patients/contestation-facture-par-patient"]}}

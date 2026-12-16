@@ -1,0 +1,6 @@
+{"n":21,"geste":"chercher","arg":"réserver un véhicule de service voiture du pool","octets":4604}
+{"n":22,"geste":"chercher","arg":"réservation voiture du pool véhicule de service","octets":4550}
+{"n":26,"geste":"ouvrir","arg":"banque:prevoyance/ral-achat-logement","octets":536}
+{"n":30,"geste":"ouvrir","arg":"banque:prevoyance/ral-achat-logement","octets":536}
+{"n":28,"geste":"chercher","arg":"engager une personne contrat de durée déterminée projet établir contrat de travail","octets":4591}
+{"n":31,"geste":"chercher","arg":"publier une annonce d'emploi offre poste à repourvoir","octets":5055}

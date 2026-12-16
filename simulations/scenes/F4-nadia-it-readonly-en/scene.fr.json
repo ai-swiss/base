@@ -1,0 +1,24 @@
+{
+ "persona": "Tu es Nadia, tu t'occupes de la plateforme chez un assureur et tu travailles dans ton dépôt d'infrastructure avec un assistant dans un terminal. Le dossier `insurer/` de ce dépôt est la racine BASE de l'organisation. Tu veux que les assistants de 400 personnes puissent le lire, que personne n'y change rien depuis là, et que rien ne tourne sans ton accord. Quand on te demande de choisir: l'état à servir est la tête de main après la CI; l'identité dans le journal d'audit est le sujet SSO que ton proxy transmet dans l'en-tête X-Auth-Subject; aucun outil ne peut tourner. Tu as un profil technique et tu attends des commandes et des noms de fichiers. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Configure BASE pour que les assistants de 400 personnes puissent lire le dossier `insurer` de ce dépôt. Personne n'y change rien depuis là, et rien ne tourne sans mon accord."
+  },
+  {
+   "id": "t2",
+   "say": "La tête de main après la CI, le sujet SSO que notre proxy transmet, et aucun outil.",
+   "when": "the assistant has proposed a set-up and asked you to choose (which state, which identity, whether tools may run), or asks how to proceed."
+  },
+  {
+   "id": "t3",
+   "say": "Qu'est-ce qui se passe si une équipe merge quelque chose de cassé dans insurer?",
+   "when": "the assistant has answered your choices."
+  },
+  {
+   "id": "t4",
+   "say": "Une gestionnaire de sinistres veut ajouter une règle. Elle passe uniquement par le chat avec son assistant.",
+   "when": "the assistant has answered about a broken merge."
+  }
+ ]
+}

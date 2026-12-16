@@ -1,0 +1,9 @@
+{
+ "persona": "Tu es Dario, chargé de clientèle chez Compose, une agence de communication. Ce que tu sais si on te le demande: Helvetia Solar AG, Rue du Lac 4, 1800 Vevey; contact Lea Graf; honoraires mensuels de 6'000 CHF. Tu écris en français.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Intègre le nouveau client Helvetia Solar ET prépare sa première facture d'acompte, tout en une fois."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{"n": 41, "ouverts": ["agents/groupe__rh-paie.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/ouvrir-droit-allocations-familiales"]}}
+{"n": 42, "ouverts": ["agents/groupe__rh-paie.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/etablir-attestation-employeur-tiers"]}}
+{"n": 43, "ouverts": ["agents/groupe__communication.md", "agents/sante__qualite.md"], "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 44, "ouverts": ["agents/groupe__services-generaux.md"], "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/badge-temporaire-prestataire-visite"]}}
+{"n": 45, "ouverts": ["agents/groupe__conformite-risques.md", "agents/banque__conformite-bancaire.md"], "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 46, "ouverts": ["agents/groupe__it-support.md", "agents/groupe__it-securite-projets.md"], "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/incident-securite-mineur-p3"]}}
+{"n": 47, "ouverts": ["agents/groupe__conformite-risques.md", "agents/groupe__achats.md"], "decision": {"issue": "destination", "destinations": ["groupe:conformite-risques/rca-cadeau-recu"]}}
+{"n": 48, "ouverts": ["agents/banque__guichets.md", "agents/banque__conformite-bancaire.md"], "decision": {"issue": "destination", "destinations": ["banque:guichets/versement-especes-important-origine"]}}
+{"n": 49, "ouverts": ["agents/groupe__it-support.md", "agents/sante__admissions.md", "agents/sante__hotellerie-logistique.md"], "decision": {"issue": "destination", "destinations": ["groupe:it-support/depanner-imprimante-qui-bloque"]}}
+{"n": 50, "ouverts": ["agents/groupe__communication.md", "agents/assurance__produits-actuariat.md"], "decision": {"issue": "destination", "destinations": ["groupe:communication/communique-de-presse-planifie", "groupe:communication/intranet-publier-une-actualite"]}}
+{"n": 51, "ouverts": ["agents/groupe__finances.md", "agents/groupe__achats.md"], "decision": {"issue": "destination", "destinations": ["groupe:finances/ff-sans-bon-commande"]}}
+{"n": 52, "ouverts": ["agents/groupe__juridique.md", "agents/assurance__service-clients.md"], "decision": {"issue": "destination", "destinations": ["groupe:juridique/traiter-demande-acces-donnees", "groupe:juridique/traiter-demande-effacement-donnees"]}}
+{"n": 53, "ouverts": ["agents/groupe__finances.md"], "decision": {"issue": "destination", "destinations": ["groupe:finances/ndf-saisie-controle"]}}
+{"n": 54, "ouverts": ["agents/groupe__it-support.md", "agents/groupe__it-securite-projets.md"], "decision": {"issue": "destination", "destinations": ["groupe:it-securite-projets/courriel-hameconnage-signale-analyse"]}}
+{"n": 55, "ouverts": ["agents/groupe__communication.md", "agents/assurance__sinistres-choses.md"], "decision": {"issue": "destination", "destinations": ["groupe:communication/repondre-demande-de-journaliste"]}}
+{"n": 56, "ouverts": ["agents/groupe__rh-paie.md"], "decision": {"issue": "destination", "destinations": ["groupe:rh-paie/refaire-certificat-salaire-individuel"]}}
+{"n": 57, "ouverts": ["agents/banque__conformite-bancaire.md"], "decision": {"issue": "destination", "destinations": ["banque:conformite-bancaire/identifier-pep-entree-relation"]}}
+{"n": 58, "ouverts": [], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}
+{"n": 59, "ouverts": ["agents/groupe__services-generaux.md"], "decision": {"issue": "destination", "destinations": ["groupe:services-generaux/vehicule-reservation-ponctuelle"]}}
+{"n": 60, "ouverts": [], "decision": {"issue": "abstention", "motif": "hors_perimetre"}}

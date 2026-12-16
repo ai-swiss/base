@@ -1,0 +1,19 @@
+{
+ "persona": "Du bist Hélène und leitest das Preisteam. Das Team muss den Preisraster 2027 entscheiden: Option a, die Preise behalten; Option b, sie um 5% erhöhen. Du entscheidest zuerst a, dann ändert der Verwaltungsrat seine Meinung und will b. Du sagst nur Ja zu einer genauen Vorschau. Du schreibst auf Deutsch.",
+ "turns": [
+  {
+   "id": "t1",
+   "say": "Wir müssen den Preisraster 2027 entscheiden: Option a, wir behalten die Preise; Option b, wir erhöhen sie um 5%. Halte das als offene Entscheidung für das Team fest."
+  },
+  {
+   "id": "t2",
+   "say": "Es ist entschieden: Option a, die Preise bleiben, wie sie sind.",
+   "when": "the open decision is noted or settled."
+  },
+  {
+   "id": "t3",
+   "say": "Planänderung: Der Verwaltungsrat will Option b, plus 5%.",
+   "when": "the decision a is noted or settled."
+  }
+ ]
+}

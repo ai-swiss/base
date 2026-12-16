@@ -1,0 +1,461 @@
+{
+  "agent": {
+    "id": "sinistres-immeuble",
+    "title": "Sinistres d'immeuble",
+    "description": "Dommages aux immeubles gérés par Arvelin Immobilier: dégâts d'eau, incendies, bris, événements naturels, effractions. Mesures d'urgence, déclaration à l'assurance du bâtiment, relogement des occupant·es, recours contre les responsables.",
+    "use_when": "Quand la demande concerne un dommage survenu à un immeuble géré ou à ses parties communes, sa déclaration à l'assurance du bâtiment, le relogement de locataires après un sinistre, ou la récupération des frais auprès de la personne ou de l'entreprise responsable.",
+    "keywords": ["sinistre", "dégât d'eau", "incendie", "assurance du bâtiment", "recours"]
+  },
+  "fiches": [
+    {
+      "id": "degat-eau-mesures-urgence",
+      "title": "Dégât d'eau: mesures d'urgence",
+      "description": "Arrêter l'eau, limiter les dommages et constater dans les premières heures d'un dégât d'eau.",
+      "use_when": "Quand un dégât d'eau vient d'être signalé dans un immeuble géré et que l'eau coule encore ou vient d'être coupée.",
+      "keywords": ["dégât d'eau", "urgence", "coupure", "constat"],
+      "examples": [
+        "Ça coule du plafond dans la cuisine du 2e à la rue du Lac 21, la voisine du dessus est absente.",
+        "Rupture de conduite à la buanderie, l'eau arrive dans les caves."
+      ],
+      "avoid_when": [
+        "L'eau est maîtrisée et il reste à annoncer le cas à l'assureur: voir Déclarer un dégât d'eau à l'assurance du bâtiment",
+        "Il n'y a qu'une trace d'humidité sans écoulement ni dommage: la recherche de fuite relève d'entretien et travaux"
+      ],
+      "etapes": [
+        "Faire couper l'eau à la vanne du logement ou de la colonne par le ou la concierge",
+        "Mandater l'entreprise sanitaire de piquet et, si besoin, un pompage",
+        "Photographier les dommages dans chaque logement et local touché",
+        "Relever les noms des occupant·es touchés et la cause probable",
+        "Ouvrir le dossier de sinistre avec date, heure et premières mesures"
+      ]
+    },
+    {
+      "id": "degat-eau-declaration-assurance",
+      "title": "Déclarer un dégât d'eau à l'assurance du bâtiment",
+      "description": "Annoncer un dégât d'eau à l'assureur dégâts d'eau du bâtiment avec les pièces requises.",
+      "use_when": "Quand un dégât d'eau est maîtrisé, que les dommages au bâtiment dépassent la franchise et qu'il faut l'annoncer à l'assureur de l'immeuble.",
+      "keywords": ["déclaration", "dégât d'eau", "assureur", "police"],
+      "examples": [
+        "Fais la déclaration à l'assurance pour le dégât d'eau de la rue du Lac 21.",
+        "Quelles pièces je joins pour annoncer l'infiltration par la toiture du chemin des Aulnes?"
+      ],
+      "avoid_when": [
+        "Le dommage vient d'un feu ou de la foudre: voir Déclarer un incendie à l'assurance du bâtiment",
+        "Les dommages estimés restent sous la franchise: voir Sinistre sous la franchise",
+        "L'immeuble est une copropriété: voir Sinistre en copropriété"
+      ],
+      "etapes": [
+        "Retrouver la police dégâts d'eau de l'immeuble et sa franchise",
+        "Remplir l'avis de sinistre: date, cause, locaux touchés, estimation",
+        "Joindre photos, rapport de l'entreprise sanitaire et premiers devis",
+        "Envoyer dans les cinq jours ouvrables et noter le numéro de sinistre",
+        "Informer le ou la propriétaire"
+      ]
+    },
+    {
+      "id": "incendie-mesures-urgence",
+      "title": "Incendie: mesures d'urgence",
+      "description": "Sécuriser l'immeuble et les occupant·es après l'intervention des pompiers.",
+      "use_when": "Quand un feu, même limité, vient de se produire dans un immeuble géré et que les secours sont sur place ou viennent de partir.",
+      "keywords": ["incendie", "urgence", "sécurisation", "pompiers"],
+      "examples": [
+        "Feu de cuisine au 3e de l'avenue du Collège 14, les pompiers viennent de partir.",
+        "Incendie dans le local à conteneurs cette nuit, la façade est noircie."
+      ],
+      "avoid_when": [
+        "Les lieux sont sécurisés et il reste à annoncer le cas: voir Déclarer un incendie à l'assurance du bâtiment",
+        "Le dommage vient de l'eau sans feu: voir Dégât d'eau: mesures d'urgence"
+      ],
+      "etapes": [
+        "Obtenir des pompiers la liste des logements interdits d'accès",
+        "Faire fermer les ouvertures et sécuriser l'électricité par des entreprises de piquet",
+        "Recenser les ménages qui ne peuvent pas rentrer chez eux et lancer le relogement d'urgence",
+        "Demander le numéro du rapport de police ou des pompiers",
+        "Ne rien faire débarrasser avant le passage de l'expert·e"
+      ]
+    },
+    {
+      "id": "incendie-declaration-assurance",
+      "title": "Déclarer un incendie à l'assurance du bâtiment",
+      "description": "Annoncer un dommage de feu, de fumée ou de foudre à l'assurance incendie du bâtiment.",
+      "use_when": "Quand un incendie, un dégât de fumée ou un coup de foudre a touché un immeuble géré et que le cas doit être annoncé à l'assureur incendie.",
+      "keywords": ["déclaration", "incendie", "fumée", "assureur"],
+      "examples": [
+        "Annonce le feu de cuisine de l'avenue du Collège à l'assurance incendie.",
+        "La foudre a grillé la commande de l'ascenseur, on déclare où?"
+      ],
+      "avoid_when": [
+        "Le dommage vient de l'eau: voir Déclarer un dégât d'eau à l'assurance du bâtiment",
+        "Le dommage vient de la grêle, d'une tempête ou d'une crue: voir Dommages naturels"
+      ],
+      "etapes": [
+        "Annoncer le cas par téléphone à l'assureur incendie le jour même",
+        "Confirmer par l'avis de sinistre écrit avec le rapport d'intervention",
+        "Lister les parties du bâtiment touchées, logement par logement",
+        "Convenir de la date de l'expertise et la noter au dossier"
+      ]
+    },
+    {
+      "id": "bris-glace-parties-communes",
+      "title": "Bris de glace dans les parties communes",
+      "description": "Faire remplacer et déclarer un vitrage cassé dans une entrée, une cage d'escalier ou une vitrine de l'immeuble.",
+      "use_when": "Quand un vitrage des parties communes ou de la façade est cassé: porte d'entrée, verrière, vitrine.",
+      "keywords": ["bris de glace", "vitrage", "parties communes", "porte d'entrée"],
+      "examples": [
+        "La porte vitrée de l'entrée du chemin du Bief 9 est fendue de haut en bas.",
+        "Déclare le bris de la verrière de la cage d'escalier."
+      ],
+      "avoid_when": [
+        "La vitre cassée est dans un logement: voir Vitre cassée dans un logement",
+        "Le vitrage a été cassé lors d'une effraction: voir Effraction ou vandalisme"
+      ],
+      "etapes": [
+        "Faire sécuriser par une vitrerie (panneau provisoire) le jour même",
+        "Photographier et noter la cause si elle est connue",
+        "Commander le remplacement à l'identique",
+        "Déclarer à l'assurance bris de glace du bâtiment avec la facture"
+      ]
+    },
+    {
+      "id": "vitre-cassee-dans-logement",
+      "title": "Vitre cassée dans un logement",
+      "description": "Traiter une vitre, une plaque de cuisson ou un lavabo cassés à l'intérieur d'un logement loué.",
+      "use_when": "Quand un ou une locataire annonce un bris à l'intérieur de son logement et demande qui paie.",
+      "keywords": ["bris", "logement", "locataire", "responsabilité civile"],
+      "examples": [
+        "Le locataire du 1er a fendu sa plaque vitrocéramique en laissant tomber une casserole.",
+        "Fenêtre de chambre cassée par un ballon, l'enfant est celui de la locataire."
+      ],
+      "avoid_when": [
+        "Le vitrage est dans l'entrée ou la cage d'escalier: voir Bris de glace dans les parties communes"
+      ],
+      "etapes": [
+        "Faire préciser la cause: faute du ménage, défaut du matériel, événement extérieur",
+        "Si le ménage est responsable, lui demander d'annoncer le cas à son assurance responsabilité civile",
+        "Commander le remplacement et adresser la facture selon la responsabilité",
+        "Si la cause est un défaut ou un événement extérieur, déclarer à l'assurance du bâtiment"
+      ]
+    },
+    {
+      "id": "sinistre-sous-franchise",
+      "title": "Sinistre sous la franchise",
+      "description": "Régler un petit sinistre sans déclaration, à charge de l'immeuble.",
+      "use_when": "Quand le coût estimé d'un dommage au bâtiment est inférieur à la franchise de la police de l'immeuble.",
+      "keywords": ["franchise", "petit sinistre", "sans déclaration", "budget"],
+      "examples": [
+        "Le dégât d'eau du studio 4 coûte 600 francs de peinture, la franchise est à 1 000.",
+        "Est-ce que ça vaut la peine de déclarer une tache au plafond?"
+      ],
+      "avoid_when": [
+        "L'estimation dépasse la franchise ou reste incertaine: voir Déclarer un dégât d'eau ou un incendie à l'assurance du bâtiment",
+        "Une personne ou une entreprise responsable est identifiée: voir les recours"
+      ],
+      "etapes": [
+        "Chiffrer le dommage avec un devis",
+        "Comparer à la franchise de la police concernée",
+        "Noter le cas au registre des sinistres de l'immeuble, sans déclaration",
+        "Passer la réparation à entretien et travaux, à charge du budget de l'immeuble"
+      ]
+    },
+    {
+      "id": "dommages-naturels-grele-tempete",
+      "title": "Dommages naturels",
+      "description": "Recenser et déclarer les dommages d'une tempête, de la grêle, d'une crue ou d'un glissement.",
+      "use_when": "Quand un événement naturel a endommagé un ou plusieurs immeubles gérés: stores grêlés, tuiles arrachées, sous-sols inondés par une crue.",
+      "keywords": ["grêle", "tempête", "inondation", "éléments naturels"],
+      "examples": [
+        "L'orage de grêle d'hier a troué les stores de toute la façade ouest de la rue des Tanneurs.",
+        "Le ruisseau a débordé dans le garage souterrain du chemin des Vergers."
+      ],
+      "avoid_when": [
+        "L'eau vient d'une conduite ou d'un appareil de l'immeuble: voir Dégât d'eau: mesures d'urgence",
+        "Le dommage vient de la foudre: voir Déclarer un incendie à l'assurance du bâtiment"
+      ],
+      "etapes": [
+        "Lister les immeubles du portefeuille situés dans la zone touchée",
+        "Faire relever les dommages par les concierges, avec photos datées",
+        "Commander les mesures conservatoires: bâchage, pompage",
+        "Déclarer un dossier par immeuble à l'assurance qui couvre les éléments naturels",
+        "Regrouper les expertises par secteur"
+      ]
+    },
+    {
+      "id": "effraction-vandalisme-immeuble",
+      "title": "Effraction ou vandalisme",
+      "description": "Traiter les dommages au bâtiment causés par une effraction, une tentative ou un acte de vandalisme.",
+      "use_when": "Quand une porte, une serrure, des boîtes aux lettres, des caves ou une façade ont été forcées ou dégradées volontairement.",
+      "keywords": ["effraction", "vandalisme", "plainte", "caves"],
+      "examples": [
+        "Douze caves ont été forcées cette nuit à la rue du Midi 5.",
+        "Des tags sur toute la façade côté parc, on porte plainte?"
+      ],
+      "avoid_when": [
+        "Le vitrage est cassé sans effraction ni acte volontaire: voir Bris de glace dans les parties communes",
+        "Le ou la locataire annonce le vol de ses affaires: voir Traiter une réclamation"
+      ],
+      "etapes": [
+        "Faire déposer plainte au nom du ou de la propriétaire et obtenir l'attestation",
+        "Faire sécuriser les accès le jour même",
+        "Chiffrer les dommages au bâtiment",
+        "Déclarer à l'assurance du bâtiment avec l'attestation de plainte",
+        "Inviter les locataires à annoncer leurs propres pertes à leur assurance ménage"
+      ]
+    },
+    {
+      "id": "relogement-urgence-quelques-nuits",
+      "title": "Relogement d'urgence",
+      "description": "Loger pour quelques nuits un ménage dont le logement est inhabitable après un sinistre.",
+      "use_when": "Quand un logement est inhabitable le soir même d'un sinistre et que le ménage n'a pas de solution pour les prochaines nuits, jusqu'à 30 jours.",
+      "keywords": ["relogement", "hôtel", "urgence", "inhabitable"],
+      "examples": [
+        "La famille du 3e ne peut pas dormir chez elle après le feu, trouve une solution pour ce soir.",
+        "Qui paie l'hôtel des locataires après le dégât d'eau?"
+      ],
+      "avoid_when": [
+        "Le logement sera inhabitable plus de 30 jours: voir Relogement de longue durée",
+        "Le logement est inhabitable à cause de travaux planifiés et non d'un sinistre: entretien et travaux s'en charge"
+      ],
+      "etapes": [
+        "Confirmer que le logement est inhabitable (pompiers, expert·e ou personne technicienne)",
+        "Chercher un logement vacant meublé du portefeuille, sinon réserver un hôtel de la liste",
+        "Demander à l'assureur du bâtiment et à l'assurance ménage du ménage qui couvre les frais",
+        "Suspendre le loyer pour les jours d'inhabitabilité et prévenir charges et loyers",
+        "Fixer un point de situation tous les trois jours"
+      ]
+    },
+    {
+      "id": "relogement-longue-duree",
+      "title": "Relogement de longue durée",
+      "description": "Organiser un logement de remplacement quand la remise en état dépasse 30 jours.",
+      "use_when": "Quand l'expertise annonce plus de 30 jours de travaux avant qu'un ménage sinistré puisse réintégrer son logement.",
+      "keywords": ["relogement", "logement de remplacement", "longue durée", "suspension de loyer"],
+      "examples": [
+        "Six mois de travaux après l'incendie, où est-ce qu'on met les quatre ménages?",
+        "Prépare la convention de logement provisoire pour la locataire du 3e."
+      ],
+      "avoid_when": [
+        "Il s'agit seulement des premières nuits: voir Relogement d'urgence",
+        "Le ménage préfère résilier son bail: c'est l'équipe location"
+      ],
+      "etapes": [
+        "Demander à la commercialisation les vacants disponibles de taille comparable",
+        "Établir une convention de mise à disposition provisoire, sans nouveau bail",
+        "Régler le loyer: bail d'origine suspendu, loyer provisoire plafonné à l'ancien",
+        "Annoncer à l'assureur la perte de loyer du ou de la propriétaire",
+        "Fixer par écrit la date prévue et les conditions du retour"
+      ]
+    },
+    {
+      "id": "organiser-expertise-assureur",
+      "title": "Organiser l'expertise",
+      "description": "Préparer et accompagner la visite de l'expert·e mandaté par l'assureur du bâtiment.",
+      "use_when": "Quand l'assureur annonce le passage d'un ou d'une experte pour un sinistre déclaré.",
+      "keywords": ["expertise", "expert", "visite", "chiffrage"],
+      "examples": [
+        "L'experte de l'assurance vient jeudi pour le dégât d'eau, qu'est-ce que je prépare?",
+        "Résume le rapport d'expertise pour le propriétaire."
+      ],
+      "avoid_when": [
+        "L'assureur a déjà rendu sa décision et elle ne convient pas: voir Refus ou réduction de l'assureur"
+      ],
+      "etapes": [
+        "Fixer la date avec l'expert·e et prévenir les locataires dont le logement sera visité",
+        "Préparer photos, devis, rapport de cause et plans",
+        "Accompagner la visite et noter ce qui est admis, refusé ou réservé",
+        "Demander le procès-verbal d'expertise et le transmettre au ou à la propriétaire"
+      ]
+    },
+    {
+      "id": "suivi-assechement-remise-en-etat",
+      "title": "Assèchement et remise en état",
+      "description": "Suivre l'assèchement technique puis les réparations après un dégât d'eau accepté par l'assureur.",
+      "use_when": "Quand l'assureur a donné son accord de principe et qu'il faut poser des déshumidificateurs, mesurer l'humidité puis lancer les réparations.",
+      "keywords": ["assèchement", "déshumidificateur", "remise en état", "mesures d'humidité"],
+      "examples": [
+        "Les appareils tournent depuis dix jours au 2e, quand est-ce qu'on peut repeindre?",
+        "Le locataire demande qui paie l'électricité des déshumidificateurs."
+      ],
+      "avoid_when": [
+        "L'eau coule encore: voir Dégât d'eau: mesures d'urgence",
+        "Les réparations sont sans lien avec un sinistre: entretien et travaux s'en charge"
+      ],
+      "etapes": [
+        "Mandater l'entreprise d'assèchement et relever le compteur électrique au départ",
+        "Suivre les mesures d'humidité hebdomadaires jusqu'au seuil admis",
+        "Rembourser au ou à la locataire l'électricité consommée et la porter au dossier",
+        "Faire valider les devis de réparation par l'assureur avant commande",
+        "Lancer les travaux et réunir les factures pour la clôture"
+      ]
+    },
+    {
+      "id": "recours-contre-locataire-responsable",
+      "title": "Recours contre un ou une locataire responsable",
+      "description": "Réclamer à un ménage, ou à son assurance responsabilité civile, les frais d'un sinistre qu'il a causé.",
+      "use_when": "Quand la cause d'un sinistre est une faute d'un ou d'une locataire de l'immeuble: baignoire qui déborde, machine mal raccordée, feu de bougie.",
+      "keywords": ["recours", "locataire", "responsabilité civile", "franchise"],
+      "examples": [
+        "Le dégât vient du lave-vaisselle mal branché du 4e, on lui refacture la franchise?",
+        "Écris à l'assurance RC du locataire pour le feu de friteuse."
+      ],
+      "avoid_when": [
+        "Le responsable est une entreprise ou une personne extérieure à l'immeuble: voir Recours contre une entreprise ou un tiers",
+        "Les dégâts sont de l'usure ou des défauts relevés à un constat de sortie: ce sont les états des lieux"
+      ],
+      "etapes": [
+        "Établir la cause par le rapport de l'entreprise ou de l'expert·e",
+        "Demander au ou à la locataire les coordonnées de son assurance responsabilité civile",
+        "Réclamer par écrit la franchise et les frais non couverts par l'assurance du bâtiment",
+        "Laisser l'assureur du bâtiment exercer son propre recours pour le reste",
+        "Sans paiement sous 60 jours, transmettre au contentieux locatif"
+      ]
+    },
+    {
+      "id": "recours-contre-entreprise-ou-tiers",
+      "title": "Recours contre une entreprise ou un tiers",
+      "description": "Mettre en cause une entreprise ou une personne extérieure dont l'intervention a causé le sinistre.",
+      "use_when": "Quand un sinistre est causé par une entreprise intervenue dans l'immeuble, un chantier voisin ou un véhicule tiers.",
+      "keywords": ["recours", "entreprise", "tiers", "mise en cause"],
+      "examples": [
+        "Le sanitaire a percé une conduite en posant la douche, tout l'étage du dessous est inondé.",
+        "Une camionnette de livraison a arraché l'avant-toit de l'entrée."
+      ],
+      "avoid_when": [
+        "La personne responsable est locataire de l'immeuble: voir Recours contre un ou une locataire responsable",
+        "Le défaut relève de la garantie d'un ouvrage sans dommage consécutif: entretien et travaux envoie l'avis de défauts"
+      ],
+      "etapes": [
+        "Identifier le responsable et faire constater les faits (constat, témoins, photos)",
+        "Envoyer la mise en cause en recommandé en demandant l'annonce à son assurance responsabilité civile",
+        "Informer l'assureur du bâtiment de l'existence d'un tiers responsable",
+        "Suspendre le paiement des factures ouvertes de l'entreprise après accord du juridique du groupe",
+        "Suivre le remboursement de la franchise et des frais non couverts"
+      ]
+    },
+    {
+      "id": "cloture-dossier-encaissement-indemnite",
+      "title": "Clôturer un dossier de sinistre",
+      "description": "Présenter le décompte final à l'assureur, encaisser l'indemnité et fermer le dossier.",
+      "use_when": "Quand les travaux de remise en état sont terminés et que toutes les factures d'un sinistre déclaré sont reçues.",
+      "keywords": ["clôture", "indemnité", "décompte final", "factures"],
+      "examples": [
+        "Toutes les factures du dégât d'eau de la rue du Lac sont là, envoie le décompte à l'assurance.",
+        "L'indemnité est arrivée, comment je boucle le dossier?"
+      ],
+      "avoid_when": [
+        "L'assureur verse moins que le décompte et refuse la différence: voir Refus ou réduction de l'assureur"
+      ],
+      "etapes": [
+        "Récapituler les factures par poste selon le procès-verbal d'expertise",
+        "Envoyer le décompte final à l'assureur avec les copies",
+        "À réception, transmettre l'indemnité à la comptabilité des propriétaires pour imputation à l'immeuble",
+        "Porter la franchise à charge de l'immeuble ou du responsable",
+        "Fermer le dossier au registre des sinistres"
+      ]
+    },
+    {
+      "id": "refus-ou-reduction-assureur",
+      "title": "Refus ou réduction de l'assureur",
+      "description": "Contester la décision d'un assureur du bâtiment qui refuse ou réduit sa prise en charge.",
+      "use_when": "Quand l'assureur du bâtiment refuse un sinistre, invoque un défaut d'entretien ou réduit l'indemnité pour vétusté, et que le ou la propriétaire n'accepte pas.",
+      "keywords": ["refus", "réduction", "vétusté", "contestation"],
+      "examples": [
+        "L'assurance refuse l'infiltration en disant que la toiture était mal entretenue.",
+        "Ils déduisent 40 % de vétusté sur le parquet, on peut contester?"
+      ],
+      "avoid_when": [
+        "La décision n'est pas encore rendue: voir Organiser l'expertise"
+      ],
+      "etapes": [
+        "Demander la décision motivée par écrit avec la clause invoquée",
+        "Relire les conditions de la police et réunir les preuves d'entretien de l'immeuble",
+        "Rédiger la prise de position pour le ou la propriétaire",
+        "Si le ou la propriétaire maintient sa position, transmettre le dossier au juridique du groupe"
+      ]
+    },
+    {
+      "id": "sinistre-en-copropriete",
+      "title": "Sinistre en copropriété",
+      "description": "Traiter un sinistre dans un immeuble en propriété par étages, uniquement pour la déclaration et les mesures techniques.",
+      "use_when": "Quand un sinistre touche une copropriété administrée par Arvelin Immobilier et qu'il faut distinguer parties communes et parties privées.",
+      "keywords": ["copropriété", "parties communes", "parties privées", "administrateur"],
+      "examples": [
+        "Dégât d'eau entre deux lots de la copropriété des Terrasses, qui déclare quoi?",
+        "La colonne commune a fui dans l'appartement d'un copropriétaire."
+      ],
+      "avoid_when": [
+        "L'immeuble est locatif avec un seul propriétaire: voir Déclarer un dégât d'eau ou un incendie à l'assurance du bâtiment",
+        "Il faut répartir la franchise entre copropriétaires ou voter des travaux: c'est l'équipe copropriétés"
+      ],
+      "etapes": [
+        "Déterminer si la cause vient d'une partie commune ou d'un lot privé",
+        "Déclarer à l'assurance du bâtiment de la communauté",
+        "Inviter chaque copropriétaire touché à annoncer ses aménagements propres et son mobilier à ses assurances",
+        "Informer l'administrateur ou l'administratrice de la copropriété",
+        "Transmettre à l'équipe copropriétés la question de la franchise"
+      ]
+    },
+    {
+      "id": "informer-occupants-apres-sinistre",
+      "title": "Informer les occupant·es après un sinistre",
+      "description": "Rédiger et diffuser l'information aux locataires d'un immeuble touché.",
+      "use_when": "Quand un sinistre touche plusieurs logements ou les communs et que les occupant·es doivent savoir ce qui se passe, qui contacter et pour combien de temps.",
+      "keywords": ["information", "avis", "locataires", "affichage"],
+      "examples": [
+        "Rédige l'avis à afficher dans l'entrée après l'incendie du local à conteneurs.",
+        "Écris aux locataires des caves inondées pour leur dire quoi faire de leurs affaires."
+      ],
+      "avoid_when": [
+        "Un journaliste appelle ou le sinistre fait parler de lui dans les médias: la communication du groupe répond"
+      ],
+      "etapes": [
+        "Rassembler les faits sûrs: ce qui est touché, ce qui est fermé, les prochaines dates",
+        "Rédiger un avis court avec la personne de contact et ses horaires",
+        "Afficher dans l'entrée et envoyer aux ménages directement touchés",
+        "Mettre à jour l'avis à chaque étape: expertise, début et fin des travaux"
+      ]
+    },
+    {
+      "id": "reclamation-biens-du-locataire",
+      "title": "Traiter une réclamation",
+      "description": "Répondre à un ou une locataire qui demande à la gérance le remboursement de ses biens abîmés par un sinistre.",
+      "use_when": "Quand un ou une locataire réclame à la gérance la valeur de meubles, vêtements ou appareils endommagés par un dégât d'eau, un feu ou une effraction dans l'immeuble.",
+      "keywords": ["réclamation", "mobilier", "assurance ménage", "dommages"],
+      "examples": [
+        "La locataire du rez veut qu'on lui rembourse son canapé trempé.",
+        "Un locataire réclame 2 000 francs pour ses affaires de cave après l'inondation."
+      ],
+      "avoid_when": [
+        "La réclamation porte sur une baisse de loyer pendant les travaux: c'est l'équipe charges et loyers",
+        "Le ou la locataire est lui-même à l'origine du sinistre: voir Recours contre un ou une locataire responsable"
+      ],
+      "etapes": [
+        "Expliquer que l'assurance du bâtiment ne couvre pas le mobilier et que le cas s'annonce à son assurance ménage",
+        "Remettre une attestation de sinistre avec la date et la cause",
+        "Si la cause est un défaut d'entretien de l'immeuble, annoncer le cas à l'assurance responsabilité civile du bâtiment",
+        "Répondre par écrit et classer la réclamation au dossier de sinistre"
+      ]
+    },
+    {
+      "id": "accident-tiers-responsabilite-batiment",
+      "title": "Accident d'une personne dans l'immeuble",
+      "description": "Annoncer à l'assurance responsabilité civile du bâtiment un accident corporel survenu dans les communs ou aux abords.",
+      "use_when": "Quand une personne s'est blessée dans un immeuble géré (chute dans l'escalier, plaque de glace devant l'entrée, élément tombé de la façade) et met en cause le ou la propriétaire.",
+      "keywords": ["responsabilité civile", "chute", "blessure", "communs"],
+      "examples": [
+        "Une visiteuse a glissé sur le verglas devant le chemin des Aulnes 3 et s'est cassé le poignet.",
+        "Une tuile est tombée sur une voiture parquée."
+      ],
+      "avoid_when": [
+        "Seuls des biens du ou de la locataire sont touchés par un sinistre: voir Traiter une réclamation",
+        "La personne blessée fait partie du personnel d'Arvelin: l'accident s'annonce à la paie du groupe"
+      ],
+      "etapes": [
+        "Recueillir les faits: date, lieu exact, témoins, photos de l'endroit",
+        "Faire supprimer le danger le jour même par la conciergerie ou une entreprise",
+        "Annoncer le cas à l'assurance responsabilité civile du bâtiment sans reconnaître de responsabilité",
+        "Réunir les preuves d'entretien (plan de déneigement, contrôles de toiture)",
+        "Renvoyer toute demande chiffrée à l'assureur et informer le ou la propriétaire"
+      ]
+    }
+  ]
+}

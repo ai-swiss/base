@@ -1,0 +1,331 @@
+[
+  {
+    "id": "limite-saisonniere-entreprise",
+    "title": "Accorder une limite saisonnière à une entreprise",
+    "description": "Met en place une limite dont le montant varie selon un calendrier fixé d'avance, pour une entreprise dont les besoins de trésorerie reviennent chaque année aux mêmes mois.",
+    "use_when": "Quand une entreprise a chaque année une pointe de trésorerie prévisible (récolte, saison touristique, stock de fin d'année) et demande une limite plus haute pendant ces mois seulement.",
+    "keywords": ["limite saisonnière", "calendrier de limite", "pointe récurrente", "stock saisonnier"],
+    "etapes": [
+      "Reconstituer l'utilisation mensuelle du compte sur les deux ou trois dernières années.",
+      "Fixer le calendrier: montant de base, montant de pointe et mois de début et de fin de la pointe.",
+      "Vérifier que le compte revient au montant de base chaque année et adapter les sûretés au montant de pointe.",
+      "Faire décider le calendrier par l'instance de compétence et le saisir dans le système avec les dates de bascule.",
+      "Contrôler à chaque fin de saison le retour au montant de base."
+    ],
+    "voisine_de": "depassement-temporaire-sur-demande",
+    "reperes": {
+      "questions": [
+        "Le domaine viticole a besoin de 300 000 francs de plus chaque automne pour les vendanges, puis plus rien jusqu'à l'année suivante. Je dois lui faire une demande à chaque fois ?",
+        "Une ligne de crédit plus haute seulement l'hiver pour un magasin de sport.",
+        "Est-ce qu'on peut programmer une limite qui monte en novembre et redescend en février, tous les ans ?",
+        "Le camping me redemande la même rallonge chaque printemps, il n'y aurait pas moyen de prévoir ça une bonne fois ?"
+      ],
+      "questions_langues": {
+        "de": "Ein Hotel braucht jedes Jahr von Dezember bis März einen höheren Kreditrahmen. Kann man das fest im Voraus einplanen?",
+        "en": "A garden centre needs a bigger credit line every spring and a smaller one the rest of the year. Can we set that up once for every year?",
+        "it": "Un'azienda agricola ha bisogno ogni autunno di un fido più alto per il raccolto. Si può fissare in anticipo per tutti gli anni?"
+      },
+      "utiliser_quand": "Quand le besoin de rallonge revient tous les ans aux mêmes mois et qu'on veut le prévoir une fois pour toutes dans une limite saisonnière à calendrier.",
+      "eviter_si": [
+        {"si": "Le besoin est unique et de courte durée, sans retour d'une année à l'autre.", "voir": "depassement-temporaire-sur-demande"},
+        {"si": "L'entreprise n'a encore aucune limite en compte courant.", "voir": "octroi-limite-compte-courant"}
+      ]
+    }
+  },
+  {
+    "id": "reduction-limite-demande-client",
+    "title": "Réduire ou supprimer une limite à la demande de l'entreprise",
+    "description": "Diminue ou annule en cours d'année une limite en compte courant que l'entreprise cliente n'utilise plus ou ne veut plus payer.",
+    "use_when": "Quand une entreprise demande elle-même, hors revue annuelle, de baisser ou de fermer sa limite en compte courant, par exemple pour économiser la commission d'engagement.",
+    "keywords": ["réduction de limite", "suppression de limite", "commission d'engagement", "demande du client"],
+    "etapes": [
+      "Obtenir la demande écrite signée par les personnes autorisées de l'entreprise.",
+      "Vérifier que l'utilisation actuelle tient dans le nouveau montant, sinon convenir d'un délai de remboursement.",
+      "Libérer les sûretés devenues excédentaires ou les réduire au nouveau montant.",
+      "Saisir le nouveau montant ou fermer la limite, adapter la commission et confirmer par écrit."
+    ],
+    "voisine_de": "renouvellement-annuel-limite-entreprise",
+    "reperes": {
+      "questions": [
+        "Le garage n'a pas touché à sa ligne de crédit depuis deux ans et me demande d'arrêter de lui facturer la commission. On fait comment ?",
+        "Fermer la limite d'une société qui n'en veut plus.",
+        "Une cliente PME veut passer de 200 000 à 50 000 francs de limite dès le mois prochain, sans attendre la revue. C'est possible ?",
+        "Le patron m'a dit au téléphone qu'il n'avait plus besoin de son découvert autorisé, je le supprime simplement ?"
+      ],
+      "questions_langues": {
+        "de": "Eine Firma will ihren Kontokorrentkredit von sich aus halbieren, weil sie ihn kaum nutzt. Wie gehe ich vor?",
+        "en": "A small company wants to cancel its overdraft facility because it no longer needs it. What do I have to do?",
+        "it": "Una ditta chiede di ridurre il proprio fido in conto corrente prima della revisione annuale. Come procedo?"
+      },
+      "utiliser_quand": "Quand l'entreprise demande elle-même de baisser ou de supprimer sa ligne de crédit, en dehors de la revue annuelle de la limite.",
+      "eviter_si": [
+        {"si": "C'est la banque qui veut réduire la limite lors de la revue annuelle.", "voir": "renouvellement-annuel-limite-entreprise"},
+        {"si": "La réduction est imposée à la suite d'un engagement contractuel non respecté.", "voir": "suivi-engagements-contractuels-entreprise"}
+      ]
+    }
+  },
+  {
+    "id": "limite-compte-prive-particulier",
+    "title": "Accorder une limite de découvert sur un compte privé",
+    "description": "Ouvre une limite de découvert durable sur le compte salaire d'un·e particulier·ère, soumise aux règles du crédit à la consommation.",
+    "use_when": "Quand un·e particulier·ère demande une réserve de découvert permanente sur son compte privé ou son compte salaire, sans mensualités fixes.",
+    "keywords": ["découvert compte privé", "compte salaire", "limite particulier", "crédit en compte courant"],
+    "etapes": [
+      "Recueillir les fiches de salaire et la liste des engagements, puis consulter la centrale d'information de crédit.",
+      "Vérifier que la limite serait remboursable en 36 mois sur la part saisissable du revenu.",
+      "Faire signer le contrat de crédit en compte courant avec le taux maximal et attendre le délai de révocation de 14 jours.",
+      "Activer la limite et l'annoncer à la centrale.",
+      "Contrôler une fois par an le versement régulier du salaire sur le compte."
+    ],
+    "voisine_de": "octroi-limite-compte-courant",
+    "reperes": {
+      "questions": [
+        "Un jeune client vient de signer son premier contrat de travail et voudrait pouvoir passer à moins 3 000 francs sur son compte en cas de coup dur. Qu'est-ce qu'il faut vérifier ?",
+        "Une marge de découvert permanente pour une cliente privée.",
+        "Est-ce qu'un découvert autorisé sur un compte salaire doit être annoncé à la centrale comme un crédit ?",
+        "La dame aimerait pouvoir être un peu dans le rouge à la fin du mois sans qu'on lui bloque ses paiements, on peut lui donner ça ?"
+      ],
+      "questions_langues": {
+        "de": "Ein Privatkunde möchte dauerhaft bis 5000 Franken ins Minus gehen dürfen auf seinem Lohnkonto. Was braucht es dafür?",
+        "en": "A private customer wants a standing overdraft of 4,000 francs on her salary account. How do I set it up?",
+        "it": "Un cliente privato vorrebbe poter andare in rosso sul conto stipendio fino a 3000 franchi in modo permanente. Cosa serve?"
+      },
+      "utiliser_quand": "Quand une personne privée veut pouvoir être à découvert durablement sur son compte salaire, c'est-à-dire une limite en compte courant de crédit à la consommation.",
+      "eviter_si": [
+        {"si": "Le compte est celui d'une entreprise.", "voir": "octroi-limite-compte-courant"},
+        {"si": "La personne veut un montant versé d'un coup et remboursé par mensualités fixes.", "voir": "demande-credit-prive-particulier"},
+        {"si": "La personne a besoin d'un surplus seulement pendant quelques semaines.", "voir": "depassement-temporaire-sur-demande"}
+      ]
+    }
+  },
+  {
+    "id": "revocation-credit-prive-delai",
+    "title": "Traiter la révocation d'un crédit privé pendant le délai légal",
+    "description": "Annule un contrat de crédit privé ou de leasing quand la personne le révoque dans les 14 jours qui suivent la signature.",
+    "use_when": "Quand un·e particulier·ère annonce, dans les 14 jours après avoir signé, renoncer à son crédit privé ou à son leasing.",
+    "keywords": ["révocation", "délai de révocation", "renonciation", "annulation du contrat"],
+    "etapes": [
+      "Vérifier la date de signature et la date d'envoi de la révocation écrite.",
+      "Si rien n'a été versé, annuler le contrat et retirer l'annonce à la centrale.",
+      "Si le montant a déjà été versé par erreur, réclamer sa restitution avec les intérêts courus depuis le versement.",
+      "Confirmer l'annulation par écrit à la personne et, pour un leasing, au garage."
+    ],
+    "voisine_de": "demande-credit-prive-particulier",
+    "reperes": {
+      "questions": [
+        "La cliente a signé son crédit lundi et elle m'écrit aujourd'hui qu'elle a changé d'avis et n'en veut plus. Qu'est-ce que je fais du contrat ?",
+        "Client qui renonce à son crédit dix jours après la signature.",
+        "Si la personne annule son leasing avant de recevoir la voiture, est-ce qu'elle nous doit quelque chose ?",
+        "Il a reçu le contrat, il a signé, et maintenant sa femme ne veut plus. Il peut encore tout arrêter ?"
+      ],
+      "questions_langues": {
+        "de": "Ein Kunde hat seinen Privatkredit vor einer Woche unterschrieben und will jetzt doch darauf verzichten. Wie wird das abgewickelt?",
+        "en": "A customer signed a personal loan five days ago and now writes that she wants to withdraw from it. What happens next?",
+        "it": "Una cliente ha firmato un credito privato una settimana fa e ora vuole rinunciare. Come si annulla?"
+      },
+      "utiliser_quand": "Quand la personne revient sur sa signature dans les 14 jours, ce qui correspond à l'exercice du droit de révocation d'un crédit à la consommation.",
+      "eviter_si": [
+        {"si": "Le délai de 14 jours est passé et la personne veut rembourser son crédit.", "voir": "remboursement-anticipe-credit-prive"},
+        {"si": "Le délai est passé et la personne veut rendre son véhicule en leasing.", "voir": "resiliation-anticipee-leasing"}
+      ]
+    }
+  },
+  {
+    "id": "retrait-codebiteur-credit-prive",
+    "title": "Retirer un·e codébiteur·trice d'un crédit privé",
+    "description": "Fait sortir l'un·e des deux emprunteur·euses d'un crédit privé commun, en général après une séparation, en remplaçant le contrat par un nouveau au seul nom de l'autre.",
+    "use_when": "Quand deux personnes ont signé ensemble un crédit privé ou un leasing et que l'une d'elles demande à ne plus en répondre, par exemple après une séparation ou un divorce.",
+    "keywords": ["codébiteur", "séparation", "débiteur solidaire", "reprise du contrat"],
+    "etapes": [
+      "Obtenir la demande écrite et, s'il existe, l'extrait de la convention de séparation qui attribue la dette.",
+      "Refaire l'examen complet de la capacité de contracter de la personne qui reprend seule le crédit.",
+      "Si elle est suffisante, établir un nouveau contrat à son seul nom qui reprend le solde, sinon proposer une caution ou un remboursement partiel.",
+      "Après le délai de révocation, solder l'ancien contrat et libérer l'autre personne par écrit.",
+      "Mettre à jour les annonces des deux personnes à la centrale."
+    ],
+    "voisine_de": "sursis-mensualites-particulier",
+    "reperes": {
+      "questions": [
+        "Ils ont pris le crédit à deux pour la cuisine et maintenant ils divorcent. Monsieur veut qu'on enlève son nom du contrat. C'est possible ?",
+        "Sortir l'ex-conjointe d'un leasing signé à deux.",
+        "Le jugement de divorce dit que c'est elle qui paie le crédit, est-ce que ça suffit pour libérer l'autre chez nous ?",
+        "Mon client me demande s'il reste coincé avec la dette de son ancienne compagne alors qu'ils ne vivent plus ensemble."
+      ],
+      "questions_langues": {
+        "de": "Ein Paar hat gemeinsam einen Privatkredit aufgenommen und trennt sich. Kann einer der beiden aus dem Vertrag entlassen werden?",
+        "en": "Two partners signed a personal loan together and have now split up. One of them wants to be taken off the loan. How do we handle it?",
+        "it": "Due coniugi hanno firmato insieme un credito privato e ora si separano. Si può togliere uno dei due dal contratto?"
+      },
+      "utiliser_quand": "Quand l'un des deux signataires d'un crédit commun veut ne plus en répondre, c'est-à-dire le retrait d'un·e codébiteur·trice solidaire par reprise du contrat.",
+      "eviter_si": [
+        {"si": "La séparation cause seulement une gêne passagère pour payer, sans demande de retrait d'un nom.", "voir": "sursis-mensualites-particulier"},
+        {"si": "La personne qui veut être libérée est une caution et non une emprunteuse.", "voir": "liberer-cautionnement-ou-garantie"}
+      ]
+    }
+  },
+  {
+    "id": "reprise-leasing-par-tiers",
+    "title": "Transférer un leasing à une autre personne",
+    "description": "Fait reprendre un contrat de leasing en cours par un nouveau preneur, qui continue les loyers jusqu'au terme.",
+    "use_when": "Quand un preneur de leasing veut céder son contrat en cours, et le véhicule ou l'équipement, à une autre personne ou entreprise qui accepte de le reprendre.",
+    "keywords": ["reprise de leasing", "transfert de contrat", "nouveau preneur", "cession"],
+    "etapes": [
+      "Recueillir l'identité et les justificatifs de revenus ou les comptes de la personne qui reprend.",
+      "Examiner sa capacité de contracter ou sa notation comme pour un nouveau leasing.",
+      "Établir la convention de reprise signée par l'ancien preneur, le nouveau et la banque, avec les loyers et la valeur résiduelle inchangés.",
+      "Faire transférer l'assurance casco avec cession à la banque au nom du nouveau preneur.",
+      "Libérer l'ancien preneur et mettre à jour les annonces à la centrale."
+    ],
+    "voisine_de": "resiliation-anticipee-leasing",
+    "reperes": {
+      "questions": [
+        "Mon client part vivre à l'étranger et son collègue serait prêt à reprendre sa voiture avec les mensualités restantes. On peut faire ça ?",
+        "Un acheteur veut reprendre le leasing d'un utilitaire en cours.",
+        "Est-ce que la personne qui reprend un leasing doit repasser tout l'examen de solvabilité ?",
+        "Il a trouvé quelqu'un sur une annonce qui veut continuer son contrat de voiture, il me demande quels papiers il faut."
+      ],
+      "questions_langues": {
+        "de": "Ein Kunde möchte seinen laufenden Autoleasingvertrag an einen Bekannten übergeben. Ist das möglich und wie?",
+        "en": "A lessee has found someone willing to take over his car lease for the remaining months. What do we need?",
+        "it": "Un cliente vuole cedere il suo leasing auto in corso a un'altra persona. Come si fa il passaggio?"
+      },
+      "utiliser_quand": "Quand quelqu'un d'autre veut continuer le contrat et payer les loyers restants, ce qui est une reprise de leasing par un nouveau preneur.",
+      "eviter_si": [
+        {"si": "Le preneur veut simplement arrêter et rendre le bien, sans personne pour reprendre.", "voir": "resiliation-anticipee-leasing"},
+        {"si": "Le contrat arrive à son terme normal.", "voir": "fin-leasing-a-echeance"}
+      ]
+    }
+  },
+  {
+    "id": "modifier-garantie-bancaire-en-cours",
+    "title": "Prolonger ou modifier une garantie bancaire en cours",
+    "description": "Change l'échéance ou le montant d'une garantie déjà émise par la banque, à la demande de l'entreprise ou du bénéficiaire.",
+    "use_when": "Quand une garantie bancaire émise pour une entreprise doit être prolongée, augmentée ou réduite avant son échéance, par exemple parce que le chantier prend du retard.",
+    "keywords": ["prolongation de garantie", "avenant de garantie", "modification du montant", "échéance de garantie"],
+    "etapes": [
+      "Obtenir la demande de l'entreprise et, si elle vient du bénéficiaire, le texte de l'avenant souhaité.",
+      "Vérifier que le nouveau montant ou la nouvelle durée tient dans la limite de garanties, sinon faire décider.",
+      "Faire valider par le service juridique tout avenant dont le texte n'est pas standard.",
+      "Émettre l'avenant avant l'échéance en cours et adapter la commission.",
+      "Mettre à jour l'engagement et la date à l'échéancier."
+    ],
+    "voisine_de": "emettre-garantie-bancaire-entreprise",
+    "reperes": {
+      "questions": [
+        "Le chantier de l'école a six mois de retard et la commune veut que la garantie de bonne exécution reste valable jusqu'en juin. Qu'est-ce que je dois faire avant l'échéance ?",
+        "Rallonger de un an une garantie de loyer commercial déjà émise.",
+        "Le montant du marché a augmenté, il faut monter la garantie de 80 000 à 120 000 francs. On réémet tout ?",
+        "Le bénéficiaire nous écrit « prolongez ou payez », ça veut dire quoi pour nous et pour le client ?"
+      ],
+      "questions_langues": {
+        "de": "Eine von uns ausgestellte Erfüllungsgarantie läuft bald ab, aber die Baustelle ist noch nicht fertig. Wie verlängern wir sie?",
+        "en": "A performance guarantee we issued expires next month and the beneficiary wants it extended. What is the process?",
+        "it": "Una garanzia bancaria emessa per un'impresa scade a breve e il beneficiario ne chiede la proroga. Come procedo?"
+      },
+      "utiliser_quand": "Quand une garantie déjà émise doit durer plus longtemps ou changer de montant, ce qui passe par un avenant de prolongation ou de modification.",
+      "eviter_si": [
+        {"si": "Aucune garantie n'existe encore pour cette affaire.", "voir": "emettre-garantie-bancaire-entreprise"},
+        {"si": "Le bénéficiaire réclame le paiement sans proposer de prolongation.", "voir": "appel-garantie-par-beneficiaire"},
+        {"si": "La garantie est arrivée à son terme ou rendue.", "voir": "liberer-cautionnement-ou-garantie"}
+      ]
+    }
+  },
+  {
+    "id": "appel-garantie-par-beneficiaire",
+    "title": "Traiter l'appel d'une garantie bancaire",
+    "description": "Examine et exécute la demande de paiement d'un bénéficiaire qui fait jouer une garantie émise par la banque, puis débite l'entreprise donneuse d'ordre.",
+    "use_when": "Quand le bénéficiaire d'une garantie bancaire envoie une demande de paiement au titre de cette garantie au lieu de la rendre.",
+    "keywords": ["appel de garantie", "demande de paiement", "bénéficiaire", "recours contre le donneur d'ordre"],
+    "etapes": [
+      "Enregistrer la date de réception et transmettre l'appel sans délai au service juridique.",
+      "Contrôler avec le service juridique que l'appel respecte le texte de la garantie: délai, forme, montant, documents.",
+      "Informer l'entreprise donneuse d'ordre et lui laisser le délai prévu pour réagir, sans suspendre le paiement pour un simple désaccord commercial.",
+      "Payer le bénéficiaire si l'appel est conforme et débiter le compte de l'entreprise.",
+      "Si le débit crée un découvert ou un impayé, appliquer la régularisation ou le transfert prévus."
+    ],
+    "voisine_de": "liberer-cautionnement-ou-garantie",
+    "reperes": {
+      "questions": [
+        "On vient de recevoir un recommandé du maître d'ouvrage qui exige les 50 000 francs de la garantie parce que l'entreprise n'a pas fini les travaux. On paie ?",
+        "Le bailleur réclame le montant de la garantie de loyer de la société.",
+        "Notre client dit que la réclamation du bénéficiaire est injustifiée, est-ce qu'on peut refuser de payer ?",
+        "Quelqu'un fait jouer la garantie qu'on a donnée pour une entreprise, à qui je passe ça et dans quel délai ?"
+      ],
+      "questions_langues": {
+        "de": "Der Begünstigte einer Bankgarantie verlangt jetzt die Zahlung. Wie prüfen wir die Forderung und was passiert mit dem Kunden?",
+        "en": "The beneficiary of one of our bank guarantees has sent a payment demand. What do we check before paying?",
+        "it": "Il beneficiario di una garanzia bancaria ne chiede il pagamento. Cosa dobbiamo verificare e come informiamo il cliente?"
+      },
+      "utiliser_quand": "Quand quelqu'un réclame l'argent d'une garantie qu'on a donnée pour une entreprise, c'est-à-dire un appel de garantie par le bénéficiaire.",
+      "eviter_si": [
+        {"si": "Le bénéficiaire demande une prolongation plutôt qu'un paiement.", "voir": "modifier-garantie-bancaire-en-cours"},
+        {"si": "La banque appelle une personne qui s'est portée caution envers elle.", "voir": "denonciation-credit-realisation-suretes"}
+      ]
+    }
+  },
+  {
+    "id": "derogation-engagement-demandee-a-l-avance",
+    "title": "Accorder une dérogation demandée avant une rupture d'engagement",
+    "description": "Examine la demande d'une entreprise qui veut faire une opération que son contrat de crédit interdit ou limite, avant de la faire.",
+    "use_when": "Quand une entreprise demande à l'avance l'accord de la banque pour une opération contraire à un engagement de son contrat: verser un dividende, s'endetter ailleurs, vendre un actif important, changer d'actionnaire.",
+    "keywords": ["dérogation préalable", "accord de la banque", "dividende", "clause du contrat"],
+    "etapes": [
+      "Obtenir la description de l'opération, son montant et les chiffres prévisionnels après l'opération.",
+      "Mesurer l'effet sur les ratios et les sûretés prévus au contrat.",
+      "Proposer l'accord, l'accord sous conditions (sûreté, marge, plafond) ou le refus.",
+      "Faire décider par l'instance de compétence et confirmer par lettre ou avenant avant l'opération."
+    ],
+    "voisine_de": "suivi-engagements-contractuels-entreprise",
+    "reperes": {
+      "questions": [
+        "L'imprimerie voudrait verser un dividende de 200 000 francs à ses actionnaires cette année, mais son contrat de crédit l'interdit. Elle me demande notre accord avant l'assemblée.",
+        "Une société veut emprunter chez une autre banque, est-ce qu'elle doit nous demander la permission ?",
+        "Le fondateur vend la majorité de ses parts, l'entreprise doit-elle nous prévenir avant ?",
+        "Le client m'appelle pour savoir s'il peut vendre son entrepôt sans casser son contrat avec nous."
+      ],
+      "questions_langues": {
+        "de": "Eine Firma will eine Dividende ausschütten, obwohl der Kreditvertrag das verbietet, und fragt vorher um Zustimmung. Wie entscheiden wir?",
+        "en": "A borrower asks for our consent before selling a major asset, which its loan agreement restricts. How do we assess it?",
+        "it": "Un'azienda chiede in anticipo il nostro consenso per distribuire un dividendo vietato dal contratto di credito. Come valutiamo?"
+      },
+      "utiliser_quand": "Quand l'entreprise demande la permission avant de faire ce que son contrat de crédit lui interdit, c'est-à-dire une dérogation préalable à un engagement contractuel.",
+      "eviter_si": [
+        {"si": "L'engagement est déjà rompu et la banque le constate.", "voir": "suivi-engagements-contractuels-entreprise"},
+        {"si": "L'entreprise veut seulement réduire sa limite.", "voir": "reduction-limite-demande-client"}
+      ]
+    }
+  },
+  {
+    "id": "retour-dossier-assaini-conseiller",
+    "title": "Rendre un dossier assaini à la personne qui conseille",
+    "description": "Fait revenir un crédit redevenu sain de la cellule des crédits en difficulté vers le suivi ordinaire.",
+    "use_when": "Quand un dossier suivi par la cellule des crédits en difficulté est à jour depuis au moins 12 mois, ou que son plan de restructuration est accompli, et qu'il peut repasser au suivi normal.",
+    "keywords": ["retour au suivi normal", "dossier assaini", "dissolution de provision", "sortie de la cellule"],
+    "etapes": [
+      "Vérifier 12 mois de paiements à l'heure et le respect des engagements ou du plan.",
+      "Mettre à jour la notation et réévaluer les sûretés à leur valeur ordinaire.",
+      "Proposer la dissolution de la provision et faire décider le retour par le comité de crédit.",
+      "Rédiger la note de remise et présenter la personne qui conseille au ou à la client·e.",
+      "Lever le blocage des limites dans la mesure décidée et fixer la prochaine revue."
+    ],
+    "voisine_de": "transfert-dossier-en-difficulte",
+    "reperes": {
+      "questions": [
+        "La boulangerie paie tout à l'heure depuis un an et demi, elle est toujours suivie par la cellule spéciale. Quand est-ce qu'elle revient chez son conseiller ?",
+        "Sortir un client du suivi des crédits en difficulté.",
+        "Le restaurant a fini son plan, on peut lui redonner accès à sa limite ?",
+        "Le client me demande s'il va rester éternellement chez « les gens des dossiers à problème » alors qu'il a tout remboursé à temps."
+      ],
+      "questions_langues": {
+        "de": "Ein Kunde ist seit über einem Jahr wieder pünktlich. Wie gibt die Spezialabteilung das Dossier an die Kundenberatung zurück?",
+        "en": "A borrower in our workout unit has been current for 14 months. How does the file go back to normal relationship management?",
+        "it": "Un'azienda seguita dall'unità crediti in difficoltà è in regola da oltre un anno. Come torna al consulente abituale?"
+      },
+      "utiliser_quand": "Quand un client qui a eu de gros retards paie de nouveau normalement et que son dossier peut quitter la cellule des crédits en difficulté pour le suivi ordinaire.",
+      "eviter_si": [
+        {"si": "Le dossier doit au contraire passer à la cellule.", "voir": "transfert-dossier-en-difficulte"},
+        {"si": "Le plan est encore en cours de négociation ou d'exécution.", "voir": "plan-restructuration-entreprise"}
+      ]
+    }
+  }
+]
