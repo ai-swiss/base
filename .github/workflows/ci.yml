@@ -40,7 +40,7 @@ jobs:
             node-version: '22'
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # Nothing in this job writes through git, so the checkout keeps no credential.
           persist-credentials: false
@@ -89,7 +89,7 @@ jobs:
     # gets the runner's temporary folder, which has one spelling (the runner context is read in a step, not in the
     # env of a job).
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # Nothing in this job writes through git, so the checkout keeps no credential.
           persist-credentials: false
@@ -123,7 +123,7 @@ jobs:
     # mechanism. Each commit of a pull request, and each commit pushed to main, carries a Signed-off-by trailer that
     # names its author's e-mail, as the DCO GitHub App checks it.
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # Full history so the commit range can be walked against the base branch or the previous head.
           fetch-depth: 0
@@ -206,7 +206,7 @@ jobs:
     # Go builds actionlint, gitleaks and osv-scanner from source (a few minutes each); the counts take about a minute.
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # The base branch, for the ceilings at the base and the commits of the pull request.
           fetch-depth: 0
